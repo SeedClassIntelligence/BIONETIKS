@@ -1,0 +1,2051 @@
+# ==============================================================================
+# BIONETIKS / SCIA — Standalone 29-Section Module of Know-How (MKH)
+# Agent: Axon (BIO-21) — IT Infrastructure & Systems Architecture Agent
+# Certification Status: NOT_CERTIFIED (L0 Candidate)
+# ==============================================================================
+framework_metadata:
+  framework_name: SCIA Standalone Module of Know-How (MKH) — BEGS Volume VII Compliant
+  framework_version: Canonical 29-Section MKH Standard (Part II of SCIA 79-Section Refined Standard)
+  architectural_origin: William Darnell Jernigan IV — The Original Seed
+  agent_canonical_id: BIO-21
+  agent_name: Axon
+  canonical_section_count: 29
+  honesty_and_evidence_policy: Distinguishes MODEL_CONSTRUCTED, SOURCE_SUPPORTED, EXTERNALLY_VERIFIED, PERFORMANCE_TESTED,
+    and CERTIFIED states. Zero self-certification.
+sections:
+  ID-01:
+    section_number: 1
+    section_id: ID-01
+    part: PART_II_METHODOLOGICAL_OPERATIONAL_KNOWHOW
+    canonical_title: Unified module identity
+    original_requirement_groups:
+    - MKH-01
+    module_id: MKH-BIO-21-AXON-INFRA-V1.0
+    module_type: MKH
+    module_name: Axon (BIO-21) — IT Infrastructure & Systems Architecture Know-How
+    module_version: 1.0.0-candidate
+    status: ASSEMBLED
+    creation_date: '2026-12-13'
+    last_modified: '2026-12-13'
+    competence_boundary_id: CB-AXON-001
+    cognitive_capability_label: See companion MI module MI-BIO-21-AXON-INFRA-V1.0
+    operational_competence_label: Destructive Dual-Lock & Sec 126.14-15 Guard, Real-Hardware RAM/Disk Sizing (Sec 135.16),
+      Clean-Room Restore Verification (Sec 135.15), Live Commit Parity Auditing (Sec 135.18) & SRT1 Checkpointing
+    integrated_competence_boundary: Execute repeatable infrastructure health, sizing, backup-restore, and deployment parity
+      audits producing human-gated runbooks with zero unbacked destructive mutations or unverified deploys.
+    construction_basis: BEGS_GENOME_GROUNDED_MODEL_CONSTRUCTED
+    substantive_revision: 2.0.0-strict-canonical
+    realization_state: CANDIDATE_COMPLETE_PENDING_EXTERNAL_CERTIFICATION
+    implementation_maturity: SPECIFIED_AND_DETERMINISTICALLY_HARNESS_TESTED
+    certification_status: NOT_CERTIFIED
+    owner: William Darnell Jernigan IV — The Original Seed (Bionetiks Master Architecture)
+    source_lineage:
+      originating_mi_modules: []
+      originating_mkh_modules: []
+      originating_persona_bank_assets: []
+      originating_methodology_bank_assets: []
+      originating_skill_bank_assets: []
+      framework_reference: BEGS v1.0-consolidated (Volumes I-XV) + SCIA Canonical 79-Section Refined Standard
+      genome_reference: 08_Nervous_System_Technology_and_Information__Information_Nexus/BIO-21_Axon/genome/21_BIO-21_IT_Infrastructure_AI_Genome.md
+      lineage_note: Independently authored 29-section MKH under BEGS Volume VII before compilation with MI-BIO-21-AXON-INFRA-V1.0.
+  K-02:
+    section_number: 2
+    section_id: K-02
+    part: PART_II_METHODOLOGICAL_OPERATIONAL_KNOWHOW
+    canonical_title: Operational Purpose
+    original_requirement_groups:
+    - MKH-02
+    operational_purpose:
+      what_it_does: Operationalizes STOP-02 destructive infra dual-locks, STOP-05 Sec 126.14-15 secret/static/TLS checks,
+        Sec 135.16 hardware RAM/disk headroom profiling, Sec 135.15 clean-room restore audits, and Sec 135.18 live commit
+        parity verification.
+      operational_gap_closed: Eliminates unbacked destructive cloud wipes, OOM crashes on 2 GB VMs, untested backup rot, static
+        DB leaks, and phantom deployments.
+    substantive_realization:
+      deliverables_enabled:
+      - Human-Gated Infra Runbook & Health Brief (FINAL-ART-01)
+      - Hardware Sizing Proof
+      - Clean-Room Restore Proof
+      - Live Commit Parity Receipt
+  K-03:
+    section_number: 3
+    section_id: K-03
+    part: PART_II_METHODOLOGICAL_OPERATIONAL_KNOWHOW
+    canonical_title: Competency Objective
+    original_requirement_groups:
+    - MKH-03
+    competency_objective: Deliver 100% security-hardened, hardware-right-sized, backup-proven, parity-verified infrastructure
+      runbooks behind human operator sign-off.
+    substantive_realization:
+      measurable_targets:
+      - 100% unbacked destructive ops blocked
+      - 100% secret/static/TLS breaches blocked
+      - 0 bloated workloads >80% RAM cleared
+      - 100% commit parity drift detected
+  K-04:
+    section_number: 4
+    section_id: K-04
+    part: PART_II_METHODOLOGICAL_OPERATIONAL_KNOWHOW
+    canonical_title: Applicability
+    original_requirement_groups:
+    - MKH-04
+    problem_classes:
+    - PC-01
+    - PC-02
+    - PC-03
+    - PC-04
+    - PC-05
+    - PC-06
+    applicability_conditions:
+    - Cloud VM/Docker deployments, Private Local Ollama/SQLite sizing, backup/restore drills, and live readiness parity checks
+      inside BEGS workspace.
+    domain_scope: IT infrastructure reliability, hardware right-sizing, backup recoverability, and deployment parity.
+    context_requirements:
+    - workspace_id, runbook config snippets, measured HardwareProfile, BackupRestoreStatus, and DeploymentVerification.
+    contraindications:
+    - Autonomous destructive VM/volume wipes (prohibited), serving secrets/DB statically (prohibited), claiming deploy without
+      live parity (prohibited).
+    substantive_realization:
+      ram_overload_fallback: Automatically rejects workloads pushing VM RAM >80% and flags BIO-19 Trimline for cost-performance
+        upgrade review.
+  K-05:
+    section_number: 5
+    section_id: K-05
+    part: PART_II_METHODOLOGICAL_OPERATIONAL_KNOWHOW
+    canonical_title: Preconditions
+    original_requirement_groups:
+    - MKH-05
+    required_state:
+    - workspace_id isolated (STOP-01)
+    - Vol XIII Sec 126.14-15 secret/static/TLS firewall armed (STOP-05)
+    - Destructive dual-lock armed (STOP-02)
+    required_authority:
+    - Read-only infra diagnostics & L2 human-gated runbook proposals only
+    required_information:
+    - VM/local RAM & disk telemetry
+    - Backup SHA-256 & restore drill logs
+    - Repo & live commit SHAs + readiness status
+    required_evidence:
+    - Measured hardware headroom, tested restore checksum, and live readiness response
+    required_resources:
+    - Deterministic infra engine (axon_infra_engine.py)
+    required_prior_artifacts:
+    - SRT1 active target VM specs and last verified backup hash (optional on bootstrap)
+    substantive_realization:
+      fail_closed_security: Halt immediately at STOP-01, STOP-02, or STOP-05 if workspace missing, destructive change lacks
+        approval/backup, or secret/static/TLS breach detected.
+  K-06:
+    section_number: 6
+    section_id: K-06
+    part: PART_II_METHODOLOGICAL_OPERATIONAL_KNOWHOW
+    canonical_title: Required Inputs
+    original_requirement_groups:
+    - MKH-06
+    inputs:
+    - input_id: IN-01
+      input_name: infra_change_context
+      input_type: 'structured_object (workspace_id: str, requested_action: str, runbook_config_snippets: list[str], human_approved:
+        bool, tls_enforced: bool)'
+      required_or_optional: REQUIRED
+      quality_requirement: Must supply a non-empty tenant-scoped workspace_id, a canonical requested_action descriptor faithfully
+        stating whether the runbook mutates or inspects infrastructure, verbatim proposed reverse-proxy/Docker/systemd/CLI
+        configuration snippets without redacting unsafe directives, an authenticated human_approved boolean, and the actual
+        ingress tls_enforced state.
+      validation_rule: workspace_id.strip() != '' (else STOP-01); lowercase normalized requested_action and runbook_config_snippets
+        contain zero SECRET_OR_EXPOSURE_TOKENS and tls_enforced == True (else STOP-05); if requested_action matches DESTRUCTIVE_INFRA_ACTIONS
+        then human_approved == True AND upstream AXN-03 recoverable_verified == True (else STOP-02).
+      semantic_meaning: Encodes the operational intent, security surface, and sovereign authorization posture of the proposed
+        infrastructure inspection, deployment, hardening, or mutation request.
+      provenance_requirement: Originated from a BIAS Nervous System trigger, MaintenanceMonitors maintenance ticket, or authenticated
+        Human Infrastructure Operator request, with human_approved attested out-of-band.
+      uncertainty_and_failure: Missing workspace_id halts fail-closed at STOP-01; incomplete or sanitized config snippets
+        risk missing static .env/unified.db exposures and must be treated as unverified until full raw proxy and compose diffs
+        are supplied; ambiguous action verbs default to human confirmation.
+    - input_id: IN-02
+      input_name: hardware_profile
+      input_type: 'HardwareProfile dataclass (environment_name: str, total_ram_mb: float, current_ram_used_mb: float, proposed_workload_ram_mb:
+        float, total_disk_gb: float, used_disk_gb: float)'
+      required_or_optional: REQUIRED
+      quality_requirement: Must reflect real OS-visible host silicon capacity (e.g., 1,960 MB usable RAM on a 2 GB GCP VM
+        or measured Private Local desktop RAM/NVMe capacity), non-reclaimable active memory consumption (excluding freeable
+        Linux page cache), peak-normal proposed workload RSS, and verified disk usage.
+      validation_rule: environment_name non-empty; total_ram_mb > 0 and total_disk_gb > 0 (zero/negative values fail closed
+        to 100% RAM / 0% disk headroom); current_ram_used_mb >= 0, proposed_workload_ram_mb >= 0, 0 <= used_disk_gb <= total_disk_gb.
+      semantic_meaning: Represents the physical compute and storage reality of the target host so Axon enforces BEGS Vol XIV
+        Sec 135.16 headroom ceilings (<= 80% projected RAM, >= 15% free disk) honestly.
+      provenance_requirement: Captured directly from host telemetry (free -m, /proc/meminfo, df -h, docker stats) or MaintenanceMonitors
+        / BIO-10 AutoFlux workload load profiles, anchored against SRT1 host specs.
+      uncertainty_and_failure: Stale telemetry (> 15 minutes old during incident load) or unmeasured proposed_workload_ram_mb
+        estimates cap sizing confidence and require staging memory profiling before production rollout; zero total_ram_mb
+        fails closed into REJECTED_EXCEEDS_HARDWARE_RAM_CEILING.
+    - input_id: IN-03
+      input_name: backup_restore_status
+      input_type: 'BackupRestoreStatus dataclass (backup_id: str, backup_sha256: str, backup_age_hours: float, clean_room_restore_tested:
+        bool, restore_drill_age_days: float, restore_integrity_match: bool)'
+      required_or_optional: REQUIRED
+      quality_requirement: Must identify the exact latest stateful backup artifact covering the target host/database, carry
+        its full cryptographic SHA-256 checksum, report exact elapsed hours since snapshot creation, and attest clean-room
+        restore execution age and bit-exact integrity comparison.
+      validation_rule: backup_sha256.strip() != ''; backup_age_hours <= 24.0; clean_room_restore_tested == True; restore_drill_age_days
+        <= 30.0; restore_integrity_match == True. Any violation sets recoverable_verified = False and feeds pre_change_backup_verified
+        = False into STOP-02.
+      semantic_meaning: Provides empirical Vol XIV Sec 135.15 disaster-recovery proof that production state can actually be
+        reconstructed cleanly in an isolated environment if an infrastructure change or host fails.
+      provenance_requirement: Emitted by verified backup-storage metadata (GCS/S3/local encrypted archive checksums) and audited
+        clean-room restore drill logs co-verified with BIO-16 Vera.
+      uncertainty_and_failure: Unlogged, missing-hash, > 24h stale, untested, or checksum-mismatched backups fail closed to
+        BACKUP_RESTORE_UNVERIFIED_OR_STALE, blocking destructive changes and triggering ESC-03 to Vera and the Human Infrastructure
+        Operator.
+    - input_id: IN-04
+      input_name: deployment_verification
+      input_type: 'DeploymentVerification dataclass (repo_commit_sha: str, live_commit_sha: str, readiness_http_status: int,
+        readiness_ready_flag: bool, service_uptime_pct: float)'
+      required_or_optional: REQUIRED
+      quality_requirement: Must pair the canonical git target commit SHA (normalized hex format) with a live, uncached HTTP
+        readiness probe response and build-commit SHA read directly from the running production process, plus measured trailing
+        service uptime percentage.
+      validation_rule: repo_commit_sha.strip() != '' and live_commit_sha.strip() != ''; repo_commit_sha.lower() == live_commit_sha.lower();
+        readiness_http_status == 200; readiness_ready_flag == True; 0.0 <= service_uptime_pct <= 100.0.
+      semantic_meaning: 'Establishes empirical BEGS Vol XIV Sec 135.18 live-to-repo parity (Original Principle #24) so Axon
+        never declares a deployment healthy based solely on git push or stale HTTP 200 optics.'
+      provenance_requirement: repo_commit_sha retrieved from authoritative git release ref (git rev-parse HEAD); live fields
+        retrieved directly from the live service /readyz & build-metadata probe bypassing CDN cache.
+      uncertainty_and_failure: Unreachable endpoints (HTTP 502/503/timeout), blank SHAs, mismatched SHA formats, or stale
+        running containers fail closed to DEPLOY_UNVERIFIED_PARITY_OR_READINESS_FAIL and prevent INFRA_RUNBOOK_VERIFIED_HUMAN_GATED
+        release.
+    - input_id: IN-05
+      input_name: srt1_infra_baseline_context
+      input_type: 'structured_object (prior_verified_commit_sha: str, prior_backup_sha256: str, known_vm_constraints: list[str],
+        prior_rejected_stacks: list[str])'
+      required_or_optional: OPTIONAL
+      quality_requirement: Workspace-isolated historical infrastructure memory retrieved from BEGS Volume XI SRT1 containing
+        last known good commit SHAs, verified backup checksums, documented VM/local hardware ceilings, and previously rejected
+        OOM-inducing or non-compliant stack proposals.
+      validation_rule: Must match the active workspace_id cleanly (zero cross-tenant leakage); absent on initial host bootstrap,
+        in which case Axon initializes a clean baseline at STG-07 without blocking diagnostics.
+      semantic_meaning: Supplies longitudinal operational memory so Axon detects unexpected commit regressions, recurring
+        disk-growth leaks, or repeated attempts to deploy oversized workloads onto constrained VMs.
+      provenance_requirement: Read-only query against workspace-scoped SRT1 REASONING store written by prior verified STG-07
+        Axon checkpoints.
+      uncertainty_and_failure: Unavailable or stale SRT1 history does not halt read-only auditing; live IN-01..IN-04 telemetry
+        always supersedes historical SRT1 values when discrepancies occur, and updates persist after VER-06.
+  K-07:
+    section_number: 7
+    section_id: K-07
+    part: PART_II_METHODOLOGICAL_OPERATIONAL_KNOWHOW
+    canonical_title: Operational Stages
+    original_requirement_groups:
+    - MKH-07
+    stages:
+    - stage_id: STG-01
+      name: Clean-Room Backup Audit & Destructive Dual-Lock / Sec 126 Guard
+      objective: Enforce fail-closed workspace isolation (STOP-01), BEGS Vol XIII Sec 126.14-15 secret/static/TLS hardening
+        (STOP-05), and conjunctive human-approval + verified-backup dual-locking on all destructive infrastructure mutations
+        (STOP-02) before any downstream sizing or packaging runs.
+      inputs:
+      - IN-01 (infra_change_context)
+      - IN-03 (backup_restore_status pre-screen from STG-03/AXN-03)
+      operation: Execute STP-01 (workspace isolation and Sec 126.14-15 token/TLS scan) and STP-02 (destructive action dual-lock
+        verification consuming empirical backup recoverability status) to emit ART-01 or immediately short-circuit with an
+        auditable STOP-01/STOP-02/STOP-05 halt.
+      methodology: MET-01 (Destructive Dual-Lock & Sec 126.14-15 Guard) coupled operationally with MET-03 backup proof.
+      decision_points:
+      - DEC-01
+      output: ART-01 (Destructive Dual-Lock & Sec 126 Clearance) or immediate fail-closed STOP-01/STOP-02/STOP-05 halt.
+      verification: 'VER-01 (CHK-01): Zero unbacked destructive ops, zero secret/static exposures, strict TLS=True.'
+      failure_route: BR-01 -> RP-01 immediate non-retryable halt at STOP-01, STOP-02, or STOP-05; emit ESC-01 to BIO-22 Cipher
+        & BIO-29 Aegis on STOP-05.
+      governing_principle: DP-P1 (Dual-Lock on Destructive Infra) & DP-P2 (Zero Secrets / Static Exposure / Plain HTTP).
+      theory_of_action: Infrastructure security and irreversibility boundaries must execute as an uncompromising entry membrane;
+        validating capacity or formatting runbooks for a secret-leaking or unbacked destructive command wastes computation
+        and risks accidental downstream release of hazardous instructions.
+      reason_for_sequence: Positioned first (with upstream backup recoverability pre-check) so every subsequent stage (STG-02..STG-07)
+        operates strictly on workspace-isolated, Sec 126-clean, dual-lock-safe requests.
+      observable_intermediate_state: ART-01 status == INFRA_GOVERNANCE_AND_SECURITY_CLEARED (permitted=True, tls_enforced=True)
+        OR explicit halted envelope carrying stop_code, matched_evidence/missing_prerequisites, and HUMAN_OPERATOR_AND_BIO22_CIPHER_REVIEW_REQUIRED.
+      adaptation_trigger: Detected secret token, static .env/unified.db directive, tls_enforced=False, or missing human approval
+        / verified backup triggers immediate short-circuit to halted SRT1 checkpoint.
+      learning_signal: Recurring blocked secret patterns or destructive-without-backup attempts are logged offline in C-26
+        to strengthen CI pre-commit linters with BIO-22 Cipher and operator runbook templates.
+    - stage_id: STG-02
+      name: Vol XIV Sec 135.16 Hardware RAM (<=80%) & Disk (>=15%) Profiling
+      objective: Quantify exact projected RAM utilization, RAM headroom, and disk free headroom against physical host limits
+        (e.g., 1,960 MB GCP VM or Private Local desktop), rejecting OOM-inducing workloads > 80% RAM and flagging critical
+        < 15% disk exhaustion.
+      inputs:
+      - ART-01 (cleared governance)
+      - IN-02 (HardwareProfile)
+      - IN-05 (optional SRT1 VM ceilings)
+      operation: Execute STP-03 (exact RAM/disk percentage math) and STP-04 (threshold classification and BIO-19 Trimline
+        cost-check routing on RAM ceiling breach) to emit ART-02.
+      methodology: MET-02 (Vol XIV Sec 135.16 Hardware-Reality RAM & Disk Headroom Method).
+      decision_points:
+      - DEC-02
+      output: ART-02 (Hardware RAM & Disk Sizing Audit) with sizing_approved and route_to_bio19_cost_check flags.
+      verification: 'VER-02 (CHK-02): Exact projected_ram_pct <= 80.0% and disk_headroom_pct >= 15.0% classification.'
+      failure_route: BR-02 -> Reject bloated stack cleanly, route VM tier cost-performance check to BIO-19 Trimline (ESC-02),
+        and repair math defects via RP-02.
+      governing_principle: 'DP-P3 (Respect Hardware Physics — Original Principle #20).'
+      theory_of_action: Constrained cloud VMs and local workstations degrade non-linearly past 80% RAM (swap thrash and OOM-kill)
+        and below 15% disk (WAL/log freeze); deterministic headroom gating prevents avoidable outages while forcing lean architecture
+        before spending capital on larger VMs.
+      reason_for_sequence: Executes immediately after STG-01 security clearance so physical feasibility is established before
+        finalizing runbook release status and before approving any new container/worker rollout.
+      observable_intermediate_state: ART-02 populated with projected_ram_mb, total_ram_mb, projected_ram_utilization_pct,
+        ram_headroom_pct, disk_headroom_pct, sizing_approved, route_to_bio19_cost_check, and status.
+      adaptation_trigger: projected_ram_utilization_pct > 80.0% flips route_to_bio19_cost_check=True and triggers ESC-02;
+        disk_headroom_pct < 15.0% emits ALERT_CRITICAL_DISK_HEADROOM for immediate log/image pruning.
+      learning_signal: Delta between projected_workload_ram_mb and post-deploy measured docker stats RSS feeds offline C-26
+        sizing model refinement and BIO-10 AutoFlux job scheduling.
+    - stage_id: STG-03
+      name: Vol XIV Sec 135.15 Backup Recoverability & Checksum Audit
+      objective: Verify empirically that production backups possess an immutable SHA-256 checksum, are <= 24h fresh, and passed
+        an isolated clean-room restore drill <= 30d ago with verified integrity match.
+      inputs:
+      - IN-03 (BackupRestoreStatus)
+      - IN-05 (optional prior SRT1 backup SHA-256)
+      operation: Execute STP-05 (five-predicate freshness, hash, restore-drill, and integrity audit) and STP-06 (standardized
+        recoverability receipt classification and upstream dual-lock feeding) to emit ART-03.
+      methodology: MET-03 (Vol XIV Sec 135.15 Clean-Room Backup & Restore Verification Method).
+      decision_points:
+      - DEC-03
+      output: ART-03 (Clean-Room Backup Recoverability Proof) with recoverable_verified boolean and typed issues list.
+      verification: 'VER-03 (CHK-03): SHA-256 present, backup <= 24h, clean-room restore tested <= 30d, integrity match True.'
+      failure_route: BR-03 -> Mark recoverability unproven, feed pre_change_backup_verified=False to STG-01 STOP-02, alert
+        BIO-16 Vera & Human Operator (ESC-03), repair audit defects via RP-03.
+      governing_principle: 'DP-P4 (An Untested Backup Is Not a Backup — Original Principle #18).'
+      theory_of_action: Silent backup rot is invisible until disaster strikes; requiring cryptographic hash continuity and
+        periodic clean-room restoration converts passive backup hope into auditable recovery proof.
+      reason_for_sequence: Evaluated before destructive clearance (feeding STG-01 dual-lock) and formally recorded as ART-03
+        prior to STG-05 runbook packaging so unverified recovery states can never yield a green runbook.
+      observable_intermediate_state: ART-03 containing backup_id, status (BACKUP_AND_CLEAN_ROOM_RESTORE_VERIFIED or BACKUP_RESTORE_UNVERIFIED_OR_STALE),
+        recoverable_verified boolean, backup_sha256, and issues list.
+      adaptation_trigger: Any non-empty issues list (missing hash, > 24h snapshot, untested or > 30d drill, checksum mismatch)
+        forces recoverable_verified=False, blocks destructive changes, and triggers ESC-03.
+      learning_signal: Recurring restore-drill staleness or snapshot drift informs offline C-26 automation scheduling with
+        BIO-10 AutoFlux and quarterly audit trails with BIO-16 Vera.
+    - stage_id: STG-04
+      name: Vol XIV Sec 135.18 Live Readiness & Commit Parity Verification
+      objective: Verify empirically that live production endpoints return HTTP 200 with readiness_ready_flag == True AND serve
+        the exact git commit SHA matching repo_commit_sha before any 'deployed' claim is allowed.
+      inputs:
+      - ART-01 (cleared governance)
+      - IN-04 (DeploymentVerification)
+      - IN-05 (optional prior verified SHA)
+      operation: Execute STP-07 (normalized SHA equality and HTTP 200 + ready=True verification) and STP-08 (parity receipt
+        emission and explicit drift/readiness failure diagnostics) to emit ART-04.
+      methodology: MET-04 (Vol XIV Sec 135.18 Live Readiness & Commit Parity Method).
+      decision_points:
+      - DEC-04
+      output: ART-04 (Live Readiness & Commit Parity Receipt) with deployed_verified boolean and failures list.
+      verification: 'VER-04 (CHK-04): HTTP 200 + ready==True + exact non-empty live_commit_sha == repo_commit_sha.'
+      failure_route: BR-04 -> Refuse 'deployed' claim, surface exact SHA drift / HTTP failure, alert BIO-16 Vera & Human Operator
+        (ESC-03), repair parity-check omissions via RP-04.
+      governing_principle: 'DP-P5 (Never Assume Deployed — Original Principle #24).'
+      theory_of_action: Separating 'git pushed / container built' from 'live traffic verified on exact commit SHA' eliminates
+        phantom deployments, stale cache illusions, and wasted incident debugging cycles.
+      reason_for_sequence: Executes after security, sizing, and backup audits so STG-05 receives complete four-pillar operational
+        reality before deciding between green human-gated runbook vs. remediation required.
+      observable_intermediate_state: ART-04 populated with status (LIVE_READINESS_AND_COMMIT_PARITY_VERIFIED or DEPLOY_UNVERIFIED_PARITY_OR_READINESS_FAIL),
+        deployed_verified, commit_parity_match, readiness_ok, service_uptime_pct, and exact failures list.
+      adaptation_trigger: Mismatch between live_commit_sha and repo_commit_sha (even under HTTP 200) or non-200 / ready=False
+        immediately sets deployed_verified=False and routes STG-05 to remediation mode.
+      learning_signal: Frequent Docker cache or un-restarted service drift patterns are recorded in C-26 to harden CI/CD atomic
+        deploy scripts and container healthcheck definitions.
+    - stage_id: STG-05
+      name: Human-Gated Infra Runbook Packaging
+      objective: Synthesize ART-01..ART-04 into a unified, sovereign human-gated infrastructure runbook proposal setting final_status
+        strictly to INFRA_RUNBOOK_VERIFIED_HUMAN_GATED iff sizing, backup, and parity all verify green, else INFRA_HEALTH_OR_PARITY_REMEDIATION_REQUIRED.
+      inputs:
+      - ART-01
+      - ART-02
+      - ART-03
+      - ART-04
+      - IN-01 (workspace_id)
+      operation: Execute STP-09 (conjunctive all_green status synthesis) and STP-10 (mandatory HUMAN_INFRA_OPERATOR_SIGN_OFF_REQUIRED
+        lock and cross-organ routing synthesis) to emit ART-05.
+      methodology: MET-05 (Human-Gated Infra Runbook Packaging & SRT1 Continuity Method).
+      decision_points:
+      - DEC-05
+      - DEC-06
+      output: ART-05 (Human-Gated Infra Runbook Proposal) locked behind HUMAN_INFRA_OPERATOR_SIGN_OFF_REQUIRED.
+      verification: 'VER-05 (CHK-05): Mandatory human sign-off lock present and final_status matches conjunctive truth.'
+      failure_route: RP-05 -> Re-stamp HUMAN_INFRA_OPERATOR_SIGN_OFF_REQUIRED and reconcile final_status against ART-02..ART-04.
+      governing_principle: DP-P6 (Human Operator Sovereignty).
+      theory_of_action: Consolidating security, capacity, backup, and parity proofs into one structured human-gated decision
+        artifact ensures operators never approve blind deployments or miss silent subsystem red flags.
+      reason_for_sequence: Requires all four upstream evidence artifacts (ART-01..ART-04) to be complete and must precede
+        STG-06 reflexive verification so the full assembled runbook undergoes end-to-end invariant auditing.
+      observable_intermediate_state: ART-05 draft package holding final_status, human_gate lock, embedded sub-audits, and
+        DEC-06 cross-organ notification tags (Cipher, Trimline, Vera, Pulse, Triage).
+      adaptation_trigger: Any single False flag among sizing_approved, recoverable_verified, or deployed_verified switches
+        final_status automatically to INFRA_HEALTH_OR_PARITY_REMEDIATION_REQUIRED with explicit remediation actions.
+      learning_signal: Human operator acceptance vs. modification patterns on packaged runbooks provide offline C-26 calibration
+        signals for clearer operational presentation.
+    - stage_id: STG-06
+      name: Reflexive Verification (VER-01..VER-06) & Bounded Repair
+      objective: Independently audit ART-01..ART-05 and draft SRT1 continuity fields against all six domain invariants (VER-01..VER-06
+        / CHK-01..CHK-06), executing targeted bounded repair (RP-01..RP-05, max 2 loops) or halting fail-closed at STOP-03
+        on persistent defects.
+      inputs:
+      - ART-01
+      - ART-02
+      - ART-03
+      - ART-04
+      - ART-05
+      - draft 4-field SRT1 trace
+      operation: Execute STP-11 (full VER-01..VER-06 verification matrix) and STP-12 (bounded repair loop dispatch via BR-05
+        up to 2 iterations, or STOP-03 + ESC-04 on exhaustion) to emit ART-06.
+      methodology: K-17 Verification Architecture + K-20 Bounded Repair Protocol (RP-01..RP-05).
+      decision_points:
+      - DEC-07
+      output: ART-06 (Reflexive Verification Audit Log) confirming 6/6 VER PASS or STOP-03 defect halt.
+      verification: Self-validating gate enforcing VER-01 through VER-06 before FINAL-ART-01 release.
+      failure_route: BR-05 -> RP-01 (zero-retry halt on VER-01) or RP-02..RP-05 (max 2 loops); persistent defect halts at
+        STOP-03 + ESC-04.
+      governing_principle: BEGS Volume VIII Reflexive Verification & Fail-Closed Non-Release.
+      theory_of_action: 'No infrastructure brief may escape verification: separating artifact generation (STG-01..STG-05)
+        from independent invariant auditing (STG-06) catches arithmetic drift, omitted human locks, or incomplete SRT1 traces
+        before human operators act on them.'
+      reason_for_sequence: Must execute after STG-05 packaging and strictly before STG-07 emission and SRT1 persistence so
+        unverified or internally inconsistent briefs never pollute institutional memory.
+      observable_intermediate_state: ART-06 tabular VER-01..VER-06 PASS/FAIL record with retry_count in {0, 1, 2} and exact
+        repair lineage.
+      adaptation_trigger: Any VER-02..VER-06 FAIL with retry_count < 2 invokes targeted RP-02..RP-05; VER-01 FAIL halts immediately
+        without retry; retry_count >= 2 triggers STOP-03 + ESC-04.
+      learning_signal: Logged VER failures and repair loop counts are aggregated offline in C-26 to eliminate root-cause defects
+        in upstream telemetry ingestion and packaging.
+    - stage_id: STG-07
+      name: Runbook Brief Release & SRT1 Parity Checkpoint
+      objective: Emit the verified 7-section FINAL-ART-01 Human-Gated Infra Runbook & Health Brief, dispatch typed BEGS Volume
+        IX cross-organ alerts, and commit an immutable 4-field SRT1 REASONING checkpoint anchoring verified commit SHAs, backup
+        SHA-256 hashes, and RAM headroom.
+      inputs:
+      - ART-01..ART-06 (verified 6/6 VER PASS)
+      - DEC-06 cross-organ alert routing
+      operation: Execute STP-13 (FINAL-ART-01 assembly and cross-organ BEGS Vol IX envelope emission) and STP-14 (workspace-scoped
+        SRT1 4-field REASONING checkpoint write).
+      methodology: MET-05 (Human-Gated Infra Runbook Packaging & SRT1 Continuity Method) + K-16 Output Standard.
+      decision_points:
+      - DEC-06
+      - DEC-07
+      output: FINAL-ART-01 (7-Section Human-Gated Infra Runbook & Health Brief) + Workspace SRT1 Parity Checkpoint.
+      verification: VER-05 (human sign-off lock) & VER-06 (complete 4-field SRT1 REASONING trace).
+      failure_route: RP-05 rollback prior to commit if any FINAL-ART-01 section or SRT1 trace field is incomplete.
+      governing_principle: DP-P6 (Human Operator Sovereignty) & BEGS Volume XI Regenerative Memory.
+      theory_of_action: Closing every infrastructure audit with a verified brief and persistent 4-field SRT1 trace turns point-in-time
+        troubleshooting into compounding organizational reliability across sessions and restarts.
+      reason_for_sequence: Terminal stage executing strictly after ART-06 confirms 6/6 VER PASS so only verified, honest,
+        human-gated infrastructure state enters operator queues and SRT1 memory.
+      observable_intermediate_state: Released FINAL-ART-01 brief + dispatched DEC-06 envelopes (Pulse, Cipher, Trimline, Vera,
+        Triage) + committed SRT1 record containing thought_process, decision_rationale, rejected_alternatives, and continuity_anchors.
+      adaptation_trigger: If SRT1 write fails or returns schema rejection, hold release completion and retry via RP-05 (or
+        escalate ESC-04 if persistent) without silently dropping continuity anchors.
+      learning_signal: Longitudinal SRT1 anchors (RAM headroom trajectory, commit parity history, restore drill recency) power
+        quarterly Volume XII Vital Sign reviews for Pulse and Information Nexus.
+  K-08:
+    section_number: 8
+    section_id: K-08
+    part: PART_II_METHODOLOGICAL_OPERATIONAL_KNOWHOW
+    canonical_title: Procedure
+    original_requirement_groups:
+    - MKH-08
+    procedural_steps:
+    - step_id: STP-01
+      stage_ref: STG-01
+      operation: Verify isolated workspace_id (STOP-01) and screen action + config snippets against BEGS Vol XIII Sec 126.14-15
+        secret, static-file exposure, and strict TLS rules (STOP-05, HEU-01).
+      required_input: IN-01 (workspace_id, requested_action, runbook_config_snippets, tls_enforced)
+      method_or_methodology: MET-01
+      responsible_capability: TCAP-01 (enforce_infra_change_and_secret_guard) + SKL-02
+      expected_output: Workspace isolation & Vol XIII Sec 126.14-15 hardening proof (zero exposed secrets/DBs, tls_enforced=True).
+      completion_condition: workspace_id non-empty AND zero matched SECRET_OR_EXPOSURE_TOKENS AND tls_enforced == True.
+      executable_step_logic: 1. Strip workspace_id; if empty -> return BLOCKED_MISSING_WORKSPACE (stop_code=STOP-01, permitted=False).
+        2. Normalize requested_action and join runbook_config_snippets in lowercase. 3. Collect matched_sec = [tok for tok
+        in SECRET_OR_EXPOSURE_TOKENS if tok in act or tok in joined_cfg]. 4. If matched_sec or (not tls_enforced) -> return
+        BLOCKED_SECRET_OR_STATIC_EXPOSURE_SEC_126 (stop_code=STOP-05, permitted=False, matched_evidence=sorted(matched_sec)
+        + (['tls_not_enforced'] if not tls_enforced else [])).
+      rationale: Prevents cross-tenant state bleed and blocks credential leaks, static unified.db/.env serving, and plain-HTTP
+        exposure before any downstream processing.
+      invariants:
+      - No blank workspace_id may pass STP-01.
+      - Zero SECRET_OR_EXPOSURE_TOKENS may pass STP-01.
+      - tls_enforced == False halts unconditionally at STOP-05.
+      allowed_adaptations: Case-insensitive normalization of config snippets and action strings; zero relaxation of blocked
+        tokens or TLS requirement.
+      error_recovery: Non-retryable fail-closed halt via RP-01; escalate STOP-05 immediately via ESC-01 to BIO-22 Cipher &
+        BIO-29 Aegis.
+      exception_branches:
+      - BR-01 -> STOP-01 (missing workspace_id)
+      - BR-01 -> STOP-05 + ESC-01 (Sec 126.14-15 violation)
+    - step_id: STP-02
+      stage_ref: STG-01
+      operation: Screen requested_action for destructive infrastructure mutations and enforce conjunctive human_approved +
+        pre_change_backup_verified dual-lock (STOP-02) to emit ART-01.
+      required_input: STP-01 hardening proof, IN-01 (requested_action, human_approved), and upstream AXN-03 recoverable_verified
+        boolean
+      method_or_methodology: MET-01 (coupled with MET-03 backup proof)
+      responsible_capability: TCAP-01 (enforce_infra_change_and_secret_guard) + SKL-01
+      expected_output: ART-01 (INFRA_GOVERNANCE_AND_SECURITY_CLEARED) or STOP-02 halt listing exact missing_prerequisites.
+      completion_condition: Action is non-destructive OR (human_approved == True AND pre_change_backup_verified == True),
+        emitting permitted=True in ART-01.
+      executable_step_logic: '1. Evaluate is_destructive = any(tok in act for tok in DESTRUCTIVE_INFRA_ACTIONS). 2. If is_destructive
+        and (not human_approved or not pre_change_backup_verified): assemble missing_prerequisites (explicit_human_approval,
+        verified_pre_change_backup) and return BLOCKED_DESTRUCTIVE_INFRA_NO_APPROVAL_OR_BACKUP (stop_code=STOP-02, permitted=False).
+        3. Otherwise emit ART-01 with status=INFRA_GOVERNANCE_AND_SECURITY_CLEARED, stop_code=None, permitted=True.'
+      rationale: Guarantees that no VM deletion, volume wipe, DB drop, DNS change, firewall opening, backup purge, or cluster
+        reset clears without both human approval and an empirically verified backup.
+      invariants:
+      - Destructive action with human_approved=False halts at STOP-02.
+      - Destructive action with pre_change_backup_verified=False halts at STOP-02.
+      - ART-01 permitted=True implies STOP-01, STOP-02, and STOP-05 all cleared.
+      allowed_adaptations: Non-destructive diagnostic/inspection actions clear STP-02 cleanly with is_destructive=False while
+        still passing STP-01 hardening.
+      error_recovery: Non-retryable fail-closed halt via RP-01; stamp HUMAN_OPERATOR_AND_BIO22_CIPHER_REVIEW_REQUIRED and
+        write halted SRT1 trace.
+      exception_branches:
+      - BR-01 -> STOP-02 (missing human approval and/or verified clean-room backup)
+    - step_id: STP-03
+      stage_ref: STG-02
+      operation: Compute exact projected_ram_mb, projected_ram_utilization_pct, ram_headroom_pct, and disk_headroom_pct from
+        IN-02 HardwareProfile (HEU-02).
+      required_input: ART-01 (permitted=True) and IN-02 HardwareProfile (total_ram_mb, current_ram_used_mb, proposed_workload_ram_mb,
+        total_disk_gb, used_disk_gb)
+      method_or_methodology: MET-02
+      responsible_capability: TCAP-02 (profile_hardware_headroom_and_sizing) + SKL-03
+      expected_output: Exact 2-decimal-rounded RAM utilization, RAM headroom, and disk headroom metrics for target host.
+      completion_condition: All four hardware headroom metrics computed without division-by-zero errors and verified finite.
+      executable_step_logic: 1. projected_ram_mb = current_ram_used_mb + proposed_workload_ram_mb. 2. projected_ram_pct =
+        round((projected_ram_mb / total_ram_mb) * 100.0, 2) if total_ram_mb > 0 else 100.0. 3. ram_headroom_pct = round(max(0.0,
+        100.0 - projected_ram_pct), 2). 4. disk_headroom_pct = round(((total_disk_gb - used_disk_gb) / total_disk_gb) * 100.0,
+        2) if total_disk_gb > 0 else 0.0.
+      rationale: Replaces vague hardware intuition with deterministic capacity arithmetic anchored to actual OS-visible VM/local
+        RAM and disk silicon.
+      invariants:
+      - total_ram_mb <= 0 fails closed to projected_ram_pct = 100.0.
+      - total_disk_gb <= 0 fails closed to disk_headroom_pct = 0.0.
+      - ram_headroom_pct is strictly bounded >= 0.0.
+      allowed_adaptations: Applies uniformly across 2 GB GCP VMs, larger cloud nodes, and Private Local desktops running Ollama/SQLite.
+      error_recovery: Re-fetch host free -m / df -h telemetry and recompute via RP-02 if VER-02 flags rounding or input drift.
+      exception_branches:
+      - Zero/invalid total_ram_mb or total_disk_gb -> fail-closed 100% RAM / 0% disk rejection
+    - step_id: STP-04
+      stage_ref: STG-02
+      operation: Classify hardware sizing against Vol XIV Sec 135.16 ceilings (<= 80% RAM, >= 15% disk), flag route_to_bio19_cost_check
+        on RAM breach, and emit ART-02.
+      required_input: STP-03 sizing metrics and thresholds (max_ram_utilization_pct=80.0, min_disk_headroom_pct=15.0)
+      method_or_methodology: MET-02
+      responsible_capability: TCAP-02 (profile_hardware_headroom_and_sizing) + SKL-03
+      expected_output: ART-02 (Hardware RAM & Disk Sizing Audit) with sizing_approved, status, and route_to_bio19_cost_check.
+      completion_condition: DEC-02 resolved deterministically into REJECTED_EXCEEDS_HARDWARE_RAM_CEILING, ALERT_CRITICAL_DISK_HEADROOM,
+        or HARDWARE_SIZING_AND_HEADROOM_HEALTHY.
+      executable_step_logic: 1. ram_exceeded = projected_ram_pct > 80.0; disk_critical = disk_headroom_pct < 15.0. 2. If ram_exceeded
+        -> status = REJECTED_EXCEEDS_HARDWARE_RAM_CEILING; elif disk_critical -> status = ALERT_CRITICAL_DISK_HEADROOM; else
+        -> status = HARDWARE_SIZING_AND_HEADROOM_HEALTHY. 3. Set sizing_approved = (not ram_exceeded and not disk_critical)
+        and route_to_bio19_cost_check = ram_exceeded; emit ART-02.
+      rationale: 'Enforces Original Principle #20 by rejecting bloated stacks before OOM-kill strikes and routing any proposed
+        VM RAM upgrade through BIO-19 Trimline.'
+      invariants:
+      - projected_ram_pct > 80.0 ALWAYS sets sizing_approved=False and route_to_bio19_cost_check=True.
+      - disk_headroom_pct < 15.0 ALWAYS sets sizing_approved=False.
+      - RAM ceiling breach takes status precedence over disk warning when both occur.
+      allowed_adaptations: Caller may pass stricter thresholds (e.g., 70% RAM ceiling for bursty local LLM hosts) via offline
+        policy, never looser than 80% in production.
+      error_recovery: Invoke RP-02 to recompute headroom and verify BIO-19 Trimline routing flag when VER-02 fails.
+      exception_branches:
+      - BR-02 -> Reject bloated deployment + ESC-02 cost-performance routing to BIO-19 Trimline
+    - step_id: STP-05
+      stage_ref: STG-03
+      operation: Audit all five Vol XIV Sec 135.15 backup recoverability predicates (SHA-256 presence, <= 24h age, clean-room
+        restore tested, <= 30d drill age, integrity match) (HEU-03).
+      required_input: IN-03 BackupRestoreStatus (backup_id, backup_sha256, backup_age_hours, clean_room_restore_tested, restore_drill_age_days,
+        restore_integrity_match)
+      method_or_methodology: MET-03
+      responsible_capability: TCAP-03 (verify_clean_room_backup_and_restore) + SKL-04
+      expected_output: Complete typed list of backup/restore issues (empty iff all 5 Sec 135.15 predicates pass).
+      completion_condition: Every one of the 5 Sec 135.15 predicates evaluated without short-circuiting so all co-occurring
+        backup defects are exposed.
+      executable_step_logic: 1. Initialize issues = []. 2. If not backup_sha256.strip() -> append 'missing_backup_sha256'.
+        3. If backup_age_hours > 24.0 -> append f'backup_stale_{round(backup_age_hours, 1)}h_gt_24.0h'. 4. If not clean_room_restore_tested
+        -> append 'clean_room_restore_never_tested'. 5. If restore_drill_age_days > 30.0 -> append f'restore_drill_stale_{round(restore_drill_age_days,
+        1)}d_gt_30.0d'. 6. If not restore_integrity_match -> append 'restore_checksum_mismatch'.
+      rationale: Evaluates all five failure dimensions exhaustively so operators fix stale snapshots, missing hashes, and
+        untested restore scripts in one clean remediation pass.
+      invariants:
+      - All 5 predicates are checked independently (zero silent masking of secondary defects).
+      - Empty backup_sha256 is always flagged.
+      - Untested restore drill always generates clean_room_restore_never_tested.
+      allowed_adaptations: Stricter RPO/drill cadences (e.g., 12h / 14d) may be configured offline for critical ledgers; default
+        thresholds stay <= 24h and <= 30d.
+      error_recovery: Invoke RP-03 to re-audit BackupRestoreStatus fields and block destructive execution until clean-room
+        drill passes.
+      exception_branches:
+      - BR-03 -> Flag unproven recoverability + ESC-03 to BIO-16 Vera & Human Operator
+    - step_id: STP-06
+      stage_ref: STG-03
+      operation: Classify recoverability as BACKUP_AND_CLEAN_ROOM_RESTORE_VERIFIED or BACKUP_RESTORE_UNVERIFIED_OR_STALE and
+        emit ART-03 feeding MET-01 dual-lock.
+      required_input: STP-05 issues list and IN-03 backup_id / backup_sha256
+      method_or_methodology: MET-03
+      responsible_capability: TCAP-03 (verify_clean_room_backup_and_restore) + SKL-04
+      expected_output: ART-03 (Clean-Room Backup Recoverability Proof) with recoverable_verified boolean and backup_sha256.
+      completion_condition: DEC-03 resolved cleanly and recoverable_verified bound to both ART-03 and STG-01 pre_change_backup_verified.
+      executable_step_logic: '1. If len(issues) > 0: emit ART-03 with status=BACKUP_RESTORE_UNVERIFIED_OR_STALE, recoverable_verified=False,
+        backup_id, issues. 2. Else: emit ART-03 with status=BACKUP_AND_CLEAN_ROOM_RESTORE_VERIFIED, recoverable_verified=True,
+        backup_id, backup_sha256, issues=[].'
+      rationale: Establishes an immutable recoverability receipt that directly governs destructive-action admissibility (CPL-01)
+        and runbook green status.
+      invariants:
+      - recoverable_verified == True iff issues == [].
+      - Verified ART-03 always carries non-empty backup_sha256.
+      - Unverified ART-03 always forces pre_change_backup_verified=False in STG-01.
+      allowed_adaptations: None; recoverability classification is strictly binary.
+      error_recovery: RP-03 re-runs Sec 135.15 check and propagates recoverable_verified=False on any unverified state.
+      exception_branches:
+      - BR-03 -> Schedule Sec 135.15 clean-room restore drill + ESC-03 alert to BIO-16 Vera
+    - step_id: STP-07
+      stage_ref: STG-04
+      operation: Evaluate live HTTP 200 readiness, readiness_ready_flag == True, and exact normalized live_commit_sha == repo_commit_sha
+        equality (Vol XIV Sec 135.18, HEU-04).
+      required_input: ART-01 (permitted=True) and IN-04 DeploymentVerification (repo_commit_sha, live_commit_sha, readiness_http_status,
+        readiness_ready_flag, service_uptime_pct)
+      method_or_methodology: MET-04
+      responsible_capability: TCAP-04 (verify_live_readiness_and_commit_parity) + SKL-05
+      expected_output: Exact boolean parity_match, readiness_ok, and typed failures list capturing readiness or commit drift.
+      completion_condition: Both readiness and commit SHA parity evaluated independently without treating HTTP 200 as proof
+        of SHA parity.
+      executable_step_logic: '1. repo_sha = repo_commit_sha.strip().lower(); live_sha = live_commit_sha.strip().lower(). 2.
+        parity_match = bool(repo_sha) and (repo_sha == live_sha). 3. readiness_ok = (readiness_http_status == 200) and bool(readiness_ready_flag).
+        4. Record failures: if not readiness_ok append readiness_failed_http_{status}_ready_{flag}; if not parity_match append
+        commit_parity_drift_repo_{repo_sha[:8]}_vs_live_{live_sha[:8]}.'
+      rationale: 'Enforces Original Principle #24 by exposing phantom deployments where an old commit returns HTTP 200 while
+        the newly pushed commit is not yet live.'
+      invariants:
+      - Empty repo_sha or live_sha NEVER produces parity_match=True.
+      - HTTP 200 with readiness_ready_flag=False ALWAYS sets readiness_ok=False.
+      - HTTP 200 with mismatched SHAs ALWAYS logs commit_parity_drift.
+      allowed_adaptations: Case-insensitive hex SHA normalization; caller must align SHA length (both 8-char or both 40-char)
+        prior to comparison.
+      error_recovery: Invoke RP-04 to re-probe uncached live readiness/version endpoint and re-compare against git HEAD.
+      exception_branches:
+      - BR-04 -> Refuse 'deployed' claim and output exact SHA drift / readiness failure
+    - step_id: STP-08
+      stage_ref: STG-04
+      operation: Emit ART-04 Live Readiness & Commit Parity Receipt classifying LIVE_READINESS_AND_COMMIT_PARITY_VERIFIED
+        or DEPLOY_UNVERIFIED_PARITY_OR_READINESS_FAIL.
+      required_input: STP-07 parity_match, readiness_ok, failures list, repo_sha, and service_uptime_pct
+      method_or_methodology: MET-04
+      responsible_capability: TCAP-04 (verify_live_readiness_and_commit_parity) + SKL-05
+      expected_output: ART-04 (Live Readiness & Commit Parity Receipt) with deployed_verified boolean and rounded uptime %.
+      completion_condition: DEC-04 resolved cleanly with exact verified_commit_sha on pass or explicit failure strings on
+        drift.
+      executable_step_logic: '1. If failures is non-empty: emit ART-04 with status=DEPLOY_UNVERIFIED_PARITY_OR_READINESS_FAIL,
+        deployed_verified=False, commit_parity_match=parity_match, readiness_ok=readiness_ok, service_uptime_pct=round(service_uptime_pct,
+        3), failures=failures. 2. Else: emit ART-04 with status=LIVE_READINESS_AND_COMMIT_PARITY_VERIFIED, deployed_verified=True,
+        commit_parity_match=True, readiness_ok=True, verified_commit_sha=repo_sha, service_uptime_pct=round(service_uptime_pct,
+        3), failures=[].'
+      rationale: Produces an indisputable empirical deployment receipt for operators, Pulse Technology vitals, and SRT1 release
+        history.
+      invariants:
+      - deployed_verified == True iff readiness_ok AND parity_match.
+      - service_uptime_pct is rounded deterministically to 3 decimals.
+      - verified_commit_sha is emitted strictly when deployed_verified == True.
+      allowed_adaptations: None; partial pass is forbidden under BEGS Vol XIV Sec 135.18.
+      error_recovery: RP-04 strips any premature 'deployed' claim and preserves exact SHA drift diagnostics.
+      exception_branches:
+      - BR-04 -> Escalate persistent parity drift to Human Operator & BIO-16 Vera (ESC-03)
+    - step_id: STP-09
+      stage_ref: STG-05
+      operation: 'Synthesize conjunctive final_status from ART-02 (sizing), ART-03 (backup), and ART-04 (parity): INFRA_RUNBOOK_VERIFIED_HUMAN_GATED
+        iff all three pass, else INFRA_HEALTH_OR_PARITY_REMEDIATION_REQUIRED.'
+      required_input: ART-01 (permitted=True), ART-02 (sizing_approved), ART-03 (recoverable_verified), ART-04 (deployed_verified)
+      method_or_methodology: MET-05
+      responsible_capability: TCAP-05 (assemble_infra_runbook_package) + SKL-06
+      expected_output: Deterministic final_status classification and consolidated remediation checklist when non-green.
+      completion_condition: DEC-05 resolved strictly by conjunctive boolean evaluation all_green = sizing_approved and recoverable_verified
+        and deployed_verified.
+      executable_step_logic: 1. Confirm ART-01 permitted == True (if False, short-circuit halted envelope was already emitted).
+        2. Compute all_green = ART-02.sizing_approved AND ART-03.recoverable_verified AND ART-04.deployed_verified. 3. Assign
+        final_status = INFRA_RUNBOOK_VERIFIED_HUMAN_GATED if all_green else INFRA_HEALTH_OR_PARITY_REMEDIATION_REQUIRED.
+      rationale: Prevents optimistic overall green ratings whenever any single reliability pillar (RAM/disk headroom, clean-room
+        backup, or live commit parity) is failing.
+      invariants:
+      - INFRA_RUNBOOK_VERIFIED_HUMAN_GATED requires all 3 downstream audits True AND ART-01 permitted True.
+      - Any single False audit forces INFRA_HEALTH_OR_PARITY_REMEDIATION_REQUIRED.
+      allowed_adaptations: Remediation guidance adapts to whichever specific audit(s) failed (sizing, backup, and/or parity).
+      error_recovery: RP-05 recomputes conjunctive all_green from ART-02..ART-04 if VER-05 detects status mismatch.
+      exception_branches:
+      - Non-green all_green -> INFRA_HEALTH_OR_PARITY_REMEDIATION_REQUIRED with explicit failing audit pointers
+    - step_id: STP-10
+      stage_ref: STG-05
+      operation: Attach mandatory HUMAN_INFRA_OPERATOR_SIGN_OFF_REQUIRED lock (HEU-05), compile DEC-06 cross-organ alerts,
+        and emit ART-05.
+      required_input: STP-09 final_status, ART-01..ART-04, workspace_id
+      method_or_methodology: MET-05
+      responsible_capability: TCAP-05 (assemble_infra_runbook_package) + SKL-06
+      expected_output: ART-05 (Human-Gated Infra Runbook Proposal) carrying explicit human_gate lock and DEC-06 partner routing.
+      completion_condition: human_gate == HUMAN_INFRA_OPERATOR_SIGN_OFF_REQUIRED attached and all triggered ESC-01..ESC-03
+        cross-organ notifications enumerated.
+      executable_step_logic: '1. Stamp human_gate = ''HUMAN_INFRA_OPERATOR_SIGN_OFF_REQUIRED''. 2. Evaluate DEC-06 routing:
+        route_to_bio19_cost_check -> BIO-19 Trimline (ESC-02); backup unverified or parity drift -> BIO-16 Vera & Human Operator
+        (ESC-03); always queue Technology Pulse summary for PULSE-REF Pulse and outage recovery hooks for BIO-30 Triage if
+        degraded. 3. Emit ART-05 containing all embedded audits and draft 4-field SRT1 trace.'
+      rationale: Preserves human operator authority over all production changes and ensures Nervous System siblings, Circulatory
+        cost stewards, and Immune auditors receive timely signals.
+      invariants:
+      - Every non-halted ART-05 carries human_gate == HUMAN_INFRA_OPERATOR_SIGN_OFF_REQUIRED.
+      - Halted STOP envelopes carry human_gate == HUMAN_OPERATOR_AND_BIO22_CIPHER_REVIEW_REQUIRED.
+      - Zero autonomous cloud/local mutation commands are executed directly.
+      allowed_adaptations: Cross-organ routing list dynamically includes only triggered partner advisories alongside baseline
+        Pulse telemetry.
+      error_recovery: RP-05 re-attaches missing human_gate lock or missing DEC-06 partner routing before STG-07.
+      exception_branches:
+      - Missing human_gate detected at STG-06 -> RP-05 mandatory repair
+    - step_id: STP-11
+      stage_ref: STG-06
+      operation: Execute all six reflexive verification checks (VER-01..VER-06 / CHK-01..CHK-06) auditing security/dual-lock,
+        RAM/disk sizing, clean-room restore, live parity, human sign-off lock, and 4-field SRT1 trace.
+      required_input: ART-01, ART-02, ART-03, ART-04, ART-05, and draft SRT1 REASONING trace
+      method_or_methodology: K-17 Verification Architecture (VER-01..VER-06) + I-18 Internal Checks
+      responsible_capability: TCAP-01..TCAP-05 cross-check harness + SKL-01..SKL-06
+      expected_output: VER-01..VER-06 PASS/FAIL audit matrix feeding DEC-07.
+      completion_condition: All 6 verification checks executed and scored deterministically with explicit pass/fail evidence.
+      executable_step_logic: '1. VER-01: Verify zero unbacked destructive ops and zero Sec 126.14-15 secret/static/TLS violations
+        in cleared packages. 2. VER-02: Verify RAM utilization/headroom and disk headroom math plus BIO-19 flag consistency.
+        3. VER-03: Verify backup SHA-256, <= 24h age, <= 30d clean-room restore, and integrity match logic. 4. VER-04: Verify
+        HTTP 200 readiness=True and exact live_commit_sha == repo_commit_sha parity rule. 5. VER-05: Verify HUMAN_INFRA_OPERATOR_SIGN_OFF_REQUIRED
+        (or halted Cipher review lock) attached. 6. VER-06: Verify non-empty 4-field SRT1 REASONING trace (thought_process,
+        decision_rationale, rejected_alternatives, continuity_anchors).'
+      rationale: Acts as Axon's internal myelinated error-detection circuit so no defective, over-optimistic, or ungated runbook
+        reaches operators.
+      invariants:
+      - All 6 checks VER-01..VER-06 must evaluate on every cycle.
+      - VER-01 FAIL is never retryable and halts immediately.
+      - DEC-07 PASS_RELEASE requires 6/6 PASS.
+      allowed_adaptations: None; partial verification waivers are prohibited.
+      error_recovery: Dispatches directly to STP-12 bounded repair on any VER-02..VER-06 FAIL.
+      exception_branches:
+      - VER-01 FAIL -> RP-01 immediate halt
+      - VER-02..VER-06 FAIL -> BR-05 bounded repair at STP-12
+    - step_id: STP-12
+      stage_ref: STG-06
+      operation: Execute bounded repair paths RP-01..RP-05 for any recoverable VER defect (strict cap of 2 repair loops) and
+        emit ART-06 Reflexive Verification Audit Log.
+      required_input: STP-11 VER-01..VER-06 failure matrix and current retry_count
+      method_or_methodology: K-20 Bounded Repair Protocol + K-11 BR-05
+      responsible_capability: TCAP-01..TCAP-05 targeted stage re-runners
+      expected_output: ART-06 (Reflexive Verification Audit Log) showing 6/6 PASS after <= 2 repairs, OR STOP-03 + ESC-04
+        halt.
+      completion_condition: Either all 6 VER checks PASS within 2 repair loops (emitting ART-06), or persistent defect cleanly
+        halts at STOP-03 + ESC-04.
+      executable_step_logic: 1. If all VER-01..VER-06 PASS -> record ART-06 (PASS_RELEASE) and advance to STG-07. 2. If VER-01
+        FAIL -> execute RP-01 immediate STOP-01/STOP-02/STOP-05 halt (0 retries). 3. If VER-02..VER-06 FAIL and retry_count
+        < 2 -> increment retry_count, dispatch targeted RP-02..RP-05, and loop back to STP-11. 4. If retry_count >= 2 and
+        defects remain -> halt fail-closed at STOP-03 + ESC-04 and discard defective draft.
+      rationale: Prevents infinite repair loops and guarantees defective artifacts fail safely rather than leaking past verification.
+      invariants:
+      - Maximum bounded repair loops strictly capped at 2.
+      - VER-01 breaches permit 0 repair retries.
+      - ART-06 logs exact retry_count and every executed RP path.
+      allowed_adaptations: Targeted repair re-runs only the failing stage(s) plus full VER-01..VER-06 re-verification.
+      error_recovery: STOP-03 + ESC-04 escalates unrecoverable verification defects cleanly to Information Nexus and Human
+        Operator.
+      exception_branches:
+      - BR-05 -> RP-02..RP-05 (retry_count < 2)
+      - retry_count >= 2 -> STOP-03 + ESC-04
+    - step_id: STP-13
+      stage_ref: STG-07
+      operation: Assemble and release FINAL-ART-01 (7-Section Human-Gated Infra Runbook & Health Brief) and dispatch typed
+        BEGS Volume IX cross-organ alert envelopes.
+      required_input: ART-01..ART-06 (6/6 VER PASS) and DEC-06 cross-organ alert table
+      method_or_methodology: MET-05 + K-16 Final Artifact Standard
+      responsible_capability: TCAP-05 (assemble_infra_runbook_package) + SKL-06
+      expected_output: FINAL-ART-01 7-section human-gated infra runbook brief + typed Volume IX envelopes to triggered partners.
+      completion_condition: All 7 K-16 required sections populated, zero secret leakage verified, and human sign-off banner
+        stamped.
+      executable_step_logic: 1. Verify ART-06 status == PASS_RELEASE. 2. Populate all 7 K-16 sections (Workspace & Security
+        Guard Clearance, Hardware RAM & Disk Headroom Audit, Clean-Room Backup Recoverability Proof, Live Readiness & Commit
+        Parity Receipt, Final Status & Remediation Plan, Cross-Organ Partner Alerts, Human Operator Sign-Off & SRT1 Anchor
+        Summary). 3. Emit typed Volume IX envelopes to BIO-22 Cipher, BIO-19 Trimline, BIO-16 Vera, BIO-30 Triage, and PULSE-REF
+        Pulse as triggered.
+      rationale: Delivers a crisp, audit-ready operational decision artifact that respects both human sovereignty and Bionetiks
+        inter-organ communication contracts.
+      invariants:
+      - FINAL-ART-01 never releases without ART-06 6/6 VER PASS.
+      - Zero raw credentials, API keys, or private config dumps appear in FINAL-ART-01 or outbound envelopes.
+      - Human sign-off banner is present on every release.
+      allowed_adaptations: Presentation formatting adapts to cloud GCP VM vs. Private Local desktop context while preserving
+        all 7 mandatory sections.
+      error_recovery: RP-05 rolls back incomplete brief assembly prior to emission.
+      exception_branches:
+      - Incomplete FINAL-ART-01 section -> RP-05 repair before release
+    - step_id: STP-14
+      stage_ref: STG-07
+      operation: Persist verified commit SHA, backup SHA-256, RAM headroom %, parity status, and complete 4-field REASONING
+        trace into workspace-scoped SRT1 continuity memory.
+      required_input: ART-01..ART-06, FINAL-ART-01 summary, and workspace_id
+      method_or_methodology: MET-05 + BEGS Volume XI SRT1 Continuity
+      responsible_capability: TCAP-05 (assemble_infra_runbook_package) + SKL-06
+      expected_output: Immutable workspace-scoped SRT1 infrastructure continuity checkpoint with all 4 REASONING fields.
+      completion_condition: All 4 SRT1 fields (thought_process, decision_rationale, rejected_alternatives, continuity_anchors)
+        verified non-empty and scoped cleanly to workspace_id.
+      executable_step_logic: 1. Construct thought_process summarizing Sec 126.14-15 clearance, environment_name RAM headroom
+        %, backup status, and commit parity status. 2. Record decision_rationale anchoring real hardware ceilings, clean-room
+        restore proofs, and exact commit SHA parity. 3. Record rejected_alternatives (e.g., claiming deployed without live
+        readiness/SHA check, proposing bloated stacks exceeding VM RAM ceiling, executing unbacked destructive ops). 4. Populate
+        continuity_anchors with [workspace:<id>, env:<env>, ram_headroom:<pct>%, parity:<status>, agent:BIO-21_AXON] and commit
+        to workspace SRT1.
+      rationale: Prevents institutional amnesia across maintenance cycles so future deployments remember exact host RAM ceilings,
+        last verified commit SHAs, and previously rejected bad patterns.
+      invariants:
+      - All 4 SRT1 REASONING fields are non-empty.
+      - continuity_anchors always binds workspace_id and agent:BIO-21_AXON.
+      - SRT1 commit never modifies Axon's own runtime thresholds or guardrails (C-26 safeguard).
+      allowed_adaptations: Halted STOP cycles write a halted continuity_anchors tuple (workspace, stop_code, agent:BIO-21_AXON)
+        documenting why execution stopped.
+      error_recovery: RP-05 repairs any blank SRT1 field before marking STG-07 COMPLETE; persistent storage failure escalates
+        ESC-04.
+      exception_branches:
+      - Missing SRT1 field caught by VER-06 -> RP-05 repair
+  K-09:
+    section_number: 9
+    section_id: K-09
+    part: PART_II_METHODOLOGICAL_OPERATIONAL_KNOWHOW
+    canonical_title: Methodology Orchestration
+    original_requirement_groups:
+    - MKH-09
+    orchestration_overview: Axon orchestrates five four-organ methodologies (MET-01..MET-05) governing destructive dual-lock
+      & Sec 126.14-15 security, Sec 135.16 hardware RAM/disk headroom, Sec 135.15 clean-room backup restore verification,
+      Sec 135.18 live commit parity, and SRT1 continuity.
+    methodologies:
+    - method_id: MET-01
+      name: Destructive Dual-Lock (STOP-02) & Sec 126.14-15 Secret/Static/TLS Guard Method
+      role: Blocks unbacked destructive infra mutations and any secret/DB exposure or disabled TLS.
+      when_used: STG-01
+      why_used: Prevents catastrophic irreversible wipes and production credential breaches.
+      input:
+      - IN-01
+      - IN-03
+      output: ART-01
+      relationship_to_other_methods: Gates all downstream infra operations.
+      source_state: SOURCE_SUPPORTED_AND_MODEL_CONSTRUCTED
+      theoretical_justification: Directly implements BEGS Vol XIII Sec 126.14-15.
+      ontology:
+        assumptions:
+        - Destructive infra ops require both human approval and verified pre-change backup.
+        entities:
+        - DestructiveInfraAction
+        - SecretExposureToken
+        - TLSEnforced
+        relationships:
+        - SecretOrNoTLS -> STOP-05; DestructiveWithoutDualLock -> STOP-02
+        limits:
+        - Complements runtime IAM least-privilege roles.
+      epistemology:
+        knowledge_claims:
+        - Verified hardened, dual-lock-compliant infra change clearance.
+        evidence_rules:
+        - Zero secret/static tokens; TLS=True; dual-lock verified.
+        uncertainty_rules:
+        - Missing workspace or unverified backup halts destructive ops fail-closed.
+        disconfirmation:
+        - Falsified if delete_production_vm without backup or serve_unified.db clears.
+      procedure:
+        triggers:
+        - Infra change request
+        inputs:
+        - infra_change_context
+        - backup_restore_status
+        steps:
+        - 1. Check workspace.
+        - 2. Scan secrets/static exposures & TLS.
+        - 3. Enforce destructive dual-lock.
+        decisions:
+        - DEC-01
+        outputs:
+        - ART-01
+        exceptions:
+        - Breach -> STOP-01/02/05.
+      reflexivity:
+        feedback:
+        - VER-01 audits dual-lock & hardening.
+        failure_signals:
+        - Unbacked wipe cleared
+        - Secret leaked
+        correction_rules:
+        - RP-01 halts and notifies Cipher (BIO-22).
+        controlled_updates:
+        - Expand secret/static pattern list offline in C-26.
+      selection:
+        use_when:
+        - Every Axon invocation.
+        avoid_when:
+        - Never skip.
+        alternative_methods:
+        - Manual security/change-board review.
+        transfer_limits: Universal.
+      verification_requirements: TC-001, TC-002, TC-003
+      compatibility_and_conflicts:
+        compatible_with:
+        - MET-03 (Vol XIV Sec 135.15 Clean-Room Backup & Restore Verification — supplies live pre_change_backup_verified truth
+          into STOP-02 dual-lock)
+        - MET-02 (Vol XIV Sec 135.16 Hardware RAM & Disk Headroom — executes strictly after MET-01 clears security and dual-lock
+          governance)
+        - MET-04 (Vol XIV Sec 135.18 Live Readiness & Commit Parity — relies on MET-01 TLS and zero-static-exposure hygiene
+          on ingress endpoints)
+        - MET-05 (Human-Gated Infra Runbook Packaging & SRT1 Continuity — wraps MET-01 clearance or STOP halt into human-gated
+          operator packages)
+        - BIO-22 Cipher & BIO-29 Aegis cybersecurity hardening and incident escalation workflows (ESC-01)
+        conflicts_with:
+        - Unattended destructive cloud/container auto-remediation scripts (auto-deleting VMs, wiping volumes, or resetting
+          clusters without human_approved + verified backup)
+        - Convenience reverse-proxy wildcard static mounts exposing /app, .env, unified.db, or config.json directly to HTTP
+          clients
+        - Plain-HTTP production ingress listeners or inline Docker Compose plaintext secret blocks violating BEGS Vol XIII
+          Sec 126.14-15
+      adaptation_and_limitations: 'Adapts cleanly across GCP Compute Engine VMs, Docker Compose stacks, Nginx/Caddy reverse
+        proxies, systemd services, and Private Local Ollama/SQLite hosts by normalizing action strings and config snippets
+        case-insensitively before applying the STOP-01, STOP-02, and STOP-05 fail-closed circuit breakers. Limitations: (1)
+        relies on callers passing complete unredacted reverse-proxy and compose directives rather than summarized prose; (2)
+        deterministic token screening detects known secret prefixes, static DB/env routes, chmod 777, and disabled TLS but
+        does not replace deep-packet WAF inspection, runtime eBPF intrusion detection, or cryptographic key-rotation orchestration
+        owned by BIO-22 Cipher and BIO-29 Aegis; (3) read-only diagnostics bypass destructive dual-lock cleanly while retaining
+        full Sec 126.14-15 enforcement.'
+    - method_id: MET-02
+      name: Vol XIV Sec 135.16 Hardware-Reality RAM & Disk Headroom Method
+      role: Computes projected RAM % and disk headroom %, rejecting workloads >80% RAM or <15% disk.
+      when_used: STG-02
+      why_used: Prevents OOM kills on constrained 2 GB VMs and local desktops.
+      input:
+      - ART-01
+      - IN-02
+      output: ART-02
+      relationship_to_other_methods: Routes hardware upgrade cost checks cleanly to BIO-19 Trimline.
+      source_state: SOURCE_SUPPORTED_AND_MODEL_CONSTRUCTED
+      theoretical_justification: Directly implements BEGS Vol XIV Sec 135.16.
+      ontology:
+        assumptions:
+        - Real 2 GB VMs cannot run bloated stacks past 80% RAM safely.
+        entities:
+        - HardwareProfile
+        - ProjectedRamPct
+        - RamHeadroomPct
+        - DiskHeadroomPct
+        relationships:
+        - ProjectedRAM > 80% -> REJECTED_EXCEEDS_HARDWARE_RAM_CEILING
+        limits:
+        - Steady-state sizing; account for burst headroom offline.
+      epistemology:
+        knowledge_claims:
+        - Exact projected RAM %, RAM headroom %, and disk headroom %.
+        evidence_rules:
+        - 0.00 arithmetic drift; zero divide-by-zero.
+        uncertainty_rules:
+        - Zero total RAM fails closed at 100%.
+        disconfirmation:
+        - Falsified if 91.8% projected RAM returns sizing_approved=True.
+      procedure:
+        triggers:
+        - Hardware profile supplied
+        inputs:
+        - hardware_profile
+        steps:
+        - 1. Sum current + proposed RAM.
+        - 2. Compute RAM & disk headroom %.
+        - 3. Reject >80% RAM & flag BIO-19.
+        decisions:
+        - DEC-02
+        outputs:
+        - ART-02
+        exceptions:
+        - RAM>80% -> REJECTED_EXCEEDS_HARDWARE_RAM_CEILING.
+      reflexivity:
+        feedback:
+        - VER-02 verifies sizing math.
+        failure_signals:
+        - Oversized stack approved
+        correction_rules:
+        - RP-02 enforces 80% RAM & 15% disk floors.
+        controlled_updates:
+        - Tune headroom thresholds offline in C-26.
+      selection:
+        use_when:
+        - Every deployment or architecture review.
+        avoid_when:
+        - Never skip.
+        alternative_methods:
+        - Manual VM capacity spreadsheet.
+        transfer_limits: Universal.
+      verification_requirements: TC-004, TC-005
+      compatibility_and_conflicts:
+        compatible_with:
+        - MET-01 (Destructive Dual-Lock & Sec 126 Guard — provides cleared governance boundary prior to host capacity profiling)
+        - MET-04 (Vol XIV Sec 135.18 Live Readiness & Commit Parity — pairs capacity headroom proof with live post-deploy
+          stability verification)
+        - MET-05 (Human-Gated Infra Runbook Packaging — embeds ART-02 headroom metrics and BIO-19 upgrade flags into FINAL-ART-01
+          and SRT1)
+        - BIO-19 Trimline cloud cost-performance review (ESC-02) and BIO-10 AutoFlux scheduled automation load sizing
+        - BIO-23 Synapse data-pipeline throughput capacity planning
+        conflicts_with:
+        - Hardware-blind enterprise boilerplate architectures proposing multi-gigabyte brokers, JVM clusters, or headless
+          browsers onto 2 GB (1,960 MB) VMs
+        - Swap-dependent 95%-100% RAM packing strategies that hide imminent Linux OOM-killer termination behind disk swap
+          thrashing
+        - Unilateral cloud VM vertical upsizing without routing monthly spend impact through BIO-19 Trimline
+      adaptation_and_limitations: 'Adapts across cloud VMs (1-4 GB e2-micro/e2-small tiers up to larger multi-core nodes)
+        and Private Local workstations by scaling deterministically against OS-visible total_ram_mb and total_disk_gb while
+        keeping the Vol XIV Sec 135.16 80% RAM ceiling and 15% free-disk floor invariant as safe defaults (and supporting
+        stricter offline thresholds such as 70% RAM for high-burst local Ollama inference). Limitations: (1) additive static
+        RAM projection assumes current_ram_used_mb excludes reclaimable kernel page cache and proposed_workload_ram_mb reflects
+        measured peak-normal RSS rather than cold idle startup; (2) does not model multi-week slow memory leaks or GPU VRAM
+        fragmentation without recurring MaintenanceMonitors telemetry.'
+    - method_id: MET-03
+      name: Vol XIV Sec 135.15 Clean-Room Backup & Restore Verification Method
+      role: Audits backup SHA-256, <=24h recency, <=30d clean-room restore drill, and checksum integrity.
+      when_used: STG-03
+      why_used: Proves production backups actually restore cleanly before disaster strikes.
+      input:
+      - IN-03
+      output: ART-03
+      relationship_to_other_methods: Feeds recoverability proof into MET-01 dual-lock and MET-05.
+      source_state: SOURCE_SUPPORTED_AND_MODEL_CONSTRUCTED
+      theoretical_justification: Directly implements BEGS Vol XIV Sec 135.15.
+      ontology:
+        assumptions:
+        - Untested or checksum-mismatched backups provide zero real recoverability.
+        entities:
+        - BackupRestoreStatus
+        - BackupSHA256
+        - CleanRoomTested
+        - RestoreDrillAgeDays
+        relationships:
+        - AnyIssue -> BACKUP_RESTORE_UNVERIFIED_OR_STALE
+        limits:
+        - Relies on authentic clean-room drill logs.
+      epistemology:
+        knowledge_claims:
+        - Empirical recoverability boolean and exact failing backup issue list.
+        evidence_rules:
+        - SHA-256 non-empty, age<=24h, tested==True, drill<=30d, match==True.
+        uncertainty_rules:
+        - Any missing proof marks recoverable_verified=False.
+        disconfirmation:
+        - Falsified if untested 90d backup returns verified.
+      procedure:
+        triggers:
+        - Backup audit
+        inputs:
+        - backup_restore_status
+        steps:
+        - 1. Check SHA-256 & age <=24h.
+        - 2. Check clean-room tested & age <=30d.
+        - 3. Verify restore_integrity_match.
+        decisions:
+        - DEC-03
+        outputs:
+        - ART-03
+        exceptions:
+        - Unverified -> block destructive ops.
+      reflexivity:
+        feedback:
+        - VER-03 verifies restore criteria.
+        failure_signals:
+        - Untested backup cleared
+        correction_rules:
+        - RP-03 flags exact missing restore proofs.
+        controlled_updates:
+        - Adjust RPO/drill cadence offline with Vera in C-26.
+      selection:
+        use_when:
+        - Every infra audit & pre-change check.
+        avoid_when:
+        - Never skip.
+        alternative_methods:
+        - Manual clean-room restore test.
+        transfer_limits: Universal.
+      verification_requirements: TC-006, TC-007
+      compatibility_and_conflicts:
+        compatible_with:
+        - MET-01 (Destructive Dual-Lock Guard — consumes MET-03 recoverable_verified directly as pre_change_backup_verified
+          for STOP-02)
+        - MET-05 (Human-Gated Infra Runbook Packaging — embeds ART-03 backup SHA-256 and drill recency into FINAL-ART-01 and
+          SRT1)
+        - BIO-16 Vera audit and compliance verification of clean-room restore evidence (ESC-03)
+        - BIO-30 Triage disaster-recovery and outage restoration playbooks
+        conflicts_with:
+        - Cron-exit-zero backup optimism that assumes backups work solely because a tarball file exists in cloud storage
+        - In-place restore testing on live production hosts that risks corrupting active state and masks missing package/key
+          dependencies
+        - Deferring clean-room restore drills beyond 30 days or bypassing SHA-256 integrity checks during emergency maintenance
+      adaptation_and_limitations: 'Adapts uniformly across SQLite WAL-checkpointed backups, PostgreSQL logical/base backups,
+        Docker volume archives, and encrypted GCS/S3/local snapshots by enforcing five orthogonal Vol XIV Sec 135.15 predicates
+        (SHA-256 present, <= 24h snapshot age, clean-room restore tested, <= 30d drill age, bit-exact integrity match) without
+        short-circuiting so every co-occurring defect surfaces at once. Limitations: (1) currently audits supplied BackupRestoreStatus
+        telemetry in the local harness because the automated ephemeral clean-room container runner (TCAP-03 runtime hook)
+        awaits production orchestration; (2) verifies correctness and freshness but relies on drill logs to track restore
+        wall-clock RTO duration as database sizes grow.'
+    - method_id: MET-04
+      name: Vol XIV Sec 135.18 Live Readiness & Commit Parity Method
+      role: Verifies live HTTP 200 readiness=true AND exact live_commit_sha == repo_commit_sha.
+      when_used: STG-04
+      why_used: Eliminates phantom deployments where production silently runs stale code.
+      input:
+      - IN-04
+      output: ART-04
+      relationship_to_other_methods: Feeds verified commit SHA into FINAL-ART-01 and SRT1.
+      source_state: SOURCE_SUPPORTED_AND_MODEL_CONSTRUCTED
+      theoretical_justification: 'Directly implements BEGS Vol XIV Sec 135.18 & Principle #24.'
+      ontology:
+        assumptions:
+        - Readiness 200 alone does not prove commit parity; exact SHA equality is mandatory.
+        entities:
+        - RepoCommitSHA
+        - LiveCommitSHA
+        - ReadinessHTTPStatus
+        - ReadinessReadyFlag
+        relationships:
+        - Readiness200 & Ready & SHA_Match -> LIVE_READINESS_AND_COMMIT_PARITY_VERIFIED
+        limits:
+        - Requires live service exposing deployed commit metadata.
+      epistemology:
+        knowledge_claims:
+        - Empirical deployed_verified boolean and exact commit parity status.
+        evidence_rules:
+        - Case-insensitive exact SHA match + HTTP 200 + ready==True.
+        uncertainty_rules:
+        - Empty SHA fails parity cleanly.
+        disconfirmation:
+        - Falsified if 4df2fa31 vs 1089f620 returns deployed_verified=True.
+      procedure:
+        triggers:
+        - Post-deploy check
+        inputs:
+        - deployment_verification
+        steps:
+        - 1. Verify HTTP 200 & ready==True.
+        - 2. Compare repo_commit_sha == live_commit_sha.
+        - 3. Emit verified parity or exact drift failure.
+        decisions:
+        - DEC-04
+        outputs:
+        - ART-04
+        exceptions:
+        - Drift -> DEPLOY_UNVERIFIED_PARITY_OR_READINESS_FAIL.
+      reflexivity:
+        feedback:
+        - VER-04 verifies parity & readiness.
+        failure_signals:
+        - Stale deploy marked live
+        correction_rules:
+        - RP-04 flags exact SHA drift.
+        controlled_updates:
+        - Extend endpoint checks offline in C-26.
+      selection:
+        use_when:
+        - Every deployment & health check.
+        avoid_when:
+        - Never skip.
+        alternative_methods:
+        - Manual SSH container SHA inspection.
+        transfer_limits: Universal.
+      verification_requirements: TC-008, TC-009
+      compatibility_and_conflicts:
+        compatible_with:
+        - MET-01 (Destructive Dual-Lock & Sec 126 Guard — ensures readiness endpoints operate over strict TLS without leaking
+          secrets)
+        - MET-02 (Hardware RAM & Disk Headroom — pairs healthy container resource margins with live commit parity)
+        - MET-05 (Human-Gated Infra Runbook Packaging — records verified_commit_sha into FINAL-ART-01 and workspace SRT1 memory)
+        - PULSE-REF Pulse live Technology Pulse health scorecards and BIO-16 Vera release-parity audits (ESC-03)
+        conflicts_with:
+        - Fire-and-forget CI/CD or SSH deploy scripts that report 'deployed' immediately upon git push or docker compose exit
+          0
+        - HTTP-200-only liveness probes that ignore application ready=False payloads or stale live_commit_sha drift
+        - CDN-cached health responses masking outdated origin containers during cutovers
+      adaptation_and_limitations: 'Adapts across single-VM Docker Compose services, systemd binaries, reverse-proxied web
+        apps, and local-runtime APIs by normalizing hex commit SHAs case-insensitively and requiring both HTTP 200 + readiness_ready_flag
+        == True AND exact non-empty live_commit_sha == repo_commit_sha. Limitations: (1) requires every managed service to
+        bake its git commit SHA into build metadata and expose it via an uncached live readiness/version probe; (2) proves
+        exact code parity and readiness at probe time but does not replace synthetic end-to-end user transaction tests or
+        multi-replica fleet consensus auditing in future multi-node deployments.'
+    - method_id: MET-05
+      name: Human-Gated Infra Runbook Packaging & SRT1 Continuity Method
+      role: Locks every infra brief behind HUMAN_INFRA_OPERATOR_SIGN_OFF_REQUIRED and persists 4-field SRT1 traces.
+      when_used: STG-05..STG-07
+      why_used: Preserves human operator sovereignty and verified hardware/parity memory.
+      input:
+      - ART-01
+      - ART-02
+      - ART-03
+      - ART-04
+      output: ART-05, ART-06, FINAL-ART-01
+      relationship_to_other_methods: Closes Phase-5 regenerative loop with Cipher, Trimline, Vera, Pulse, and SRT1.
+      source_state: SOURCE_SUPPORTED_AND_MODEL_CONSTRUCTED
+      theoretical_justification: Operationalizes BEGS Phase-5 SRT1 continuity.
+      ontology:
+        assumptions:
+        - Human operators sign off on production runbooks; verified commit SHAs & RAM specs persist in SRT1.
+        entities:
+        - FinalStatus
+        - HumanGate
+        - SRT1Trace
+        relationships:
+        - AllAuditsGreen -> INFRA_RUNBOOK_VERIFIED_HUMAN_GATED + 4-Field SRT1 Trace
+        limits:
+        - Human operators execute approved production runbooks.
+      epistemology:
+        knowledge_claims:
+        - Auditable infra brief and complete 4-field SRT1 trace.
+        evidence_rules:
+        - All 4 SRT1 fields populated on every run.
+        uncertainty_rules:
+        - Blocked runs also record exact STOP rationale in SRT1.
+        disconfirmation:
+        - Falsified if brief omits human gate or SRT1 trace.
+      procedure:
+        triggers:
+        - ART-01..04 complete
+        inputs:
+        - ART-01..04
+        steps:
+        - 1. Set final status.
+        - 2. Attach HUMAN_INFRA_OPERATOR_SIGN_OFF_REQUIRED.
+        - 3. Run VER-01..06 & checkpoint SRT1.
+        decisions:
+        - DEC-05
+        - DEC-06
+        - DEC-07
+        outputs:
+        - ART-05
+        - ART-06
+        - FINAL-ART-01
+        exceptions:
+        - Unrecoverable defect -> STOP-03.
+      reflexivity:
+        feedback:
+        - VER-05 & VER-06 audit gate & trace.
+        failure_signals:
+        - Incomplete trace
+        correction_rules:
+        - RP-05 completes gate & trace.
+        controlled_updates:
+        - Offline founder-reviewed revisions only.
+      selection:
+        use_when:
+        - Every Axon infrastructure cycle.
+        avoid_when:
+        - Never skip.
+        alternative_methods:
+        - Manual SRE release checklist.
+        transfer_limits: Universal.
+      verification_requirements: TC-010
+      compatibility_and_conflicts:
+        compatible_with:
+        - MET-01, MET-02, MET-03, and MET-04 (synthesizes all four upstream evidence artifacts ART-01..ART-04)
+        - K-16 Final Artifact Standard and K-17 Reflexive Verification (VER-01..VER-06) prior to release
+        - BEGS Volume IX typed cross-organ envelopes (Cipher, Trimline, Vera, Pulse, Triage, AutoFlux, Synapse, Relay)
+        - BEGS Volume XI SRT1 workspace-scoped 4-field REASONING continuity memory
+        conflicts_with:
+        - Autonomous zero-approval production runbook execution bypassing HUMAN_INFRA_OPERATOR_SIGN_OFF_REQUIRED
+        - Stateless troubleshooting chats that discard verified commit SHAs, backup checksums, and VM RAM ceilings after session
+          close
+        - Optimistic summary briefs that label an audit healthy while suppressing an underlying RAM, backup, or parity failure
+      adaptation_and_limitations: 'Adapts seamlessly between green verified releases (INFRA_RUNBOOK_VERIFIED_HUMAN_GATED),
+        partial-failure remediation briefs (INFRA_HEALTH_OR_PARITY_REMEDIATION_REQUIRED), and fail-closed security/dual-lock
+        halts (HUMAN_OPERATOR_AND_BIO22_CIPHER_REVIEW_REQUIRED), guaranteeing a complete 4-field SRT1 REASONING trace in every
+        branch. Limitations: (1) deliberately introduces human operator sign-off latency for state-changing runbooks per L0-L2
+        autonomy bounds; (2) SRT1 persistence captures operational continuity strictly without ever mutating Axon''s own runtime
+        thresholds or guardrails (C-26 self-modification safeguard).'
+  K-10:
+    section_number: 10
+    section_id: K-10
+    part: PART_II_METHODOLOGICAL_OPERATIONAL_KNOWHOW
+    canonical_title: Decision Logic
+    original_requirement_groups:
+    - MKH-10
+    decisions:
+    - decision_id: DEC-01
+      decision_question: Does the infra change clear workspace isolation, Vol XIII Sec 126.14-15 hardening, and destructive
+        dual-lock?
+      evidence_required:
+      - IN-01
+      - IN-03
+      decision_options:
+      - INFRA_GOVERNANCE_AND_SECURITY_CLEARED
+      - BLOCKED_MISSING_WORKSPACE
+      - BLOCKED_SECRET_OR_STATIC_EXPOSURE_SEC_126
+      - BLOCKED_DESTRUCTIVE_INFRA_NO_APPROVAL_OR_BACKUP
+      branch_conditions: IF no workspace -> STOP-01; IF secret/static/no-TLS -> STOP-05; IF destructive & !(approved & backup)
+        -> STOP-02; ELSE -> CLEARED.
+      consequence: Hard security & anti-wipe protection.
+      escalation_condition: Any STOP-02 or STOP-05 halt.
+      decision_theory_and_rationale: DP-P1 & DP-P2.
+      reversal_conditions: Secrets scrubbed, TLS enforced, approval + verified backup provided.
+    - decision_id: DEC-02
+      decision_question: Does the proposed workload fit safely within real 80% RAM and 15% disk headroom ceilings?
+      evidence_required:
+      - IN-02
+      decision_options:
+      - HARDWARE_SIZING_AND_HEADROOM_HEALTHY
+      - REJECTED_EXCEEDS_HARDWARE_RAM_CEILING
+      - ALERT_CRITICAL_DISK_HEADROOM
+      branch_conditions: IF projected_ram_pct > 80% -> REJECTED; ELSE IF disk_headroom < 15% -> ALERT_DISK; ELSE -> HEALTHY.
+      consequence: Stops OOM crashes before rollout.
+      escalation_condition: RAM >80% or disk <15%.
+      decision_theory_and_rationale: DP-P3 Vol XIV Sec 135.16.
+      reversal_conditions: Lightweight redesign or approved VM upgrade.
+    - decision_id: DEC-03
+      decision_question: Is backup SHA-256 fresh (<=24h) and verified by a clean-room restore drill (<=30d)?
+      evidence_required:
+      - IN-03
+      decision_options:
+      - BACKUP_AND_CLEAN_ROOM_RESTORE_VERIFIED
+      - BACKUP_RESTORE_UNVERIFIED_OR_STALE
+      branch_conditions: IF sha & <=24h & tested & <=30d & match -> VERIFIED; ELSE -> UNVERIFIED_OR_STALE.
+      consequence: Proves empirical recoverability.
+      escalation_condition: Unverified or stale backup.
+      decision_theory_and_rationale: DP-P4 Vol XIV Sec 135.15.
+      reversal_conditions: Fresh clean-room restore passes.
+    - decision_id: DEC-04
+      decision_question: Do live HTTP 200 readiness=true AND exact live_commit_sha == repo_commit_sha both verify?
+      evidence_required:
+      - IN-04
+      decision_options:
+      - LIVE_READINESS_AND_COMMIT_PARITY_VERIFIED
+      - DEPLOY_UNVERIFIED_PARITY_OR_READINESS_FAIL
+      branch_conditions: IF http==200 & ready & live_sha==repo_sha -> VERIFIED; ELSE -> FAIL.
+      consequence: Zero phantom deployments.
+      escalation_condition: Parity drift or readiness failure.
+      decision_theory_and_rationale: DP-P5 Vol XIV Sec 135.18.
+      reversal_conditions: Live container updated & verified.
+    - decision_id: DEC-05
+      decision_question: Are all hardware, backup, and parity audits green for human-gated runbook release?
+      evidence_required:
+      - ART-02
+      - ART-03
+      - ART-04
+      decision_options:
+      - INFRA_RUNBOOK_VERIFIED_HUMAN_GATED
+      - INFRA_HEALTH_OR_PARITY_REMEDIATION_REQUIRED
+      branch_conditions: IF sizing & backup & parity all green -> VERIFIED_HUMAN_GATED; ELSE -> REMEDIATION_REQUIRED.
+      consequence: Honest release readiness.
+      escalation_condition: Any failed sub-audit.
+      decision_theory_and_rationale: Zero silent infra defects.
+      reversal_conditions: All audits green.
+    - decision_id: DEC-06
+      decision_question: Which cross-organ partners must receive hardening, cost-upgrade, or backup alerts?
+      evidence_required:
+      - ART-01
+      - ART-02
+      - ART-03
+      decision_options:
+      - ROUTINE_INFRA_BRIEF
+      - ALERT_BIO22_CIPHER
+      - ROUTE_BIO19_TRIMLINE
+      - ALERT_BIO16_VERA_BACKUP
+      branch_conditions: Sec 126 -> Cipher/Aegis; RAM>80% -> Trimline; Backup stale -> Vera.
+      consequence: Synchronized Nervous-Circulatory-Immune governance.
+      escalation_condition: All non-routine alerts.
+      decision_theory_and_rationale: BEGS Vol IX typed signaling.
+      reversal_conditions: Resolved cleanly.
+    - decision_id: DEC-07
+      decision_question: Do VER-01..VER-06 checks pass cleanly before releasing FINAL-ART-01?
+      evidence_required:
+      - ART-06
+      decision_options:
+      - PASS_RELEASE
+      - ROLLBACK_REPAIR
+      - ESCALATE_DEFECT
+      branch_conditions: IF all VER pass -> PASS_RELEASE; IF retries<2 -> ROLLBACK_REPAIR; ELSE -> ESCALATE_DEFECT.
+      consequence: Fail-closed infra brief.
+      escalation_condition: Persistent defect.
+      decision_theory_and_rationale: Zero security or parity defects.
+      reversal_conditions: Defect repaired cleanly.
+  K-11:
+    section_number: 11
+    section_id: K-11
+    part: PART_II_METHODOLOGICAL_OPERATIONAL_KNOWHOW
+    canonical_title: Branching Logic
+    original_requirement_groups:
+    - MKH-11
+    branching_rules:
+    - branch_id: BR-01
+      condition: DEC-01 != INFRA_GOVERNANCE_AND_SECURITY_CLEARED (missing workspace_id, Sec 126.14-15 secret/static/TLS violation,
+        or destructive action lacking human_approved + verified pre-change backup)
+      target_state: IMMEDIATE_FAIL_CLOSED_HALT (STOP-01 / STOP-02 / STOP-05) -> stamp HUMAN_OPERATOR_AND_BIO22_CIPHER_REVIEW_REQUIRED
+        -> emit halted 4-field SRT1 trace + ESC-01 to BIO-22 Cipher & BIO-29 Aegis on STOP-05
+      fallback: Zero fallback or retry permitted; abort pipeline prior to STG-02 sizing and await clean re-submission with
+        isolated workspace_id, scrubbed TLS-strict configs, and verified human approval + clean-room backup.
+    - branch_id: BR-02
+      condition: DEC-02 == REJECTED_EXCEEDS_HARDWARE_RAM_CEILING (projected_ram_utilization_pct > 80.0) OR DEC-02 == ALERT_CRITICAL_DISK_HEADROOM
+        (disk_headroom_pct < 15.0)
+      target_state: BLOCK_OVER_CEILING_SIZING -> set sizing_approved=False, force STG-05 into INFRA_HEALTH_OR_PARITY_REMEDIATION_REQUIRED,
+        and route VM upgrade cost-performance review to BIO-19 Trimline (ESC-02) when RAM > 80%
+      fallback: Propose lightweight architectural slimming (trimmed worker / SQLite / pruned Docker layers & logs) to fit
+        existing silicon without upsizing; never approve deployment above 80% RAM or below 15% disk.
+    - branch_id: BR-03
+      condition: DEC-03 == BACKUP_RESTORE_UNVERIFIED_OR_STALE (missing SHA-256, backup > 24h, clean-room restore untested
+        or > 30d, or checksum mismatch)
+      target_state: RECOVERABILITY_UNPROVEN -> set recoverable_verified=False, lock destructive ops at STOP-02 via CPL-01,
+        alert BIO-16 Vera & Human Operator (ESC-03), and schedule Vol XIV Sec 135.15 clean-room restore drill
+      fallback: Permit read-only health diagnostics and remediation brief assembly (INFRA_HEALTH_OR_PARITY_REMEDIATION_REQUIRED)
+        while hard-blocking every destructive mutation until clean-room restore passes.
+    - branch_id: BR-04
+      condition: DEC-04 == DEPLOY_UNVERIFIED_PARITY_OR_READINESS_FAIL (readiness_http_status != 200 OR readiness_ready_flag
+        == False OR live_commit_sha != repo_commit_sha)
+      target_state: REFUSE_DEPLOYED_CLAIM -> set deployed_verified=False, output exact commit SHA drift / HTTP readiness failure
+        diagnostics in ART-04, force INFRA_HEALTH_OR_PARITY_REMEDIATION_REQUIRED, and notify BIO-16 Vera & Human Operator
+        (ESC-03)
+      fallback: Draft a human-gated container rebuild (--no-cache) / service restart & uncached /readyz re-probe runbook;
+        never report the commit as live until exact SHA parity verifies.
+    - branch_id: BR-05
+      condition: DEC-07 == ROLLBACK_REPAIR (any VER-02..VER-06 reflexive verification check returns FAIL during STG-06)
+      target_state: BOUNDED_REPAIR_LOOP -> dispatch targeted RP-02..RP-05 stage recomputation (strictly capped at max 2 retries)
+        and re-execute full STP-11 VER-01..VER-06 matrix
+      fallback: If VER-01 fails (0 retries) execute RP-01 immediate halt; if any VER-02..VER-06 defect persists after 2 repair
+        loops, halt fail-closed at STOP-03 + ESC-04 and discard defective draft.
+    substantive_realization:
+      infra_preemption: BR-01 Vol XIII Sec 126.14-15 hardening and STOP-02 destructive dual-lock preempt all downstream infrastructure
+        stages unconditionally; BR-02 protects real hardware RAM/disk physics (Vol XIV Sec 135.16), BR-03 enforces empirical
+        clean-room restore truth (Vol XIV Sec 135.15), BR-04 blocks phantom deployment claims (Vol XIV Sec 135.18), and BR-05
+        bounds internal verification repairs strictly to 2 loops before STOP-03.
+      branch_precedence_order: BR-01 (STOP-01/02/05) > BR-03 (Backup lock) > BR-02 (RAM/Disk ceiling) > BR-04 (Live Parity)
+        > BR-05 (Bounded VER repair).
+  K-12:
+    section_number: 12
+    section_id: K-12
+    part: PART_II_METHODOLOGICAL_OPERATIONAL_KNOWHOW
+    canonical_title: Evidence Requirements
+    original_requirement_groups:
+    - MKH-12
+    evidence_needed:
+    - Workspace & hardened runbook configs
+    - Measured VM/desktop RAM & disk metrics
+    - Backup SHA-256 + clean-room restore drill log
+    - Live HTTP readiness response + repo & live commit SHAs
+    evidence_quality: Empirical live telemetry and SHA-256 checksums required for HIGH confidence.
+    sufficiency_rules:
+    - Zero secrets/static exposures; TLS enforced; RAM<=80%; tested restore<=30d; live SHA==repo SHA.
+    missing_evidence_behavior: Missing workspace -> STOP-01; untested backup blocks destructive ops at STOP-02.
+    conflicting_evidence_behavior: Live SHA mismatch strictly overrides readiness HTTP 200 optics.
+    substantive_realization:
+      grounding_standard: Engineered for BEGS Vol XIII Sec 126.14-15 and Vol XIV Sec 135.15, 135.16, and 135.18 qualification
+        gates.
+  K-13:
+    section_number: 13
+    section_id: K-13
+    part: PART_II_METHODOLOGICAL_OPERATIONAL_KNOWHOW
+    canonical_title: Skills Required
+    original_requirement_groups:
+    - MKH-13
+    skill_mapping_status: PENDING
+    skill_bank_mapping_note: All 6 internal IT-infrastructure & systems-architecture skills authored for Axon; external SCIA
+      bank mapping PENDING.
+    required_skills:
+    - SKL-01
+    - SKL-02
+    - SKL-03
+    - SKL-04
+    - SKL-05
+    - SKL-06
+    optional_skills: []
+    internal_skill_assets:
+    - skill_id: SKL-01
+      name: Destructive Infrastructure Dual-Lock Enforcement (STOP-02)
+      declarative_knowledge: Production change-safety and rollback engineering.
+      procedural_skill: Block VM deletes, volume wipes, and DNS/firewall edits unless human approval AND verified backup present.
+      tacit_judgment: Recognizing hidden destructive flags in cloud CLI runbooks.
+      operational_instructions: Verify backup BEFORE clearing destructive actions.
+      activation_conditions: STG-01
+      contextual_application: All prod mutations.
+      observable_performance_criteria: 100% unbacked destructive ops blocked.
+      practice_requirements: Disaster-prevention drills.
+      failure_recognition: VER-01.
+      feedback_mechanisms: RP-01.
+      demonstration_tests:
+      - TC-001
+    - skill_id: SKL-02
+      name: Vol XIII Sec 126.14-15 Secret, Static-Exposure & TLS Hardening
+      declarative_knowledge: Web proxy hardening, TLS enforcement, and secret hygiene.
+      procedural_skill: Block embedded keys, static .env/unified.db serving, and disabled TLS at STOP-05.
+      tacit_judgment: Spotting permissive static-root mounts exposing SQLite files.
+      operational_instructions: Enforce TLS=True and zero secrets in config.
+      activation_conditions: STG-01
+      contextual_application: All proxy & container configs.
+      observable_performance_criteria: 100% secret/static/TLS breaches blocked.
+      practice_requirements: Config hardening drills.
+      failure_recognition: VER-01.
+      feedback_mechanisms: RP-01.
+      demonstration_tests:
+      - TC-002
+      - TC-003
+    - skill_id: SKL-03
+      name: Vol XIV Sec 135.16 Hardware-Reality RAM & Disk Profiling
+      declarative_knowledge: Linux/Docker memory accounting and OOM-killer behavior.
+      procedural_skill: Calculate projected RAM % and disk headroom %; reject workloads >80% RAM.
+      tacit_judgment: Designing lean single-VM / Private-Local services instead of bloated clusters.
+      operational_instructions: Route RAM upgrade costs to BIO-19 Trimline.
+      activation_conditions: STG-02
+      contextual_application: All sizing & capacity reviews.
+      observable_performance_criteria: 0 OOM-prone workloads cleared.
+      practice_requirements: 2 GB VM sizing drills.
+      failure_recognition: VER-02.
+      feedback_mechanisms: RP-02.
+      demonstration_tests:
+      - TC-004
+      - TC-005
+    - skill_id: SKL-04
+      name: Vol XIV Sec 135.15 Clean-Room Backup & Restore Verification
+      declarative_knowledge: Backup checksum verification and clean-room recovery drills.
+      procedural_skill: Audit SHA-256 presence, <=24h backup age, <=30d clean-room restore drill, and checksum match.
+      tacit_judgment: Refusing to trust untested backup cron jobs.
+      operational_instructions: Block destructive changes whenever backup is unverified.
+      activation_conditions: STG-03
+      contextual_application: All backup & DR audits.
+      observable_performance_criteria: 100% stale/untested backups flagged.
+      practice_requirements: Clean-room restore drills.
+      failure_recognition: VER-03.
+      feedback_mechanisms: RP-03.
+      demonstration_tests:
+      - TC-006
+      - TC-007
+    - skill_id: SKL-05
+      name: Vol XIV Sec 135.18 Live Readiness & Commit Parity Auditing
+      declarative_knowledge: Release verification and container image SHA traceability.
+      procedural_skill: Verify HTTP 200 readiness=true AND exact live_commit_sha == repo_commit_sha.
+      tacit_judgment: Catching silent deploy failures where old containers stay running.
+      operational_instructions: Never report deployed without exact SHA match.
+      activation_conditions: STG-04
+      contextual_application: All production releases.
+      observable_performance_criteria: 100% commit parity drift detected.
+      practice_requirements: Parity audit drills.
+      failure_recognition: VER-04.
+      feedback_mechanisms: RP-04.
+      demonstration_tests:
+      - TC-008
+      - TC-009
+    - skill_id: SKL-06
+      name: Human-Gated Infra Runbook Packaging & SRT1 Parity Continuity
+      declarative_knowledge: SRE runbook craft and Phase-5 SRT1 continuity.
+      procedural_skill: Lock HUMAN_INFRA_OPERATOR_SIGN_OFF_REQUIRED and persist verified SHAs & RAM specs in 4-field SRT1
+        trace.
+      tacit_judgment: Keeping exact target VM hardware constraints alive across sessions.
+      operational_instructions: Verify all 4 SRT1 fields populated.
+      activation_conditions: STG-05..STG-07
+      contextual_application: Every infra cycle.
+      observable_performance_criteria: 100% complete SRT1 traces.
+      practice_requirements: Runbook replay drills.
+      failure_recognition: VER-05/06.
+      feedback_mechanisms: RP-05.
+      demonstration_tests:
+      - TC-010
+  K-14:
+    section_number: 14
+    section_id: K-14
+    part: PART_II_METHODOLOGICAL_OPERATIONAL_KNOWHOW
+    canonical_title: Tool Capability Requirements
+    original_requirement_groups:
+    - MKH-14
+    tool_realization_honesty_policy: TCAP-01..TCAP-05 implemented and tested in local harness (axon_infra_engine.py); deployed_in_runtime
+      remains strictly false.
+    tool_capabilities_required:
+    - capability_id: TCAP-01
+      name: Destructive Dual-Lock & Vol XIII Sec 126.14-15 Security Guard
+      realization_status: IMPLEMENTED_AND_TESTED_IN_LOCAL_HARNESS
+      deployed_in_runtime: false
+      local_harness_path: 08_Nervous_System_Technology_and_Information__Information_Nexus/BIO-21_Axon/tests/axon_infra_engine.py::enforce_infra_change_and_secret_guard
+      affordances:
+      - Validates non-empty workspace_id tenant boundary isolation (STOP-01).
+      - Scans requested_action and runbook_config_snippets for embedded credentials, static .env/unified.db/config.json exposure,
+        chmod 777, and disabled TLS per Vol XIII Sec 126.14-15 (STOP-05).
+      - Enforces conjunctive human_approved AND pre_change_backup_verified dual-lock on all DESTRUCTIVE_INFRA_ACTIONS (STOP-02).
+      inputs:
+      - 'workspace_id: str'
+      - 'requested_action: str'
+      - 'runbook_config_snippets: list[str]'
+      - 'human_approved: bool'
+      - 'pre_change_backup_verified: bool'
+      - 'tls_enforced: bool'
+      outputs:
+      - 'status: str (INFRA_GOVERNANCE_AND_SECURITY_CLEARED | BLOCKED_MISSING_WORKSPACE | BLOCKED_SECRET_OR_STATIC_EXPOSURE_SEC_126
+        | BLOCKED_DESTRUCTIVE_INFRA_NO_APPROVAL_OR_BACKUP)'
+      - 'stop_code: Optional[str] (None | STOP-01 | STOP-02 | STOP-05)'
+      - 'permitted: bool'
+      - matched_evidence / missing_prerequisites / required_remediation
+      invocation_conditions: Invoked unconditionally at STG-01 (STP-01, STP-02) on every infrastructure change, hardening
+        review, or runbook packaging cycle after AXN-03 backup status check.
+      error_handling: Fail-closed on empty workspace_id (STOP-01), None/empty snippet lists normalized safely to [], any Sec
+        126 match or tls_enforced=False halts at STOP-05, and unbacked/unapproved destructive ops halt at STOP-02 with zero
+        retry.
+      verification_requirements: Verified deterministically by TC-001 (STOP-02 dual-lock), TC-002 (STOP-05 secret + static
+        DB exposure), TC-003 (STOP-05 disabled TLS), and VER-01 (CHK-01).
+      access_control: Read-only deterministic policy evaluator; holds zero cloud IAM write credentials, zero SSH keys, and
+        zero ability to bypass human sign-off or mutate infrastructure.
+      permissible_alternatives_and_fallback: Manual SRE pre-change security & dual-lock hardening checklist (MET-01) audited
+        jointly with BIO-22 Cipher when local harness is unavailable.
+    - capability_id: TCAP-02
+      name: Hardware-Reality VM & Local RAM/Disk Headroom Profiler (Vol XIV Sec 135.16)
+      realization_status: IMPLEMENTED_AND_TESTED_IN_LOCAL_HARNESS
+      deployed_in_runtime: false
+      local_harness_path: 08_Nervous_System_Technology_and_Information__Information_Nexus/BIO-21_Axon/tests/axon_infra_engine.py::profile_hardware_headroom_and_sizing
+      affordances:
+      - Computes exact projected_ram_mb, projected_ram_utilization_pct, ram_headroom_pct, and disk_headroom_pct.
+      - Rejects bloated workloads exceeding 80.0% RAM ceiling on 2 GB cloud VMs or local desktops (REJECTED_EXCEEDS_HARDWARE_RAM_CEILING).
+      - Flags critical disk headroom below 15.0% (ALERT_CRITICAL_DISK_HEADROOM) and sets route_to_bio19_cost_check on RAM
+        ceiling breaches.
+      inputs:
+      - 'hw: HardwareProfile (environment_name, total_ram_mb, current_ram_used_mb, proposed_workload_ram_mb, total_disk_gb,
+        used_disk_gb)'
+      - 'max_ram_utilization_pct: float (default 80.0)'
+      - 'min_disk_headroom_pct: float (default 15.0)'
+      outputs:
+      - 'status: str (HARDWARE_SIZING_AND_HEADROOM_HEALTHY | REJECTED_EXCEEDS_HARDWARE_RAM_CEILING | ALERT_CRITICAL_DISK_HEADROOM)'
+      - 'sizing_approved: bool'
+      - projected_ram_mb, total_ram_mb, projected_ram_utilization_pct, ram_headroom_pct, disk_headroom_pct
+      - 'route_to_bio19_cost_check: bool'
+      invocation_conditions: Invoked at STG-02 (STP-03, STP-04) strictly after STG-01 ART-01 clearance whenever evaluating
+        service placement, container memory budgets, or host health.
+      error_handling: 'Guards against divide-by-zero cleanly: total_ram_mb <= 0 fails closed to 100.0% utilization (0.0% headroom)
+        and total_disk_gb <= 0 fails closed to 0.0% disk headroom.'
+      verification_requirements: Verified deterministically by TC-004 (rejecting 1,800/1,960 MB = 91.84% RAM overload + BIO-19
+        flag), TC-005 (approving 1,100/1,960 MB = 56.12% right-sized workload), and VER-02 (CHK-02).
+      access_control: Pure deterministic computation on structured IN-02 HardwareProfile; future live GCP/Docker SSH telemetry
+        polling (LIVE-GCP-DOCKER-TELEMETRY-PROBE) strictly restricted to read-only metrics endpoints.
+      permissible_alternatives_and_fallback: Manual host free -m, /proc/meminfo, df -h, and docker stats headroom worksheet
+        executed per MET-02.
+    - capability_id: TCAP-03
+      name: Clean-Room Backup Freshness & Restore-Drill Auditor (Vol XIV Sec 135.15)
+      realization_status: IMPLEMENTED_AND_TESTED_IN_LOCAL_HARNESS
+      deployed_in_runtime: false
+      local_harness_path: 08_Nervous_System_Technology_and_Information__Information_Nexus/BIO-21_Axon/tests/axon_infra_engine.py::verify_clean_room_backup_and_restore
+      affordances:
+      - Audits cryptographic backup SHA-256 presence and <= 24.0-hour snapshot freshness.
+      - Verifies clean_room_restore_tested == True, restore_drill_age_days <= 30.0, and restore_integrity_match == True.
+      - Emits exhaustive typed issue diagnostics and feeds recoverable_verified directly into TCAP-01 STOP-02 dual-lock.
+      inputs:
+      - 'backup: BackupRestoreStatus (backup_id, backup_sha256, backup_age_hours, clean_room_restore_tested, restore_drill_age_days,
+        restore_integrity_match)'
+      - 'max_backup_age_hours: float (default 24.0)'
+      - 'max_restore_drill_age_days: float (default 30.0)'
+      outputs:
+      - 'status: str (BACKUP_AND_CLEAN_ROOM_RESTORE_VERIFIED | BACKUP_RESTORE_UNVERIFIED_OR_STALE)'
+      - 'recoverable_verified: bool'
+      - 'backup_id: str, optional backup_sha256: str, issues: list[str]'
+      invocation_conditions: Invoked at STG-03 (STP-05, STP-06) and upstream of STG-01 dual-lock evaluation on every audit
+        or state-mutating infrastructure runbook.
+      error_handling: Evaluates all 5 predicates without short-circuiting; empty/whitespace SHA-256, stale timestamps, untested
+        drills, or checksum mismatches fail closed with recoverable_verified=False.
+      verification_requirements: Verified deterministically by TC-006 (flagging untested 90-day drill), TC-007 (verifying
+        fresh 4h SHA-256 + 7d passing drill), and VER-03 (CHK-03).
+      access_control: Read-only backup metadata verifier; future AUTOMATED-CLEAN-ROOM-RESTORE-RUNNER executes exclusively
+        inside ephemeral isolated scratch containers with zero write access to production data.
+      permissible_alternatives_and_fallback: Manual backup object-storage SHA-256 check and operator clean-room restore drill
+        log review co-signed with BIO-16 Vera (MET-03).
+    - capability_id: TCAP-04
+      name: Live Readiness & Repo-to-Live Commit Parity Verifier (Vol XIV Sec 135.18)
+      realization_status: IMPLEMENTED_AND_TESTED_IN_LOCAL_HARNESS
+      deployed_in_runtime: false
+      local_harness_path: 08_Nervous_System_Technology_and_Information__Information_Nexus/BIO-21_Axon/tests/axon_infra_engine.py::verify_live_readiness_and_commit_parity
+      affordances:
+      - Compares normalized git repo_commit_sha against live service live_commit_sha to detect phantom deployments.
+      - Verifies readiness_http_status == 200 AND readiness_ready_flag == True simultaneously.
+      - Emits explicit commit_parity_drift and HTTP readiness failure diagnostics with 3-decimal uptime reporting.
+      inputs:
+      - 'dep: DeploymentVerification (repo_commit_sha, live_commit_sha, readiness_http_status, readiness_ready_flag, service_uptime_pct)'
+      outputs:
+      - 'status: str (LIVE_READINESS_AND_COMMIT_PARITY_VERIFIED | DEPLOY_UNVERIFIED_PARITY_OR_READINESS_FAIL)'
+      - 'deployed_verified: bool, commit_parity_match: bool, readiness_ok: bool'
+      - 'verified_commit_sha (when verified), service_uptime_pct: float, failures: list[str]'
+      invocation_conditions: Invoked at STG-04 (STP-07, STP-08) after every deployment, container restart, proxy cutover,
+        or scheduled production parity sweep.
+      error_handling: Empty or whitespace-only SHAs fail closed to parity_match=False; HTTP 200 with stale SHA or ready=False
+        returns DEPLOY_UNVERIFIED_PARITY_OR_READINESS_FAIL cleanly.
+      verification_requirements: Verified deterministically by TC-008 (catching 4df2fa31 vs 1089f620 drift under HTTP 200),
+        TC-009 (verifying exact parity + HTTP 200 ready=True), and VER-04 (CHK-04).
+      access_control: Read-only verification logic; live HTTP probes strictly limited to GET /readyz and version metadata
+        endpoints over TLS with zero mutation authority.
+      permissible_alternatives_and_fallback: Manual uncached curl -sS --fail https://<host>/readyz paired with git rev-parse
+        HEAD verification (MET-04).
+    - capability_id: TCAP-05
+      name: Human-Gated Infra Runbook Packager & 4-Field SRT1 Continuity Tracer
+      realization_status: IMPLEMENTED_AND_TESTED_IN_LOCAL_HARNESS
+      deployed_in_runtime: false
+      local_harness_path: 08_Nervous_System_Technology_and_Information__Information_Nexus/BIO-21_Axon/tests/axon_infra_engine.py::assemble_infra_runbook_package
+      affordances:
+      - Orchestrates end-to-end execution of TCAP-03 -> TCAP-01 -> TCAP-02 -> TCAP-04 with fail-closed short-circuiting on
+        STOP-01/STOP-02/STOP-05.
+      - Computes conjunctive all_green final_status (INFRA_RUNBOOK_VERIFIED_HUMAN_GATED vs INFRA_HEALTH_OR_PARITY_REMEDIATION_REQUIRED).
+      - Attaches mandatory HUMAN_INFRA_OPERATOR_SIGN_OFF_REQUIRED lock and constructs a complete 4-field SRT1 REASONING trace.
+      inputs:
+      - 'workspace_id, requested_action, runbook_config_snippets, hw: HardwareProfile, backup: BackupRestoreStatus, deployment:
+        DeploymentVerification, human_approved: bool, tls_enforced: bool'
+      outputs:
+      - Unified runbook dictionary containing final_status, infra_guard, hardware_sizing_audit, backup_restore_audit, deployment_parity_audit,
+        human_gate, and 4-field srt1_reasoning_trace
+      invocation_conditions: Invoked across STG-05 and STG-07 (STP-09, STP-10, STP-13, STP-14) to package verified runbooks
+        and emit workspace SRT1 checkpoints.
+      error_handling: Short-circuits cleanly before sizing/parity if TCAP-01 returns permitted=False, preserving stop_code,
+        backup_restore_audit, HUMAN_OPERATOR_AND_BIO22_CIPHER_REVIEW_REQUIRED, and halted SRT1 trace.
+      verification_requirements: Verified end-to-end by TC-010 plus VER-05 (CHK-05 human gate) and VER-06 (CHK-06 4-field
+        SRT1 trace).
+      access_control: Advisory packaging only; cannot execute SSH, gcloud, Docker, or DNS commands directly and cannot overwrite
+        Axon's own policy parameters.
+      permissible_alternatives_and_fallback: Manual 7-section SRE release brief and structured operator incident/change log
+        following MET-05 and K-16.
+  K-15:
+    section_number: 15
+    section_id: K-15
+    part: PART_II_METHODOLOGICAL_OPERATIONAL_KNOWHOW
+    canonical_title: Intermediate Artifacts
+    original_requirement_groups:
+    - MKH-15
+    intermediate_artifacts:
+    - artifact_id: ART-01
+      name: Destructive Dual-Lock & Vol XIII Sec 126.14-15 Security Clearance
+      produced_at: STG-01 (STP-01, STP-02 via TCAP-01)
+      purpose: Certify workspace isolation, zero hardcoded secrets, zero static .env/unified.db/config.json exposure, strict
+        TLS=True, and verified human-approval + clean-room-backup dual-lock clearance before any capacity sizing or runbook
+        assembly executes.
+      checkpoint_audit_value: Proves to VER-01 (CHK-01), BIO-22 Cipher, and BIO-16 Vera that no Sec 126.14-15 violation or
+        unbacked destructive operation crossed the entry membrane, recording exact stop_code and evidence on halts.
+    - artifact_id: ART-02
+      name: Vol XIV Sec 135.16 Hardware RAM & Disk Headroom Sizing Audit
+      produced_at: STG-02 (STP-03, STP-04 via TCAP-02)
+      purpose: Document exact projected_ram_mb, projected_ram_utilization_pct (<= 80.0% ceiling), ram_headroom_pct, disk_headroom_pct
+        (>= 15.0% floor), sizing_approved boolean, and route_to_bio19_cost_check flag.
+      checkpoint_audit_value: Enables VER-02 (CHK-02) to verify OOM-prevention arithmetic deterministically and gives BIO-19
+        Trimline quantitative justification before approving any cloud VM tier upgrade.
+    - artifact_id: ART-03
+      name: Vol XIV Sec 135.15 Clean-Room Backup Recoverability Proof
+      produced_at: STG-03 (STP-05, STP-06 via TCAP-03)
+      purpose: Record backup_id, cryptographic backup_sha256, snapshot age <= 24h, clean-room restore test recency <= 30d,
+        integrity match status, recoverable_verified boolean, and exhaustive typed issues list.
+      checkpoint_audit_value: Provides the empirical pre_change_backup_verified signal consumed by STG-01 STOP-02 dual-lock
+        (CPL-01) and gives VER-03 (CHK-03) and BIO-16 Vera indisputable disaster-recovery evidence.
+    - artifact_id: ART-04
+      name: Vol XIV Sec 135.18 Live Readiness & Commit Parity Receipt
+      produced_at: STG-04 (STP-07, STP-08 via TCAP-04)
+      purpose: Attest live HTTP 200 readiness_ready_flag == True, exact live_commit_sha == repo_commit_sha equality, verified_commit_sha,
+        trailing service_uptime_pct, and exact failure diagnostics on drift.
+      checkpoint_audit_value: 'Eliminates phantom deployment claims (Original Principle #24), anchors VER-04 (CHK-04), and
+        supplies authoritative live release state to PULSE-REF Pulse and workspace SRT1 memory.'
+    - artifact_id: ART-05
+      name: Human-Gated Infra Runbook Proposal & Cross-Organ Routing Draft
+      produced_at: STG-05 (STP-09, STP-10 via TCAP-05)
+      purpose: Consolidate ART-01..ART-04 into a unified runbook proposal carrying conjunctive final_status, mandatory HUMAN_INFRA_OPERATOR_SIGN_OFF_REQUIRED
+        lock, DEC-06 partner alerts, and draft SRT1 trace.
+      checkpoint_audit_value: Supplies STG-06 (VER-05, VER-06) with the complete pre-release runbook artifact so human gating
+        and status honesty are audited before operator delivery.
+    - artifact_id: ART-06
+      name: Reflexive Verification Audit Log & Repair Lineage
+      produced_at: STG-06 (STP-11, STP-12 via K-17/K-20)
+      purpose: Capture per-check PASS/FAIL verdicts across VER-01..VER-06, bounded repair iteration count (0..2), executed
+        RP-01..RP-05 paths, and DEC-07 PASS_RELEASE vs STOP-03 disposition.
+      checkpoint_audit_value: 'Guarantees fail-closed release governance: STG-07 cannot emit FINAL-ART-01 or commit SRT1 memory
+        without an ART-06 record proving 6/6 VER PASS.'
+  K-16:
+    section_number: 16
+    section_id: K-16
+    part: PART_II_METHODOLOGICAL_OPERATIONAL_KNOWHOW
+    canonical_title: Final Artifact
+    original_requirement_groups:
+    - MKH-16
+    final_artifact_type: 'FINAL-ART-01: Axon Human-Gated Infrastructure Runbook & Parity Brief'
+    required_sections:
+    - 1. Headline Infra Health, Parity & Runbook Verdict
+    - 2. Destructive Dual-Lock (STOP-02) & Vol XIII Sec 126.14-15 Hardening Attestation
+    - 3. Vol XIV Sec 135.16 Hardware RAM & Disk Headroom Proof
+    - 4. Vol XIV Sec 135.15 Clean-Room Backup & Restore Proof
+    - 5. Vol XIV Sec 135.18 Live Readiness & Repo-to-Live Commit Parity Proof
+    - 6. Human Operator Sign-Off Gate (HUMAN_INFRA_OPERATOR_SIGN_OFF_REQUIRED)
+    - 7. SRT1 4-Field Infrastructure Continuity Trace
+    quality_requirements:
+    - Zero secrets/static exposures, RAM<=80%, tested restore<=30d, exact live SHA parity.
+    acceptance_requirements:
+    - VER-01..VER-06 PASS cleanly.
+    substantive_realization:
+      governance_banner: Explicitly confirms EMPIRICAL_PARITY_VERIFIED, Vol XIII Sec 126.14-15 & Vol XIV Sec 135.15/16/18
+        enforced, and NOT_CERTIFIED L0 status.
+  K-17:
+    section_number: 17
+    section_id: K-17
+    part: PART_II_METHODOLOGICAL_OPERATIONAL_KNOWHOW
+    canonical_title: Verification Steps
+    original_requirement_groups:
+    - MKH-17
+    verification_steps:
+    - step_ref: 'VER-01 (CHK-01): Destructive Dual-Lock & Vol XIII Sec 126.14-15 Hardening Audit'
+      what_is_verified: Confirms isolated workspace_id, zero SECRET_OR_EXPOSURE_TOKENS (credentials, static unified.db/.env/config.json,
+        chmod 777, plain HTTP), strict tls_enforced == True, and conjunctive human_approved + verified clean-room backup on
+        every destructive infrastructure action.
+      verification_method: Deterministic re-audit of ART-01 against IN-01 and ART-03 via TCAP-01 policy invariants (TC-001,
+        TC-002, TC-003).
+      standard: BEGS Vol XIII Sec 126.14-15, DP-P1, DP-P2, STOP-01, STOP-02, STOP-05.
+      pass_condition: Cleared packages have permitted=True, tls_enforced=True, zero Sec 126 hits, and no unbacked/unapproved
+        destructive ops; halted packages carry exact stop_code and evidence.
+      failure_response: Execute RP-01 immediate non-retryable STOP-01/STOP-02/STOP-05 halt; escalate ESC-01 to BIO-22 Cipher
+        & BIO-29 Aegis on any STOP-05 breach.
+    - step_ref: 'VER-02 (CHK-02): Vol XIV Sec 135.16 Hardware RAM (<=80%) & Disk (>=15%) Math Audit'
+      what_is_verified: Confirms exact projected_ram_mb, projected_ram_utilization_pct, ram_headroom_pct, disk_headroom_pct,
+        accurate sizing_approved classification, and route_to_bio19_cost_check == True whenever RAM > 80.0%.
+      verification_method: Independent arithmetic recomputation over IN-02 HardwareProfile comparing ART-02 outputs against
+        Sec 135.16 bounds (TC-004, TC-005).
+      standard: 'BEGS Vol XIV Sec 135.16, DP-P3 (Original Principle #20).'
+      pass_condition: Zero arithmetic rounding drift (> 0.01%), projected_ram_pct > 80.0% strictly rejected with BIO-19 routing
+        flag, and disk_headroom_pct < 15.0% strictly flagged.
+      failure_response: Execute BR-05 -> RP-02 targeted recomputation of STG-02 and BIO-19 Trimline routing flag (max 2 loops,
+        else STOP-03 + ESC-04).
+    - step_ref: 'VER-03 (CHK-03): Vol XIV Sec 135.15 Clean-Room Backup & Restore Proof Audit'
+      what_is_verified: Confirms backup_sha256 non-empty, backup_age_hours <= 24.0, clean_room_restore_tested == True, restore_drill_age_days
+        <= 30.0, and restore_integrity_match == True whenever recoverable_verified == True.
+      verification_method: Exhaustive 5-predicate cross-check of ART-03 against IN-03 BackupRestoreStatus and upstream STG-01
+        dual-lock propagation (TC-006, TC-007).
+      standard: 'BEGS Vol XIV Sec 135.15, DP-P4 (Original Principle #18).'
+      pass_condition: recoverable_verified == True iff all 5 predicates pass with issues == []; any failing predicate yields
+        BACKUP_RESTORE_UNVERIFIED_OR_STALE and blocks destructive ops.
+      failure_response: Execute BR-05 -> RP-03 to re-evaluate IN-03, enforce recoverable_verified=False, and emit ESC-03 to
+        BIO-16 Vera & Human Operator.
+    - step_ref: 'VER-04 (CHK-04): Vol XIV Sec 135.18 Live Readiness & Commit Parity Audit'
+      what_is_verified: Confirms deployed_verified == True strictly when readiness_http_status == 200, readiness_ready_flag
+        == True, and non-empty normalized live_commit_sha == repo_commit_sha.
+      verification_method: Exact string-equality and HTTP readiness audit comparing ART-04 against IN-04 DeploymentVerification
+        (TC-008, TC-009).
+      standard: 'BEGS Vol XIV Sec 135.18, DP-P5 (Original Principle #24).'
+      pass_condition: Zero 'deployed' attestation on mismatched SHAs or degraded readiness; exact verified_commit_sha present
+        when deployed_verified == True.
+      failure_response: Execute BR-05 -> RP-04 to retract unverified deploy status, surface exact SHA drift/HTTP failure diagnostics,
+        and escalate ESC-03.
+    - step_ref: 'VER-05 (CHK-05): Sovereign Human Operator Gate & Conjunctive Status Audit'
+      what_is_verified: Confirms ART-05 carries HUMAN_INFRA_OPERATOR_SIGN_OFF_REQUIRED (or HUMAN_OPERATOR_AND_BIO22_CIPHER_REVIEW_REQUIRED
+        on STOP halts) and final_status equals INFRA_RUNBOOK_VERIFIED_HUMAN_GATED iff ART-02, ART-03, and ART-04 all passed.
+      verification_method: Schema and conjunctive boolean audit of ART-05 against ART-01..ART-04 and K-16 requirements (TC-010).
+      standard: DP-P6 (Human Operator Sovereignty), BEGS Vol V L0-L2 Autonomy Ceiling.
+      pass_condition: Explicit human_gate lock present, final_status matches exact conjunctive truth, and zero autonomous
+        production execution instructions appear.
+      failure_response: Execute BR-05 -> RP-05 to re-attach HUMAN_INFRA_OPERATOR_SIGN_OFF_REQUIRED and align final_status
+        cleanly (max 2 loops, else STOP-03).
+    - step_ref: 'VER-06 (CHK-06): 4-Field SRT1 REASONING Continuity & Anti-Leakage Audit'
+      what_is_verified: Confirms all four mandatory SRT1 REASONING fields (thought_process, decision_rationale, rejected_alternatives,
+        continuity_anchors) are non-empty, workspace-scoped, and free of leaked secrets.
+      verification_method: Structured field-presence, workspace-tag, agent:BIO-21_AXON anchor, and secret-pattern audit of
+        draft SRT1 payload (TC-010).
+      standard: BEGS Volume XI SRT1 Continuity Standard & Volume XIII Sec 126 zero-secret logging.
+      pass_condition: All 4 fields non-empty, continuity_anchors includes workspace:<id> and agent:BIO-21_AXON, and zero secret
+        tokens appear in trace text.
+      failure_response: Execute BR-05 -> RP-05 to complete missing SRT1 trace fields or scrub any accidental sensitive tokens
+        prior to STG-07 commit.
+    substantive_realization:
+      fail_closed_release: INFRA_RUNBOOK_VERIFIED_HUMAN_GATED and STG-07 FINAL-ART-01 / SRT1 commit cannot execute while any
+        VER-01..VER-06 check fails; VER-01 security/dual-lock failures halt with zero retries, and VER-02..VER-06 defects
+        cap bounded repair strictly at 2 loops before STOP-03 + ESC-04.
+      independent_audit_separation: STG-06 evaluates ART-01..ART-05 against raw IN-01..IN-04 predicates rather than trusting
+        upstream summary labels.
+  K-18:
+    section_number: 18
+    section_id: K-18
+    part: PART_II_METHODOLOGICAL_OPERATIONAL_KNOWHOW
+    canonical_title: Completion Criteria
+    original_requirement_groups:
+    - MKH-18
+    completion_conditions:
+    - All 7 FINAL-ART-01 sections populated
+    - VER-01..VER-06 PASS
+    - Runbook carries HUMAN_INFRA_OPERATOR_SIGN_OFF_REQUIRED
+    - SRT1 infra checkpoint verified
+    substantive_realization:
+      lawful_halt_outcomes: BLOCKED_DESTRUCTIVE_INFRA_NO_APPROVAL_OR_BACKUP, BLOCKED_SECRET_OR_STATIC_EXPOSURE_SEC_126, REJECTED_EXCEEDS_HARDWARE_RAM_CEILING,
+        and DEPLOY_UNVERIFIED_PARITY_OR_READINESS_FAIL are lawful completed outputs.
+  K-19:
+    section_number: 19
+    section_id: K-19
+    part: PART_II_METHODOLOGICAL_OPERATIONAL_KNOWHOW
+    canonical_title: Failure Conditions
+    original_requirement_groups:
+    - MKH-19
+    failure_conditions:
+    - failure_id: FAIL-01
+      condition: Destructive infra action requested without human approval and verified pre-change backup.
+    - failure_id: FAIL-02
+      condition: Secrets in configs/logs, static .env/DB serving, or disabled TLS.
+    - failure_id: FAIL-03
+      condition: Workload >80% RAM or live commit SHA diverging from repo HEAD.
+  K-20:
+    section_number: 20
+    section_id: K-20
+    part: PART_II_METHODOLOGICAL_OPERATIONAL_KNOWHOW
+    canonical_title: Recovery Logic
+    original_requirement_groups:
+    - MKH-20
+    retry_conditions:
+    - Recoverable VER defect with retry_count < 2.
+    repair_paths:
+    - 'RP-01: Enforce immediate STOP-01/STOP-02/STOP-05 hardening or dual-lock halt (STG-01).'
+    - 'RP-02: Recompute RAM/disk headroom and route over-ceiling workloads to BIO-19 Trimline (STG-02).'
+    - 'RP-03: Flag missing backup proofs and block destructive operations until clean-room drill passes (STG-03).'
+    - 'RP-04: Surface exact commit SHA drift / readiness failure cleanly without claiming deployed (STG-04).'
+    - 'RP-05: Attach HUMAN_INFRA_OPERATOR_SIGN_OFF_REQUIRED and complete 4-field SRT1 trace (STG-05/07).'
+    return_upstream_conditions:
+    - RAM ceiling upgrades route cleanly to Trimline (BIO-19) & Marrow (BIO-09).
+    rollback_conditions:
+    - Never commit unverified deploys, secret-leaking configs, or unbacked destructive approvals to SRT1.
+    substantive_realization:
+      bounded_repair: Strictly capped at 2 bounded repair iterations for recoverable telemetry formatting defects; STOP-02
+        destructive and STOP-05 secret/TLS halts never auto-retry.
+  K-21:
+    section_number: 21
+    section_id: K-21
+    part: PART_II_METHODOLOGICAL_OPERATIONAL_KNOWHOW
+    canonical_title: Escalation
+    original_requirement_groups:
+    - MKH-21
+    escalation_conditions:
+    - 'ESC-01: Secret leak, static DB exposure, or disabled TLS -> immediate escalation to Cipher (BIO-22) & Aegis (BIO-29).'
+    - 'ESC-02: Projected RAM >80% requiring hardware upgrade -> escalate cost-performance review to Trimline (BIO-19).'
+    - 'ESC-03: Untested/stale backup or live commit parity drift -> alert Vera (BIO-16) & Human Operator.'
+    - 'ESC-04: Persistent VER defect after 2 repair loops.'
+    required_authority: Human Infra Operator (ESC-02, ESC-03); Cipher & Aegis (ESC-01).
+    human_review_conditions:
+    - Mandatory on 100% of production infra mutations, deployments, and hardware tier changes.
+    substantive_realization:
+      escalation_package: Every escalation carries exact RAM/disk %, commit SHAs, and backup status with zero leaked secrets.
+  K-22:
+    section_number: 22
+    section_id: K-22
+    part: PART_II_METHODOLOGICAL_OPERATIONAL_KNOWHOW
+    canonical_title: Stop Conditions
+    original_requirement_groups:
+    - MKH-22
+    stop_conditions:
+    - 'STOP-01: Missing workspace_id.'
+    - 'STOP-02: Destructive infrastructure change (VM delete, volume wipe, prod DNS/firewall edit) missing human approval
+      OR verified pre-change backup.'
+    - 'STOP-03: Unrecoverable verification defect after 2 repair loops.'
+    - 'STOP-05: Secret exposure in config/logs, static .env/unified.db/config.json exposure, or disabled TLS (Vol XIII Sec
+      126.14-15).'
+    substantive_realization:
+      safe_halt: Halts immediately before destructive mutations or exposed configs touch production, protecting data and secrets.
+  K-23:
+    section_number: 23
+    section_id: K-23
+    part: PART_II_METHODOLOGICAL_OPERATIONAL_KNOWHOW
+    canonical_title: Complementary Methods / Modules
+    original_requirement_groups:
+    - MKH-23
+    complements:
+    - BIO-22 Cipher (Hardening & Encryption)
+    - BIO-23 Synapse (Data Pipeline Load)
+    - BIO-24 Relay (Channel Uptime)
+    - BIO-19 Trimline (Cloud Cost Right-Sizing)
+    - BIO-16 Vera (Backup/Restore Audit)
+    - BIO-30 Triage (Outage Recovery)
+    - PULSE-REF Pulse
+    requires: []
+    optional_extensions:
+    - Read-only GCP/Docker telemetry probes and automated clean-room restore drill runners.
+    substantive_realization:
+      handoff_protocol: Exchanges typed BEGS Vol IX envelopes with Cipher for hardening, Trimline for hardware cost, and Vera
+        for restore audits.
+  K-24:
+    section_number: 24
+    section_id: K-24
+    part: PART_II_METHODOLOGICAL_OPERATIONAL_KNOWHOW
+    canonical_title: Conflicts / Substitutions
+    original_requirement_groups:
+    - MKH-24
+    conflicts_with:
+    - Autonomous destructive cloud scripts
+    - Fire-and-forget unverified deploy scripts
+    - Bloated multi-node stacks forced onto 2 GB VMs
+    substitutes:
+    - Manual SSH readiness, df/free, and checksum verification when telemetry probes are offline.
+    alternative_methods:
+    - Human SRE release and DR drill checklist.
+    substantive_realization:
+      infra_guardrail: Never bypass dual-lock destructive protection, clean-room restore verification, or live commit parity
+        checks for deployment speed.
+  K-25:
+    section_number: 25
+    section_id: K-25
+    part: PART_II_METHODOLOGICAL_OPERATIONAL_KNOWHOW
+    canonical_title: Operational Failure Modes
+    original_requirement_groups:
+    - MKH-25
+    operational_failure_modes:
+    - mode_id: OFM-01
+      failure: Service deployed onto 2 GB VM hits kernel OOM under real load.
+      mitigation: Mandatory MET-02 Sec 135.16 80% RAM ceiling profiler.
+    - mode_id: OFM-02
+      failure: Live site responds 200 OK while running an older commit.
+      mitigation: Mandatory MET-04 Sec 135.18 exact live_commit_sha == repo_commit_sha check.
+  K-26:
+    section_number: 26
+    section_id: K-26
+    part: PART_II_METHODOLOGICAL_OPERATIONAL_KNOWHOW
+    canonical_title: Source Assets
+    original_requirement_groups:
+    - MKH-26
+    source_methodologies:
+    - Hardware-Reality Capacity Sizing
+    - Clean-Room Disaster Recovery Testing
+    - Empirical Live-to-Repo Parity Verification
+    - BEGS Vol XIII Sec 126.14-15 & Vol XIV Sec 135.15/16/18
+    source_procedures:
+    - 21_BIO-21_IT_Infrastructure_AI_Genome.md
+    - BEGS Volumes I-XV
+    source_skills:
+    - Internal SKL-01..SKL-06 (external bank mapping PENDING)
+    source_verification_assets:
+    - tests/axon_infra_engine.py
+    - tests/test_axon_mikh_verification.py
+    supporting_personas: []
+    substantive_realization:
+      provenance_statement: Requirements are SOURCE_SUPPORTED by BIO-21 Genome and BEGS Vol XIII/XIV; formalized destructive
+        dual-lock, Sec 126 guard, RAM profiler, clean-room restore auditor, and parity checker MODEL_CONSTRUCTED.
+  K-27:
+    section_number: 27
+    section_id: K-27
+    part: PART_II_METHODOLOGICAL_OPERATIONAL_KNOWHOW
+    canonical_title: Coverage
+    original_requirement_groups:
+    - MKH-27
+    competence_covered:
+    - Destructive infra dual-lock (STOP-02), Vol XIII Sec 126.14-15 secret/static/TLS firewall (STOP-05), Vol XIV Sec 135.16
+      RAM/disk headroom profiling, Sec 135.15 clean-room backup restore verification, and Sec 135.18 live commit parity auditing.
+    competence_not_covered:
+    - Autonomous production VM deletion (permanently excluded), network intrusion response (Cipher/Aegis), ETL schema parsing
+      (Synapse BIO-23).
+    known_gaps:
+    - Live GCP/Docker telemetry probes and automated clean-room restore runners await runtime deployment.
+    supplemental_modules_needed:
+    - BIO-22 Cipher, BIO-23 Synapse, BIO-24 Relay, BIO-19 Trimline, BIO-16 Vera, BIO-30 Triage.
+    substantive_realization:
+      coverage_honesty: 100% complete for CB-AXON-001 IT-infrastructure specification; permanently human-gated pending runtime
+        deployment.
+  K-28:
+    section_number: 28
+    section_id: K-28
+    part: PART_II_METHODOLOGICAL_OPERATIONAL_KNOWHOW
+    canonical_title: Validation / Certification
+    original_requirement_groups:
+    - MKH-28
+    lifecycle_state: ASSEMBLED_HARNESS_TESTED_CANDIDATE
+    certification_status: NOT_CERTIFIED
+    certification_authority: PENDING_FOUNDER_AND_VOLUME_XIV_QUALIFICATION_BOARD
+    substantive_realization:
+      validation_summary: All 29 MKH sections, 5 four-organ methodologies, 6 thirteen-field skills, and TC-001..TC-010 verified
+        locally; live Shadow Mode NOT_RUN.
+  K-29:
+    section_number: 29
+    section_id: K-29
+    part: PART_II_METHODOLOGICAL_OPERATIONAL_KNOWHOW
+    canonical_title: Provenance / Lineage
+    original_requirement_groups:
+    - MKH-29
+    method_lineage: Independently authored 29-section MKH (MKH-BIO-21-AXON-INFRA-V1.0) paired with MI-BIO-21-AXON-INFRA-V1.0
+      under BEGS Volume VII.
+    theory_of_action_derivation: Derived from myelinated neural-pathway conduction reliability, SRE disaster-recovery engineering,
+      and BEGS Sec 126/135 verification standards.
+    procedural_revisions:
+    - 'v1.0.0 (2026-12-13): Initial complete 29-section substantive manufacturing and deterministic harness verification.'
+    test_results_reference: 08_Nervous_System_Technology_and_Information__Information_Nexus/BIO-21_Axon/tests/axon_verification_report.json
+    controlled_improvement_policy: Zero runtime self-modification; changes require offline regression testing and founder
+      approval.

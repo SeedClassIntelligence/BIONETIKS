@@ -1,0 +1,49 @@
+{
+  "canonical_id": "BIO-33",
+  "agent_folder": "BIO-33_Aeris",
+  "category_folder": "04_Respiratory_System_Revenue_and_Market_Exchange__Revenue_Respiration",
+  "category_label": "Respiratory System \u2014 Revenue and Market Exchange",
+  "governing_executive": "Revenue Respiration",
+  "begs_standard_version": "1.0-consolidated",
+  "mikh_framework_standard": "SCIA Canonical 79-Section Refined Standard (ID-01 + I-02..I-26 + K-02..K-29 + C-02..C-26)",
+  "autonomy_tier": "L0",
+  "components": {
+    "genome": {
+      "file": "genome/33_BIO-33_Marketing_Automation_AI_Genome.md",
+      "status": "ASSEMBLED"
+    },
+    "mi": {
+      "file": "mi/MI-BIO-33-AERIS-REVENUE-V1.0.yaml",
+      "module_id": "MI-BIO-33-AERIS-REVENUE-V1.0",
+      "sections": "ID-01 + I-02..I-26 (26 sections)",
+      "sha256": "f442e7b2a45ec445185103feae2cf053e5e5945eb0af5318198ec0f439600779",
+      "status": "MANUFACTURED_AND_VERIFIED_8_OF_8_V2_STRICT"
+    },
+    "mkh": {
+      "file": "mkh/MKH-BIO-33-AERIS-REVENUE-V1.0.yaml",
+      "module_id": "MKH-BIO-33-AERIS-REVENUE-V1.0",
+      "sections": "ID-01 + K-02..K-29 (29 sections)",
+      "sha256": "a6ac83bbea42a867a088bbc774d8c13878c72fc28b5ab49a99272af21561ef84",
+      "status": "MANUFACTURED_AND_VERIFIED_11_OF_11_V2_STRICT"
+    },
+    "mikh": {
+      "file": "mikh/MIKH-BIO-33-AERIS-REVENUE-79-V1.0.yaml",
+      "module_id": "MIKH-BIO-33-AERIS-REVENUE-79-V1.0",
+      "sections": "79 canonical sections (ID-01, I-02..26, K-02..29, C-02..26) + manufacturing_records",
+      "sha256": "24d9880dd9da5b4e49c4dc5597eef406ffccf49b6c0df38a042a5a10e18083e5",
+      "certification_status": "NOT_CERTIFIED",
+      "status": "COMPILED_AND_VERIFIED_17_OF_17_V2_STRICT_PENDING_VOL14_CERTIFICATION"
+    },
+    "tests": {
+      "dir": "tests/",
+      "engine": "tests/aeris_revenue_engine.py",
+      "suite": "tests/test_aeris_mikh_verification.py",
+      "report": "tests/aeris_verification_report.json",
+      "status": "VERIFIED_LOCAL_HARNESS_PASS"
+    }
+  },
+  "updated_at": "2026-12-13T15:03:52+00:00",
+  "agent_name": "Aeris",
+  "modern_title": "Revenue Exchange & Marketing Automation Agent",
+  "legacy_title": "Marketing Automation AI"
+}

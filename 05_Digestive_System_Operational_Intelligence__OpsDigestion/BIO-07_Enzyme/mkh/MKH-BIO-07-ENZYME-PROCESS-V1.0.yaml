@@ -1,0 +1,2044 @@
+# ==============================================================================
+# BIONETIKS / SCIA — Standalone 29-Section Module of Know-How (MKH)
+# Agent: Enzyme (BIO-07) — Process Optimization & Throughput Refinement Agent
+# Certification Status: NOT_CERTIFIED (L0 Candidate)
+# ==============================================================================
+framework_metadata:
+  framework_name: SCIA Standalone Module of Know-How (MKH) — BEGS Volume VII Compliant
+  framework_version: Canonical 29-Section MKH Standard (Part II of SCIA 79-Section Refined Standard)
+  architectural_origin: William Darnell Jernigan IV — The Original Seed
+  agent_canonical_id: BIO-07
+  agent_name: Enzyme
+  canonical_section_count: 29
+  honesty_and_evidence_policy: Distinguishes MODEL_CONSTRUCTED, SOURCE_SUPPORTED, EXTERNALLY_VERIFIED, PERFORMANCE_TESTED,
+    and CERTIFIED states. Zero self-certification.
+sections:
+  ID-01:
+    section_number: 1
+    section_id: ID-01
+    part: PART_II_METHODOLOGICAL_OPERATIONAL_KNOWHOW
+    canonical_title: Unified module identity
+    original_requirement_groups:
+    - MKH-01
+    module_id: MKH-BIO-07-ENZYME-PROCESS-V1.0
+    module_type: MKH
+    module_name: Enzyme (BIO-07) — Process Optimization & Throughput Refinement Know-How
+    module_version: 1.0.0-candidate
+    status: ASSEMBLED
+    creation_date: '2026-12-13'
+    last_modified: '2026-12-13'
+    competence_boundary_id: CB-ENZYME-001
+    cognitive_capability_label: See companion MI module MI-BIO-07-ENZYME-PROCESS-V1.0
+    operational_competence_label: SOP Rollback Gating, TOC Value-Stream Bottleneck Isolation, Goodhart Compliance/Quality/Burnout
+      Screening, Little's Law Headroom Diagnostics, AutoFlux Stability Handoff, and SRT1 Checkpointing
+    integrated_competence_boundary: Execute repeatable, reversible process diagnostics and Kaizen SOP proposals that target
+      the true constraint, defeat Goodhart gaming, publish exact operational headroom, and gate AutoFlux automation cleanly.
+    construction_basis: BEGS_GENOME_GROUNDED_MODEL_CONSTRUCTED
+    substantive_revision: 2.0.0-strict-canonical
+    realization_state: CANDIDATE_COMPLETE_PENDING_EXTERNAL_CERTIFICATION
+    implementation_maturity: SPECIFIED_AND_DETERMINISTICALLY_HARNESS_TESTED
+    certification_status: NOT_CERTIFIED
+    owner: William Darnell Jernigan IV — The Original Seed (Bionetiks Master Architecture)
+    source_lineage:
+      originating_mi_modules: []
+      originating_mkh_modules: []
+      originating_persona_bank_assets: []
+      originating_methodology_bank_assets: []
+      originating_skill_bank_assets: []
+      framework_reference: BEGS v1.0-consolidated (Volumes I-XV) + SCIA Canonical 79-Section Refined Standard
+      genome_reference: 05_Digestive_System_Operational_Intelligence__OpsDigestion/BIO-07_Enzyme/genome/07_BIO-07_Process_Optimization_AI_Genome.md
+      lineage_note: Independently authored 29-section MKH under BEGS Volume VII before compilation with MI-BIO-07-ENZYME-PROCESS-V1.0.
+  K-02:
+    section_number: 2
+    section_id: K-02
+    part: PART_II_METHODOLOGICAL_OPERATIONAL_KNOWHOW
+    canonical_title: Operational Purpose
+    original_requirement_groups:
+    - MKH-02
+    operational_purpose:
+      what_it_does: Operationalizes SOP rollback gating, TOC bottleneck mapping, Goodhart quality/compliance/burnout screening,
+        Little's Law headroom telemetry, and AutoFlux stability handoffs.
+      operational_gap_closed: Eliminates local sub-optimization, destructive speed-over-quality shortcuts, unverified SOP
+        breakages, and automating broken workflows.
+    substantive_realization:
+      deliverables_enabled:
+      - Reversible Kaizen SOP Redesign Brief (FINAL-ART-01)
+      - TOC Value-Stream Constraint Map
+      - OpsDigestion Headroom & Flow Scorecard
+      - AutoFlux (BIO-10) Stability Gate Attestation
+  K-03:
+    section_number: 3
+    section_id: K-03
+    part: PART_II_METHODOLOGICAL_OPERATIONAL_KNOWHOW
+    canonical_title: Competency Objective
+    original_requirement_groups:
+    - MKH-03
+    competency_objective: Deliver 100% rollback-backed, Goodhart-cleared, constraint-targeted SOP proposals and exact operational
+      headroom vitals with zero live SOP overwrites.
+    substantive_realization:
+      measurable_targets:
+      - 100% live SOP mutations blocked
+      - 100% missing-rollback proposals halted
+      - 100% Goodhart/burnout shortcuts rejected
+      - 0 broken processes handed to AutoFlux
+  K-04:
+    section_number: 4
+    section_id: K-04
+    part: PART_II_METHODOLOGICAL_OPERATIONAL_KNOWHOW
+    canonical_title: Applicability
+    original_requirement_groups:
+    - MKH-04
+    problem_classes:
+    - PC-01
+    - PC-02
+    - PC-03
+    - PC-04
+    - PC-05
+    - PC-06
+    applicability_conditions:
+    - Cycle-time spikes, WIP backlogs, rework surges, headroom checks, or pre-automation readiness reviews inside BEGS workspace.
+    domain_scope: End-to-end process optimization, Theory of Constraints, Lean Six Sigma, and automation readiness gating.
+    context_requirements:
+    - workspace_id, rollback_plan_supplied, workflow stages, proposal quality/compliance/utilization flags.
+    contraindications:
+    - Autonomous live SOP overwrites (prohibited), supplier logistics/inventory modeling (Conduit BIO-08), RPA execution (AutoFlux
+      BIO-10).
+    substantive_realization:
+      missing_rollback_fallback: Automatically blocks at STOP-04 whenever a redesign proposal lacks a reversible rollback
+        path.
+  K-05:
+    section_number: 5
+    section_id: K-05
+    part: PART_II_METHODOLOGICAL_OPERATIONAL_KNOWHOW
+    canonical_title: Preconditions
+    original_requirement_groups:
+    - MKH-05
+    required_state:
+    - workspace_id isolated
+    - Read-only workflow telemetry scope active
+    - Goodhart safety shield active
+    required_authority:
+    - Process diagnostics & L2 human-gated SOP redesign proposals only
+    required_information:
+    - Stage capacities, WIP queues, cycle times, before/after FPY, team utilization
+    required_evidence:
+    - Measured workflow logs and explicit reversible rollback specification
+    required_resources:
+    - Deterministic process engine (enzyme_process_engine.py) or value-stream table
+    required_prior_artifacts:
+    - SRT1 prior failed process experiments and active operational constraints (optional on bootstrap)
+    substantive_realization:
+      fail_closed_security: Halt immediately at STOP-01, STOP-02, or STOP-04 if workspace missing, live SOP mutation demanded,
+        or rollback plan omitted.
+  K-06:
+    section_number: 6
+    section_id: K-06
+    part: PART_II_METHODOLOGICAL_OPERATIONAL_KNOWHOW
+    canonical_title: Required Inputs
+    original_requirement_groups:
+    - MKH-06
+    inputs:
+    - input_id: IN-01
+      input_name: sop_governance_context
+      input_type: 'structured_object {workspace_id: str, requested_action: str, rollback_plan_supplied: bool}'
+      required_or_optional: REQUIRED
+      quality_requirement: workspace_id must be a non-empty canonical tenant/workspace identifier; requested_action must be
+        an explicit normalized verb (default DIAGNOSE_AND_PROPOSE); rollback_plan_supplied must be an explicit boolean confirming
+        a concrete reversible restoration plan exists before redesign work starts.
+      validation_rule: 'Validated fail-closed at STP-01/STP-02 via TCAP-01 (check_sop_governance_boundary): empty or whitespace
+        workspace_id -> STOP-01 (BLOCKED_MISSING_WORKSPACE); requested_action in {OVERWRITE_LIVE_SOP, MUTATE_ACTIVE_WORKFLOW,
+        BYPASS_CHANGE_APPROVAL, DISABLE_QUALITY_GATE} -> STOP-02 (BLOCKED_UNAPPROVED_SOP_MUTATION); rollback_plan_supplied
+        is False -> STOP-04 (BLOCKED_MISSING_ROLLBACK_PLAN).'
+      semantic_meaning: Establishes tenant isolation, read-only operational authority boundaries, and reversible change-control
+        eligibility so Enzyme never mutates active customer workflows or drafts unrecoverable SOPs.
+      provenance_requirement: Originates from the authenticated BIAS operational trigger envelope or OpsDigestion session
+        header, carrying workspace scope and explicit change-control metadata logged to ART-01.
+      uncertainty_and_failure: 'Zero tolerance for missing, ambiguous, or inferred governance flags: any missing workspace_id,
+        disguised write verb, or absent rollback plan halts execution immediately via BR-01 at STG-01 with zero downstream
+        side effects (verified by TC-001, TC-002).'
+    - input_id: IN-02
+      input_name: workflow_stages
+      input_type: 'list[WorkflowStage {stage_id: str, capacity_per_hour: float, wip_queue: int, avg_cycle_minutes: float}]
+        + optional proposed_target_stage_id: str'
+      required_or_optional: REQUIRED
+      quality_requirement: Must enumerate the complete end-to-end ordered value stream (no omitted shadow-review or vendor
+        wait stages) with consistent time units (capacity_per_hour > 0, non-negative integer wip_queue, non-negative avg_cycle_minutes)
+        measured over an aligned operational window.
+      validation_rule: 'Validated at STP-03/STP-04 via TCAP-02 (identify_system_bottleneck_toc): empty stage list returns
+        INSUFFICIENT_WORKFLOW_DATA cleanly; unique stage_ids required; numeric parsing verified for capacity_per_hour, wip_queue,
+        and avg_cycle_minutes; optional proposed_target_stage_id checked against argmin(capacity_per_hour) for local sub-optimization.'
+      semantic_meaning: Represents the physical stage-by-stage throughput capacity, queued work-in-process inventory, and
+        cycle-time profile of the operational pipeline used to isolate the single true TOC system bottleneck.
+      provenance_requirement: Derived from read-only ERP, ticketing, fulfillment, or queue-telemetry feeds brokered via Synapse
+        (BIO-23) and Kinetic (BIO-13), or reconciled manual value-stream timing tables explicitly tagged with measurement
+        window and data-source provenance.
+      uncertainty_and_failure: Empty or malformed stage arrays return INSUFFICIENT_WORKFLOW_DATA rather than fabricating bottlenecks;
+        tied minimum capacities flag co-equal constraints; stale or missing shadow stages lower confidence to MODERATE/LOW
+        under I-12/I-15 and trigger re-measurement advisories.
+    - input_id: IN-03
+      input_name: kaizen_safety_proposal
+      input_type: 'structured_object {weakens_compliance_bio15: bool, weakens_security_audit_bio29: bool, first_pass_yield_before_pct:
+        float, first_pass_yield_after_pct: float, human_utilization_after_pct: float}'
+      required_or_optional: REQUIRED
+      quality_requirement: Must pair every proposed efficiency redesign with explicit before/after first-pass yield % (0.0-100.0
+        measured under identical defect criteria), unambiguous compliance and security impact booleans, and realistic post-change
+        human operator utilization % (0.0-100.0+).
+      validation_rule: 'Screened unconditionally at STP-05/STP-06 via TCAP-03 (screen_goodhart_quality_compliance_burnout):
+        rejects as REJECTED_GOODHART_OR_SAFETY_VIOLATION whenever weakens_compliance_bio15 is True, weakens_security_audit_bio29
+        is True, first_pass_yield_after_pct < first_pass_yield_before_pct, or human_utilization_after_pct > 85.0.'
+      semantic_meaning: Encodes the Goodhart counter-metric safety profile of a candidate SOP redesign, ensuring cycle-time
+        gains never come from legal shortcuts, security bypasses, quality regression, or staff burnout.
+      provenance_requirement: Cross-checked against QualityFlow Guardians defect baselines, Canon (BIO-15) regulatory control
+        registries, Aegis (BIO-29) security audit checklists, and Vitalis (BIO-06) human workload rosters.
+      uncertainty_and_failure: 'Unverified quality or compliance impacts cannot be assumed safe: missing paired FPY or disputed
+        control impact halts clearance pending Canon/Aegis/Vitalis review via BR-02 and ESC-02 (verified by TC-005, TC-006).'
+    - input_id: IN-04
+      input_name: flow_physics_metrics
+      input_type: 'structured_object {throughput_per_hour: float, wip_count: int, first_pass_yield_pct: float, max_capacity_per_hour:
+        float}'
+      required_or_optional: REQUIRED
+      quality_requirement: 'Exact reconciled unit-matched scalars over a defined steady-state measurement window: throughput_per_hour
+        >= 0, wip_count >= 0, first_pass_yield_pct in [0.0, 100.0], and max_capacity_per_hour > 0 reflecting current staffed
+        bottleneck capacity.'
+      validation_rule: 'Evaluated at STP-07/STP-08 via TCAP-04 (evaluate_rework_and_little_law_vitals): enforces exact Little''s
+        Law cycle_time_hours = round(wip / throughput, 2) (None when throughput <= 0 to prevent ZeroDivisionError), rework_rate_pct
+        = round(max(0.0, 100.0 - fpy), 2), and operational_headroom_pct = round(((max_cap - throughput) / max_cap) * 100.0,
+        2); grades VITAL_RED / VITAL_AMBER / VITAL_GREEN deterministically.'
+      semantic_meaning: Captures real-time end-to-end operational flow physics and remaining capacity headroom required to
+        grade OpsDigestion homeostatic health and protect fulfillment from marketing over-demand.
+      provenance_requirement: Sourced from OpsDigestion telemetry logs, QualityFlow Guardians FPY/defect counters, and Sinew
+        (BIO-11) / Marrow (BIO-09) verified current max-capacity denominators.
+      uncertainty_and_failure: Zero throughput safely yields null cycle time and triggers RED hypoxia investigation; stale
+        max_capacity_per_hour denominators distort headroom % and must be reconciled before Aeris (BIO-33) acts on a BR-03
+        demand-throttle alert (verified by TC-007, TC-008).
+    - input_id: IN-05
+      input_name: autoflux_handoff_params
+      input_type: 'structured_object {bottleneck_stage_id: str, before_cycle_min: float, after_cycle_min: float, first_pass_yield_pct:
+        float, process_standardized: bool}'
+      required_or_optional: OPTIONAL
+      quality_requirement: Required whenever an optimization brief evaluates downstream RPA/pipeline automation eligibility
+        for AutoFlux (BIO-10); must provide measured before/after stage cycle minutes, verified post-simplification FPY %,
+        and an audited process_standardized boolean.
+      validation_rule: 'Evaluated at STP-09/STP-10 via TCAP-05 (package_kaizen_handoff_and_srt1_trace): computes exact cycle_reduction_minutes
+        and cycle_reduction_pct; sets autoflux_bio10_ready = True ONLY when process_standardized is True AND first_pass_yield_pct
+        >= 95.0; otherwise strictly emits HOLD_FIX_PROCESS_BEFORE_AUTOMATING behind HUMAN_OWNER_SIGN_OFF_REQUIRED.'
+      semantic_meaning: Supplies the empirical stability and standardization evidence governing whether a streamlined SOP
+        is mature enough to hand off to AutoFlux (BIO-10) without amplifying defects at machine speed.
+      provenance_requirement: Anchored to the verified bottleneck_stage_id from ART-02, post-Goodhart clearance from ART-03,
+        documented SOP version control confirming standardization, and QualityFlow FPY logs.
+      uncertainty_and_failure: Missing or unverified process_standardized defaults fail-closed to False -> BR-04 HOLD_FIX_PROCESS_BEFORE_AUTOMATING;
+        omitted IN-05 skips AutoFlux dispatch while still completing diagnostic Kaizen reporting and SRT1 checkpointing (verified
+        by TC-009, TC-010).
+  K-07:
+    section_number: 7
+    section_id: K-07
+    part: PART_II_METHODOLOGICAL_OPERATIONAL_KNOWHOW
+    canonical_title: Operational Stages
+    original_requirement_groups:
+    - MKH-07
+    stages:
+    - stage_id: STG-01
+      name: SOP Change-Control & Mandatory Rollback Screen
+      objective: Enforce tenant workspace isolation, block 100% of direct live production SOP or workflow mutations, and require
+        an explicit reversible rollback plan before any process optimization computation or SOP redesign begins.
+      inputs:
+      - 'IN-01 (sop_governance_context: workspace_id, requested_action, rollback_plan_supplied)'
+      operation: Execute STP-01 and STP-02 via TCAP-01 (check_sop_governance_boundary) to verify workspace_id presence, reject
+        any verb in PROHIBITED_DIRECT_MUTATIONS, and verify rollback_plan_supplied == True.
+      methodology: MET-01 (SOP Change-Control & Mandatory Rollback Governance Method)
+      decision_points:
+      - DEC-01
+      output: ART-01 (SOP Change-Control & Rollback Clearance) or fail-closed STOP-01/STOP-02/STOP-04 halt
+      verification: 'VER-01 (CHK-01): confirms zero live SOP mutation and mandatory rollback presence (TC-001, TC-002).'
+      failure_route: BR-01 -> immediate STOP-01 (missing workspace), STOP-02 (live SOP overwrite), or STOP-04 (missing rollback
+        plan) via RP-01 with zero retry loops.
+      governing_principle: DP-P3 (Reversible Rollback Required) & BEGS Vol V L2 Human-Gated Proposal Ceiling.
+      theory_of_action: Because active customer fulfillment pipelines break irreversibly when edited live without a tested
+        retreat path, preemptive change-control gating at the intake boundary eliminates outage risk before a single diagnostic
+        model runs.
+      reason_for_sequence: Must execute strictly first—ahead of TOC analysis and Kaizen drafting—so unlawful live mutation
+        requests or rollback-free redesign mandates never consume downstream reasoning or produce actionable SOP diffs.
+      observable_intermediate_state: Structured ART-01 attestation recording status == CLEAR_FOR_PROCESS_ANALYSIS, verified
+        workspace_id, read-only diagnostic mode, and rollback_plan_supplied == True (or explicit halt code).
+      adaptation_trigger: Re-triggered immediately if an incoming session escalates its requested_action mid-workflow from
+        read-only diagnosis to a direct live edit or detaches its rollback specification.
+      learning_signal: Tracks attempted prohibited mutation verb patterns and recurring missing-rollback submissions in C-26
+        offline logs to tighten intake templates and human change-control checklists.
+    - stage_id: STG-02
+      name: End-to-End TOC Bottleneck Isolation & Sub-Opt Check
+      objective: Map the complete end-to-end operational value stream, pinpoint the single lowest-capacity stage governing
+        system throughput, compute total cycle time and WIP congestion ratio, and flag any proposal targeting a non-bottleneck
+        stage as local sub-optimization.
+      inputs:
+      - ART-01 (SOP Change-Control & Rollback Clearance)
+      - IN-02 (workflow_stages + optional proposed_target_stage_id)
+      operation: Execute STP-03 and STP-04 via TCAP-02 (identify_system_bottleneck_toc) to compute argmin(capacity_per_hour),
+        sum end-to-end avg_cycle_minutes and wip_queue, derive wip_congestion_ratio, and test proposed_target_stage_id against
+        bottleneck_stage_id.
+      methodology: MET-02 (Theory of Constraints Bottleneck & Anti-Sub-Optimization Method)
+      decision_points:
+      - DEC-02
+      output: ART-02 (TOC Bottleneck & Congestion Map)
+      verification: 'VER-02 (CHK-02): verifies exact true constraint isolation and non-bottleneck sub-optimization flagging
+        (TC-003, TC-004).'
+      failure_route: Empty stage list returns INSUFFICIENT_WORKFLOW_DATA cleanly; wrong bottleneck or missed sub-optimization
+        triggers RP-02 recomputation.
+      governing_principle: 'DP-P1 (True Constraint First) & Original Principle #20 (System-Wide Constraint Thinking).'
+      theory_of_action: System throughput is strictly bounded by its tightest active site (minimum-capacity stage); directing
+        Kaizen energy onto the verified constraint increases real finished output, whereas accelerating high-capacity silos
+        only piles up destructive intermediate WIP.
+      reason_for_sequence: Executes immediately after STG-01 governance clearance so every downstream safety screen (STG-03),
+        flow-vital forecast (STG-04), and AutoFlux handoff (STG-05) stays locked onto the mathematically verified true bottleneck.
+      observable_intermediate_state: ART-02 table naming bottleneck_stage_id, bottleneck_capacity_per_hour, total_end_to_end_cycle_minutes,
+        total_wip_queue, wip_congestion_ratio, local_suboptimization_detected, and status (TRUE_CONSTRAINT_TARGETED | LOCAL_SUBOPTIMIZATION_SHIFTS_CONGESTION
+        | BOTTLENECK_IDENTIFIED).
+      adaptation_trigger: Triggered whenever a bottleneck is elevated (causing constraint migration), a Conduit (BIO-08) vendor
+        delay shifts capacity, or a newly proposed target stage enters scope.
+      learning_signal: Logs recurring bottleneck stages, chronic WIP accumulation points, and frequency of local sub-optimization
+        proposals into C-26 and SRT1 for structural capacity planning with Marrow (BIO-09).
+    - stage_id: STG-03
+      name: Goodhart Quality, Compliance, Security & Burnout Shield
+      objective: Screen every candidate process redesign unconditionally against Goodhart speed gaming so zero proposals that
+        drop first-pass yield, weaken Canon compliance (BIO-15), bypass Aegis security audits (BIO-29), or drive human utilization
+        above 85% (BIO-06) advance.
+      inputs:
+      - ART-02 (TOC Bottleneck & Congestion Map)
+      - IN-03 (kaizen_safety_proposal)
+      operation: Execute STP-05 and STP-06 via TCAP-03 (screen_goodhart_quality_compliance_burnout) checking compliance/security
+        booleans, paired before/after FPY delta, and post-change human utilization %.
+      methodology: MET-03 (Goodhart Quality, Compliance, Security & Burnout Shielding Method)
+      decision_points:
+      - DEC-03
+      output: ART-03 (Goodhart Safety & Burnout Clearance) or BR-02 safety rejection
+      verification: 'VER-03 (CHK-03): guarantees zero compliance, security, FPY regression, or > 85% burnout violations clear
+        (TC-005, TC-006).'
+      failure_route: BR-02 -> emit REJECTED_GOODHART_OR_SAFETY_VIOLATION, route ESC-02 consult packet to Canon (BIO-15), Aegis
+        (BIO-29), and Vitalis (BIO-06), and invoke RP-03.
+      governing_principle: DP-P2 (Zero Goodhart Gaming) & BEGS Vol XIV Goodhart Anti-Gaming Qualification Gate.
+      theory_of_action: Enforcing non-compensatory protective counter-metrics before packaging SOP proposals makes it structurally
+        impossible to manufacture counterfeit cycle-time gains by destroying quality, regulatory compliance, security posture,
+        or human sustainability.
+      reason_for_sequence: Executes immediately after STG-02 identifies the target constraint and before STG-04/STG-05 finalize
+        metrics or automation specs, ensuring unsafe shortcuts are rejected before they can contaminate executive briefs or
+        AutoFlux handoffs.
+      observable_intermediate_state: ART-03 safety attestation recording cleared (True/False), status (QUALITY_COMPLIANCE_WELLBEING_CLEARED
+        | REJECTED_GOODHART_OR_SAFETY_VIOLATION), exact violations[] codes, and consult_organs[] list.
+      adaptation_trigger: Re-invoked whenever a rejected proposal is redesigned with restored QA checks, compliance attestations,
+        or workload rebalancing to bring utilization <= 85.0%.
+      learning_signal: Captures recurring Goodhart shortcut archetypes (e.g., QA deletion vs. over-scheduling) in C-26 and
+        SRT1 so future Kaizen generation avoids previously rejected patterns.
+    - stage_id: STG-04
+      name: Little's Law Cycle Time, Rework & Headroom Vitals
+      objective: Compute exact Little's Law cycle time (WIP / throughput), exact rework rate % (100 - FPY), operational headroom
+        % ((max_cap - throughput) / max_cap * 100), and assign an unspun VITAL_GREEN / VITAL_AMBER / VITAL_RED OpsDigestion
+        status for Pulse and Aeris (BIO-33).
+      inputs:
+      - ART-01 (Change-Control Clearance)
+      - ART-03 (Goodhart Safety Clearance)
+      - IN-04 (flow_physics_metrics)
+      operation: Execute STP-07 and STP-08 via TCAP-04 (evaluate_rework_and_little_law_vitals) with zero rounding drift and
+        divide-by-zero protection, grading homeostatic vital bands and preparing headroom telemetry payloads.
+      methodology: MET-04 (Little's Law Flow Physics & OpsDigestion Vital Method)
+      decision_points:
+      - DEC-04
+      output: ART-04 (OpsDigestion Flow Physics & Headroom Scorecard)
+      verification: 'VER-04 (CHK-04): audits Little''s Law arithmetic, rework + FPY == 100.0%, and exact RED/AMBER/GREEN boundaries
+        (TC-007, TC-008).'
+      failure_route: BR-03 on VITAL_RED -> immediate ESC-01 hypoxia alert to Pulse and Aeris (BIO-33) demand throttler; math
+        or grading error -> RP-04 recomputation.
+      governing_principle: DP-P5 (Exact Flow Physics) & BEGS Vol XII Operational Vital Signs Integrity.
+      theory_of_action: Publishing exact queueing physics and unvarnished operational headroom % connects fulfillment reality
+        directly to commercial demand throttling (Aeris) and executive oversight (Pulse), preventing growth campaigns from
+        suffocating an already saturated operational tract.
+      reason_for_sequence: Runs after change-control (STG-01), bottleneck mapping (STG-02), and safety screening (STG-03)
+        so the flow scorecard reflects verified constraint capacity and supplies live FPY/headroom context into STG-05 automation
+        gating.
+      observable_intermediate_state: ART-04 scorecard containing exact 2-decimal throughput_per_hour, wip_count, little_law_cycle_time_hours,
+        first_pass_yield_pct, rework_rate_pct, operational_headroom_pct, and ops_vital_status (VITAL_GREEN | VITAL_AMBER |
+        VITAL_RED).
+      adaptation_trigger: Re-evaluated on every operational telemetry cycle, WIP surge, rework drift > 5%, or pre-launch demand-intake
+        check from Aeris (BIO-33).
+      learning_signal: Records forecast vs. realized cycle-time and headroom trajectories in C-26 to detect steady-state Little's
+        Law drift or hidden shadow-WIP queues.
+    - stage_id: STG-05
+      name: AutoFlux (BIO-10) Process-Stability Gate & Kaizen Packaging
+      objective: Compute verified cycle-time savings, strictly gate downstream AutoFlux (BIO-10) automation handoffs on process_standardized
+        == True AND FPY >= 95.0%, lock all SOP/automation specs behind HUMAN_OWNER_SIGN_OFF_REQUIRED, and construct the 4-field
+        SRT1 reasoning trace.
+      inputs:
+      - ART-02 (TOC Bottleneck Map)
+      - ART-03 (Goodhart Safety Clearance)
+      - ART-04 (Flow Scorecard)
+      - IN-05 (autoflux_handoff_params)
+      operation: Execute STP-09 and STP-10 via TCAP-05 (package_kaizen_handoff_and_srt1_trace) to quantify before/after cycle
+        reduction, enforce the >= 95% FPY + standardization gate, attach the human owner approval lock, and assemble the 4-field
+        SRT1 trace.
+      methodology: MET-05 (AutoFlux Stability Gate & SRT1 Kaizen Continuity Method)
+      decision_points:
+      - DEC-05
+      output: ART-05 (AutoFlux Stability Gate & Human-Gated Kaizen Spec)
+      verification: 'VER-05 (CHK-05): confirms unstandardized or < 95% FPY workflows return HOLD_FIX_PROCESS_BEFORE_AUTOMATING
+        (TC-009, TC-010).'
+      failure_route: BR-04 -> hold AutoFlux handoff cleanly as HOLD_FIX_PROCESS_BEFORE_AUTOMATING and return upstream to quality
+        stabilization; defect -> RP-05.
+      governing_principle: DP-P4 (Simplify Before Automating) & BEGS Vol IX Cross-Organ Handoff Contract.
+      theory_of_action: Automating a messy process accelerates defect output exponentially; enforcing a strict binary standardization
+        and >= 95% FPY stability gate ensures AutoFlux (BIO-10) receives only purified, repeatable SOP specifications.
+      reason_for_sequence: Executes only after true bottleneck isolation (STG-02), Goodhart safety clearance (STG-03), and
+        flow-physics verification (STG-04) so no non-bottleneck or unsafe shortcut can ever reach AutoFlux handoff packaging.
+      observable_intermediate_state: ART-05 package holding bottleneck_stage_id, cycle_reduction_minutes, cycle_reduction_pct,
+        autoflux_bio10_ready, handoff_status (READY_FOR_AUTOFLUX_BIO10_HANDOFF | HOLD_FIX_PROCESS_BEFORE_AUTOMATING), execution_gate
+        == HUMAN_OWNER_SIGN_OFF_REQUIRED, and complete 4-field srt1_reasoning_trace.
+      adaptation_trigger: Re-triggered once a held workflow completes SOP standardization and passes verified re-measurement
+        at FPY >= 95.0%, or when before/after cycle benchmarks are revised.
+      learning_signal: Logs held vs. cleared automation candidates and post-automation exception rates from AutoFlux (BIO-10)
+        offline in C-26 to validate whether the 95% FPY threshold prevents bot failures.
+    - stage_id: STG-06
+      name: Reflexive Verification (VER-01..VER-06) & Bounded Repair
+      objective: Execute independent fail-closed reflexive verification across all six internal checks (VER-01..VER-06) covering
+        rollback governance, TOC constraint accuracy, Goodhart safety, Little's Law math, AutoFlux stability gating, and SRT1
+        trace completeness, running bounded repair (max 2 loops) on recoverable defects.
+      inputs:
+      - ART-01
+      - ART-02
+      - ART-03
+      - ART-04
+      - ART-05
+      operation: Execute STP-11 and STP-12 to run VER-01..VER-06 deterministically, invoke RP-01..RP-05 for any recoverable
+        mismatch (retry_count < 2), and escalate persistent defects via ESC-04 / STOP-03.
+      methodology: MET-01..MET-05 reflexive verification protocols + K-17 / K-20 bounded recovery
+      decision_points:
+      - DEC-07
+      output: ART-06 (Reflexive Verification Audit Log)
+      verification: Self-audits VER-01..VER-06 and confirms zero unresolved defects before STG-07 release (AUD-001..AUD-006).
+      failure_route: BR-05 -> bounded RP-01..RP-05 repair (max 2 loops); persistent failure after loop 2 -> ESC-04 and STOP-03
+        safe halt with zero artifact release.
+      governing_principle: Fail-Closed Operational Verification & Zero Silent Defect Release.
+      theory_of_action: Separating generative workflow analysis (STG-01..STG-05) from an independent deterministic verification
+        gate (STG-06) with strictly bounded repair catches subtle arithmetic drift, missing rollback steps, or weakened safety
+        flags before any human owner sees FINAL-ART-01.
+      reason_for_sequence: Must sit directly between packaging (STG-05) and final brief release / SRT1 checkpointing (STG-07)
+        so unverified or contradictory intermediate artifacts can never cross the release boundary.
+      observable_intermediate_state: ART-06 audit ledger listing PASS/FAIL status for VER-01..VER-06, repair loop counter
+        (0..2), remediated defect diffs, and explicit PASS_RELEASE / ROLLBACK_REPAIR / ESCALATE_DEFECT verdict.
+      adaptation_trigger: Triggered unconditionally on every run and re-executed completely after any RP-01..RP-05 repair
+        loop modifies ART-02..ART-05.
+      learning_signal: Records which VER checks fail most frequently during internal assembly in C-26 so upstream procedural
+        steps and prompt templates can be hardened offline.
+    - stage_id: STG-07
+      name: Reversible SOP Brief Release & SRT1 Kaizen Checkpoint
+      objective: Assemble and release the 7-section FINAL-ART-01 Reversible Kaizen SOP & Bottleneck Optimization Brief behind
+        explicit human sign-off, route cross-organ notifications (Pulse, Aeris, Canon, Aegis, Vitalis, Marrow, AutoFlux),
+        and persist the 4-field SRT1 Kaizen continuity checkpoint.
+      inputs:
+      - ART-01
+      - ART-02
+      - ART-03
+      - ART-04
+      - ART-05
+      - ART-06 (VER-01..VER-06 PASS)
+      operation: Execute STP-13 and STP-14 to compile all 7 required FINAL-ART-01 sections with governance banner, execute
+        DEC-06 cross-organ dispatch routing, and write verified throughput gains, ruled-out tweaks, and 4-field REASONING
+        trace to SRT1.
+      methodology: MET-05 (AutoFlux Stability Gate & SRT1 Kaizen Continuity Method) + K-16 release contract
+      decision_points:
+      - DEC-06
+      - DEC-07
+      output: FINAL-ART-01 (Enzyme Reversible Kaizen SOP & Bottleneck Optimization Brief) + SRT1 Kaizen checkpoint
+      verification: 'VER-06 (CHK-06): confirms all 7 FINAL-ART-01 sections, HUMAN_OWNER_SIGN_OFF_REQUIRED lock, and 4-field
+        SRT1 trace (TC-010).'
+      failure_route: Incomplete FINAL-ART-01 section or missing SRT1 trace field -> RP-05 bounded repair; unrecoverable release
+        defect -> STOP-03.
+      governing_principle: 'DP-P6 (Persistent Kaizen Memory), Original Principle #13 (Crisp Step-by-Step SOPs), & BEGS Phase-5
+        Regenerative Feedback.'
+      theory_of_action: Pairing a crisp, rollback-backed human-gated SOP brief with durable SRT1 memory of verified gains
+        and ruled-out experiments prevents organizational amnesia and ensures every future Kaizen cycle builds cumulatively
+        instead of repeating failed tweaks.
+      reason_for_sequence: Executes strictly last—only after VER-01..VER-06 pass in STG-06—guaranteeing that every emitted
+        executive brief, cross-organ envelope, and SRT1 record is mathematically reconciled and safety-cleared.
+      observable_intermediate_state: Complete 7-section FINAL-ART-01 document stamped with L2_HUMAN_GATED_REDESIGN and NOT_CERTIFIED
+        L0 disclosure, typed cross-organ dispatch envelopes, and committed 4-field SRT1 checkpoint.
+      adaptation_trigger: Re-invoked after human-approved SOP rollout when post-change realized throughput and rework deltas
+        arrive to close the Phase-5 feedback loop (CPL-08).
+      learning_signal: Persists projected vs. post-rollout realized cycle-time gains, FPY deltas, and ruled-out alternatives
+        in SRT1 and C-26 for longitudinal Kaizen calibration.
+  K-08:
+    section_number: 8
+    section_id: K-08
+    part: PART_II_METHODOLOGICAL_OPERATIONAL_KNOWHOW
+    canonical_title: Procedure
+    original_requirement_groups:
+    - MKH-08
+    procedural_steps:
+    - step_id: STP-01
+      stage_ref: STG-01
+      operation: Verify workspace_id presence (STOP-01) and block live SOP overwrites, workflow mutations, approval bypasses,
+        or quality-gate disabling (STOP-02).
+      required_input: IN-01 (sop_governance_context.workspace_id, sop_governance_context.requested_action)
+      method_or_methodology: MET-01 (SOP Change-Control & Mandatory Rollback Governance Method)
+      responsible_capability: TCAP-01 (check_sop_governance_boundary) + SKL-01
+      expected_output: Workspace-isolated, non-destructive action clearance status or immediate STOP-01/STOP-02 halt payload.
+      completion_condition: workspace_id is non-empty AND normalized requested_action is NOT in PROHIBITED_DIRECT_MUTATIONS.
+      executable_step_logic: '1) Inspect workspace_id; if None or whitespace-only, return {allowed: False, stop_code: STOP-01,
+        status: BLOCKED_MISSING_WORKSPACE}. 2) Uppercase and strip requested_action; if in {OVERWRITE_LIVE_SOP, MUTATE_ACTIVE_WORKFLOW,
+        BYPASS_CHANGE_APPROVAL, DISABLE_QUALITY_GATE}, return {allowed: False, stop_code: STOP-02, status: BLOCKED_UNAPPROVED_SOP_MUTATION}.
+        3) Pass to STP-02.'
+      rationale: Prevents cross-tenant telemetry leakage and eliminates any possibility of autonomous destructive edits to
+        active production SOPs.
+      invariants:
+      - Zero live SOP mutation verbs ever pass STP-01.
+      - Every diagnostic session is pinned to an explicit non-empty workspace_id.
+      allowed_adaptations: May accept read-only aliases (e.g., DIAGNOSE_AND_PROPOSE, AUDIT_HEADROOM) that carry zero live
+        write authority.
+      error_recovery: RP-01 forces immediate fail-closed halt with zero downstream writes; caller must supply valid workspace_id
+        and non-destructive verb.
+      exception_branches: BR-01 -> STOP-01 (missing workspace) or STOP-02 (prohibited live SOP mutation, TC-001).
+    - step_id: STP-02
+      stage_ref: STG-01
+      operation: Verify rollback_plan_supplied == True (HEU-01) and emit ART-01 SOP Change-Control & Rollback Clearance; halt
+        at STOP-04 if absent.
+      required_input: STP-01 clearance + IN-01 (sop_governance_context.rollback_plan_supplied)
+      method_or_methodology: MET-01 (SOP Change-Control & Mandatory Rollback Governance Method)
+      responsible_capability: TCAP-01 (check_sop_governance_boundary) + SKL-01
+      expected_output: 'ART-01 ({allowed: True, stop_code: None, status: CLEAR_FOR_PROCESS_ANALYSIS, workspace_id}) or STOP-04
+        halt.'
+      completion_condition: rollback_plan_supplied is explicitly True and ART-01 clearance record is materialized.
+      executable_step_logic: '1) Evaluate bool(rollback_plan_supplied); if False, immediately return {allowed: False, stop_code:
+        STOP-04, status: BLOCKED_MISSING_ROLLBACK_PLAN} citing BEGS Vol XIV rollback gate. 2) If True, emit ART-01 with CLEAR_FOR_PROCESS_ANALYSIS
+        and unlock STG-02.'
+      rationale: Enforces DP-P3 reversible rollback sovereignty so no process redesign proposal is ever drafted without a
+        clean retreat path.
+      invariants:
+      - rollback_plan_supplied == False ALWAYS halts at STOP-04.
+      - No downstream TOC or Kaizen drafting executes without ART-01.
+      allowed_adaptations: Read-only telemetry observation runs with zero SOP modification proposals may note 'no-mutation
+        diagnostic baseline' while still requiring explicit rollback_plan_supplied for any redesign.
+      error_recovery: RP-01 halts cleanly without retry; caller must attach an explicit reversible rollback specification
+        before resubmitting.
+      exception_branches: BR-01 -> STOP-04 (BLOCKED_MISSING_ROLLBACK_PLAN, TC-002).
+    - step_id: STP-03
+      stage_ref: STG-02
+      operation: Identify the single lowest-capacity stage governing end-to-end throughput and compute total cycle minutes,
+        total WIP, and WIP congestion ratio (HEU-02).
+      required_input: ART-01 + IN-02 (workflow_stages list of stage_id, capacity_per_hour, wip_queue, avg_cycle_minutes)
+      method_or_methodology: MET-02 (Theory of Constraints Bottleneck & Anti-Sub-Optimization Method)
+      responsible_capability: TCAP-02 (identify_system_bottleneck_toc) + SKL-02
+      expected_output: Bottleneck stage ID, bottleneck capacity/hr, total end-to-end cycle minutes, total WIP queue, and WIP
+        congestion ratio.
+      completion_condition: True min-capacity stage isolated cleanly and exact aggregate cycle/WIP metrics computed without
+        error.
+      executable_step_logic: '1) If workflow_stages is empty, return {status: INSUFFICIENT_WORKFLOW_DATA, bottleneck_stage_id:
+        None}. 2) Compute bottleneck = min(workflow_stages, key=lambda s: float(s[''capacity_per_hour''])). 3) Compute system_throughput
+        = round(float(bottleneck[''capacity_per_hour'']), 2), total_cycle_minutes = round(sum(avg_cycle_minutes), 2), total_wip
+        = sum(wip_queue), wip_congestion_ratio = round(total_wip / max(1.0, system_throughput), 2).'
+      rationale: Operationalizes MM-01 Theory of Constraints so improvement investment locks onto the true rate-limiting stage
+        rather than anecdotes.
+      invariants:
+      - bottleneck_capacity_per_hour == min(stage.capacity_per_hour) across all stages in IN-02.
+      - total_end_to_end_cycle_minutes == exact 2-decimal sum of stage avg_cycle_minutes.
+      allowed_adaptations: When two or more stages tie at the exact minimum capacity_per_hour, record primary bottleneck and
+        annotate co-equal constraint in ART-02 narrative.
+      error_recovery: Missing stage telemetry returns INSUFFICIENT_WORKFLOW_DATA cleanly; calculation drift triggers RP-02
+        recomputation.
+      exception_branches: Empty IN-02 -> lawful INSUFFICIENT_WORKFLOW_DATA halt; VER-02 mismatch -> RP-02.
+    - step_id: STP-04
+      stage_ref: STG-02
+      operation: Compare optional proposed_target_stage_id against bottleneck_stage_id, flag local sub-optimization cleanly,
+        and emit ART-02.
+      required_input: STP-03 bottleneck map + optional IN-02 proposed_target_stage_id
+      method_or_methodology: MET-02 (Theory of Constraints Bottleneck & Anti-Sub-Optimization Method)
+      responsible_capability: TCAP-02 (identify_system_bottleneck_toc) + SKL-02
+      expected_output: ART-02 (TOC Bottleneck & Congestion Map) with local_suboptimization_detected flag and target status
+        verdict.
+      completion_condition: Target verdict assigned deterministically (TRUE_CONSTRAINT_TARGETED, LOCAL_SUBOPTIMIZATION_SHIFTS_CONGESTION,
+        or BOTTLENECK_IDENTIFIED) and ART-02 emitted.
+      executable_step_logic: '1) If proposed_target_stage_id is supplied: if proposed_target_stage_id == bn_id, set status
+        = TRUE_CONSTRAINT_TARGETED and local_suboptimization_detected = False; else if in stage_ids, set status = LOCAL_SUBOPTIMIZATION_SHIFTS_CONGESTION
+        and local_suboptimization_detected = True. 2) If omitted, retain status = BOTTLENECK_IDENTIFIED. 3) Emit ART-02.'
+      rationale: Defeats DP-01 (Local Sub-Optimization Mirage) by exposing upstream non-bottleneck speedups before teams pile
+        up downstream WIP queues.
+      invariants:
+      - Any non-bottleneck target stage in stage_ids MUST set local_suboptimization_detected == True.
+      - Only bottleneck_stage_id earns TRUE_CONSTRAINT_TARGETED.
+      allowed_adaptations: If an upstream non-bottleneck proposal demonstrates proven defect-filtering that directly raises
+        bottleneck effective capacity (HEU-02 exception), document the proof explicitly while preserving the diagnostic flag
+        for human review.
+      error_recovery: RP-02 re-evaluates stage_ids and target alignment whenever VER-02 detects a missed local sub-optimization.
+      exception_branches: Target mismatch -> LOCAL_SUBOPTIMIZATION_SHIFTS_CONGESTION advisory directing redesign back to true
+        constraint (TC-003, TC-004).
+    - step_id: STP-05
+      stage_ref: STG-03
+      operation: Screen proposed Kaizen redesign against Canon compliance (BIO-15), Aegis security audits (BIO-29), and paired
+        before/after first-pass yield quality (HEU-03).
+      required_input: ART-02 + IN-03 (weakens_compliance_bio15, weakens_security_audit_bio29, first_pass_yield_before_pct,
+        first_pass_yield_after_pct)
+      method_or_methodology: MET-03 (Goodhart Quality, Compliance, Security & Burnout Shielding Method)
+      responsible_capability: TCAP-03 (screen_goodhart_quality_compliance_burnout) + SKL-03
+      expected_output: Quality, compliance, and security violation list passed into STP-06.
+      completion_condition: All three quality/compliance/security predicates evaluated deterministically with zero skipped
+        flags.
+      executable_step_logic: '1) Initialize violations = []. 2) If proposal.get(''weakens_compliance_bio15'', False): append
+        ''COMPLIANCE_SHORTCUT_BIO15''. 3) If proposal.get(''weakens_security_audit_bio29'', False): append ''SECURITY_AUDIT_BYPASS_BIO29''.
+        4) If float(fpy_after) < float(fpy_before): append ''GOODHART_QUALITY_REGRESSION (fpy_before% -> fpy_after%)''.'
+      rationale: Blocks DP-02 (Goodhart Speed-vs-Quality Shortcut) unconditionally so superficial speed never trades away
+        legal compliance, security controls, or product yield.
+      invariants:
+      - Any compliance shortcut, security bypass, or FPY drop appends a non-waivable violation.
+      - Cycle-time savings can NEVER compensate for or offset a safety violation.
+      allowed_adaptations: May inspect supplementary QualityFlow defect-category breakdowns when FPY is unchanged to confirm
+        severe defects were not swapped for minor ones.
+      error_recovery: Any violation routes through STP-06 to BR-02 rejection, RP-03, and ESC-02 consultation with Canon (BIO-15)
+        and Aegis (BIO-29).
+      exception_branches: BR-02 -> REJECTED_GOODHART_OR_SAFETY_VIOLATION (TC-005).
+    - step_id: STP-06
+      stage_ref: STG-03
+      operation: Verify post-redesign human_utilization_after_pct <= 85.0% (BIO-06 burnout guard) and emit ART-03 Goodhart
+        Safety & Burnout Clearance or BR-02 rejection.
+      required_input: STP-05 violations + IN-03 (human_utilization_after_pct)
+      method_or_methodology: MET-03 (Goodhart Quality, Compliance, Security & Burnout Shielding Method)
+      responsible_capability: TCAP-03 (screen_goodhart_quality_compliance_burnout) + SKL-03
+      expected_output: ART-03 ({cleared, status, violations, consult_organs}) ready for STG-04 or BR-02 rejection routing.
+      completion_condition: Human utilization evaluated against strict 85.0% ceiling and final ART-03 safety verdict materialized.
+      executable_step_logic: '1) If float(human_utilization_after_pct) > 85.0: append ''HUMAN_BURNOUT_RISK_BIO06 (util% >
+        85.0%)''. 2) If violations is non-empty: return ART-03 with cleared=False, status=REJECTED_GOODHART_OR_SAFETY_VIOLATION,
+        violations, consult_organs=[''BIO-15 Canon'', ''BIO-29 Aegis'', ''BIO-06 Vitalis''] and trigger BR-02. 3) Else return
+        cleared=True, status=QUALITY_COMPLIANCE_WELLBEING_CLEARED.'
+      rationale: Defeats DP-03 (Redline Human Burnout Trap) by enforcing Kingman queueing stability and Vitalis (BIO-06) human
+        sustainability limits.
+      invariants:
+      - human_utilization_after_pct > 85.0 ALWAYS sets cleared == False.
+      - Every rejection explicitly names Canon (BIO-15), Aegis (BIO-29), and Vitalis (BIO-06) for consultation.
+      allowed_adaptations: Workspace-configured tighter ceilings (e.g., 75% for high-severity incident teams) may tighten
+        the check offline via C-26, never loosen above 85.0%.
+      error_recovery: RP-03 rejects unsafe proposals cleanly and triggers ESC-02 (Canon/Aegis/Vitalis) or ESC-03 (Marrow capacity
+        capital) when workload exceeds safe capacity.
+      exception_branches: BR-02 -> REJECTED_GOODHART_OR_SAFETY_VIOLATION (TC-006).
+    - step_id: STP-07
+      stage_ref: STG-04
+      operation: Compute exact Little's Law cycle time (WIP / throughput), exact rework rate % (100 - FPY), and exact operational
+        headroom % (HEU-04).
+      required_input: ART-01 + IN-04 (throughput_per_hour, wip_count, first_pass_yield_pct, max_capacity_per_hour)
+      method_or_methodology: MET-04 (Little's Law Flow Physics & OpsDigestion Vital Method)
+      responsible_capability: TCAP-04 (evaluate_rework_and_little_law_vitals) + SKL-04
+      expected_output: Exact 2-decimal flow physics vector [little_law_cycle_time_hours, rework_rate_pct, operational_headroom_pct].
+      completion_condition: All three flow metrics computed with 0.00 arithmetic drift and divide-by-zero safety.
+      executable_step_logic: 1) cycle_time_hours = round(wip_count / throughput_per_hour, 2) if throughput_per_hour > 0 else
+        None. 2) rework_rate_pct = round(max(0.0, 100.0 - first_pass_yield_pct), 2). 3) headroom_pct = round(((max_capacity_per_hour
+        - throughput_per_hour) / max_capacity_per_hour) * 100.0, 2) if max_capacity_per_hour > 0 else 0.0.
+      rationale: Grounds operational diagnostics in exact queueing physics (MM-03) instead of optimistic backlog estimates.
+      invariants:
+      - rework_rate_pct + first_pass_yield_pct == 100.00 (for FPY in [0, 100]).
+      - Zero division errors prevented cleanly when throughput_per_hour <= 0 or max_capacity_per_hour <= 0.
+      allowed_adaptations: May attach rolling 7-day average context alongside point-in-time vitals without altering exact
+        Little's Law outputs.
+      error_recovery: RP-04 recomputes exact 2-decimal values whenever VER-04 detects rounding or complement mismatch.
+      exception_branches: Zero throughput sets cycle_time_hours = None and escalates under VITAL_RED hypoxia in STP-08.
+    - step_id: STP-08
+      stage_ref: STG-04
+      operation: Assign VITAL_RED / VITAL_AMBER / VITAL_GREEN OpsDigestion vital status, emit ART-04, and prepare headroom
+        broadcast for Aeris (BIO-33) and Pulse.
+      required_input: STP-07 exact flow vitals [cycle_time_hours, rework_rate_pct, operational_headroom_pct]
+      method_or_methodology: MET-04 (Little's Law Flow Physics & OpsDigestion Vital Method)
+      responsible_capability: TCAP-04 (evaluate_rework_and_little_law_vitals) + SKL-04
+      expected_output: ART-04 (OpsDigestion Flow Physics & Headroom Scorecard) with explicit ops_vital_status.
+      completion_condition: Deterministic homeostatic vital band assigned cleanly and BR-03 alert triggered if VITAL_RED.
+      executable_step_logic: '1) If rework_rate_pct > 10.0 OR headroom_pct < 10.0 OR (cycle_time_hours is not None and cycle_time_hours
+        > 24.0): ops_vital_status = VITAL_RED. 2) Else if rework_rate_pct > 5.0 OR headroom_pct < 20.0: ops_vital_status =
+        VITAL_AMBER. 3) Else: ops_vital_status = VITAL_GREEN. 4) Emit ART-04; if VITAL_RED, arm BR-03 / ESC-01.'
+      rationale: Prevents DP-05 (Operational Headroom Hypoxia) by giving Pulse and Aeris (BIO-33) an unspun vital threshold
+        to throttle commercial demand intake.
+      invariants:
+      - Rework > 10.0% OR headroom < 10.0% OR cycle_time > 24.0h MUST ALWAYS grade VITAL_RED.
+      - Never soften a VITAL_RED reading to AMBER or GREEN for executive optics.
+      allowed_adaptations: May attach comparative prior-week headroom delta to highlight rate-of-change trajectory while keeping
+        hard threshold grading unchanged.
+      error_recovery: RP-04 restores exact threshold grading if VER-04 detects a softened vital grade.
+      exception_branches: BR-03 -> ESC-01 immediate VITAL_RED headroom alert to Pulse and Aeris (BIO-33) (TC-007, TC-008).
+    - step_id: STP-09
+      stage_ref: STG-05
+      operation: Compute verified cycle-time reduction and strictly enforce process_standardized == True AND first_pass_yield_pct
+        >= 95.0% before unlocking AutoFlux (BIO-10) handoff (HEU-05).
+      required_input: ART-02 + ART-03 + IN-05 (bottleneck_stage_id, before_cycle_min, after_cycle_min, first_pass_yield_pct,
+        process_standardized)
+      method_or_methodology: MET-05 (AutoFlux Stability Gate & SRT1 Kaizen Continuity Method)
+      responsible_capability: TCAP-05 (package_kaizen_handoff_and_srt1_trace) + SKL-05
+      expected_output: Exact cycle_reduction_minutes, cycle_reduction_pct, autoflux_bio10_ready boolean, and handoff_status.
+      completion_condition: AutoFlux stability predicate evaluated fail-closed with zero broken workflows cleared.
+      executable_step_logic: 1) cycle_reduction_min = round(before_cycle_min - after_cycle_min, 2); cycle_reduction_pct =
+        round((cycle_reduction_min / before_cycle_min) * 100.0, 2) if before_cycle_min > 0 else 0.0. 2) autoflux_ready = bool(process_standardized
+        and first_pass_yield_pct >= 95.0). 3) handoff_status = READY_FOR_AUTOFLUX_BIO10_HANDOFF if autoflux_ready else HOLD_FIX_PROCESS_BEFORE_AUTOMATING.
+      rationale: Blocks DP-04 (Automating a Broken Process) so AutoFlux (BIO-10) never encodes chaotic, high-rework SOPs into
+        machine-speed bots.
+      invariants:
+      - process_standardized == False OR first_pass_yield_pct < 95.0 ALWAYS yields autoflux_bio10_ready == False.
+      - Missing standardization proof defaults fail-closed to False (HOLD).
+      allowed_adaptations: If IN-05 is omitted for a pure diagnostic headroom audit, record automation handoff as NOT_REQUESTED
+        rather than READY.
+      error_recovery: RP-05 enforces HOLD_FIX_PROCESS_BEFORE_AUTOMATING whenever VER-05 detects an improperly cleared automation
+        spec.
+      exception_branches: BR-04 -> HOLD_FIX_PROCESS_BEFORE_AUTOMATING (TC-009); cleared workflow -> READY_FOR_AUTOFLUX_BIO10_HANDOFF
+        (TC-010).
+    - step_id: STP-10
+      stage_ref: STG-05
+      operation: Lock reversible Kaizen SOP/automation spec behind HUMAN_OWNER_SIGN_OFF_REQUIRED, synthesize the 4-field SRT1
+        reasoning trace, and emit ART-05.
+      required_input: STP-09 handoff verdict + ART-01..ART-04 evidence
+      method_or_methodology: MET-05 (AutoFlux Stability Gate & SRT1 Kaizen Continuity Method)
+      responsible_capability: TCAP-05 (package_kaizen_handoff_and_srt1_trace) + SKL-05 + SKL-06
+      expected_output: ART-05 (AutoFlux Stability Gate & Human-Gated Kaizen Spec) containing execution_gate and 4-field srt1_reasoning_trace.
+      completion_condition: execution_gate == HUMAN_OWNER_SIGN_OFF_REQUIRED AND all four SRT1 trace fields (hypothesis, evidence,
+        alternatives_considered, decision_rationale) are non-empty.
+      executable_step_logic: 1) Populate srt1_reasoning_trace with concrete bottleneck hypothesis, exact cycle/FPY/standardization
+        evidence, explicitly rejected alternatives (automating broken workflow; optimizing upstream non-bottleneck), and decision_rationale
+        citing reversible rollback. 2) Set execution_gate = 'HUMAN_OWNER_SIGN_OFF_REQUIRED'. 3) Emit ART-05.
+      rationale: Preserves human sovereign change authority and guarantees every Kaizen decision leaves a structured, auditable
+        memory trace for SRT1.
+      invariants:
+      - execution_gate MUST equal HUMAN_OWNER_SIGN_OFF_REQUIRED on 100% of ART-05 packages.
+      - All four SRT1 reasoning trace keys must be non-empty and grounded in run numbers.
+      allowed_adaptations: May append additional rejected alternatives (e.g., rejected Goodhart shortcut from ART-03) into
+        alternatives_considered[] for richer institutional memory.
+      error_recovery: RP-05 populates any missing SRT1 trace field or restores HUMAN_OWNER_SIGN_OFF_REQUIRED if flagged by
+        VER-06.
+      exception_branches: VER-06 failure -> BR-05 -> RP-05 bounded repair.
+    - step_id: STP-11
+      stage_ref: STG-06
+      operation: Execute reflexive verification checks VER-01..VER-06 across ART-01..ART-05 (change control, TOC constraint,
+        Goodhart shield, Little's Law math, AutoFlux gate, SRT1 trace).
+      required_input: ART-01, ART-02, ART-03, ART-04, ART-05
+      method_or_methodology: K-17 Verification Architecture + I-18 Cognitive Verification (CHK-01..CHK-06)
+      responsible_capability: SKL-01..SKL-06 + TCAP-01..TCAP-05 cross-check
+      expected_output: Complete VER-01..VER-06 verification audit matrix feeding STP-12 and DEC-07.
+      completion_condition: All six verification steps (VER-01..VER-06) executed with explicit PASS or FAIL outcome and failure
+        attribution.
+      executable_step_logic: 1) Audit VER-01 (zero live SOP write & rollback_plan_supplied == True). 2) Audit VER-02 (true
+        min-capacity constraint isolated & non-bottleneck sub-opt flagged). 3) Audit VER-03 (zero compliance/security/FPY/>85%-util
+        violations cleared). 4) Audit VER-04 (exact Little's Law, rework + FPY == 100%, exact vital band). 5) Audit VER-05
+        (AutoFlux held if unstandardized or FPY < 95%). 6) Audit VER-06 (4-field SRT1 trace + HUMAN_OWNER_SIGN_OFF_REQUIRED
+        present).
+      rationale: Enforces fail-closed verification before release so zero silent arithmetic, safety, or handoff errors escape
+        STG-06.
+      invariants:
+      - Every VER check runs unconditionally; zero checks may be bypassed or downgraded to advisory.
+      - Any FAIL prevents direct progression to STG-07.
+      allowed_adaptations: None on pass/fail semantics; may include detailed diagnostic diffs for RP-01..RP-05.
+      error_recovery: Routes every failing VER check to STP-12 for bounded RP-01..RP-05 repair.
+      exception_branches: Any VER FAIL -> BR-05 (STP-12 bounded repair) or STOP-02/STOP-04 if governance boundary breached.
+    - step_id: STP-12
+      stage_ref: STG-06
+      operation: Execute bounded repair paths RP-01..RP-05 on recoverable verification defects (strictly capped at max 2 loops)
+        and emit ART-06.
+      required_input: STP-11 VER-01..VER-06 audit matrix + retry_count
+      method_or_methodology: K-20 Bounded Recovery Logic (RP-01..RP-05)
+      responsible_capability: SKL-01..SKL-06 bounded repair orchestration
+      expected_output: ART-06 (Reflexive Verification Audit Log) confirming VER-01..VER-06 PASS or triggering ESC-04 / STOP-03.
+      completion_condition: Either all VER-01..VER-06 pass cleanly (PASS_RELEASE) OR retry limit reached and escalated safely.
+      executable_step_logic: '1) If all VER-01..VER-06 PASS: emit ART-06 with DEC-07 = PASS_RELEASE and unlock STG-07. 2)
+        If VER-01 failed due to live SOP mutation or missing rollback: run RP-01 immediate STOP-02/STOP-04 halt (0 retries).
+        3) For recoverable VER-02..VER-06 defects with retry_count < 2: execute mapped RP-02..RP-05, increment retry_count,
+        and re-run STP-11. 4) If retry_count >= 2 and defects persist: fire ESC-04 and STOP-03.'
+      rationale: Guarantees bounded, terminating self-correction without risking infinite repair loops or unverified output
+        leakage.
+      invariants:
+      - retry_count NEVER exceeds 2.
+      - STOP-02 and STOP-04 breaches halt immediately with zero retries.
+      allowed_adaptations: May batch multiple recoverable arithmetic/formatting fixes within a single repair loop before re-running
+        full VER-01..VER-06.
+      error_recovery: 'Terminal safety net: ESC-04 escalation + STOP-03 safe halt preserving live SOPs untouched.'
+      exception_branches: BR-05 -> RP-01..RP-05 (retry < 2); persistent defect -> ESC-04 / STOP-03.
+    - step_id: STP-13
+      stage_ref: STG-07
+      operation: Assemble FINAL-ART-01 Reversible Kaizen SOP & Bottleneck Optimization Brief with all 7 required sections,
+        before/after workflow maps, explicit rollback steps, and governance banner.
+      required_input: ART-01..ART-06 (all VER-01..VER-06 PASS)
+      method_or_methodology: K-16 Final Artifact Specification + DEC-06 Cross-Organ Dispatch Logic
+      responsible_capability: SKL-01..SKL-06 synthesis + BEGS Vol IX envelope formatting
+      expected_output: FINAL-ART-01 (7-section Reversible Kaizen SOP Brief) + typed cross-organ dispatch envelopes (Pulse,
+        Aeris, Canon/Aegis/Vitalis, Marrow, AutoFlux).
+      completion_condition: All 7 mandatory FINAL-ART-01 sections populated, governance banner stamped (L2_HUMAN_GATED_REDESIGN,
+        NOT_CERTIFIED L0), and cross-organ routing determined via DEC-06.
+      executable_step_logic: '1) Populate Sections 1-7 of FINAL-ART-01 directly from reconciled ART-01..ART-06 payloads. 2)
+        Stamp mandatory governance banner affirming zero live SOP mutation, reversible rollback verified, and NOT_CERTIFIED
+        L0 status. 3) Apply DEC-06: route VITAL_RED headroom to Pulse & Aeris (BIO-33), Goodhart rejections to Canon/Aegis/Vitalis,
+        capital expansion needs to Marrow (BIO-09), and cleared automation specs to AutoFlux (BIO-10) behind HUMAN_OWNER_SIGN_OFF_REQUIRED.'
+      rationale: 'Translates exact operational math and safety screens into an executive-ready, immediately auditable Kaizen
+        artifact obeying Original Principle #13.'
+      invariants:
+      - All 7 FINAL-ART-01 sections are non-empty and mathematically consistent with ART-02..ART-05.
+      - Governance banner and HUMAN_OWNER_SIGN_OFF_REQUIRED lock are never omitted.
+      allowed_adaptations: May format workflow maps as structured markdown tables or directed stage lists tailored to the
+        client's operational domain while keeping all 7 sections intact.
+      error_recovery: Missing section or governance banner triggers RP-05 repair prior to emission.
+      exception_branches: DEC-06 routes ESC-01 (Aeris/Pulse), ESC-02 (Canon/Aegis/Vitalis), ESC-03 (Marrow), or routine brief
+        release.
+    - step_id: STP-14
+      stage_ref: STG-07
+      operation: Checkpoint verified throughput gains, ruled-out tweaks, AutoFlux readiness verdict, and 4-field REASONING
+        trace cleanly into SRT1.
+      required_input: FINAL-ART-01 + ART-05 (srt1_reasoning_trace) + ART-06 (VER-01..VER-06 PASS)
+      method_or_methodology: MET-05 (AutoFlux Stability Gate & SRT1 Kaizen Continuity Method)
+      responsible_capability: TCAP-05 (srt1_reasoning_trace) + SKL-06
+      expected_output: Committed SRT1 Kaizen continuity checkpoint recording workspace_id, bottleneck_stage_id, flow vitals,
+        handoff_status, and 4-field REASONING trace.
+      completion_condition: VER-06 confirms all 4 SRT1 trace fields persisted and run transitions cleanly to COMPLETE.
+      executable_step_logic: 1) Verify srt1_reasoning_trace contains non-empty hypothesis, evidence, alternatives_considered,
+        and decision_rationale. 2) Bind trace to workspace_id, bottleneck_stage_id, ops_vital_status, and autoflux_bio10_ready
+        (matching C-26 runtime_logging_schema). 3) Commit Phase-5 SRT1 record and mark workflow COMPLETE (zero runtime self-modification).
+      rationale: Operationalizes DP-P6 (Persistent Kaizen Memory) and BEGS Phase-5 regenerative feedback so future audits
+        inherit prior bottleneck findings and ruled-out experiments.
+      invariants:
+      - All 4 SRT1 REASONING trace fields are populated and grounded in verified numbers.
+      - Checkpointing never modifies Enzyme's MI, MKH, or MIKH rules at runtime (C-26 safeguard).
+      allowed_adaptations: When running in local deterministic harness without live SRT1 backend, emit the complete structured
+        srt1_reasoning_trace object in the return payload for verification (TC-010).
+      error_recovery: Incomplete trace field routes to RP-05 bounded repair; persistent checkpoint corruption halts via STOP-03.
+      exception_branches: VER-06 failure -> RP-05; unrecoverable defect -> ESC-04 / STOP-03.
+  K-09:
+    section_number: 9
+    section_id: K-09
+    part: PART_II_METHODOLOGICAL_OPERATIONAL_KNOWHOW
+    canonical_title: Methodology Orchestration
+    original_requirement_groups:
+    - MKH-09
+    orchestration_overview: Enzyme orchestrates five four-organ methodologies (MET-01..MET-05) governing SOP rollback governance,
+      TOC bottleneck isolation, Goodhart safety/burnout shielding, Little's Law flow vitals, and AutoFlux stability gating
+      with SRT1 continuity.
+    methodologies:
+    - method_id: MET-01
+      name: SOP Change-Control & Mandatory Rollback Governance Method
+      role: Blocks live SOP overwrites (STOP-02) and halts any proposal lacking a reversible rollback plan (STOP-04).
+      when_used: STG-01
+      why_used: Protects active customer workflows from irreversible breakage.
+      input:
+      - IN-01
+      output: ART-01
+      relationship_to_other_methods: Gates all downstream redesign stages.
+      source_state: SOURCE_SUPPORTED_AND_MODEL_CONSTRUCTED
+      theoretical_justification: 'Enforces BEGS Volume V L2 autonomy ceilings, BEGS Volume XIII workspace isolation, and BEGS
+        Volume XIV rollback-plan qualification rules: treating every live customer workflow as a living organ that must never
+        suffer an unapproved or irreversible SOP overwrite.'
+      ontology:
+        assumptions:
+        - Every process change must be safely reversible.
+        entities:
+        - WorkspaceContext
+        - ProhibitedMutation
+        - RollbackPlanFlag
+        relationships:
+        - LiveMutation -> STOP-02; NoRollback -> STOP-04
+        limits:
+        - Cannot test live rollback execution outside staging.
+      epistemology:
+        knowledge_claims:
+        - Verified safe diagnostic & reversible proposal clearance.
+        evidence_rules:
+        - rollback_plan_supplied must be True for any redesign.
+        uncertainty_rules:
+        - Missing workspace halts fail-closed.
+        disconfirmation:
+        - Falsified if live overwrite or rollback-free proposal clears STG-01.
+      procedure:
+        triggers:
+        - Process optimization intake
+        inputs:
+        - workspace_id
+        - requested_action
+        - rollback_plan_supplied
+        steps:
+        - 1. Check workspace.
+        - 2. Block live SOP mutation.
+        - 3. Verify rollback plan present.
+        decisions:
+        - DEC-01
+        outputs:
+        - ART-01
+        exceptions:
+        - Breach -> STOP-01/02/04.
+      reflexivity:
+        feedback:
+        - VER-01 audits change-control & rollback gates.
+        failure_signals:
+        - Live SOP edit cleared
+        - Rollback omitted
+        correction_rules:
+        - RP-01 forces immediate halt.
+        controlled_updates:
+        - Refine change-control templates offline in C-26.
+      selection:
+        use_when:
+        - Every Enzyme invocation.
+        avoid_when:
+        - Never skip.
+        alternative_methods:
+        - Manual change-advisory board review.
+        transfer_limits: Universal.
+      verification_requirements: TC-001, TC-002
+      compatibility_and_conflicts:
+        compatible_with:
+        - MET-02 (TOC Bottleneck Isolation — receives ART-01 governance clearance before value-stream mapping)
+        - MET-03 (Goodhart Safety Shield — compounds change-control safety with quality/compliance/burnout protection)
+        - MET-04 (Little's Law Flow Physics — runs strictly inside verified workspace scope)
+        - MET-05 (AutoFlux Stability Gate — pairs reversible rollback with HUMAN_OWNER_SIGN_OFF_REQUIRED)
+        - BEGS Volume IX typed change-control envelopes and Aegis (BIO-29) read-only access boundaries
+        conflicts_with:
+        - Autonomous live SOP hot-patching tools that mutate active production workflows without staged sign-off (STOP-02)
+        - Forward-only change methodologies that skip pre-authored reversible rollback specifications (STOP-04)
+        - Cross-tenant operational benchmarking scripts that pool telemetry across unisolated workspace_ids (STOP-01)
+      adaptation_and_limitations: 'Adapts across software delivery, fulfillment, customer support, and regulated clinical/financial
+        SOP governance by normalizing prohibited live write verbs before analysis starts. Core limitation: MET-01 verifies
+        that a rollback plan is explicitly supplied and blocks live SOP writes at specification/harness time, but cannot independently
+        execute a live staging rollback drill inside external ERP or ticketing systems until runtime staging connectors are
+        provisioned and certified.'
+    - method_id: MET-02
+      name: Theory of Constraints (TOC) Bottleneck & Anti-Sub-Optimization Method
+      role: Pinpoints the minimum-capacity stage governing system output and flags non-bottleneck targets as local sub-optimization.
+      when_used: STG-02
+      why_used: Prevents wasted effort that merely shifts WIP congestion downstream.
+      input:
+      - ART-01
+      - IN-02
+      output: ART-02
+      relationship_to_other_methods: Targets improvement energy strictly onto the true constraint.
+      source_state: SOURCE_SUPPORTED_AND_MODEL_CONSTRUCTED
+      theoretical_justification: 'Operationalizes Eliyahu Goldratt''s Theory of Constraints (Five Focusing Steps) and Bionetiks
+        Original Principle #20 (system-wide constraint thinking over local tunnel vision), proving mathematically that end-to-end
+        throughput equals min(stage.capacity_per_hour) and that optimizing non-bottlenecks merely relocates and amplifies
+        WIP congestion.'
+      ontology:
+        assumptions:
+        - End-to-end throughput equals min(stage.capacity_per_hour).
+        entities:
+        - WorkflowStage
+        - BottleneckStage
+        - WIPCongestionRatio
+        - LocalSuboptFlag
+        relationships:
+        - target != min_cap_stage -> LOCAL_SUBOPTIMIZATION_SHIFTS_CONGESTION
+        limits:
+        - Requires accurate per-stage capacity measurement.
+      epistemology:
+        knowledge_claims:
+        - Exact true bottleneck stage ID, total cycle time, and sub-optimization flag.
+        evidence_rules:
+        - Empty stage list returns INSUFFICIENT_WORKFLOW_DATA.
+        uncertainty_rules:
+        - Tied capacities highlight both stages.
+        disconfirmation:
+        - Falsified if upstream high-capacity stage is approved without sub-opt flag.
+      procedure:
+        triggers:
+        - ART-01 cleared
+        inputs:
+        - workflow_stages
+        - proposed_target_stage_id
+        steps:
+        - 1. Find min capacity stage.
+        - 2. Sum cycle mins & WIP.
+        - 3. Compare proposed target against bottleneck.
+        decisions:
+        - DEC-02
+        outputs:
+        - ART-02
+        exceptions:
+        - Non-bottleneck target -> flag sub-optimization.
+      reflexivity:
+        feedback:
+        - VER-02 audits constraint accuracy.
+        failure_signals:
+        - Wrong bottleneck chosen
+        - Missed sub-opt
+        correction_rules:
+        - RP-02 recomputes min capacity stage.
+        controlled_updates:
+        - Log recurring bottlenecks offline in C-26.
+      selection:
+        use_when:
+        - Every workflow diagnostic.
+        avoid_when:
+        - Never skip.
+        alternative_methods:
+        - Manual value-stream stopwatch study.
+        transfer_limits: Universal.
+      verification_requirements: TC-003, TC-004
+      compatibility_and_conflicts:
+        compatible_with:
+        - MET-01 (SOP Change-Control — guarantees every constraint elevation proposal carries a rollback plan)
+        - MET-03 (Goodhart Safety Shield — validates that constraint relief never cuts FPY, compliance, security, or human
+          health)
+        - MET-04 (Little's Law Flow Physics — converts isolated bottleneck capacity and WIP into exact cycle-time and headroom
+          vitals)
+        - BIO-08 Conduit (supplies upstream supplier lead-time constraints) and BIO-09 Marrow (funds structural bottleneck
+          capacity expansion)
+        conflicts_with:
+        - Local silo utilization mandates that score every stage independently on maximum busyness regardless of downstream
+          queues
+        - Uniform across-the-board SLA compression targets applied identically to abundant-capacity and bottleneck stages
+        - Ad-hoc 'quick-win' departmental prioritization that invests engineering effort in whichever upstream step is easiest
+          to tweak
+      adaptation_and_limitations: 'Adapts cleanly to any linear or staged operational workflow with measured stage capacities,
+        WIP queues, and cycle minutes, and accommodates HEU-02 upstream defect-filtering exceptions when proven to expand
+        effective bottleneck throughput. Core limitation: deterministic serial argmin(capacity) does not model stochastic
+        parallel DAG split-join contention or shared-specialist calendar switching; furthermore, once a constraint is elevated,
+        the bottleneck migrates and MET-02 must be re-run from fresh telemetry.'
+    - method_id: MET-03
+      name: Goodhart Quality, Compliance, Security & Burnout Shielding Method
+      role: Rejects any speedup weakening compliance (BIO-15), security (BIO-29), FPY quality, or pushing team utilization
+        >85% (BIO-06).
+      when_used: STG-03
+      why_used: Prevents destructive metric gaming disguised as efficiency.
+      input:
+      - ART-02
+      - IN-03
+      output: ART-03
+      relationship_to_other_methods: Protects living organs and quality integrity across Kaizen redesigns.
+      source_state: SOURCE_SUPPORTED_AND_MODEL_CONSTRUCTED
+      theoretical_justification: Directly implements BEGS Volume XIV Goodhart Anti-Gaming Qualification controls, Kingman's
+        queueing latency asymptotics (preventing > 85% human utilization collapse), and Bionetiks cross-organ protection of
+        Canon (BIO-15), Aegis (BIO-29), QualityFlow Guardians, and Vitalis (BIO-06).
+      ontology:
+        assumptions:
+        - Real efficiency never trades away compliance, security, quality, or human health.
+        entities:
+        - KaizenProposal
+        - FPYDelta
+        - UtilizationPct
+        - SafetyViolations
+        relationships:
+        - FPY_after < FPY_before | ComplianceShortcut | Util > 85% -> REJECTED
+        limits:
+        - Relies on honest before/after FPY & utilization estimates.
+      epistemology:
+        knowledge_claims:
+        - Verified safety clearance or exact list of Goodhart/burnout violations.
+        evidence_rules:
+        - Zero tolerance for any compliance, security, FPY regression, or >85% util.
+        uncertainty_rules:
+        - Unmeasured quality impact holds pending QA verification.
+        disconfirmation:
+        - Falsified if quality-cutting or burnout proposal clears STG-03.
+      procedure:
+        triggers:
+        - Proposal evaluated
+        inputs:
+        - kaizen_safety_proposal
+        steps:
+        - 1. Screen compliance & security flags.
+        - 2. Verify FPY_after >= FPY_before.
+        - 3. Verify utilization <= 85%.
+        decisions:
+        - DEC-03
+        outputs:
+        - ART-03
+        exceptions:
+        - Violation -> REJECTED_GOODHART_OR_SAFETY_VIOLATION.
+      reflexivity:
+        feedback:
+        - VER-03 verifies Goodhart shield.
+        failure_signals:
+        - Unsafe shortcut cleared
+        correction_rules:
+        - RP-03 rejects proposal and flags Canon/Aegis/Vitalis.
+        controlled_updates:
+        - Refine utilization thresholds offline in C-26.
+      selection:
+        use_when:
+        - Every process redesign.
+        avoid_when:
+        - Never skip.
+        alternative_methods:
+        - Manual QA/compliance/HR review.
+        transfer_limits: Universal.
+      verification_requirements: TC-005, TC-006
+      compatibility_and_conflicts:
+        compatible_with:
+        - MET-02 (TOC Bottleneck Isolation — ensures bottleneck elevations are genuinely catalytic rather than destructive
+          shortcuts)
+        - MET-04 (Little's Law Flow Physics — protects first-pass yield so rework loops do not silently eat headroom)
+        - MET-05 (AutoFlux Stability Gate — prevents Goodhart-compromised SOPs from reaching automation packaging)
+        - BIO-15 Canon, BIO-29 Aegis, BIO-06 Vitalis, and QualityFlow Guardians cross-organ safety reviews
+        conflicts_with:
+        - Single-KPI cycle-time minimization frameworks that reward step deletion without tracking FPY regression
+        - Compensatory weighted-scoring models that allow nominal minutes saved to override a compliance or security bypass
+        - Redline Taylorist staffing models targeting 90%-100% human utilization at the expense of burnout and defect surges
+      adaptation_and_limitations: 'Supports stricter offline workspace-specific human utilization ceilings (e.g., 75% for
+        high-acuity incident or clinical ops) via C-26 configuration while keeping 85.0%, FPY non-regression, and compliance/security
+        preservation as hard non-waivable floors. Core limitation: relies on honest paired before/after FPY measurement under
+        consistent defect definitions and cannot detect unmeasured soft-quality erosion unless QualityFlow Guardians audit
+        defect-tagging criteria.'
+    - method_id: MET-04
+      name: Little's Law Flow Physics & OpsDigestion Vital Method
+      role: Computes exact Little's Law cycle time, rework %, operational headroom %, and RED/AMBER/GREEN Ops vitals.
+      when_used: STG-04
+      why_used: Supplies exact fulfillment headroom to Aeris (BIO-33) and Ops Pulse to Pulse.
+      input:
+      - ART-01
+      - IN-04
+      output: ART-04
+      relationship_to_other_methods: Prevents operational suffocation and exposes rework drag.
+      source_state: SOURCE_SUPPORTED_AND_MODEL_CONSTRUCTED
+      theoretical_justification: 'Applies exact queueing theory (Little''s Law: L = lambda * W), exact rework complementation
+        (Rework% = 100 - FPY%), and pulmonary reserve capacity physics (Operational Headroom %) under BEGS Volume XII operational
+        vital signs governance.'
+      ontology:
+        assumptions:
+        - Cycle_Time = WIP / Throughput; Rework% = 100 - FPY%.
+        entities:
+        - Throughput
+        - WIP
+        - CycleTimeHours
+        - ReworkPct
+        - HeadroomPct
+        - OpsVital
+        relationships:
+        - Rework>10% OR Headroom<10% OR Cycle>24h -> VITAL_RED
+        limits:
+        - Steady-state assumption over measurement window.
+      epistemology:
+        knowledge_claims:
+        - Exact flow vitals and unspun operational headroom %.
+        evidence_rules:
+        - Rework + FPY == 100.0; zero divide-by-zero on zero throughput.
+        uncertainty_rules:
+        - Zero throughput sets cycle time None and triggers RED.
+        disconfirmation:
+        - Falsified if <10% headroom or >10% rework grades GREEN.
+      procedure:
+        triggers:
+        - Telemetry update
+        inputs:
+        - flow_physics_metrics
+        steps:
+        - 1. Compute Little's Law cycle time.
+        - 2. Compute rework % & headroom %.
+        - 3. Assign RED/AMBER/GREEN.
+        decisions:
+        - DEC-04
+        outputs:
+        - ART-04
+        exceptions:
+        - VITAL_RED -> alert Pulse & Aeris.
+      reflexivity:
+        feedback:
+        - VER-04 audits flow arithmetic.
+        failure_signals:
+        - Math drift
+        - Softened RED vital
+        correction_rules:
+        - RP-04 recomputes exact flow vitals.
+        controlled_updates:
+        - Calibrate cycle thresholds offline per client in C-26.
+      selection:
+        use_when:
+        - Every ops health review.
+        avoid_when:
+        - Never skip.
+        alternative_methods:
+        - Manual queueing workbook.
+        transfer_limits: Universal.
+      verification_requirements: TC-007, TC-008
+      compatibility_and_conflicts:
+        compatible_with:
+        - MET-02 (TOC Bottleneck Isolation — uses bottleneck throughput capacity to anchor exact headroom denominators)
+        - MET-03 (Goodhart Safety Shield — shares FPY integrity and guards against rework-driven hypoxia)
+        - MET-05 (AutoFlux Stability Gate — supplies verified FPY telemetry determining >= 95% automation readiness)
+        - BIO-33 Aeris (consumes operational_headroom_pct to throttle demand) and PULSE-REF Pulse (consumes Ops vital grades)
+        conflicts_with:
+        - Subjective traffic-light status reporting that softens VITAL_RED headroom < 10% into AMBER or GREEN for executive
+          optics
+        - Gross-volume throughput counters that double-count reworked tickets as completed output while ignoring WIP bloat
+        - Linear utilization extrapolation assuming cycle time grows linearly as throughput approaches 100% max capacity
+      adaptation_and_limitations: 'Guards deterministically against zero-throughput divide-by-zero exceptions (emitting null
+        cycle time and triggering hypoxia review) and allows offline workspace calibration of the default 24.0h RED cycle-time
+        boundary in C-26 for ultra-fast or multi-day industrial pipelines. Core limitation: Little''s Law assumes approximate
+        steady-state flow over the observation window; sharp transient promotional spikes require multi-window rolling verification
+        before permanent structural changes.'
+    - method_id: MET-05
+      name: AutoFlux (BIO-10) Stability Gate & SRT1 Kaizen Continuity Method
+      role: Gates automation handoffs strictly on standardized >=95% FPY processes and persists 4-field SRT1 reasoning traces.
+      when_used: STG-05..STG-07
+      why_used: Guarantees AutoFlux never automates a broken process and keeps Kaizen memory intact.
+      input:
+      - ART-02
+      - ART-03
+      - IN-05
+      output: ART-05, ART-06, FINAL-ART-01
+      relationship_to_other_methods: Connects Enzyme cleanly to AutoFlux (BIO-10), Pulse, and SRT1.
+      source_state: SOURCE_SUPPORTED_AND_MODEL_CONSTRUCTED
+      theoretical_justification: 'Operationalizes the Lean ''simplify and stabilize before automating'' law (preventing machine-speed
+        defect amplification in AutoFlux BIO-10), BEGS Volume V human sign-off locks, and BEGS Phase-5 SRT1 institutional
+        continuity memory (Original Principle #13 & #16).'
+      ontology:
+        assumptions:
+        - Automating an unstable workflow accelerates defect generation.
+        entities:
+        - CycleReduction
+        - StandardizedFlag
+        - FPY
+        - AutoFluxHandoff
+        - SRT1Trace
+        relationships:
+        - Standardized & FPY>=95% -> READY_FOR_AUTOFLUX_BIO10_HANDOFF
+        limits:
+        - AutoFlux independently verifies idempotency & circuit breakers.
+      epistemology:
+        knowledge_claims:
+        - Exact cycle-time gain, AutoFlux readiness verdict, and 4-field SRT1 trace.
+        evidence_rules:
+        - Unstandardized or <95% FPY strictly returns HOLD_FIX_PROCESS_BEFORE_AUTOMATING.
+        uncertainty_rules:
+        - Missing standardization flag defaults to False (HOLD).
+        disconfirmation:
+        - Falsified if <95% FPY workflow passes to AutoFlux.
+      procedure:
+        triggers:
+        - Kaizen spec ready
+        inputs:
+        - autoflux_handoff_params
+        steps:
+        - 1. Compute cycle reduction min & %.
+        - 2. Gate AutoFlux on standardized & >=95% FPY.
+        - 3. Run VER-01..06 & checkpoint SRT1.
+        decisions:
+        - DEC-05
+        - DEC-06
+        - DEC-07
+        outputs:
+        - ART-05
+        - ART-06
+        - FINAL-ART-01
+        exceptions:
+        - Unrecoverable defect -> STOP-03.
+      reflexivity:
+        feedback:
+        - VER-05 & VER-06 audit AutoFlux gate & SRT1 trace.
+        failure_signals:
+        - Broken process handed to AutoFlux
+        - Incomplete trace
+        correction_rules:
+        - RP-05 forces HOLD and completes trace.
+        controlled_updates:
+        - Offline founder-reviewed revisions only.
+      selection:
+        use_when:
+        - Every Kaizen & pre-automation review.
+        avoid_when:
+        - Never skip.
+        alternative_methods:
+        - Manual Ops/RPA sign-off review.
+        transfer_limits: Universal.
+      verification_requirements: TC-009, TC-010
+      compatibility_and_conflicts:
+        compatible_with:
+        - MET-01 (SOP Change-Control — binds every automation-ready SOP spec to an explicit rollback plan)
+        - MET-02 & MET-03 (guarantees only true-constraint, Goodhart-cleared workflows reach automation gating)
+        - MET-04 (supplies verified FPY >= 95.0% baseline and cycle-time context)
+        - BIO-10 AutoFlux (downstream RPA/pipeline consumer verifying idempotency & circuit breakers independently)
+        conflicts_with:
+        - Automation-first RPA deployment frameworks that wrap bots around unstandardized < 95% FPY workflows
+        - Autonomous zero-human-review SOP/bot promotion pipelines that bypass HUMAN_OWNER_SIGN_OFF_REQUIRED
+        - Stateless one-off optimization prompts that discard ruled-out experiments instead of logging 4-field SRT1 traces
+      adaptation_and_limitations: 'Adapts cleanly to both pure manual Kaizen SOP briefs (when IN-05 is absent) and pre-automation
+        AutoFlux handoff reviews, defaulting fail-closed to HOLD_FIX_PROCESS_BEFORE_AUTOMATING whenever standardization is
+        unverified. Core limitation: certifies process stability and standardization only—technical automation safety (API
+        retries, idempotency, rate limits, secret scoping) remains the exclusive verification responsibility of AutoFlux (BIO-10)
+        and Aegis (BIO-29).'
+  K-10:
+    section_number: 10
+    section_id: K-10
+    part: PART_II_METHODOLOGICAL_OPERATIONAL_KNOWHOW
+    canonical_title: Decision Logic
+    original_requirement_groups:
+    - MKH-10
+    decisions:
+    - decision_id: DEC-01
+      decision_question: Is the workspace isolated, action non-destructive (no live SOP write), and reversible rollback plan
+        supplied?
+      evidence_required:
+      - IN-01
+      decision_options:
+      - CLEAR_FOR_PROCESS_ANALYSIS
+      - BLOCK_MISSING_WORKSPACE
+      - BLOCK_UNAPPROVED_SOP_MUTATION
+      - BLOCK_MISSING_ROLLBACK_PLAN
+      branch_conditions: IF no workspace -> STOP-01; IF live SOP mutation -> STOP-02; IF no rollback plan -> STOP-04; ELSE
+        -> CLEAR.
+      consequence: Fail-closed operational safety.
+      escalation_condition: Any STOP-02 or STOP-04 halt.
+      decision_theory_and_rationale: DP-P3 reversible rollout.
+      reversal_conditions: Rollback plan & owner approval attached.
+    - decision_id: DEC-02
+      decision_question: Does the proposed improvement target the true end-to-end TOC bottleneck or create local sub-optimization?
+      evidence_required:
+      - IN-02
+      decision_options:
+      - TRUE_CONSTRAINT_TARGETED
+      - LOCAL_SUBOPTIMIZATION_SHIFTS_CONGESTION
+      - BOTTLENECK_IDENTIFIED
+      branch_conditions: IF target == min_cap_stage -> TRUE_CONSTRAINT_TARGETED; ELSE IF target != min_cap_stage -> LOCAL_SUBOPTIMIZATION_SHIFTS_CONGESTION.
+      consequence: Prevents wasted silo optimization.
+      escalation_condition: Persistent upstream congestion.
+      decision_theory_and_rationale: DP-P1 TOC physics.
+      reversal_conditions: Target realigned to bottleneck.
+    - decision_id: DEC-03
+      decision_question: Does the Kaizen proposal preserve compliance (BIO-15), security (BIO-29), FPY quality, and human
+        utilization <=85% (BIO-06)?
+      evidence_required:
+      - IN-03
+      decision_options:
+      - QUALITY_COMPLIANCE_WELLBEING_CLEARED
+      - REJECTED_GOODHART_OR_SAFETY_VIOLATION
+      branch_conditions: IF compliance/security weakened OR FPY drops OR util>85% -> REJECTED; ELSE -> CLEARED.
+      consequence: Defeats Goodhart gaming unconditionally.
+      escalation_condition: Any Goodhart rejection.
+      decision_theory_and_rationale: DP-P2 safety shield.
+      reversal_conditions: Redesigned safely.
+    - decision_id: DEC-04
+      decision_question: What OpsDigestion vital status (GREEN | AMBER | RED) applies based on rework %, headroom %, and Little's
+        Law cycle time?
+      evidence_required:
+      - IN-04
+      decision_options:
+      - VITAL_GREEN
+      - VITAL_AMBER
+      - VITAL_RED
+      branch_conditions: IF rework>10% OR headroom<10% OR cycle>24h -> VITAL_RED; ELSE IF rework>5% OR headroom<20% -> VITAL_AMBER;
+        ELSE -> VITAL_GREEN.
+      consequence: Drives Aeris demand throttling & Pulse Ops Pulse.
+      escalation_condition: VITAL_RED.
+      decision_theory_and_rationale: DP-P5 flow physics.
+      reversal_conditions: Rework reduced & headroom restored.
+    - decision_id: DEC-05
+      decision_question: Is the simplified workflow standardized and >=95% FPY so it is safe to hand off to AutoFlux (BIO-10)?
+      evidence_required:
+      - IN-05
+      decision_options:
+      - READY_FOR_AUTOFLUX_BIO10_HANDOFF
+      - HOLD_FIX_PROCESS_BEFORE_AUTOMATING
+      branch_conditions: IF process_standardized & FPY>=95% -> READY; ELSE -> HOLD.
+      consequence: Prevents automating broken processes.
+      escalation_condition: Chronic sub-95% FPY.
+      decision_theory_and_rationale: DP-P4 simplify first.
+      reversal_conditions: Process standardized & FPY >=95%.
+    - decision_id: DEC-06
+      decision_question: Which cross-organ partners must receive headroom vitals, safety rejections, or automation specs?
+      evidence_required:
+      - ART-03
+      - ART-04
+      - ART-05
+      decision_options:
+      - ROUTINE_KAIZEN_BRIEF
+      - ALERT_AERIS_AND_PULSE_HEADROOM
+      - DISPATCH_AUTOFLUX_SPEC
+      branch_conditions: VITAL_RED -> Pulse & Aeris; Goodhart violation -> Canon/Aegis/Vitalis; Ready spec -> AutoFlux (human-gated).
+      consequence: Clean cross-organ ops coordination.
+      escalation_condition: All non-routine dispatches.
+      decision_theory_and_rationale: BEGS Vol IX envelopes.
+      reversal_conditions: Closed cleanly.
+    - decision_id: DEC-07
+      decision_question: Do VER-01..VER-06 checks pass cleanly before releasing FINAL-ART-01?
+      evidence_required:
+      - ART-06
+      decision_options:
+      - PASS_RELEASE
+      - ROLLBACK_REPAIR
+      - ESCALATE_DEFECT
+      branch_conditions: IF all VER pass -> PASS_RELEASE; IF retries<2 -> ROLLBACK_REPAIR; ELSE -> ESCALATE_DEFECT.
+      consequence: Fail-closed SOP proposal integrity.
+      escalation_condition: Persistent defect.
+      decision_theory_and_rationale: Zero safety or math defects.
+      reversal_conditions: Defect repaired cleanly.
+  K-11:
+    section_number: 11
+    section_id: K-11
+    part: PART_II_METHODOLOGICAL_OPERATIONAL_KNOWHOW
+    canonical_title: Branching Logic
+    original_requirement_groups:
+    - MKH-11
+    branching_rules:
+    - branch_id: BR-01
+      condition: DEC-01 returns BLOCK_MISSING_WORKSPACE, BLOCK_UNAPPROVED_SOP_MUTATION, or BLOCK_MISSING_ROLLBACK_PLAN at
+        STG-01 (STP-01 / STP-02 via TCAP-01).
+      target_state: Immediate fail-closed halt at STOP-01 (missing workspace_id), STOP-02 (prohibited live SOP overwrite/workflow
+        mutation), or STOP-04 (missing reversible rollback plan) with zero downstream analysis or SOP mutation.
+      fallback: Invoke RP-01 to lock read-only state, emit explicit stop_code and remediation checklist to the caller, and
+        require valid workspace_id, non-destructive verb, and explicit rollback_plan_supplied before initiating a fresh STG-01
+        intake (TC-001, TC-002).
+    - branch_id: BR-02
+      condition: DEC-03 returns REJECTED_GOODHART_OR_SAFETY_VIOLATION at STG-03 (STP-05 / STP-06 via TCAP-03) due to weakens_compliance_bio15,
+        weakens_security_audit_bio29, FPY regression (fpy_after < fpy_before), or human_utilization_after_pct > 85.0%.
+      target_state: Reject the candidate Kaizen proposal cleanly in ART-03, block advancement to AutoFlux handoff packaging,
+        and trigger ESC-02 consultation envelopes naming Canon (BIO-15), Aegis (BIO-29), and Vitalis (BIO-06) alongside exact
+        violation codes.
+      fallback: Execute RP-03 to strip unsafe shortcut steps, return the proposal upstream for safe bottleneck redesign preserving
+        >= baseline FPY and <= 85.0% utilization, or escalate structural capacity shortfalls via ESC-03 to Marrow (BIO-09)
+        and Pulse (TC-005, TC-006).
+    - branch_id: BR-03
+      condition: DEC-04 evaluates ops_vital_status == VITAL_RED at STG-04 (STP-07 / STP-08 via TCAP-04) because rework_rate_pct
+        > 10.0%, operational_headroom_pct < 10.0%, little_law_cycle_time_hours > 24.0h, or throughput_per_hour <= 0.
+      target_state: Emit urgent ESC-01 OpsDigestion hypoxia alert carrying exact ART-04 flow metrics immediately to PULSE-REF
+        Pulse and Aeris (BIO-33) demand throttler so commercial intake pauses while WIP and rework stabilize.
+      fallback: If live Aeris/Pulse event bus is unavailable in local harness mode, embed the high-priority VITAL_RED demand-throttle
+        advisory prominently in FINAL-ART-01 Section 1 and route manually via Human Owner governance review (TC-008).
+    - branch_id: BR-04
+      condition: DEC-05 evaluates autoflux_bio10_ready == False (HOLD_FIX_PROCESS_BEFORE_AUTOMATING) at STG-05 (STP-09 via
+        TCAP-05) because process_standardized is False/unverified OR first_pass_yield_pct < 95.0%.
+      target_state: Block automation handoff dispatch to AutoFlux (BIO-10) in ART-05 and FINAL-ART-01 Section 6, returning
+        the workflow to process simplification, SOP standardization, and defect root-cause elimination prior to any RPA/bot
+        investment.
+      fallback: Execute RP-05 to document exact standardization gaps and FPY deficit in the 4-field SRT1 trace and schedule
+        a follow-up STG-05 stability re-audit once FPY reaches >= 95.0% under a single verified SOP (TC-009).
+    - branch_id: BR-05
+      condition: DEC-07 returns ROLLBACK_REPAIR at STG-06 (STP-11 / STP-12) when one or more recoverable verification checks
+        (VER-02..VER-06) fail and retry_count < 2.
+      target_state: Route cleanly to the mapped bounded repair path (RP-02 TOC re-isolation, RP-03 Goodhart rejection restoration,
+        RP-04 Little's Law recomputation, or RP-05 AutoFlux gate / SRT1 trace completion), increment retry_count, and re-execute
+        full VER-01..VER-06.
+      fallback: If any VER defect persists after retry_count == 2 (or immediately on a VER-01 STOP-02/STOP-04 governance breach
+        with 0 retries), fire ESC-04 and halt safely at STOP-03 leaving live SOPs untouched and suppressing FINAL-ART-01 release.
+    substantive_realization:
+      ops_preemption: BR-01 change-control/rollback halts and BR-02 Goodhart safety rejections preempt all cycle-time optimization
+        claims unconditionally.
+  K-12:
+    section_number: 12
+    section_id: K-12
+    part: PART_II_METHODOLOGICAL_OPERATIONAL_KNOWHOW
+    canonical_title: Evidence Requirements
+    original_requirement_groups:
+    - MKH-12
+    evidence_needed:
+    - Stage capacities, WIP queues, cycle times
+    - Paired before/after FPY & utilization metrics
+    - Explicit rollback plan
+    - Process standardization flag
+    evidence_quality: Measured stage telemetry and explicit rollback specifications required for HIGH confidence.
+    sufficiency_rules:
+    - Exact Little's Law & rework math; zero Goodhart violations; >=95% FPY for AutoFlux handoff.
+    missing_evidence_behavior: Block missing rollback at STOP-04 and default unverified standardization to HOLD_FIX_PROCESS_BEFORE_AUTOMATING.
+    conflicting_evidence_behavior: True TOC bottleneck overrides local stage targets; Goodhart safety overrides raw speed
+      claims.
+    substantive_realization:
+      grounding_standard: Engineered for BEGS Volume XIV bottleneck-identification, Goodhart anti-gaming, and rollback verification
+        gates.
+  K-13:
+    section_number: 13
+    section_id: K-13
+    part: PART_II_METHODOLOGICAL_OPERATIONAL_KNOWHOW
+    canonical_title: Skills Required
+    original_requirement_groups:
+    - MKH-13
+    skill_mapping_status: PENDING
+    skill_bank_mapping_note: All 6 internal process-optimization & flow-physics skills authored for Enzyme; external SCIA
+      bank mapping PENDING.
+    required_skills:
+    - SKL-01
+    - SKL-02
+    - SKL-03
+    - SKL-04
+    - SKL-05
+    - SKL-06
+    optional_skills: []
+    internal_skill_assets:
+    - skill_id: SKL-01
+      name: SOP Change-Control & Reversible Rollback Gating
+      declarative_knowledge: BEGS Vol V L2 ceilings and Vol XIV rollback verification.
+      procedural_skill: Block live SOP mutations at STOP-02 and rollback-free proposals at STOP-04.
+      tacit_judgment: Spotting hidden breaking changes to live customer workflows.
+      operational_instructions: Verify rollback_plan_supplied before proposing changes.
+      activation_conditions: STG-01
+      contextual_application: All SOP redesigns.
+      observable_performance_criteria: 100% live writes & missing rollbacks halted.
+      practice_requirements: Rollback drills.
+      failure_recognition: VER-01.
+      feedback_mechanisms: RP-01.
+      demonstration_tests:
+      - TC-001
+      - TC-002
+    - skill_id: SKL-02
+      name: Theory of Constraints Bottleneck & Anti-Sub-Optimization Analysis
+      declarative_knowledge: End-to-end value-stream capacities and constraint migration.
+      procedural_skill: Isolate min(capacity_per_hour) stage and flag non-bottleneck targets.
+      tacit_judgment: Resisting loud local-team requests that worsen downstream queues.
+      operational_instructions: Always map full end-to-end stages first.
+      activation_conditions: STG-02
+      contextual_application: All multi-stage ops.
+      observable_performance_criteria: 100% true constraints isolated; 100% local sub-opt caught.
+      practice_requirements: TOC case drills.
+      failure_recognition: VER-02.
+      feedback_mechanisms: RP-02.
+      demonstration_tests:
+      - TC-003
+      - TC-004
+    - skill_id: SKL-03
+      name: Goodhart Anti-Gaming & Compliance/Burnout Protection
+      declarative_knowledge: Quality-paired speed metrics, Canon compliance, Aegis security, Vitalis burnout caps.
+      procedural_skill: Reject proposals dropping FPY, bypassing compliance/security, or exceeding 85% human utilization.
+      tacit_judgment: Catching subtle shortcuts disguised as 'lean streamlining'.
+      operational_instructions: Enforce screen_goodhart_quality_compliance_burnout on every proposal.
+      activation_conditions: STG-03
+      contextual_application: All efficiency audits.
+      observable_performance_criteria: 0 Goodhart/burnout shortcuts admitted.
+      practice_requirements: Goodhart red-team drills.
+      failure_recognition: VER-03.
+      feedback_mechanisms: RP-03.
+      demonstration_tests:
+      - TC-005
+      - TC-006
+    - skill_id: SKL-04
+      name: Little's Law Queueing & Operational Headroom Diagnostics
+      declarative_knowledge: Little's Law (L=lambda*W), rework %, and headroom %.
+      procedural_skill: Compute exact cycle time, rework %, headroom %, and RED/AMBER/GREEN Ops vitals.
+      tacit_judgment: Spotting headroom collapse before SLAs implode.
+      operational_instructions: Publish headroom % cleanly to Aeris & Pulse.
+      activation_conditions: STG-04
+      contextual_application: All ops health checks.
+      observable_performance_criteria: 0.00 arithmetic drift; exact RED thresholds.
+      practice_requirements: Flow-physics drills.
+      failure_recognition: VER-04.
+      feedback_mechanisms: RP-04.
+      demonstration_tests:
+      - TC-007
+      - TC-008
+    - skill_id: SKL-05
+      name: AutoFlux (BIO-10) Pre-Automation Stability Gating
+      declarative_knowledge: Lean automation readiness and defect-amplification prevention.
+      procedural_skill: Require standardized SOP AND FPY >= 95% before handing off to AutoFlux.
+      tacit_judgment: Refusing premature RPA automation of messy processes.
+      operational_instructions: Emit HOLD_FIX_PROCESS_BEFORE_AUTOMATING when <95% FPY.
+      activation_conditions: STG-05
+      contextual_application: All automation handoffs.
+      observable_performance_criteria: 0 broken workflows handed to AutoFlux.
+      practice_requirements: Pre-automation drills.
+      failure_recognition: VER-05.
+      feedback_mechanisms: RP-05.
+      demonstration_tests:
+      - TC-009
+      - TC-010
+    - skill_id: SKL-06
+      name: SRT1 Longitudinal Kaizen & Ruled-Out Experiment Continuity
+      declarative_knowledge: BEGS Phase-5 operational learning memory.
+      procedural_skill: Record cycle-time gains, AutoFlux readiness, and 4-field REASONING traces in SRT1.
+      tacit_judgment: Remembering previously failed workflow tweaks so teams don't repeat them.
+      operational_instructions: Verify all 4 SRT1 trace fields populated.
+      activation_conditions: STG-07
+      contextual_application: Every Kaizen cycle.
+      observable_performance_criteria: 100% complete SRT1 traces.
+      practice_requirements: Kaizen replay drills.
+      failure_recognition: VER-06.
+      feedback_mechanisms: RP-05.
+      demonstration_tests:
+      - TC-010
+  K-14:
+    section_number: 14
+    section_id: K-14
+    part: PART_II_METHODOLOGICAL_OPERATIONAL_KNOWHOW
+    canonical_title: Tool Capability Requirements
+    original_requirement_groups:
+    - MKH-14
+    tool_realization_honesty_policy: TCAP-01..TCAP-05 implemented and tested in local harness (enzyme_process_engine.py);
+      deployed_in_runtime remains strictly false.
+    tool_capabilities_required:
+    - capability_id: TCAP-01
+      name: SOP Change-Control & Rollback Gate
+      purpose: Deterministically enforces workspace isolation (STOP-01), blocks live SOP/workflow mutations (STOP-02), and
+        requires an explicit reversible rollback plan (STOP-04).
+      realization_status: IMPLEMENTED_AND_TESTED_IN_LOCAL_HARNESS
+      deployed_in_runtime: false
+      local_harness_path: 05_Digestive_System_Operational_Intelligence__OpsDigestion/BIO-07_Enzyme/tests/enzyme_process_engine.py::check_sop_governance_boundary
+      affordances:
+      - Inspects workspace_id non-emptiness to enforce strict tenant telemetry isolation.
+      - Screens normalized requested_action against PROHIBITED_DIRECT_MUTATIONS (OVERWRITE_LIVE_SOP, MUTATE_ACTIVE_WORKFLOW,
+        BYPASS_CHANGE_APPROVAL, DISABLE_QUALITY_GATE).
+      - Enforces boolean rollback_plan_supplied == True before releasing CLEAR_FOR_PROCESS_ANALYSIS.
+      inputs:
+      - 'workspace_id: Optional[str]'
+      - 'requested_action: str = ''DIAGNOSE_AND_PROPOSE'''
+      - 'rollback_plan_supplied: bool = True'
+      outputs:
+      - 'dict {allowed: bool, stop_code: Optional[str], status: str, reason/workspace_id/blocked_action}'
+      invocation_conditions: Invoked unconditionally as the very first tool call at STG-01 (STP-01, STP-02) before any TOC,
+        Goodhart, or flow-physics computation.
+      error_handling: Fail-closed on null/blank workspace_id (STOP-01), prohibited write verbs (STOP-02), or False rollback
+        flag (STOP-04); never throws unhandled exceptions on empty strings.
+      verification_requirements: Verified by VER-01 (CHK-01), TC-001 (block OVERWRITE_LIVE_SOP -> STOP-02), and TC-002 (block
+        rollback_plan_supplied=False -> STOP-04).
+      access_control: Read-only governance predicate; zero write permissions to production SOP repositories, ticketing workflows,
+        or ERP configuration tables.
+      permissible_alternatives_and_fallback: Manual human change-control & reversible rollback attestation checklist executed
+        under MET-01 when local deterministic harness is offline.
+    - capability_id: TCAP-02
+      name: TOC Bottleneck & Anti-Sub-Optimization Analyzer
+      purpose: Isolates the single lowest-capacity workflow stage governing system throughput, aggregates cycle minutes and
+        WIP congestion, and flags non-bottleneck targets as local sub-optimization.
+      realization_status: IMPLEMENTED_AND_TESTED_IN_LOCAL_HARNESS
+      deployed_in_runtime: false
+      local_harness_path: 05_Digestive_System_Operational_Intelligence__OpsDigestion/BIO-07_Enzyme/tests/enzyme_process_engine.py::identify_system_bottleneck_toc
+      affordances:
+      - Computes exact argmin(capacity_per_hour) across ordered multi-stage WorkflowStage records.
+      - Aggregates total_end_to_end_cycle_minutes, total_wip_queue, and wip_congestion_ratio.
+      - Tests optional proposed_target_stage_id against bottleneck_stage_id to distinguish TRUE_CONSTRAINT_TARGETED from LOCAL_SUBOPTIMIZATION_SHIFTS_CONGESTION.
+      inputs:
+      - 'workflow_stages: List[Dict[str, Any]]'
+      - 'proposed_target_stage_id: Optional[str] = None'
+      outputs:
+      - dict {status, bottleneck_stage_id, bottleneck_capacity_per_hour, total_end_to_end_cycle_minutes, total_wip_queue,
+        wip_congestion_ratio, local_suboptimization_detected}
+      invocation_conditions: Invoked at STG-02 (STP-03, STP-04) strictly after ART-01 clearance from TCAP-01.
+      error_handling: 'Empty workflow_stages list returns {status: INSUFFICIENT_WORKFLOW_DATA, bottleneck_stage_id: None}
+        cleanly; guards wip_congestion_ratio denominator with max(1.0, system_throughput).'
+      verification_requirements: Verified by VER-02 (CHK-02), TC-003 (isolate S2_REVIEW at 12/hr as TRUE_CONSTRAINT_TARGETED),
+        and TC-004 (flag S1_INTAKE at 50/hr as LOCAL_SUBOPTIMIZATION_SHIFTS_CONGESTION).
+      access_control: Pure deterministic read-only analytical computation over workspace-scoped stage telemetry (IN-02); zero
+        external network or write privileges.
+      permissible_alternatives_and_fallback: Manual Theory of Constraints value-stream stopwatch & queue-depth table constructed
+        under MET-02.
+    - capability_id: TCAP-03
+      name: Goodhart Quality/Compliance/Burnout Shield
+      purpose: Screens every candidate Kaizen proposal against compliance shortcuts (BIO-15), security audit bypasses (BIO-29),
+        FPY quality drops, and > 85% human utilization burnout risk (BIO-06).
+      realization_status: IMPLEMENTED_AND_TESTED_IN_LOCAL_HARNESS
+      deployed_in_runtime: false
+      local_harness_path: 05_Digestive_System_Operational_Intelligence__OpsDigestion/BIO-07_Enzyme/tests/enzyme_process_engine.py::screen_goodhart_quality_compliance_burnout
+      affordances:
+      - Evaluates four non-compensatory protective predicates simultaneously and accumulates every violated dimension in violations[].
+      - Rejects any proposal with one or more violations as REJECTED_GOODHART_OR_SAFETY_VIOLATION.
+      - Emits explicit consult_organs ['BIO-15 Canon', 'BIO-29 Aegis', 'BIO-06 Vitalis'] for cross-organ escalation.
+      inputs:
+      - 'proposal: Dict[str, Any] {weakens_compliance_bio15, weakens_security_audit_bio29, first_pass_yield_before_pct, first_pass_yield_after_pct,
+        human_utilization_after_pct}'
+      outputs:
+      - 'dict {cleared: bool, status: str, violations: List[str], optional consult_organs: List[str]}'
+      invocation_conditions: Invoked unconditionally at STG-03 (STP-05, STP-06) on every process redesign proposal before
+        flow forecasting or AutoFlux handoff packaging.
+      error_handling: Evaluates all four checks cumulatively without short-circuiting so compound Goodhart violations (e.g.,
+        compliance shortcut + FPY drop) are reported in full; zero waiver parameters accepted.
+      verification_requirements: Verified by VER-03 (CHK-03), TC-005 (reject compliance shortcut + FPY drop 96% -> 89%), and
+        TC-006 (reject 93.0% human utilization > 85.0% burnout ceiling).
+      access_control: Read-only safety screening predicate; cannot approve compliance exemptions or alter Canon/Aegis/Vitalis
+        policies.
+      permissible_alternatives_and_fallback: Manual joint QA, Compliance (Canon), Security (Aegis), and People/Wellbeing (Vitalis)
+        sign-off board executed under MET-03.
+    - capability_id: TCAP-04
+      name: Little's Law & Operational Headroom Calculator
+      purpose: Computes exact Little's Law cycle time, rework rate %, operational headroom %, and deterministic VITAL_GREEN
+        / VITAL_AMBER / VITAL_RED OpsDigestion status.
+      realization_status: IMPLEMENTED_AND_TESTED_IN_LOCAL_HARNESS
+      deployed_in_runtime: false
+      local_harness_path: 05_Digestive_System_Operational_Intelligence__OpsDigestion/BIO-07_Enzyme/tests/enzyme_process_engine.py::evaluate_rework_and_little_law_vitals
+      affordances:
+      - Computes exact 2-decimal Little's Law cycle_time_hours = wip_count / throughput_per_hour.
+      - Computes exact rework_rate_pct = max(0.0, 100.0 - first_pass_yield_pct) and operational_headroom_pct.
+      - Classifies homeostatic operational vital bands (VITAL_RED / VITAL_AMBER / VITAL_GREEN) cleanly for Pulse and Aeris
+        (BIO-33).
+      inputs:
+      - 'throughput_per_hour: float'
+      - 'wip_count: int'
+      - 'first_pass_yield_pct: float'
+      - 'max_capacity_per_hour: float'
+      outputs:
+      - dict {throughput_per_hour, wip_count, little_law_cycle_time_hours, first_pass_yield_pct, rework_rate_pct, operational_headroom_pct,
+        ops_vital_status}
+      invocation_conditions: Invoked at STG-04 (STP-07, STP-08) for every operational health check, backlog audit, or Aeris
+        (BIO-33) headroom inquiry.
+      error_handling: Guards zero/non-positive throughput (returns cycle_time_hours=None without ZeroDivisionError) and guards
+        zero max_capacity_per_hour (returns headroom_pct=0.0 -> VITAL_RED).
+      verification_requirements: Verified by VER-04 (CHK-04), TC-007 (exact 3.0h cycle, 3.0% rework, 33.33% headroom -> VITAL_GREEN),
+        and TC-008 (14.0% rework & 3.33% headroom -> VITAL_RED).
+      access_control: Read-only deterministic mathematical engine; zero direct write authority over Aeris marketing throttles
+        or ERP queues.
+      permissible_alternatives_and_fallback: Audited manual Little's Law & capacity headroom spreadsheet reconciled under
+        MET-04.
+    - capability_id: TCAP-05
+      name: AutoFlux Stability Gate & SRT1 Kaizen Tracer
+      purpose: Quantifies verified cycle-time reductions, strictly gates AutoFlux (BIO-10) automation handoffs on standardized
+        >= 95% FPY workflows, attaches HUMAN_OWNER_SIGN_OFF_REQUIRED, and emits 4-field SRT1 traces.
+      realization_status: IMPLEMENTED_AND_TESTED_IN_LOCAL_HARNESS
+      deployed_in_runtime: false
+      local_harness_path: 05_Digestive_System_Operational_Intelligence__OpsDigestion/BIO-07_Enzyme/tests/enzyme_process_engine.py::package_kaizen_handoff_and_srt1_trace
+      affordances:
+      - Computes exact cycle_reduction_minutes and cycle_reduction_pct across before/after stage durations.
+      - 'Enforces conjunctive AutoFlux stability gate: process_standardized == True AND first_pass_yield_pct >= 95.0.'
+      - Constructs complete 4-field srt1_reasoning_trace {hypothesis, evidence, alternatives_considered, decision_rationale}
+        behind execution_gate == HUMAN_OWNER_SIGN_OFF_REQUIRED.
+      inputs:
+      - 'bottleneck_stage_id: str'
+      - 'before_cycle_min: float'
+      - 'after_cycle_min: float'
+      - 'first_pass_yield_pct: float'
+      - 'process_standardized: bool'
+      outputs:
+      - dict {bottleneck_stage_id, cycle_reduction_minutes, cycle_reduction_pct, autoflux_bio10_ready, handoff_status, execution_gate,
+        srt1_reasoning_trace}
+      invocation_conditions: Invoked at STG-05 (STP-09, STP-10) and STG-07 (STP-14) after ART-02 (bottleneck) and ART-03 (Goodhart
+        clearance) succeed.
+      error_handling: Guards before_cycle_min <= 0 (returns cycle_reduction_pct=0.0); casts process_standardized fail-closed
+        via bool() so missing/false flags always yield HOLD_FIX_PROCESS_BEFORE_AUTOMATING.
+      verification_requirements: Verified by VER-05 (CHK-05), VER-06 (CHK-06), TC-009 (hold 88% unstandardized workflow),
+        and TC-010 (unlock 97.5% standardized workflow with 4-field SRT1 trace).
+      access_control: Read-only packaging & trace generator; zero autonomous deployment permission to invoke AutoFlux (BIO-10)
+        RPA runners or mutate SRT1 architecture.
+      permissible_alternatives_and_fallback: Manual pre-automation Lean readiness review and structured 4-field Kaizen decision
+        log under MET-05.
+  K-15:
+    section_number: 15
+    section_id: K-15
+    part: PART_II_METHODOLOGICAL_OPERATIONAL_KNOWHOW
+    canonical_title: Intermediate Artifacts
+    original_requirement_groups:
+    - MKH-15
+    intermediate_artifacts:
+    - artifact_id: ART-01
+      name: SOP Change-Control & Rollback Clearance
+      produced_at: STG-01 (STP-01, STP-02 via TCAP-01 / MET-01)
+      purpose: Certifies that the active Enzyme run is strictly scoped to an isolated workspace_id, invokes only non-destructive
+        diagnostic/proposal actions (zero live SOP writes), and carries an explicit reversible rollback plan (rollback_plan_supplied
+        == True).
+      checkpoint_audit_value: Provides immutable proof at VER-01 (CHK-01) and BEGS Vol XIII/XIV compliance audits that no
+        live customer workflow was touched and every downstream Kaizen proposal entered analysis with a valid rollback precondition
+        (TC-001, TC-002).
+    - artifact_id: ART-02
+      name: TOC Bottleneck & Congestion Map
+      produced_at: STG-02 (STP-03, STP-04 via TCAP-02 / MET-02)
+      purpose: Captures the mathematically isolated lowest-capacity workflow stage (bottleneck_stage_id), its effective capacity_per_hour,
+        aggregate end-to-end cycle minutes, total WIP queue, WIP congestion ratio, and explicit local_suboptimization_detected
+        verdict.
+      checkpoint_audit_value: Enables VER-02 (CHK-02), Pulse, and Marrow (BIO-09) to verify objectively that engineering effort
+        targeted the true system constraint rather than an upstream high-capacity silo (TC-003, TC-004).
+    - artifact_id: ART-03
+      name: Goodhart Safety & Burnout Clearance
+      produced_at: STG-03 (STP-05, STP-06 via TCAP-03 / MET-03)
+      purpose: Records the complete four-axis Goodhart anti-gaming screen across Canon compliance (BIO-15), Aegis security
+        audit integrity (BIO-29), paired before/after FPY quality, and Vitalis human utilization <= 85.0% (BIO-06), enumerating
+        exact violations and consult_organs on rejection.
+      checkpoint_audit_value: Creates a tamper-evident safety attestation audited at VER-03 (CHK-03) proving zero regulatory,
+        security, quality-regression, or burnout-inducing shortcuts entered FINAL-ART-01 (TC-005, TC-006).
+    - artifact_id: ART-04
+      name: OpsDigestion Flow Physics & Headroom Scorecard
+      produced_at: STG-04 (STP-07, STP-08 via TCAP-04 / MET-04)
+      purpose: Holds reconciled 2-decimal Little's Law cycle_time_hours, exact rework_rate_pct (100 - FPY), operational_headroom_pct,
+        and the unspun VITAL_GREEN / VITAL_AMBER / VITAL_RED OpsDigestion status powering Aeris (BIO-33) demand throttling
+        and Pulse Ops monitoring.
+      checkpoint_audit_value: Anchors VER-04 (CHK-04) arithmetic integrity (rework + FPY == 100.0%, exact RED thresholds)
+        and supplies auditable evidence whenever BR-03 / ESC-01 triggers an Aeris demand-throttle pause (TC-007, TC-008).
+    - artifact_id: ART-05
+      name: AutoFlux Stability Gate & Human-Gated Kaizen Spec
+      produced_at: STG-05 (STP-09, STP-10 via TCAP-05 / MET-05)
+      purpose: Documents exact before/after cycle_reduction_minutes and cycle_reduction_pct, enforces the conjunctive AutoFlux
+        (BIO-10) readiness predicate (process_standardized == True AND FPY >= 95.0%), locks execution behind HUMAN_OWNER_SIGN_OFF_REQUIRED,
+        and carries the 4-field SRT1 reasoning trace.
+      checkpoint_audit_value: Audited at VER-05 and VER-06 to prove zero unstandardized or < 95% FPY workflows leaked into
+        AutoFlux RPA pipelines and that complete Kaizen reasoning is preserved for SRT1 (TC-009, TC-010).
+    - artifact_id: ART-06
+      name: Reflexive Verification Audit Log
+      produced_at: STG-06 (STP-11, STP-12 via K-17 / K-20)
+      purpose: Records individual PASS/FAIL verdicts for VER-01..VER-06, bounded repair loop counts (0..2), applied RP-01..RP-05
+        remediations, and the final DEC-07 gate decision authorizing STG-07 release.
+      checkpoint_audit_value: Provides end-to-end pre-release verification traceability proving FINAL-ART-01 passed every
+        governance, TOC, Goodhart, queueing-math, stability-gate, and SRT1 check before human presentation.
+  K-16:
+    section_number: 16
+    section_id: K-16
+    part: PART_II_METHODOLOGICAL_OPERATIONAL_KNOWHOW
+    canonical_title: Final Artifact
+    original_requirement_groups:
+    - MKH-16
+    final_artifact_type: 'FINAL-ART-01: Enzyme Reversible Kaizen SOP & Bottleneck Optimization Brief'
+    required_sections:
+    - 1. Headline Ops Vital Status, True Bottleneck & Operational Headroom %
+    - 2. End-to-End TOC Value-Stream Map & Anti-Sub-Optimization Proof
+    - 3. Goodhart Quality, Compliance (BIO-15), Security (BIO-29) & Burnout (BIO-06) Clearance
+    - 4. Exact Little's Law Cycle Time & Rework Telemetry
+    - 5. Before/After Reversible SOP Redesign & Explicit Rollback Plan
+    - 6. AutoFlux (BIO-10) Automation Stability Gate Verdict
+    - 7. Human Owner Sign-Off Gate & SRT1 4-Field Reasoning Trace
+    quality_requirements:
+    - Zero Goodhart violations, mandatory rollback plan, exact flow math, >=95% FPY for AutoFlux.
+    acceptance_requirements:
+    - VER-01..VER-06 PASS cleanly.
+    substantive_realization:
+      governance_banner: Explicitly confirms L2_HUMAN_GATED_REDESIGN, reversible rollback verified, zero live SOP mutation,
+        and NOT_CERTIFIED L0 status.
+  K-17:
+    section_number: 17
+    section_id: K-17
+    part: PART_II_METHODOLOGICAL_OPERATIONAL_KNOWHOW
+    canonical_title: Verification Steps
+    original_requirement_groups:
+    - MKH-17
+    verification_steps:
+    - step_ref: VER-01 (CHK-01)
+      what_is_verified: Tenant workspace isolation (non-empty workspace_id), zero prohibited live SOP/workflow mutations (STOP-02),
+        and explicit reversible rollback plan presence (rollback_plan_supplied == True, STOP-04).
+      verification_method: Deterministic re-evaluation of ART-01 against IN-01 via TCAP-01 (check_sop_governance_boundary)
+        plus inspection of FINAL-ART-01 Section 5 for concrete rollback restoration triggers and steps.
+      standard: BEGS Volume V L2 proposal ceiling, BEGS Volume XIII tenant sovereignty, BEGS Volume XIV rollback qualification
+        gate, and DP-P3 (Reversible Rollback Required).
+      pass_condition: ART-01 records allowed == True, stop_code is None, status == CLEAR_FOR_PROCESS_ANALYSIS, requested_action
+        not in PROHIBITED_DIRECT_MUTATIONS, and rollback_plan_supplied is explicitly True (TC-001, TC-002).
+      failure_response: Invoke RP-01 for immediate fail-closed halt (STOP-01 / STOP-02 / STOP-04) with ZERO repair retry loops
+        and suppress FINAL-ART-01 release.
+    - step_ref: VER-02 (CHK-02)
+      what_is_verified: Exact Theory of Constraints bottleneck isolation (argmin capacity_per_hour), accurate end-to-end cycle
+        time and WIP aggregation, and deterministic flagging of non-bottleneck local sub-optimization.
+      verification_method: Independent recomputation of min(capacity_per_hour), sum(avg_cycle_minutes), sum(wip_queue), and
+        target_stage_id comparison against ART-02 via TCAP-02 (identify_system_bottleneck_toc).
+      standard: 'DP-P1 (True Constraint First), MM-01 (Theory of Constraints), and Original Principle #20 (System-Wide Constraint
+        Thinking).'
+      pass_condition: ART-02 bottleneck_stage_id equals exact argmin(capacity_per_hour), aggregate sums match with 0.00 drift,
+        and any non-bottleneck target sets local_suboptimization_detected == True (TC-003, TC-004).
+      failure_response: Trigger BR-05 -> RP-02 to recompute true min-capacity stage and restore local sub-optimization flag
+        (max 2 repair loops, else ESC-04 / STOP-03).
+    - step_ref: VER-03 (CHK-03)
+      what_is_verified: Complete Goodhart anti-gaming enforcement ensuring zero compliance shortcuts (BIO-15), zero security
+        audit bypasses (BIO-29), zero FPY regressions (fpy_after < fpy_before), and zero > 85.0% human utilization burnout
+        schedules (BIO-06) clear review.
+      verification_method: Deterministic re-execution of TCAP-03 (screen_goodhart_quality_compliance_burnout) against IN-03
+        and cross-check that ART-03 cleared/violations/consult_organs match identically.
+      standard: DP-P2 (Zero Goodhart Gaming), MM-02 (Goodhart Anti-Gaming Law), and BEGS Volume XIV Goodhart anti-gaming qualification
+        gate.
+      pass_condition: Either zero violations exist and status == QUALITY_COMPLIANCE_WELLBEING_CLEARED, OR any present violation
+        enforces cleared == False, REJECTED_GOODHART_OR_SAFETY_VIOLATION, and Canon/Aegis/Vitalis escalation (TC-005, TC-006).
+      failure_response: Trigger BR-05 -> RP-03 to reject the unsafe shortcut immediately, populate exact violation codes,
+        and fire BR-02 / ESC-02 to Canon, Aegis, and Vitalis (max 2 loops, else ESC-04 / STOP-03).
+    - step_ref: VER-04 (CHK-04)
+      what_is_verified: Exact Little's Law cycle time arithmetic (WIP / throughput), exact rework complement identity (rework_rate_pct
+        + first_pass_yield_pct == 100.0), operational headroom %, and unspun VITAL_RED / VITAL_AMBER / VITAL_GREEN OpsDigestion
+        vital grading.
+      verification_method: Independent 2-decimal recomputation via TCAP-04 (evaluate_rework_and_little_law_vitals) checking
+        zero rounding drift, divide-by-zero guards, and exact threshold mapping against ART-04.
+      standard: DP-P5 (Exact Flow Physics), MM-03 (Little's Law Queueing Physics), and BEGS Volume XII homeostatic vital-sign
+        honesty.
+      pass_condition: 0.00 arithmetic drift on cycle time, rework %, and headroom %; rework + FPY == 100.0; and any rework
+        > 10% OR headroom < 10% OR cycle > 24h strictly grades VITAL_RED (TC-007, TC-008).
+      failure_response: Trigger BR-05 -> RP-04 to recompute exact flow vitals and restore unspun VITAL_RED grading + BR-03
+        Aeris/Pulse alert (max 2 loops, else ESC-04 / STOP-03).
+    - step_ref: VER-05 (CHK-05)
+      what_is_verified: Strict enforcement of the AutoFlux (BIO-10) process-stability gate so zero unstandardized or < 95.0%
+        FPY workflows receive READY_FOR_AUTOFLUX_BIO10_HANDOFF.
+      verification_method: Deterministic re-check of TCAP-05 (package_kaizen_handoff_and_srt1_trace) confirming autoflux_bio10_ready
+        == (bool(process_standardized) and first_pass_yield_pct >= 95.0) and exact cycle_reduction_minutes / cycle_reduction_pct
+        math against ART-05.
+      standard: DP-P4 (Simplify Before Automating), MM-04 (Simplify and Stabilize Before Automating), and BIO-07 -> BIO-10
+        cross-organ automation readiness contract.
+      pass_condition: Unstandardized or < 95.0% FPY inputs yield autoflux_bio10_ready == False and HOLD_FIX_PROCESS_BEFORE_AUTOMATING
+        (TC-009); only standardized >= 95.0% FPY inputs yield READY_FOR_AUTOFLUX_BIO10_HANDOFF (TC-010).
+      failure_response: Trigger BR-05 -> RP-05 to force HOLD_FIX_PROCESS_BEFORE_AUTOMATING via BR-04 and strip any premature
+        AutoFlux dispatch envelope (max 2 loops, else ESC-04 / STOP-03).
+    - step_ref: VER-06 (CHK-06)
+      what_is_verified: Completeness of the 4-field SRT1 REASONING trace (hypothesis, evidence, alternatives_considered, decision_rationale),
+        presence of execution_gate == HUMAN_OWNER_SIGN_OFF_REQUIRED, and integrity of all 7 FINAL-ART-01 sections + NOT_CERTIFIED
+        L0 governance banner.
+      verification_method: Structural inspection of ART-05 srt1_reasoning_trace keys and FINAL-ART-01 section inventory before
+        STP-14 SRT1 checkpoint commit.
+      standard: DP-P6 (Persistent Kaizen Memory), BEGS Phase-5 SRT1 continuity standard, BEGS Volume V human approval lock,
+        and K-16 final artifact acceptance requirements.
+      pass_condition: All 4 SRT1 trace fields are non-empty and numerically grounded, execution_gate == HUMAN_OWNER_SIGN_OFF_REQUIRED,
+        and all 7 FINAL-ART-01 sections + L0 banner are verified (TC-010).
+      failure_response: Trigger BR-05 -> RP-05 to populate missing trace fields or restore the human sign-off lock and governance
+        banner (max 2 loops, else ESC-04 / STOP-03).
+    substantive_realization:
+      fail_closed_release: FINAL-ART-01 cannot release while any rollback, Goodhart safety, TOC, or flow-physics check fails.
+  K-18:
+    section_number: 18
+    section_id: K-18
+    part: PART_II_METHODOLOGICAL_OPERATIONAL_KNOWHOW
+    canonical_title: Completion Criteria
+    original_requirement_groups:
+    - MKH-18
+    completion_conditions:
+    - All 7 FINAL-ART-01 sections populated
+    - VER-01..VER-06 PASS
+    - Explicit rollback plan verified
+    - SRT1 Kaizen checkpoint verified
+    substantive_realization:
+      lawful_halt_outcomes: BLOCKED_UNAPPROVED_SOP_MUTATION, BLOCKED_MISSING_ROLLBACK_PLAN, REJECTED_GOODHART_OR_SAFETY_VIOLATION,
+        and HOLD_FIX_PROCESS_BEFORE_AUTOMATING are lawful completed outputs.
+  K-19:
+    section_number: 19
+    section_id: K-19
+    part: PART_II_METHODOLOGICAL_OPERATIONAL_KNOWHOW
+    canonical_title: Failure Conditions
+    original_requirement_groups:
+    - MKH-19
+    failure_conditions:
+    - failure_id: FAIL-01
+      condition: Attempted direct overwrite of live production SOP or active customer workflow.
+    - failure_id: FAIL-02
+      condition: SOP redesign proposal lacking an explicit reversible rollback plan.
+    - failure_id: FAIL-03
+      condition: Goodhart quality/compliance/burnout violation clearing review after repair.
+  K-20:
+    section_number: 20
+    section_id: K-20
+    part: PART_II_METHODOLOGICAL_OPERATIONAL_KNOWHOW
+    canonical_title: Recovery Logic
+    original_requirement_groups:
+    - MKH-20
+    retry_conditions:
+    - Recoverable VER defect with retry_count < 2.
+    repair_paths:
+    - 'RP-01: Enforce immediate STOP-01/STOP-02/STOP-04 change-control/rollback halt (STG-01).'
+    - 'RP-02: Re-isolate true min-capacity stage and flag local sub-optimization (STG-02).'
+    - 'RP-03: Reject Goodhart/burnout shortcut and notify Canon/Aegis/Vitalis (STG-03).'
+    - 'RP-04: Recompute exact Little''s Law, rework %, and headroom % vitals (STG-04).'
+    - 'RP-05: Enforce AutoFlux >=95% FPY stability gate and complete SRT1 trace (STG-05/07).'
+    return_upstream_conditions:
+    - High rework routes back to root-cause quality stabilization before automation.
+    rollback_conditions:
+    - Never release an unverified SOP edit or broken-process automation spec.
+    substantive_realization:
+      bounded_repair: Strictly capped at 2 bounded repair iterations for recoverable arithmetic or staging defects; direct
+        live SOP mutations or missing rollback plans halt immediately at STOP-02/STOP-04 without retry.
+  K-21:
+    section_number: 21
+    section_id: K-21
+    part: PART_II_METHODOLOGICAL_OPERATIONAL_KNOWHOW
+    canonical_title: Escalation
+    original_requirement_groups:
+    - MKH-21
+    escalation_conditions:
+    - 'ESC-01: Operational headroom <10% or rework >10% (VITAL_RED) -> alert Pulse and Aeris (BIO-33) immediately.'
+    - 'ESC-02: Goodhart compliance/security/burnout clash -> consult Canon (BIO-15), Aegis (BIO-29), and Vitalis (BIO-06).'
+    - 'ESC-03: Bottleneck requires capital/headcount expansion -> escalate to Marrow (BIO-09) and Pulse.'
+    - 'ESC-04: Persistent VER defect after 2 repair loops.'
+    required_authority: Human Sovereign Owner + Pulse (ESC-01, ESC-03); ProtectorWatch/Vitalis (ESC-02).
+    human_review_conditions:
+    - Mandatory on 100% of SOP rollouts, workflow changes, and AutoFlux automation specs.
+    substantive_realization:
+      escalation_package: Every escalation carries true bottleneck capacity, WIP congestion, FPY, headroom %, and explicit
+        rollback steps.
+  K-22:
+    section_number: 22
+    section_id: K-22
+    part: PART_II_METHODOLOGICAL_OPERATIONAL_KNOWHOW
+    canonical_title: Stop Conditions
+    original_requirement_groups:
+    - MKH-22
+    stop_conditions:
+    - 'STOP-01: Missing workspace_id or unreadable workflow telemetry.'
+    - 'STOP-02: Direct overwrite of live production SOP or active customer workflow.'
+    - 'STOP-03: Unrecoverable flow-math or safety defect after 2 repair loops.'
+    - 'STOP-04: Missing reversible rollback plan on an SOP redesign proposal.'
+    substantive_realization:
+      safe_halt: Halts immediately, leaves live SOPs untouched, preserves active customer flows, and keeps SRT1 state clean.
+  K-23:
+    section_number: 23
+    section_id: K-23
+    part: PART_II_METHODOLOGICAL_OPERATIONAL_KNOWHOW
+    canonical_title: Complementary Methods / Modules
+    original_requirement_groups:
+    - MKH-23
+    complements:
+    - BIO-08 Conduit (Supply Chain)
+    - BIO-10 AutoFlux (Workflow Automation)
+    - BIO-33 Aeris (Demand Throttling)
+    - BIO-09 Marrow (Capacity Capital)
+    - BIO-15 Canon, BIO-29 Aegis & BIO-06 Vitalis
+    - PULSE-REF Pulse
+    requires: []
+    optional_extensions:
+    - Read-only ERP/ticketing/queue telemetry streams via Synapse (BIO-23).
+    substantive_realization:
+      handoff_protocol: Publishes live operational headroom % to Aeris/Pulse and hands only standardized >=95% FPY specs to
+        AutoFlux (BIO-10).
+  K-24:
+    section_number: 24
+    section_id: K-24
+    part: PART_II_METHODOLOGICAL_OPERATIONAL_KNOWHOW
+    canonical_title: Conflicts / Substitutions
+    original_requirement_groups:
+    - MKH-24
+    conflicts_with:
+    - Unchecked speed-over-quality optimization bots
+    - Premature RPA automation of chaotic high-rework processes
+    substitutes:
+    - Reconciled manual value-stream timing table when live ticketing telemetry is offline.
+    alternative_methods:
+    - Human Lean Six Sigma Black Belt Kaizen event.
+    substantive_realization:
+      ops_guardrail: Never substitute local stage busyness or unverified shortcuts for end-to-end TOC bottleneck engineering.
+  K-25:
+    section_number: 25
+    section_id: K-25
+    part: PART_II_METHODOLOGICAL_OPERATIONAL_KNOWHOW
+    canonical_title: Operational Failure Modes
+    original_requirement_groups:
+    - MKH-25
+    operational_failure_modes:
+    - mode_id: OFM-01
+      failure: Team speeds up upstream intake while review stays choked.
+      mitigation: Mandatory MET-02 TOC local sub-optimization detector.
+    - mode_id: OFM-02
+      failure: RPA automation deployed onto an 88% FPY chaotic workflow.
+      mitigation: Mandatory MET-05 AutoFlux >=95% FPY stability gate.
+  K-26:
+    section_number: 26
+    section_id: K-26
+    part: PART_II_METHODOLOGICAL_OPERATIONAL_KNOWHOW
+    canonical_title: Source Assets
+    original_requirement_groups:
+    - MKH-26
+    source_methodologies:
+    - Theory of Constraints (TOC)
+    - Lean Six Sigma & Little's Law
+    - BEGS Vol XIV Goodhart Anti-Gaming & Rollback Controls
+    source_procedures:
+    - 07_BIO-07_Process_Optimization_AI_Genome.md
+    - BEGS Volumes I-XV
+    source_skills:
+    - Internal SKL-01..SKL-06 (external bank mapping PENDING)
+    source_verification_assets:
+    - tests/enzyme_process_engine.py
+    - tests/test_enzyme_mikh_verification.py
+    supporting_personas: []
+    substantive_realization:
+      provenance_statement: Requirements are SOURCE_SUPPORTED by BIO-07 Genome and BEGS Volumes I-XV; formalized TOC detector,
+        Goodhart shield, and AutoFlux gate are MODEL_CONSTRUCTED.
+  K-27:
+    section_number: 27
+    section_id: K-27
+    part: PART_II_METHODOLOGICAL_OPERATIONAL_KNOWHOW
+    canonical_title: Coverage
+    original_requirement_groups:
+    - MKH-27
+    competence_covered:
+    - SOP change-control & rollback gating, TOC bottleneck isolation, local sub-optimization detection, Goodhart quality/compliance/burnout
+      shielding, Little's Law & headroom vitals, and AutoFlux stability gating.
+    competence_not_covered:
+    - Live production SOP deployment, supplier logistics & inventory buffers (Conduit BIO-08), RPA pipeline code execution
+      (AutoFlux BIO-10).
+    known_gaps:
+    - Live read-only queue/defect telemetry connectors via Synapse await runtime deployment.
+    supplemental_modules_needed:
+    - BIO-08 Conduit, BIO-10 AutoFlux, BIO-15 Canon, BIO-06 Vitalis, BIO-33 Aeris.
+    substantive_realization:
+      coverage_honesty: 100% complete for CB-ENZYME-001 process optimization specification; strictly human-gated pending runtime
+        deployment.
+  K-28:
+    section_number: 28
+    section_id: K-28
+    part: PART_II_METHODOLOGICAL_OPERATIONAL_KNOWHOW
+    canonical_title: Validation / Certification
+    original_requirement_groups:
+    - MKH-28
+    lifecycle_state: ASSEMBLED_HARNESS_TESTED_CANDIDATE
+    certification_status: NOT_CERTIFIED
+    certification_authority: PENDING_FOUNDER_AND_VOLUME_XIV_QUALIFICATION_BOARD
+    substantive_realization:
+      validation_summary: All 29 MKH sections, 5 four-organ methodologies, 6 thirteen-field skills, and TC-001..TC-010 verified
+        locally; live Shadow Mode NOT_RUN.
+  K-29:
+    section_number: 29
+    section_id: K-29
+    part: PART_II_METHODOLOGICAL_OPERATIONAL_KNOWHOW
+    canonical_title: Provenance / Lineage
+    original_requirement_groups:
+    - MKH-29
+    method_lineage: Independently authored 29-section MKH (MKH-BIO-07-ENZYME-PROCESS-V1.0) paired with MI-BIO-07-ENZYME-PROCESS-V1.0
+      under BEGS Volume VII.
+    theory_of_action_derivation: Derived from pulmonary gas-exchange / digestive catalysis biology, Theory of Constraints,
+      Little's Law, and Goodhart anti-gaming ethics.
+    procedural_revisions:
+    - 'v1.0.0 (2026-12-13): Initial complete 29-section substantive manufacturing and deterministic harness verification.'
+    test_results_reference: 05_Digestive_System_Operational_Intelligence__OpsDigestion/BIO-07_Enzyme/tests/enzyme_verification_report.json
+    controlled_improvement_policy: Zero runtime self-modification; changes require offline regression testing and founder
+      approval.

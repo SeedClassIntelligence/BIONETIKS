@@ -1,0 +1,49 @@
+{
+  "canonical_id": "BIO-23",
+  "agent_folder": "BIO-23_Synapse",
+  "category_folder": "08_Nervous_System_Technology_and_Information__Information_Nexus",
+  "category_label": "Nervous System \u2014 Technology and Information",
+  "governing_executive": "Information Nexus",
+  "begs_standard_version": "1.0-consolidated",
+  "mikh_framework_standard": "SCIA Canonical 79-Section Refined Standard (ID-01 + I-02..I-26 + K-02..K-29 + C-02..C-26)",
+  "autonomy_tier": "L0",
+  "components": {
+    "genome": {
+      "file": "genome/23_BIO-23_Data_Flow_AI_Genome.md",
+      "status": "ASSEMBLED"
+    },
+    "mi": {
+      "file": "mi/MI-BIO-23-SYNAPSE-DATAFLOW-V1.0.yaml",
+      "module_id": "MI-BIO-23-SYNAPSE-DATAFLOW-V1.0",
+      "sections": "ID-01 + I-02..I-26 (26 sections)",
+      "sha256": "e1fda2579cf1ae81d8ac47291fdf88f150db4858d55d2a33fca1ec6f0684c4c7",
+      "status": "MANUFACTURED_AND_VERIFIED_8_OF_8_V2_STRICT"
+    },
+    "mkh": {
+      "file": "mkh/MKH-BIO-23-SYNAPSE-DATAFLOW-V1.0.yaml",
+      "module_id": "MKH-BIO-23-SYNAPSE-DATAFLOW-V1.0",
+      "sections": "ID-01 + K-02..K-29 (29 sections)",
+      "sha256": "850ae88dbfeac22ecaf2110bf3e213d15ecc111167e127da81dc77f7cb33dfca",
+      "status": "MANUFACTURED_AND_VERIFIED_11_OF_11_V2_STRICT"
+    },
+    "mikh": {
+      "file": "mikh/MIKH-BIO-23-SYNAPSE-DATAFLOW-79-V1.0.yaml",
+      "module_id": "MIKH-BIO-23-SYNAPSE-DATAFLOW-79-V1.0",
+      "sections": "79 canonical sections (ID-01, I-02..26, K-02..29, C-02..26) + manufacturing_records",
+      "sha256": "fe6d15b35ec7ce492377ba2d1dbf8a9a3329c5c9b46b24d3a579157dd7ae2338",
+      "certification_status": "NOT_CERTIFIED",
+      "status": "COMPILED_AND_VERIFIED_17_OF_17_V2_STRICT_PENDING_VOL14_CERTIFICATION"
+    },
+    "tests": {
+      "dir": "tests/",
+      "engine": "tests/synapse_dataflow_engine.py",
+      "suite": "tests/test_synapse_mikh_verification.py",
+      "report": "tests/synapse_verification_report.json",
+      "status": "VERIFIED_LOCAL_HARNESS_PASS"
+    }
+  },
+  "updated_at": "2026-12-13T15:31:35+00:00",
+  "agent_name": "Synapse",
+  "modern_title": "Data Flow, Integration & Telemetry Agent",
+  "legacy_title": "Data Flow AI"
+}

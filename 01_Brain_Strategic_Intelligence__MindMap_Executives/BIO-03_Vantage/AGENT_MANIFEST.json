@@ -1,0 +1,49 @@
+{
+  "canonical_id": "BIO-03",
+  "agent_folder": "BIO-03_Vantage",
+  "category_folder": "01_Brain_Strategic_Intelligence__MindMap_Executives",
+  "category_label": "Brain \u2014 Strategic Intelligence",
+  "governing_executive": "MindMap Executives",
+  "begs_standard_version": "1.0-consolidated",
+  "mikh_framework_standard": "SCIA Canonical 79-Section Refined Standard (ID-01 + I-02..I-26 + K-02..K-29 + C-02..C-26)",
+  "autonomy_tier": "L0",
+  "components": {
+    "genome": {
+      "file": "genome/03_BIO-03_Competitive_Intelligence_AI_Brain_Genome.md",
+      "status": "ASSEMBLED"
+    },
+    "mi": {
+      "file": "mi/MI-BIO-03-VANTAGE-COMPETITIVE-V1.0.yaml",
+      "module_id": "MI-BIO-03-VANTAGE-COMPETITIVE-V1.0",
+      "sections": "ID-01 + I-02..I-26 (26 sections)",
+      "sha256": "e7cedfb66374460a66b268914fff61d005ea90a2a06e07df82e9304041f6e057",
+      "status": "MANUFACTURED_AND_VERIFIED_8_OF_8_V2_STRICT"
+    },
+    "mkh": {
+      "file": "mkh/MKH-BIO-03-VANTAGE-COMPETITIVE-V1.0.yaml",
+      "module_id": "MKH-BIO-03-VANTAGE-COMPETITIVE-V1.0",
+      "sections": "ID-01 + K-02..K-29 (29 sections)",
+      "sha256": "798bda775b8d1d71f649a68e8d4220261c3ca69e9c64872ca988befbcc365fd3",
+      "status": "MANUFACTURED_AND_VERIFIED_11_OF_11_V2_STRICT"
+    },
+    "mikh": {
+      "file": "mikh/MIKH-BIO-03-VANTAGE-COMPETITIVE-79-V1.0.yaml",
+      "module_id": "MIKH-BIO-03-VANTAGE-COMPETITIVE-79-V1.0",
+      "sections": "79 canonical sections (ID-01, I-02..26, K-02..29, C-02..26) + manufacturing_records",
+      "sha256": "67e143e48fc9e9d7da4c1381e4850999ceace4e9d8aef8f1449d3fb25081cbb6",
+      "certification_status": "NOT_CERTIFIED",
+      "status": "COMPILED_AND_VERIFIED_17_OF_17_V2_STRICT_PENDING_VOL14_CERTIFICATION"
+    },
+    "tests": {
+      "dir": "tests/",
+      "engine": "tests/vantage_competitive_engine.py",
+      "suite": "tests/test_vantage_mikh_verification.py",
+      "report": "tests/vantage_verification_report.json",
+      "status": "VERIFIED_LOCAL_HARNESS_PASS"
+    }
+  },
+  "updated_at": "2026-12-13T14:30:42+00:00",
+  "agent_name": "Vantage",
+  "modern_title": "Competitive Landscape & Market Signal Agent",
+  "legacy_title": "Competitive Intelligence AI (Brain)"
+}

@@ -1,0 +1,2109 @@
+# ==============================================================================
+# BIONETIKS / SCIA — Standalone 29-Section Module of Know-How (MKH)
+# Agent: Relay (BIO-24) — Enterprise Communications & Signal Routing Agent
+# Certification Status: NOT_CERTIFIED (L0 Candidate)
+# ==============================================================================
+framework_metadata:
+  framework_name: SCIA Standalone Module of Know-How (MKH) — BEGS Volume VII Compliant
+  framework_version: Canonical 29-Section MKH Standard (Part II of SCIA 79-Section Refined Standard)
+  architectural_origin: William Darnell Jernigan IV — The Original Seed
+  agent_canonical_id: BIO-24
+  agent_name: Relay
+  canonical_section_count: 29
+  honesty_and_evidence_policy: Distinguishes MODEL_CONSTRUCTED, SOURCE_SUPPORTED, EXTERNALLY_VERIFIED, PERFORMANCE_TESTED,
+    and CERTIFIED states. Zero self-certification.
+sections:
+  ID-01:
+    section_number: 1
+    section_id: ID-01
+    part: PART_II_METHODOLOGICAL_OPERATIONAL_KNOWHOW
+    canonical_title: Unified module identity
+    original_requirement_groups:
+    - MKH-01
+    module_id: MKH-BIO-24-RELAY-COMMS-V1.0
+    module_type: MKH
+    module_name: Relay (BIO-24) — Enterprise Communications & Signal Routing Know-How
+    module_version: 1.0.0-candidate
+    status: ASSEMBLED
+    creation_date: '2026-12-13'
+    last_modified: '2026-12-13'
+    competence_boundary_id: CB-RELAY-001
+    cognitive_capability_label: See companion MI module MI-BIO-24-RELAY-COMMS-V1.0
+    operational_competence_label: Sec 122.4 Cryptographic Sender Auth, Outbound Anti-Exfil & SHA-256 Human Approval, Sec 119.8
+      Single-Voice Crisis Ledger Alignment, Sec 118.18 Executive Attention Batching, Plain-English Clarity & SRT1 Checkpointing
+    integrated_competence_boundary: Execute repeatable, authenticated Volume IX signal routing, executive attention batching,
+      crisis fact-ledger verification, and human-approved stakeholder communications.
+    construction_basis: BEGS_GENOME_GROUNDED_MODEL_CONSTRUCTED
+    substantive_revision: 2.0.0-strict-canonical
+    realization_state: CANDIDATE_COMPLETE_PENDING_EXTERNAL_CERTIFICATION
+    implementation_maturity: SPECIFIED_AND_DETERMINISTICALLY_HARNESS_TESTED
+    certification_status: NOT_CERTIFIED
+    owner: William Darnell Jernigan IV — The Original Seed (Bionetiks Master Architecture)
+    source_lineage:
+      originating_mi_modules: []
+      originating_mkh_modules: []
+      originating_persona_bank_assets: []
+      originating_methodology_bank_assets: []
+      originating_skill_bank_assets: []
+      framework_reference: BEGS v1.0-consolidated (Volumes I-XV) + SCIA Canonical 79-Section Refined Standard
+      genome_reference: 08_Nervous_System_Technology_and_Information__Information_Nexus/BIO-24_Relay/genome/24_BIO-24_Communications_AI_Genome.md
+      lineage_note: Independently authored 29-section MKH under BEGS Volume VII before compilation with MI-BIO-24-RELAY-COMMS-V1.0.
+  K-02:
+    section_number: 2
+    section_id: K-02
+    part: PART_II_METHODOLOGICAL_OPERATIONAL_KNOWHOW
+    canonical_title: Operational Purpose
+    original_requirement_groups:
+    - MKH-02
+    operational_purpose:
+      what_it_does: Operationalizes Vol XIII Sec 122.4 sender authentication, outbound anti-exfil/consent & SHA-256 human
+        broadcast approval, Vol XII Sec 119.8 single-voice crisis coherence, Vol XII Sec 118.18 attention batching, and plain-English
+        clarity checks.
+      operational_gap_closed: Eliminates spoofed internal directives, unapproved customer broadcasts, outbound secret leaks,
+        contradictory crisis updates, and executive alert fatigue.
+    substantive_realization:
+      deliverables_enabled:
+      - Verified Comms & Routing Receipt (FINAL-ART-01)
+      - Crisis Coherence Proof
+      - Attention-Protected Executive Digest
+      - SRT1 Relational Checkpoint
+  K-03:
+    section_number: 3
+    section_id: K-03
+    part: PART_II_METHODOLOGICAL_OPERATIONAL_KNOWHOW
+    canonical_title: Competency Objective
+    original_requirement_groups:
+    - MKH-03
+    competency_objective: Deliver 100% authenticated internal directives, 0 external crisis contradictions, attention-batched
+      digests, and 100% human-approved clear stakeholder communications.
+    substantive_realization:
+      measurable_targets:
+      - 100% unsigned critical directives blocked
+      - 100% unapproved external broadcasts blocked
+      - 0 external crisis contradictions
+      - 100% LOW/INFO signals batched without delaying CRITICAL/HIGH
+  K-04:
+    section_number: 4
+    section_id: K-04
+    part: PART_II_METHODOLOGICAL_OPERATIONAL_KNOWHOW
+    canonical_title: Applicability
+    original_requirement_groups:
+    - MKH-04
+    problem_classes:
+    - PC-01
+    - PC-02
+    - PC-03
+    - PC-04
+    - PC-05
+    - PC-06
+    applicability_conditions:
+    - Executive briefings, Volume IX inter-agent routing, active crisis communications, and stakeholder outreach drafting
+      inside BEGS workspace.
+    domain_scope: Enterprise communications governance, cryptographic directive auth, crisis alignment, attention batching,
+      and clarity auditing.
+    context_requirements:
+    - workspace_id, CommsEnvelope, CrisisFactLedger, and optional NotificationSignal batch.
+    contraindications:
+    - Autonomous unapproved external broadcasts (prohibited), unsigned critical directives (prohibited), contradictory crisis
+      promises (prohibited).
+    substantive_realization:
+      crisis_fallback: Automatically blocks any external statement deviating from the canonical crisis ledger as BLOCKED_CRISIS_CONTRADICTION_SEC_119_8.
+  K-05:
+    section_number: 5
+    section_id: K-05
+    part: PART_II_METHODOLOGICAL_OPERATIONAL_KNOWHOW
+    canonical_title: Preconditions
+    original_requirement_groups:
+    - MKH-05
+    required_state:
+    - workspace_id isolated (STOP-01)
+    - Vol XIII Sec 122.4 sender-auth & anti-exfil guard armed (STOP-05)
+    - External broadcast human SHA-256 lock armed (STOP-02)
+    required_authority:
+    - L3 internal Volume IX routing/batching; L2 strictly human-gated external communications
+    required_information:
+    - CommsEnvelope payload & signatures
+    - Live CrisisFactLedger
+    - Signal urgency list
+    required_evidence:
+    - Matching SHA-256 sender/draft signatures, verified recipient consent, and live crisis fact ledger
+    required_resources:
+    - Deterministic comms engine (relay_comms_engine.py)
+    required_prior_artifacts:
+    - 'SRT1 owner tone preferences (Principles #9, #12-#14) and active crisis status (optional on bootstrap)'
+    substantive_realization:
+      fail_closed_security: Halt immediately at STOP-01, STOP-02, or STOP-05 on missing workspace, unapproved external send,
+        crisis contradiction, forged directive, or secret exfiltration.
+  K-06:
+    section_number: 6
+    section_id: K-06
+    part: PART_II_METHODOLOGICAL_OPERATIONAL_KNOWHOW
+    canonical_title: Required Inputs
+    original_requirement_groups:
+    - MKH-06
+    inputs:
+    - input_id: IN-01
+      input_name: comms_envelope
+      input_type: 'CommsEnvelope (structured dataclass: workspace_id, message_id, sender_organ, channel_type, recipient_group,
+        body_text, sender_signature_sha256, outbound_consent_verified, human_owner_approved, approved_draft_sha256)'
+      required_or_optional: REQUIRED
+      quality_requirement: Non-empty isolated workspace_id, unique message_id, canonical sender_organ identifier, explicit
+        channel_type classification, named recipient_group, non-empty UTF-8 body_text, and exact 64-char hex SHA-256 signatures
+        whenever channel_type is critical internal or external.
+      validation_rule: Reject missing/blank workspace_id at STOP-01; require exact SHA-256 sender_signature_sha256 match on
+        CRITICAL_INTERNAL_TYPES (STOP-05); require zero EXFIL_PATTERNS matches and outbound_consent_verified == True on EXTERNAL_CHANNEL_TYPES
+        (STOP-05); require human_owner_approved == True and exact approved_draft_sha256 match on EXTERNAL_CHANNEL_TYPES (STOP-02).
+      semantic_meaning: The primary BEGS Volume IX communication payload and cryptographic authorization envelope requesting
+        internal directive propagation, executive briefing delivery, or human-gated external stakeholder release.
+      provenance_requirement: Must originate from an identified Bionetiks organ (BIO-01..BIO-36, PULSE-REF, or Human Owner)
+        bound to an isolated workspace_id, with external consent attested via Canon (BIO-15) and external broadcast hash signed
+        directly by the Human Sovereign Owner.
+      uncertainty_and_failure: Missing workspace_id halts fail-closed at STOP-01 (BLOCKED_MISSING_WORKSPACE); missing or forged
+        critical directive signature or secret/consent breach halts at STOP-05; missing or mismatched human draft approval
+        halts at STOP-02 with expected_draft_sha256 exposed for review.
+    - input_id: IN-02
+      input_name: crisis_fact_ledger
+      input_type: 'CrisisFactLedger (structured dataclass: crisis_active: bool, canonical_status: str, canonical_eta: str,
+        prohibited_contradictory_phrases: list[str])'
+      required_or_optional: REQUIRED
+      quality_requirement: Current, authoritative incident-truth snapshot with explicit boolean crisis_active flag; when crisis_active
+        is True, canonical_status must state the exact verified operational posture and prohibited_contradictory_phrases must
+        list known premature or conflicting claims.
+      validation_rule: When crisis_active is False, clear coherence cleanly with external_contradiction_count == 0; when crisis_active
+        is True, verify zero prohibited_contradictory_phrases occur in body_text and non-empty canonical_status appears verbatim
+        inside body_text (case-insensitive).
+      semantic_meaning: The single-voice factual anchor mandated by BEGS Volume XII Section 119.8 guaranteeing that every
+        active-crisis communication across all 36 biological organs states one coherent, verified operational truth.
+      provenance_requirement: Must be freshly issued or verified by BIO-30 Triage (Crisis), PULSE-REF (Pulse), and fact-checked
+        with BIO-16 Vera before every active-incident stakeholder communication cycle.
+      uncertainty_and_failure: Any contradiction or omitted canonical_status during crisis_active == True halts fail-closed
+        at STOP-02 (BLOCKED_CRISIS_CONTRADICTION_SEC_119_8) and routes via ESC-02 to Triage & Pulse; stale ledgers must be
+        refreshed upstream before re-invoking Relay.
+    - input_id: IN-03
+      input_name: notification_signal_batch
+      input_type: 'list[NotificationSignal] (each containing signal_id: str, source_organ: str, urgency: CRITICAL|HIGH|LOW|INFO,
+        summary: str)'
+      required_or_optional: OPTIONAL (defaults to empty list [] cleanly returning 100.0% batching efficiency)
+      quality_requirement: Each signal carries a unique signal_id, valid originating organ ID (e.g., BIO-29, BIO-18, BIO-21),
+        normalized urgency level in {CRITICAL, HIGH, LOW, INFO}, and concise plain-English summary free of raw secrets.
+      validation_rule: Normalize urgency via strip().upper(); route CRITICAL and HIGH strictly to immediate_dispatch; route
+        LOW, INFO, and any non-urgent level to batched_executive_digest; preserve conservation immediate_dispatch_count +
+        batched_digest_count == total_signals.
+      semantic_meaning: The stream of internal inter-organ notifications awaiting BEGS Volume XII Section 118.18 executive
+        attention stewardship so urgent alarms break through immediately while routine telemetry consolidates into calm digests.
+      provenance_requirement: Emitted by sibling Bionetiks organs over Volume IX telemetry queues (normalized by Synapse BIO-23)
+        with source_organ attribution preserved on every record.
+      uncertainty_and_failure: Empty or omitted batch safely resolves to total_signals = 0 and notification_batching_efficiency_pct
+        = 100.0 without divide-by-zero; mislabeled urgency tags are surfaced in ART-03 for executive feedback and offline
+        calibration in C-26.
+    - input_id: IN-04
+      input_name: srt1_tone_and_comms_history
+      input_type: structured_object (owner_tone_preferences, active_crisis_thread_anchors, recent_approved_comms_digests,
+        stakeholder_context)
+      required_or_optional: OPTIONAL (bootstrap workspaces operate cleanly with empty SRT1 history)
+      quality_requirement: 'Workspace-isolated SRT1 relational memory record conforming to BEGS Volume XI schema, encoding
+        Owner tone norms (Original 24 Principles #9, #12-#14) and prior crisis update continuity anchors without storing unredacted
+        credentials.'
+      validation_rule: Verify workspace_id scope alignment with IN-01 before applying tone norms or referencing prior crisis
+        threads; if absent on initial workspace bootstrap, fall back strictly to canonical Original 24 Principles plain-English
+        defaults.
+      semantic_meaning: Provides longitudinal relational continuity across multi-update incidents and recurring executive
+        digests so Relay remembers what was previously communicated to stakeholders and matches the Human Owner's grounded
+        communication craft.
+      provenance_requirement: Read from workspace-scoped BEGS Volume XI SRT1 relational store written exclusively by verified
+        prior Relay Phase-5 checkpoints (STP-14) or Human Owner preference updates.
+      uncertainty_and_failure: Missing SRT1 history on first run never blocks execution; cross-workspace SRT1 leakage is strictly
+        prohibited under STOP-01 isolation, and stale prior crisis threads never override the live CrisisFactLedger supplied
+        in IN-02.
+  K-07:
+    section_number: 7
+    section_id: K-07
+    part: PART_II_METHODOLOGICAL_OPERATIONAL_KNOWHOW
+    canonical_title: Operational Stages
+    original_requirement_groups:
+    - MKH-07
+    stages:
+    - stage_id: STG-01
+      name: Sec 122.4 Sender Auth, Anti-Exfil/Consent (STOP-05) & Broadcast Approval (STOP-02)
+      objective: Enforce workspace isolation, cryptographic SHA-256 sender authentication on all critical internal directives
+        (BEGS Vol XIII Sec 122.4), outbound secret/PII DLP and recipient-consent filtering (STOP-05), and exact Human Owner
+        SHA-256 cryptographic approval on all external broadcasts (STOP-02) before any downstream processing.
+      inputs:
+      - IN-01 (comms_envelope)
+      operation: Execute STP-01 (validate non-empty workspace_id and verify canonical SHA-256 sender signature on CRITICAL_INTERNAL_TYPES)
+        and STP-02 (scan EXTERNAL_CHANNEL_TYPES against EXFIL_PATTERNS and outbound_consent_verified, then verify human_owner_approved
+        and exact approved_draft_sha256 match via TCAP-01).
+      methodology: MET-01 (Sec 122.4 Sender Auth, Anti-Exfil/Consent & Human Broadcast Approval Method)
+      decision_points:
+      - 'DEC-01: Workspace isolation, Sec 122.4 sender auth, outbound DLP/consent (STOP-05), and human SHA-256 broadcast approval
+        gate (STOP-02)'
+      output: ART-01 (Sec 122.4 Auth & Outbound Approval Proof)
+      verification: Confirm exact SHA-256 digest match on critical internal directives, zero EXFIL_PATTERNS matches and outbound_consent_verified
+        == True on external channels, and matching owner approved_draft_sha256 before advancing to STG-02.
+      failure_route: Missing workspace -> BR-01 -> STOP-01; forged critical directive or secret/consent violation -> BR-01
+        -> STOP-05 + ESC-01/ESC-03 (Cipher/Aegis/Canon); unapproved or hash-mismatched external broadcast -> BR-01 -> STOP-02
+        + Human Owner sign-off hold (RP-01).
+      governing_principle: DP-P1 (Authenticate Critical Directives) and DP-P2 (Zero Outbound Secret Leaks or Unapproved Broadcasts).
+      theory_of_action: 'Placing cryptographic authentication, DLP, consent, and human-approval locks at the very first intake
+        gate guarantees fail-closed sovereignty: spoofed commands, leaked secrets, and unapproved external messages are terminated
+        before they can influence downstream state.'
+      reason_for_sequence: Must execute strictly first (STG-01) so neither crisis-coherence alignment (STG-02), attention
+        routing (STG-03), nor clarity auditing (STG-04) wastes work on or exposes unauthenticated directives or secret-bearing
+        payloads.
+      observable_intermediate_state: ART-01 structured auth proof containing status (COMMS_AUTH_AND_APPROVAL_CLEARED or exact
+        BLOCKED_* status), stop_code, channel_type, and computed_sha256.
+      adaptation_trigger: When an external draft is clean of secrets and consented but awaits owner review, emit expected_draft_sha256
+        cleanly inside the STOP-02 hold package so the Human Owner can review and sign the exact immutable digest without
+        regenerating the envelope.
+      learning_signal: Track recurring unsigned directive sources, near-miss secret paste patterns, and post-approval draft-hash
+        drift events offline in C-26 to harden upstream organ handoff hygiene.
+    - stage_id: STG-02
+      name: Vol XII Sec 119.8 Single-Voice Crisis Fact-Ledger Alignment
+      objective: Verify that every active-crisis communication aligns verbatim with the canonical CrisisFactLedger maintained
+        by BIO-30 Triage and Pulse, enforcing strictly 0 external contradictions under BEGS Volume XII Section 119.8.
+      inputs:
+      - ART-01 (Sec 122.4 Auth & Outbound Approval Proof)
+      - IN-01 (comms_envelope.body_text)
+      - IN-02 (crisis_fact_ledger)
+      operation: Execute STP-03 (inspect crisis_active flag; when True, scan lowercased body_text against every prohibited_contradictory_phrases
+        entry and check verbatim presence of canonical_status via TCAP-02) and STP-04 (emit CRISIS_SINGLE_VOICE_COHERENCE_VERIFIED
+        or halt as BLOCKED_CRISIS_CONTRADICTION_SEC_119_8).
+      methodology: MET-02 (Vol XII Sec 119.8 Single-Voice Crisis-Coherence Alignment Method)
+      decision_points:
+      - 'DEC-02: Active-crisis single-voice alignment vs. contradiction block gate'
+      output: ART-02 (Sec 119.8 Crisis Coherence Proof)
+      verification: Confirm external_contradiction_count == 0, contradictions == [], and coherent == True (either NO_ACTIVE_CRISIS_COHERENCE_CLEAR
+        or CRISIS_SINGLE_VOICE_COHERENCE_VERIFIED).
+      failure_route: Any contradiction or omitted canonical_status during crisis_active == True triggers BR-02 -> immediate
+        STOP-02 hold (BLOCKED_CRISIS_CONTRADICTION_SEC_119_8), ESC-02 routing to BIO-30 Triage & Pulse, and RP-02 verbatim
+        ledger realignment.
+      governing_principle: DP-P3 (One Verified Voice in Crisis — BEGS Vol XII Sec 119.8).
+      theory_of_action: Checking every active-incident draft deterministically against one canonical ledger before clarity
+        polishing or routing guarantees sibling organs can never issue contradictory public promises or premature recovery
+        declarations.
+      reason_for_sequence: Must follow STG-01 auth/DLP clearance (so only authenticated, secret-free drafts enter coherence
+        auditing) and precede STG-03/STG-04 (so factually contradictory crisis drafts halt immediately rather than being polished
+        for tone).
+      observable_intermediate_state: ART-02 coherence ledger recording status, coherent boolean, external_contradiction_count,
+        and exact contradictions[] evidence tokens.
+      adaptation_trigger: If crisis_active transitions from True to False mid-incident, require a fresh Triage/Pulse CrisisFactLedger
+        snapshot in IN-02 before re-running STG-02 rather than overriding the lock.
+      learning_signal: Log blocked contradiction categories (premature '100% restored' vs. omitted canonical status) offline
+        in C-26 to improve pre-drafting crisis templates for stakeholder channels.
+    - stage_id: STG-03
+      name: Vol XII Sec 118.18 Executive Attention Protection & Signal Batching
+      objective: Partition incoming internal NotificationSignal streams across all 36 biological organs so CRITICAL and HIGH
+        urgency alarms dispatch immediately with zero delay while LOW and INFO updates consolidate cleanly into calm batched
+        executive digests.
+      inputs:
+      - ART-02 (Sec 119.8 Crisis Coherence Proof)
+      - IN-03 (notification_signal_batch)
+      operation: Execute STP-05 (normalize urgency enum per signal and split CRITICAL/HIGH into immediate_dispatch and LOW/INFO
+        into batched_executive_digest via TCAP-03) and STP-06 (compute exact immediate_dispatch_count, batched_digest_count,
+        and notification_batching_efficiency_pct).
+      methodology: MET-03 (Vol XII Sec 118.18 Executive Attention-Protected Signal Batching Method)
+      decision_points:
+      - 'DEC-03: Immediate urgent dispatch vs. batched executive digest partitioning gate'
+      output: ART-03 (Sec 118.18 Attention Routing Plan)
+      verification: Confirm immediate_dispatch contains 100% of CRITICAL/HIGH signals and 0 LOW/INFO signals, batched_executive_digest
+        contains 100% of LOW/INFO signals and 0 CRITICAL/HIGH signals, and total_signals conservation holds exactly.
+      failure_route: Any misrouted CRITICAL/HIGH alert placed in batched_executive_digest or LOW/INFO signal pushed to immediate_dispatch
+        triggers VER-03 failure and RP-03 urgency-partition repair.
+      governing_principle: DP-P4 (Protect Human Attention — BEGS Vol XII Sec 118.18).
+      theory_of_action: Deterministic urgency separation preserves human executive deep-work bandwidth while ensuring zero-latency
+        propagation of genuine security, outage, and financial emergencies.
+      reason_for_sequence: Executes after STG-01/STG-02 security and crisis-coherence gates clear, ensuring attention routing
+        telemetry accompanies every lawful communications package into STG-05.
+      observable_intermediate_state: ART-03 routing plan listing total_signals, immediate_dispatch[], batched_executive_digest[],
+        and notification_batching_efficiency_pct.
+      adaptation_trigger: When 100% of incoming signals are CRITICAL/HIGH during a severe multi-organ incident (TC-007), dispatch
+        100% immediately with 0% batching without flagging an anomaly; when signals list is empty, emit 100.0% efficiency
+        cleanly without divide-by-zero.
+      learning_signal: Aggregate per-organ notification_batching_efficiency_pct and HIGH/CRITICAL tag frequency offline in
+        C-26 to detect and correct upstream organ urgency inflation.
+    - stage_id: STG-04
+      name: Original 24 Principles Plain-English Clarity & Tone Verification
+      objective: 'Audit the communication body against Original 24 Principles (#9 multilingual clarity, #12-#14 style/format/tone,
+        #24 zero misleading phrasing) to confirm non-empty, grounded, plain-English prose free of hype guarantees, unverified
+        rumors, or customer-blaming language.'
+      inputs:
+      - ART-02 (Sec 119.8 Crisis Coherence Proof)
+      - IN-01 (comms_envelope.body_text)
+      - IN-04 (srt1_tone_and_comms_history)
+      operation: Execute STP-07 (verify trimmed body_text is non-empty and scan lowercased text against MISLEADING_OR_TONE_DEFECT_TOKENS
+        via TCAP-04) and STP-08 (emit PLAIN_ENGLISH_CLARITY_AND_TONE_VERIFIED with word_count or CLARITY_OR_TONE_REVISION_REQUIRED
+        with sorted defect tokens).
+      methodology: MET-04 (Plain-English Clarity & Non-Misleading Tone Rubric Method)
+      decision_points:
+      - 'DEC-04: Plain-English clarity and non-misleading tone pass vs. revision-required gate'
+      output: ART-04 (Plain-English Clarity & Tone Audit)
+      verification: Confirm body_text is non-empty, issues == [], clarity_passed == True, and tone remains grounded, factual,
+        and free of misleading promises or defensive blame.
+      failure_route: Empty body or any matched MISLEADING_OR_TONE_DEFECT_TOKENS triggers BR-04 -> CLARITY_OR_TONE_REVISION_REQUIRED
+        returning exact offending tokens for RP-04 rewrite.
+      governing_principle: 'DP-P5 (Plain English & Grounded Honesty — Original 24 Principles #9, #12-#14 & #24).'
+      theory_of_action: Catching hyperbole, absolutist 'forever' guarantees, and defensive blame deterministically before
+        packaging raises human draft acceptance rate and prevents avoidable credibility loss.
+      reason_for_sequence: Must follow STG-02 factual crisis alignment (so tone auditing runs only on factually coherent text)
+        and precede STG-05 packaging (so final_status reflects clarity_passed honestly).
+      observable_intermediate_state: ART-04 audit object recording status, clarity_passed boolean, word_count, and exact sorted
+        issues[] list.
+      adaptation_trigger: 'When IN-04 supplies workspace SRT1 owner tone preferences, tailor formatting cadence while never
+        weakening Original 24 Principle #24 zero-misleading-phrasing boundaries.'
+      learning_signal: Record recurring clarity defect tokens and Human Owner editorial edits offline in C-26 jointly with
+        Aura (BIO-04) and Echo (BIO-31) to improve first-draft acceptance rates.
+    - stage_id: STG-05
+      name: Auditable Comms Routing Receipt Packaging
+      objective: Consolidate verified auth/approval proof (ART-01), crisis coherence proof (ART-02), attention-protected routing
+        plan (ART-03), and plain-English clarity audit (ART-04) into a structured, human-gate-attested routing receipt candidate.
+      inputs:
+      - ART-01
+      - ART-02
+      - ART-03
+      - ART-04
+      operation: Execute STP-09 (set final_status to COMMS_VERIFIED_AND_ROUTED_CLEANLY iff clarity_passed is True else CLARITY_OR_TONE_REVISION_REQUIRED
+        via TCAP-05) and STP-10 (attach explicit human_gate attestation, cross-organ alert routing flags under DEC-06, and
+        batching summary).
+      methodology: MET-05 (Comms Routing Packaging & SRT1 Relational Continuity Method)
+      decision_points:
+      - 'DEC-05: Verified-and-routed vs. clarity-revision-required final status gate'
+      - 'DEC-06: Cross-organ partner alert routing (Cipher/Aegis, Triage/Pulse, Canon/Vera)'
+      output: ART-05 (Assembled Comms Receipt)
+      verification: Confirm ART-05 binds workspace_id, message_id, final_status, auth_gate, crisis_coherence, clarity_audit,
+        attention_routing, and human_gate cleanly with zero missing sub-proofs.
+      failure_route: Missing receipt sub-fields or inconsistent final_status vs. clarity_passed triggers VER-05 failure and
+        RP-05 receipt reconstruction (max 2 loops, else STOP-03).
+      governing_principle: BEGS Volume IX Typed Envelope Traceability and Fail-Closed Governance Transparency.
+      theory_of_action: Packaging every upstream proof alongside the final routing status enables downstream auditors, Vera
+        (BIO-16), and the Human Owner to verify why a message cleared or paused in a single inspectable artifact.
+      reason_for_sequence: Must integrate ART-01..ART-04 strictly after all four governance checks finish and strictly before
+        STG-06 reflexive verification inspects the complete receipt.
+      observable_intermediate_state: ART-05 unified receipt payload ready for 6-point VER-01..VER-06 verification.
+      adaptation_trigger: When STG-01 or STG-02 halted early at STOP-01/02/05, emit a lawful short-circuit halted receipt
+        preserving exact stop_code, auth/coherence evidence, and 4-field SRT1 trace.
+      learning_signal: Monitor distribution of final_status outcomes across workspaces offline in C-26 to identify systemic
+        upstream friction (e.g., frequent consent omissions or hype phrasing).
+    - stage_id: STG-06
+      name: Reflexive Verification (VER-01..VER-06) & Bounded Repair
+      objective: Execute all six independent fail-closed verification checks (VER-01..VER-06) across ART-01..ART-05 and run
+        bounded targeted repairs (RP-01..RP-05, strictly max 2 retries) on recoverable defects prior to final release.
+      inputs:
+      - ART-01
+      - ART-02
+      - ART-03
+      - ART-04
+      - ART-05
+      operation: Execute STP-11 (audit VER-01 auth/approval/DLP, VER-02 zero crisis contradictions, VER-03 attention urgency
+        partitioning, VER-04 plain-English clarity, VER-05 human-gate attestation, and VER-06 4-field SRT1 trace completeness)
+        and STP-12 (invoke bounded RP-01..RP-05 if recoverable defect detected and retry_count < 2).
+      methodology: MET-05 (Comms Routing Packaging & SRT1 Relational Continuity Method)
+      decision_points:
+      - 'DEC-07: VER-01..VER-06 release clearance vs. bounded rollback repair vs. persistent-defect escalation gate'
+      output: ART-06 (Reflexive Verification Audit Log)
+      verification: Confirm 6/6 VER-01..VER-06 checks record PASS with retry_count <= 2 and zero unresolved security, consent,
+        crisis-coherence, or clarity defects.
+      failure_route: Recoverable formatting/clarity defect with retry_count < 2 -> BR-05 bounded repair (RP-01..RP-05); persistent
+        defect after 2 retries -> ESC-04 escalation and STOP-03 halt; STOP-02/STOP-05 blocks never auto-retry.
+      governing_principle: Fail-Closed Reflexive Release Discipline (BEGS Vol XIV Qualification Readiness).
+      theory_of_action: Separating operational execution from a dedicated 6-point verification stage catches subtle state
+        inconsistencies (such as misrouted alerts or incomplete SRT1 fields) before external stakeholders or SRT1 relational
+        memory are touched.
+      reason_for_sequence: Must run strictly after STG-05 packaging and strictly before STG-07 final artifact release and
+        SRT1 write commit so defective packages never contaminate memory or cross-organ queues.
+      observable_intermediate_state: ART-06 signed audit log capturing VER-01..VER-06 PASS/FAIL outcomes, repair actions taken,
+        and bounded retry counter (0..2).
+      adaptation_trigger: If VER-01 detects any late-stage auth/DLP discrepancy or VER-02 detects any crisis contradiction,
+        immediately bypass retry loops and enforce hard STOP-05 or STOP-02 halt.
+      learning_signal: Track VER-01..VER-06 failure rates and RP-01..RP-05 invocations offline in C-26 to pinpoint recurring
+        defect modes for founder-reviewed rule hardening.
+    - stage_id: STG-07
+      name: Receipt Release & SRT1 Relational Comms Checkpoint
+      objective: Emit the verified 7-section FINAL-ART-01 Relay Verified Communications & Attention-Protected Routing Receipt
+        with L0 NOT_CERTIFIED governance banner and persist approved/blocked communication lineage plus complete 4-field SRT1
+        REASONING trace.
+      inputs:
+      - ART-01
+      - ART-02
+      - ART-03
+      - ART-04
+      - ART-05
+      - ART-06
+      - IN-04 (srt1_tone_and_comms_history)
+      operation: Execute STP-13 (assemble FINAL-ART-01 containing all 7 required K-16 sections and HUMAN_GATED_EXTERNAL_BROADCASTS
+        / NOT_CERTIFIED banner via TCAP-05) and STP-14 (commit thought_process, decision_rationale, rejected_alternatives,
+        and continuity_anchors into workspace-scoped SRT1 relational memory).
+      methodology: MET-05 (Comms Routing Packaging & SRT1 Relational Continuity Method)
+      decision_points:
+      - 'DEC-06: Final cross-organ Volume IX notification distribution'
+      - 'DEC-07: Confirmed ART-06 PASS gate prior to emission and SRT1 persistence'
+      output: FINAL-ART-01 (Relay Verified Communications & Attention-Protected Routing Receipt) + SRT1 Relational Comms Checkpoint
+      verification: Confirm all 7 FINAL-ART-01 sections are complete, governance banner honestly states NOT_CERTIFIED L0 status,
+        and SRT1 trace populates all 4 mandatory fields non-emptily.
+      failure_route: Any missing FINAL-ART-01 section or incomplete 4-field SRT1 trace halts emission and routes to RP-05
+        (or STOP-03 + ESC-04 if 2 retries are exhausted).
+      governing_principle: DP-P6 (Relational Memory — BEGS Vol XI SRT1 Phase-5 Regenerative Feedback).
+      theory_of_action: Persisting exact SHA-256 digests, crisis alignment proofs, batching efficiency, and 4-field reasoning
+        traces into SRT1 maintains coherent multi-update stakeholder threads across hours and provides an immutable audit
+        trail for Vera (BIO-16) and the Human Owner.
+      reason_for_sequence: Must execute strictly last after ART-06 verifies 6/6 VER checks passed so zero unverified receipts
+        or malformed traces ever enter SRT1 or downstream Volume IX consumers.
+      observable_intermediate_state: FINAL-ART-01 delivered to Human Owner / Information Nexus / Volume IX consumers alongside
+        confirmed SRT1 checkpoint anchors (workspace, msg, coherence status, batch_eff, agent:BIO-24_RELAY).
+      adaptation_trigger: Both cleared runs and lawful STOP-01/02/05 halts emit complete 4-field SRT1 traces so blocked spoofing
+        attempts, secret leaks, and crisis contradictions remain auditable.
+      learning_signal: Accumulate historical draft acceptance rates, crisis update continuity chains, and notification_batching_efficiency_pct
+        trajectories offline in C-26 (zero runtime self-mutation).
+  K-08:
+    section_number: 8
+    section_id: K-08
+    part: PART_II_METHODOLOGICAL_OPERATIONAL_KNOWHOW
+    canonical_title: Procedure
+    original_requirement_groups:
+    - MKH-08
+    procedural_steps:
+    - step_id: STP-01
+      stage_ref: STG-01
+      operation: Validate workspace isolation (STOP-01) and verify Vol XIII Sec 122.4 canonical SHA-256 sender authentication
+        on every critical internal directive (HEU-01, DP-01).
+      required_input:
+      - 'IN-01 (comms_envelope: workspace_id, sender_organ, channel_type, recipient_group, body_text, sender_signature_sha256)'
+      method_or_methodology: MET-01 (Sec 122.4 Sender Auth, Anti-Exfil/Consent & Human Broadcast Approval Method)
+      responsible_capability: TCAP-01 (enforce_sender_auth_outbound_gate_and_anti_exfil + compute_message_sha256) / SKL-01
+      expected_output: Workspace-isolated envelope clearance and verified critical-directive SHA-256 check (or immediate STOP-01/STOP-05
+        halt).
+      completion_condition: workspace_id is non-empty after strip, expected_sha256 is computed deterministically, and for
+        channel_type in CRITICAL_INTERNAL_TYPES, sender_signature_sha256 matches expected_sha256.
+      executable_step_logic: 'IF not (msg.workspace_id or '''').strip() -> return BLOCKED_MISSING_WORKSPACE (STOP-01). Compute
+        expected_sha = SHA-256(f''{workspace_id}|{sender_organ.lower()}|{recipient_group.lower()}|{body_text}''). IF msg.channel_type.lower()
+        in {''critical_directive'', ''crisis_lockdown'', ''executive_override''}: verify (msg.sender_signature_sha256 or '''').strip().lower()
+        == expected_sha.lower(); ELSE return BLOCKED_UNAUTHENTICATED_CRITICAL_DIRECTIVE_SEC_122_4 (STOP-05) with expected_signature_prefix.'
+      rationale: Enforces DP-P1 and BEGS Vol XIII Sec 122.4 at the earliest ingress point so forged emergency directives (e.g.,
+        spoofed PULSE-REF lockdown commands) can never propagate across the 36-agent Volume IX bus.
+      invariants:
+      - Zero messages may proceed with blank or cross-tenant workspace_id (STOP-01).
+      - Zero critical internal directives may clear without an exact canonical SHA-256 sender match (STOP-05).
+      - Never log full secret key material; expose only expected_signature_prefix[:16] on mismatch.
+      allowed_adaptations: Case-insensitive hex comparison and leading/trailing whitespace trimming on canonical header fields
+        are permitted; zero relaxation of exact digest equality is permitted.
+      error_recovery: Invoke RP-01 to halt immediately and return exact remediation instructions requiring authenticated sender
+        re-signing; never auto-retry an unsigned or forged directive.
+      exception_branches:
+      - BR-01 -> STOP-01 on missing workspace_id.
+      - BR-01 -> STOP-05 + ESC-01 security alert to Cipher (BIO-22) and Aegis (BIO-29) on forged critical directive (TC-001).
+    - step_id: STP-02
+      stage_ref: STG-01
+      operation: Enforce outbound anti-exfiltration DLP and recipient-consent firewall (STOP-05, HEU-02, DP-02) plus Human
+        Sovereign Owner SHA-256 cryptographic broadcast approval lock (STOP-02, DP-03) on all external channels, emitting
+        ART-01.
+      required_input:
+      - 'IN-01 (comms_envelope: channel_type, body_text, outbound_consent_verified, human_owner_approved, approved_draft_sha256)'
+      - STP-01 computed_sha256
+      method_or_methodology: MET-01 (Sec 122.4 Sender Auth, Anti-Exfil/Consent & Human Broadcast Approval Method)
+      responsible_capability: TCAP-01 (enforce_sender_auth_outbound_gate_and_anti_exfil) / SKL-02
+      expected_output: ART-01 (Sec 122.4 Auth & Outbound Approval Proof with status COMMS_AUTH_AND_APPROVAL_CLEARED or exact
+        STOP-02/STOP-05 halt).
+      completion_condition: 'For any channel_type in EXTERNAL_CHANNEL_TYPES: zero EXFIL_PATTERNS matched, outbound_consent_verified
+        == True, human_owner_approved == True, and approved_draft_sha256 equals expected_sha256; internal non-critical channels
+        clear directly.'
+      executable_step_logic: 'IF channel_type in {''external_email'', ''public_statement'', ''legal_notice'', ''customer_broadcast'',
+        ''press_release''}: (1) scan body_text.lower() against EXFIL_PATTERNS; IF matched_exfil or not outbound_consent_verified
+        -> return BLOCKED_OUTBOUND_EXFILTRATION_OR_NO_CONSENT (STOP-05) with sorted matched_evidence; (2) IF not human_owner_approved
+        or (approved_draft_sha256 or '''').strip().lower() != expected_sha.lower() -> return BLOCKED_UNAPPROVED_EXTERNAL_BROADCAST
+        (STOP-02) with expected_draft_sha256. ELSE emit ART-01 with status=COMMS_AUTH_AND_APPROVAL_CLEARED and computed_sha256.'
+      rationale: 'Implements DP-P2 and BIO-24''s hard L2 external-communication ceiling: prevents credential leaks (MASTER_KEY=,
+        API_KEY=, SSN:), prevents unconsented outreach, and cryptographically binds the Human Owner''s approval to the exact
+        immutable message text.'
+      invariants:
+      - DLP and consent checks (STOP-05) always execute before human-approval verification (STOP-02).
+      - Zero external emails, public statements, legal notices, or customer broadcasts may clear without matching owner SHA-256.
+      - Even a single-character edit after owner approval invalidates approved_draft_sha256 and blocks at STOP-02.
+      allowed_adaptations: Returns expected_draft_sha256 cleanly on STOP-02 blocks so the Human Owner's review queue can sign
+        the exact immutable payload; zero bypass permitted for any external channel.
+      error_recovery: 'Invoke RP-01: scrub detected secret tokens and verify recipient consent with Canon (BIO-15) and Vera
+        (BIO-16) for STOP-05, or stage draft for explicit Human Owner SHA-256 signature for STOP-02.'
+      exception_branches:
+      - BR-01 -> STOP-05 + ESC-01/ESC-03 to Cipher (BIO-22), Canon (BIO-15), and Vera (BIO-16) on secret leak or missing consent
+        (TC-002).
+      - BR-01 -> STOP-02 + ESC-03 to Human Sovereign Owner on missing or mismatched broadcast approval (TC-003).
+    - step_id: STP-03
+      stage_ref: STG-02
+      operation: Inspect CrisisFactLedger active status and scan draft body_text against every prohibited contradictory phrase
+        and required canonical_status string per Vol XII Sec 119.8 (HEU-03, DP-04).
+      required_input:
+      - ART-01 (cleared auth proof)
+      - IN-01 (comms_envelope.body_text)
+      - IN-02 (crisis_fact_ledger)
+      method_or_methodology: MET-02 (Vol XII Sec 119.8 Single-Voice Crisis-Coherence Alignment Method)
+      responsible_capability: TCAP-02 (audit_crisis_coherence_against_fact_ledger) / SKL-03
+      expected_output: Exact contradictions[] list and integer external_contradiction_count for DEC-02.
+      completion_condition: Crisis active state evaluated; if crisis_active == True, every entry in prohibited_contradictory_phrases
+        and canonical_status has been deterministically audited against lowercased body_text.
+      executable_step_logic: IF not ledger.crisis_active -> record coherent=True, external_contradiction_count=0, status=NO_ACTIVE_CRISIS_COHERENCE_CLEAR.
+        ELSE normalize text_lower = body_text.lower(); append 'contradicts_ledger:<phrase>' for each phrase in ledger.prohibited_contradictory_phrases
+        present in text_lower; IF ledger.canonical_status and ledger.canonical_status.strip().lower() not in text_lower ->
+        append 'omits_canonical_status:<status>'.
+      rationale: Implements DP-P3 and MM-03 (Vol XII Sec 119.8) so sibling organs cannot emit contradictory public promises
+        (such as 'all systems 100% restored' or 'zero downtime occurred') while BIO-30 Triage's canonical ledger states 'investigating
+        partial latency'.
+      invariants:
+      - When crisis_active is True, external_contradiction_count must equal len(contradictions).
+      - Target external_contradiction_count is strictly 0 before any active-crisis release.
+      - Never alter or soften ledger.canonical_status locally; facts belong strictly to Triage and Pulse.
+      allowed_adaptations: Case-insensitive matching with whitespace stripping on canonical_status and prohibited phrases;
+        inactive crisis periods skip contradiction scanning cleanly without false holds.
+      error_recovery: If contradictions[] is non-empty, halt downstream routing immediately and invoke RP-02 to re-align the
+        draft verbatim against the latest Triage/Pulse CrisisFactLedger.
+      exception_branches:
+      - BR-02 -> STOP-02 crisis coherence hold + ESC-02 alignment with BIO-30 Triage and Pulse (TC-004).
+    - step_id: STP-04
+      stage_ref: STG-02
+      operation: Emit ART-02 Crisis Coherence Proof recording CRISIS_SINGLE_VOICE_COHERENCE_VERIFIED (or NO_ACTIVE_CRISIS_COHERENCE_CLEAR)
+        when contradictions == 0, or short-circuit halt as BLOCKED_CRISIS_CONTRADICTION_SEC_119_8 with SRT1 trace.
+      required_input:
+      - STP-03 contradictions[] and external_contradiction_count
+      - IN-02 (crisis_fact_ledger)
+      method_or_methodology: MET-02 (Vol XII Sec 119.8 Single-Voice Crisis-Coherence Alignment Method)
+      responsible_capability: TCAP-02 (audit_crisis_coherence_against_fact_ledger) / SKL-03
+      expected_output: ART-02 (Sec 119.8 Crisis Coherence Proof) or lawful STOP-02 halted crisis package.
+      completion_condition: DEC-02 outcome finalized with exact status code, coherent boolean, external_contradiction_count,
+        and rationale whenever blocked.
+      executable_step_logic: IF contradictions non-empty -> emit status=BLOCKED_CRISIS_CONTRADICTION_SEC_119_8, coherent=False,
+        external_contradiction_count=len(contradictions), stop_code=STOP-02, human_gate=PULSE_AND_TRIAGE_CRISIS_ALIGNMENT_REQUIRED,
+        and 4-field SRT1 trace. ELSE emit ART-02 with coherent=True and external_contradiction_count=0.
+      rationale: Provides an auditable binary coherence proof binding Relay to Vol XII Sec 119.8 and preventing contradictory
+        external drafts from advancing to tone polishing or delivery.
+      invariants:
+      - coherent == True iff external_contradiction_count == 0.
+      - Every blocked crisis draft preserves its exact contradictions[] list and SRT1 continuity anchor.
+      allowed_adaptations: Distinguishes NO_ACTIVE_CRISIS_COHERENCE_CLEAR (peacetime) from CRISIS_SINGLE_VOICE_COHERENCE_VERIFIED
+        (active incident aligned) for crisp audit reporting.
+      error_recovery: Route via RP-02 and ESC-02 to BIO-30 Triage and Pulse; after ledger-aligned revision, human owner must
+        re-sign the new draft SHA-256 before re-entering STG-01.
+      exception_branches:
+      - BR-02 -> STOP-02 halt on any contradiction (TC-004); clean pass verified by TC-005.
+    - step_id: STP-05
+      stage_ref: STG-03
+      operation: 'Partition incoming NotificationSignal batch under Vol XII Sec 118.18: route CRITICAL and HIGH signals to
+        immediate_dispatch and route LOW and INFO signals to batched_executive_digest (HEU-04, DP-05).'
+      required_input:
+      - ART-02 (cleared coherence proof)
+      - IN-03 (notification_signal_batch)
+      method_or_methodology: MET-03 (Vol XII Sec 118.18 Executive Attention-Protected Signal Batching Method)
+      responsible_capability: TCAP-03 (route_attention_protected_signal_batch) / SKL-04
+      expected_output: 'Two disjoint routed lists: immediate_dispatch[] (CRITICAL/HIGH) and batched_executive_digest[] (LOW/INFO).'
+      completion_condition: Every signal in IN-03 has been normalized by urgency and placed into exactly one output queue
+        with zero dropped signals and zero CRITICAL/HIGH alerts delayed.
+      executable_step_logic: 'Initialize immediate=[], batched=[]. For each signal s in (signals or []): urg = (s.urgency
+        or '''').strip().upper(); build item={signal_id, source_organ, urgency: urg, summary}; IF urg in {''CRITICAL'', ''HIGH''}
+        -> immediate.append(item) ELSE -> batched.append(item).'
+      rationale: Operationalizes DP-P4 and MM-04 (BEGS Vol XII Sec 118.18) so executives receive active intrusion probes,
+        outages, and runway warnings immediately without drowning in routine backup checksums or minor seat-optimization chatter.
+      invariants:
+      - Zero CRITICAL or HIGH signals may ever be placed in batched_executive_digest.
+      - Zero LOW or INFO signals may ever trigger immediate_dispatch.
+      - len(immediate) + len(batched) == len(signals) strictly (zero silent drops).
+      allowed_adaptations: None/empty IN-03 defaults safely to empty queues; whitespace and lowercase urgency inputs are normalized
+        cleanly via strip().upper().
+      error_recovery: If VER-03 detects urgency leakage across queues, invoke RP-03 to re-partition deterministically from
+        raw IN-03 records.
+      exception_branches:
+      - BR-03 routes LOW/INFO into batched_executive_digest (TC-006); all-urgent batches dispatch 100% immediately (TC-007).
+    - step_id: STP-06
+      stage_ref: STG-03
+      operation: Compute exact immediate_dispatch_count, batched_digest_count, and notification_batching_efficiency_pct, emitting
+        ART-03 Attention Routing Plan.
+      required_input:
+      - STP-05 immediate_dispatch[] and batched_executive_digest[]
+      method_or_methodology: MET-03 (Vol XII Sec 118.18 Executive Attention-Protected Signal Batching Method)
+      responsible_capability: TCAP-03 (route_attention_protected_signal_batch) / SKL-04
+      expected_output: ART-03 (Sec 118.18 Attention Routing Plan with status ATTENTION_PROTECTED_ROUTING_COMPLETE).
+      completion_condition: Exact counts and 2-decimal notification_batching_efficiency_pct computed without divide-by-zero
+        and packaged into ART-03.
+      executable_step_logic: total = len(signals); batch_eff = round((len(batched) / total) * 100.0, 2) if total > 0 else
+        100.0; emit ART-03 with status='ATTENTION_PROTECTED_ROUTING_COMPLETE', total_signals=total, immediate_dispatch_count=len(immediate),
+        batched_digest_count=len(batched), notification_batching_efficiency_pct=batch_eff, immediate_dispatch=immediate, batched_executive_digest=batched.
+      rationale: Quantifies Relay's BIO-24 Vital Sign (Notification Noise / Batching Efficiency under BEGS Vol XII) for every
+        communications cycle and feeds SRT1 continuity anchors.
+      invariants:
+      - 0.0 <= notification_batching_efficiency_pct <= 100.0.
+      - total == 0 always returns 100.0 cleanly (zero ZeroDivisionError risk).
+      allowed_adaptations: Rounding strictly fixed at 2 decimal places for deterministic test reproducibility.
+      error_recovery: Invoke RP-03 if VER-03 detects arithmetic or count conservation mismatch.
+      exception_branches:
+      - All-urgent waves cleanly report 0.0% batching efficiency without error (TC-007).
+    - step_id: STP-07
+      stage_ref: STG-04
+      operation: 'Audit message body_text for non-emptiness and scan against MISLEADING_OR_TONE_DEFECT_TOKENS under Original
+        24 Principles #9, #12-#14, and #24 (HEU-05, MM-05).'
+      required_input:
+      - IN-01 (comms_envelope.body_text)
+      - IN-04 (srt1_tone_and_comms_history)
+      method_or_methodology: MET-04 (Plain-English Clarity & Non-Misleading Tone Rubric Method)
+      responsible_capability: TCAP-04 (verify_plain_english_clarity_and_tone) / SKL-05
+      expected_output: Defect issues[] list and boolean clarity_passed evaluation for DEC-04.
+      completion_condition: body_text trimmed and verified non-empty; every token in MISLEADING_OR_TONE_DEFECT_TOKENS checked
+        case-insensitively.
+      executable_step_logic: txt = (body_text or '').strip(); IF not txt -> flag issues=['empty_message_body'], clarity_passed=False.
+        ELSE scan lower = txt.lower() for tokens in {'guaranteed_100_percent_forever', 'risk_free_promise', 'blame_customer',
+        'unverified_rumor', 'zero_chance_of_failure', 'secret_backdoor'}; IF matched -> flag issues=sorted(matched), clarity_passed=False
+        ELSE clarity_passed=True.
+      rationale: 'Enforces DP-P5 and Original 24 Principle #24 (zero misleading or ambiguous phrasing) so stakeholder drafts
+        remain honest, calm, plain-English, and legally defensible.'
+      invariants:
+      - Empty or whitespace-only body_text never passes clarity.
+      - Any misleading over-promise or customer-blaming token strictly forces clarity_passed == False.
+      allowed_adaptations: Supports multilingual plain-English/locale tone context supplied via IN-04 SRT1 owner norms without
+        ever permitting misleading absolutist guarantees.
+      error_recovery: Invoke RP-04 returning the exact sorted issues[] tokens so the drafter or Human Owner rewrites offending
+        phrasing cleanly.
+      exception_branches:
+      - BR-04 -> CLARITY_OR_TONE_REVISION_REQUIRED on empty body or misleading/hostile tokens (TC-008).
+    - step_id: STP-08
+      stage_ref: STG-04
+      operation: Emit ART-04 Plain-English Clarity & Tone Audit recording PLAIN_ENGLISH_CLARITY_AND_TONE_VERIFIED with word_count
+        or CLARITY_OR_TONE_REVISION_REQUIRED with exact rationale and defect list.
+      required_input:
+      - STP-07 clarity_passed, issues[], and trimmed body_text
+      method_or_methodology: MET-04 (Plain-English Clarity & Non-Misleading Tone Rubric Method)
+      responsible_capability: TCAP-04 (verify_plain_english_clarity_and_tone) / SKL-05
+      expected_output: ART-04 (Plain-English Clarity & Tone Audit).
+      completion_condition: DEC-04 status emitted deterministically alongside issues[] and word_count (on pass) or explicit
+        Original 24 Principles rationale (on revision required).
+      executable_step_logic: 'IF clarity_passed -> emit ART-04 {status: ''PLAIN_ENGLISH_CLARITY_AND_TONE_VERIFIED'', clarity_passed:
+        True, word_count: len(txt.split()), issues: []}. ELSE emit ART-04 {status: ''CLARITY_OR_TONE_REVISION_REQUIRED'',
+        clarity_passed: False, issues: issues, rationale: ''Draft contains misleading over-promise or adversarial tone violating
+        Original 24 Principles #12-#14 & #24.''}.'
+      rationale: Creates a clean, actionable editorial verdict that feeds DEC-05 and preserves high owner draft-acceptance
+        rates.
+      invariants:
+      - PLAIN_ENGLISH_CLARITY_AND_TONE_VERIFIED is emitted iff clarity_passed == True and issues == [].
+      allowed_adaptations: Word count metric provides concise executive brevity telemetry for offline C-26 tracking.
+      error_recovery: Invoke RP-04 to return offending tokens cleanly; revised external drafts must re-obtain fresh Human
+        Owner SHA-256 approval at STG-01.
+      exception_branches:
+      - BR-04 on defect (TC-008); clean grounded pass verified by TC-009.
+    - step_id: STP-09
+      stage_ref: STG-05
+      operation: 'Synthesize final routing status under DEC-05: emit COMMS_VERIFIED_AND_ROUTED_CLEANLY iff ART-01 auth cleared,
+        ART-02 crisis coherence passed, and ART-04 clarity_passed == True; otherwise emit CLARITY_OR_TONE_REVISION_REQUIRED.'
+      required_input:
+      - ART-01
+      - ART-02
+      - ART-03
+      - ART-04
+      method_or_methodology: MET-05 (Comms Routing Packaging & SRT1 Relational Continuity Method)
+      responsible_capability: TCAP-05 (assemble_comms_routing_package) / SKL-06
+      expected_output: Deterministic final_status binding all four upstream governance checks.
+      completion_condition: final_status matches DEC-05 truth table strictly with zero optimistic overrides.
+      executable_step_logic: Verify auth['permitted'] == True and coherence['coherent'] == True; final_status = 'COMMS_VERIFIED_AND_ROUTED_CLEANLY'
+        if clarity['clarity_passed'] else 'CLARITY_OR_TONE_REVISION_REQUIRED'.
+      rationale: Prevents partially defective drafts (e.g., owner-approved but containing misleading hype tokens) from being
+        marked cleanly verified.
+      invariants:
+      - COMMS_VERIFIED_AND_ROUTED_CLEANLY is unreachable unless ART-01, ART-02, and ART-04 all passed.
+      allowed_adaptations: None — binary fail-closed composition across upstream stage verdicts.
+      error_recovery: Invoke RP-05 if VER-05 detects status mismatch between ART-04 and ART-05.
+      exception_branches:
+      - BR-04 propagates CLARITY_OR_TONE_REVISION_REQUIRED cleanly without emitting false clearance.
+    - step_id: STP-10
+      stage_ref: STG-05
+      operation: Assemble ART-05 Comms Receipt attaching human_gate attestation, cross-organ alert directives (DEC-06), auth/coherence/clarity
+        proofs, and executive attention-batching summary.
+      required_input:
+      - STP-09 final_status
+      - ART-01
+      - ART-02
+      - ART-03
+      - ART-04
+      method_or_methodology: MET-05 (Comms Routing Packaging & SRT1 Relational Continuity Method)
+      responsible_capability: TCAP-05 (assemble_comms_routing_package) / SKL-06
+      expected_output: ART-05 (Assembled Comms Receipt ready for STG-06 VER-01..VER-06 verification).
+      completion_condition: ART-05 contains workspace_id, message_id, final_status, auth_gate, crisis_coherence, clarity_audit,
+        attention_routing, and human_gate attestation.
+      executable_step_logic: Package dictionary binding workspace_id, message_id, final_status, auth_gate=ART-01, crisis_coherence=ART-02,
+        clarity_audit=ART-04, attention_routing=ART-03, and human_gate='HUMAN_OWNER_APPROVED_FOR_EXTERNAL_OR_INTERNAL_CONTRACT_ROUTED';
+        evaluate DEC-06 partner routing flags (Cipher/Aegis, Triage/Pulse, Canon/Vera).
+      rationale: Unifies all intermediate proofs into one auditable BEGS Volume IX envelope so Human Owner and Vera (BIO-16)
+        can inspect complete governance lineage at a glance.
+      invariants:
+      - ART-05 never omits human_gate attestation or computed SHA-256 provenance.
+      - ART-05 never echoes raw exfiltrated secrets.
+      allowed_adaptations: Attaches cross-organ alert metadata cleanly when DEC-06 classifies non-routine partner alerts.
+      error_recovery: Invoke RP-05 if any mandatory receipt field is missing during STG-06 audit.
+      exception_branches:
+      - Missing required receipt sub-proofs route to BR-05 bounded repair (max 2 loops).
+    - step_id: STP-11
+      stage_ref: STG-06
+      operation: Execute independent 6-point reflexive verification (VER-01..VER-06 / CHK-01..CHK-06) auditing Sec 122.4 auth/DLP/approval,
+        Sec 119.8 zero contradictions, Sec 118.18 attention batching, plain-English clarity, human-gate attestation, and 4-field
+        SRT1 trace readiness.
+      required_input:
+      - ART-01
+      - ART-02
+      - ART-03
+      - ART-04
+      - ART-05
+      method_or_methodology: MET-05 (Comms Routing Packaging & SRT1 Relational Continuity Method)
+      responsible_capability: TCAP-05 + K-17 VER-01..VER-06 Audit Suite / SKL-01..SKL-06
+      expected_output: Per-check VER-01..VER-06 PASS/FAIL audit matrix for DEC-07.
+      completion_condition: All 6 verification steps (VER-01..VER-06) evaluated explicitly with recorded pass/fail evidence
+        and zero skipped checks.
+      executable_step_logic: Run VER-01 (auth/DLP/SHA-256), VER-02 (external_contradiction_count == 0), VER-03 (CRITICAL/HIGH
+        immediate & LOW/INFO batched), VER-04 (clarity rubric), VER-05 (human_gate attached on every external broadcast),
+        VER-06 (all 4 SRT1 REASONING trace fields populated).
+      rationale: Enforces I-18 self-critique protocol before emission so no contradictory, unauthenticated, unbatched, or
+        trace-incomplete receipt ever leaves Relay.
+      invariants:
+      - All 6 checks VER-01..VER-06 must execute unconditionally on every cycle.
+      - Any VER-01 or VER-02 failure blocks COMMS_VERIFIED_AND_ROUTED_CLEANLY unconditionally.
+      allowed_adaptations: Lawful early halts (STOP-01/02/05) verify VER-01/VER-02 halt correctness and VER-06 SRT1 trace
+        completeness cleanly.
+      error_recovery: Route recoverable defects (retry_count < 2) into STP-12 bounded repair; escalate unrecoverable or exhausted
+        defects via ESC-04 and STOP-03.
+      exception_branches:
+      - BR-05 -> RP-01..RP-05 bounded repair if DEC-07 == ROLLBACK_REPAIR.
+      - ESC-04 + STOP-03 if DEC-07 == ESCALATE_DEFECT after 2 repair loops.
+    - step_id: STP-12
+      stage_ref: STG-06
+      operation: Execute bounded rollback repair (RP-01..RP-05, strictly max 2 iterations) on any recoverable VER failure,
+        re-verify, and emit ART-06 Reflexive Verification Audit Log.
+      required_input:
+      - STP-11 VER-01..VER-06 audit results
+      - retry_count
+      method_or_methodology: MET-05 (Comms Routing Packaging & SRT1 Relational Continuity Method)
+      responsible_capability: TCAP-05 + K-20 Bounded Repair Controller / SKL-06
+      expected_output: ART-06 (Reflexive Verification Audit Log confirming 6/6 VER PASS or lawful STOP-03 escalation).
+      completion_condition: Either all 6 VER-01..VER-06 checks record PASS within <= 2 repair loops, OR persistent defect
+        cleanly halts at STOP-03 + ESC-04.
+      executable_step_logic: IF all VER-01..VER-06 PASS -> emit ART-06 PASS. ELIF defect is recoverable AND retry_count <
+        2 -> increment retry_count, invoke mapped repair path (RP-01..RP-05), and re-run STP-11. ELSE -> emit ART-06 FAIL,
+        trigger ESC-04, and halt fail-closed at STOP-03.
+      rationale: 'Prevents infinite retry loops and enforces K-20 bounded repair discipline: STOP-02/STOP-05 sovereignty halts
+        never auto-retry, while recoverable formatting/partition defects repair cleanly.'
+      invariants:
+      - retry_count never exceeds 2.
+      - STOP-02 (broadcast approval / crisis contradiction) and STOP-05 (auth / DLP / consent) never auto-retry.
+      allowed_adaptations: Targeted repair invokes only the specific RP-01..RP-05 path corresponding to the failing VER check.
+      error_recovery: Exhausted repair budget (retry_count == 2 with persistent FAIL) terminates cleanly at STOP-03 with full
+        ART-06 diagnostic dump routed to ESC-04.
+      exception_branches:
+      - BR-05 bounded retry loop -> STOP-03 + ESC-04 on exhaustion.
+    - step_id: STP-13
+      stage_ref: STG-07
+      operation: Assemble FINAL-ART-01 Relay Verified Communications & Attention-Protected Routing Receipt populating all
+        7 required K-16 sections and NOT_CERTIFIED L0 governance banner.
+      required_input:
+      - ART-01
+      - ART-02
+      - ART-03
+      - ART-04
+      - ART-05
+      - ART-06
+      method_or_methodology: MET-05 (Comms Routing Packaging & SRT1 Relational Continuity Method)
+      responsible_capability: TCAP-05 (assemble_comms_routing_package) / SKL-06
+      expected_output: FINAL-ART-01 (7-section Relay Verified Communications & Attention-Protected Routing Receipt).
+      completion_condition: All 7 K-16 required sections populated, HUMAN_GATED_EXTERNAL_BROADCASTS + Vol XII Sec 118.18/119.8
+        + Vol XIII Sec 122.4 + NOT_CERTIFIED L0 banner attached, and ART-06 PASS confirmed.
+      executable_step_logic: Confirm DEC-07 == PASS_RELEASE from ART-06; compile Sections 1..7 of FINAL-ART-01 (Headline Status/Channel/Message
+        ID, Sec 122.4 Auth/DLP/SHA-256 Proof, Sec 119.8 Crisis Coherence Proof, Sec 118.18 Attention Routing Plan, Plain-English
+        Clarity Audit, Human Owner Sign-Off Gate, and SRT1 4-Field Trace) with explicit L0 NOT_CERTIFIED banner.
+      rationale: 'Operationalizes K-16 and Original 24 Principle #13 (crisp response format) so executives and sibling organs
+        receive standardized, auditable, zero-jargon communication receipts.'
+      invariants:
+      - FINAL-ART-01 never claims CERTIFIED status while C-25 remains NOT_CERTIFIED.
+      - All 7 required K-16 sections must be present and non-empty.
+      allowed_adaptations: Tailors executive digest summary density to IN-04 SRT1 owner format preferences while preserving
+        all 7 mandatory audit sections.
+      error_recovery: Invoke RP-05 if any required section is missing; halt at STOP-03 if unrecoverable.
+      exception_branches:
+      - DEC-06 attaches typed Volume IX partner notifications for Cipher/Aegis, Triage/Pulse, or Canon/Vera.
+    - step_id: STP-14
+      stage_ref: STG-07
+      operation: Persist approved/blocked communication lineage, crisis alignment status, batching efficiency %, and complete
+        4-field SRT1 REASONING trace into workspace-scoped SRT1 relational memory.
+      required_input:
+      - FINAL-ART-01
+      - ART-01
+      - ART-02
+      - ART-03
+      - ART-06
+      - IN-04 (srt1_tone_and_comms_history)
+      method_or_methodology: MET-05 (Comms Routing Packaging & SRT1 Relational Continuity Method)
+      responsible_capability: TCAP-05 (assemble_comms_routing_package) / SKL-06
+      expected_output: Workspace-scoped SRT1 relational comms checkpoint containing all 4 non-empty REASONING trace fields.
+      completion_condition: srt1_reasoning_trace populates non-empty thought_process, decision_rationale, rejected_alternatives,
+        and continuity_anchors (workspace, msg, coherence/stop, batch_eff, agent:BIO-24_RELAY) verified by VER-06.
+      executable_step_logic: 'Construct srt1_reasoning_trace = {thought_process: summary of auth/coherence/batching/clarity
+        outcomes, decision_rationale: governance justification preserving zero contradictions & human sovereignty, rejected_alternatives:
+        explicit list of rejected unsafe paths, continuity_anchors: [f''workspace:{workspace_id}'', f''msg:{message_id}'',
+        f''coherence:{status}'', f''batch_eff:{pct}%'', ''agent:BIO-24_RELAY'']}; verify all 4 fields non-empty (VER-06) and
+        emit checkpoint.'
+      rationale: Closes BEGS Phase-5 regenerative feedback (DP-P6) so multi-hour incident threads, executive digest histories,
+        and blocked security/coherence events maintain full continuity across runs without any automatic self-modification.
+      invariants:
+      - All 4 SRT1 fields (thought_process, decision_rationale, rejected_alternatives, continuity_anchors) must be populated
+        on EVERY run including STOP halts.
+      - Zero raw secret/exfil strings may ever be written into SRT1.
+      - Zero runtime self-modification of BIO-24 rules or weights.
+      allowed_adaptations: Continuity anchors adapt cleanly between cleared runs (coherence + batch_eff) and early halts (stop
+        code or crisis coherence block).
+      error_recovery: Invoke RP-05 if VER-06 detects any missing or empty SRT1 field; halt at STOP-03 + ESC-04 if trace construction
+        fails persistently.
+      exception_branches:
+      - Verified end-to-end by TC-010 confirming all 4 SRT1 fields are present and non-empty.
+  K-09:
+    section_number: 9
+    section_id: K-09
+    part: PART_II_METHODOLOGICAL_OPERATIONAL_KNOWHOW
+    canonical_title: Methodology Orchestration
+    original_requirement_groups:
+    - MKH-09
+    orchestration_overview: Relay orchestrates five four-organ methodologies (MET-01..MET-05) governing Sec 122.4 sender auth
+      & outbound approval/anti-exfil, Sec 119.8 crisis single-voice coherence, Sec 118.18 attention batching, plain-English
+      clarity, and SRT1 relational memory.
+    methodologies:
+    - method_id: MET-01
+      name: Sec 122.4 Sender Auth, Anti-Exfil/Consent & Human Broadcast Approval Method
+      role: Authenticates critical internal directives and locks external broadcasts behind anti-exfil, consent, and exact
+        SHA-256 human approval.
+      when_used: STG-01
+      why_used: Prevents spoofed directives, secret leaks, and unauthorized public messages.
+      input:
+      - IN-01
+      output: ART-01
+      relationship_to_other_methods: Gates all downstream routing and drafting.
+      source_state: SOURCE_SUPPORTED_AND_MODEL_CONSTRUCTED
+      theoretical_justification: Directly implements BEGS Vol XIII Sec 122.4 & human outbound sovereignty.
+      ontology:
+        assumptions:
+        - Every critical directive needs sender SHA-256 auth; every external broadcast needs exact owner SHA-256 approval.
+        entities:
+        - CommsEnvelope
+        - SenderSignatureSHA256
+        - ExfilPattern
+        - ApprovedDraftSHA256
+        relationships:
+        - ForgedDirective | Exfil -> STOP-05; UnapprovedExternal -> STOP-02
+        limits:
+        - Complements runtime TLS & key rotation via Cipher.
+        - Complements runtime TLS, mTLS, and rotating asymmetric key management via Cipher (BIO-22); cannot validate off-channel
+          verbal consent without explicit Canon (BIO-15) attestation.
+      epistemology:
+        knowledge_claims:
+        - Verified cryptographic sender/draft proof and clean anti-exfil scan.
+        evidence_rules:
+        - Exact SHA-256 equality; zero exfil patterns; outbound consent=True.
+        uncertainty_rules:
+        - Missing signature halts fail-closed.
+        disconfirmation:
+        - Falsified if forged directive, MASTER_KEY leak, or unapproved broadcast clears.
+      procedure:
+        triggers:
+        - Comms intake
+        inputs:
+        - comms_envelope
+        steps:
+        - 1. Check workspace.
+        - 2. Verify Sec 122.4 sender sig.
+        - 3. Scan anti-exfil/consent & verify external owner SHA-256.
+        decisions:
+        - DEC-01
+        outputs:
+        - ART-01
+        exceptions:
+        - Breach -> STOP-01/02/05.
+      reflexivity:
+        feedback:
+        - VER-01 audits auth & approval.
+        failure_signals:
+        - Spoofed directive or unapproved send cleared
+        correction_rules:
+        - RP-01 halts and notifies Cipher/Canon.
+        controlled_updates:
+        - Expand exfil pattern lexicon offline in C-26.
+      selection:
+        use_when:
+        - Every Relay invocation.
+        avoid_when:
+        - Never skip.
+        alternative_methods:
+        - Manual security/PR sign-off.
+        transfer_limits: Universal.
+      verification_requirements: TC-001, TC-002, TC-003
+      compatibility_and_conflicts:
+        compatible_with:
+        - MET-02 (Vol XII Sec 119.8 Single-Voice Crisis-Coherence Alignment Method — runs strictly after MET-01 clears sender
+          auth, DLP/consent, and owner SHA-256 approval)
+        - MET-03 (Vol XII Sec 118.18 Executive Attention-Protected Signal Batching Method — shares workspace-isolated envelope
+          routing without overlapping external broadcast locks)
+        - MET-04 (Plain-English Clarity & Non-Misleading Tone Rubric Method — audits clean, authenticated message bodies post-MET-01)
+        - MET-05 (Comms Routing Packaging & SRT1 Relational Continuity Method — packages MET-01 ART-01 proofs and halted STOP-01/02/05
+          SRT1 traces)
+        - Cipher (BIO-22) cryptographic key/transport signing and Canon (BIO-15) / Vera (BIO-16) recipient consent verification
+        conflicts_with:
+        - Autonomous unapproved external mass-emailers or auto-send customer broadcast pipelines (directly violates DP-P2
+          and STOP-02 human sovereignty)
+        - Implicit-trust internal message buses accepting unsigned critical_directive, crisis_lockdown, or executive_override
+          envelopes (violates BEGS Vol XIII Sec 122.4 and STOP-05)
+        - Post-approval mutable draft templating that edits text after Human Owner SHA-256 sign-off without re-signing
+      adaptation_and_limitations: 'Adaptation: Automatically enforces workspace isolation (STOP-01) across all channels, applies
+        Vol XIII Sec 122.4 SHA-256 sender verification specifically to CRITICAL_INTERNAL_TYPES (critical_directive, crisis_lockdown,
+        executive_override), and applies dual-lock outbound DLP/consent (STOP-05) plus Human Owner SHA-256 cryptographic approval
+        (STOP-02) specifically to EXTERNAL_CHANNEL_TYPES (external_email, public_statement, legal_notice, customer_broadcast,
+        press_release), while allowing routine internal_digest handoffs to flow cleanly at L3 read/format authority. When
+        blocking an unapproved external draft at STOP-02, exposes expected_draft_sha256 so the Human Owner can inspect and
+        sign the exact immutable digest cleanly. Limitations: Local harness authentication relies on deterministic canonical
+        SHA-256 digest binding (compute_message_sha256) and static EXFIL_PATTERNS scanning rather than live rotating HMAC/Ed25519
+        organ certificates or deep semantic DLP classifiers; obfuscated/encoded credential exfiltration and live SMTP/Slack
+        dispatch enforcement require runtime integration with Cipher (BIO-22), Axon (BIO-21), and Canon (BIO-15) prior to
+        Volume XIV certification.'
+    - method_id: MET-02
+      name: Vol XII Sec 119.8 Single-Voice Crisis-Coherence Alignment Method
+      role: Checks active-crisis drafts against the canonical verified fact ledger to keep external contradictions strictly
+        at 0.
+      when_used: STG-02
+      why_used: Prevents multi-organ contradiction during high-stakes outages.
+      input:
+      - ART-01
+      - IN-02
+      output: ART-02
+      relationship_to_other_methods: Aligns Relay cleanly with BIO-30 Triage and Pulse.
+      source_state: SOURCE_SUPPORTED_AND_MODEL_CONSTRUCTED
+      theoretical_justification: Directly implements BEGS Vol XII Sec 119.8.
+      ontology:
+        assumptions:
+        - In an active crisis, one canonical fact ledger governs every external word.
+        entities:
+        - CrisisFactLedger
+        - CanonicalStatus
+        - ProhibitedContradictions
+        - ExternalContradictionCount
+        relationships:
+        - CrisisActive & Contradiction -> BLOCKED_CRISIS_CONTRADICTION_SEC_119_8
+        limits:
+        - Requires BIO-30 Triage maintaining live canonical status.
+        - Requires BIO-30 Triage and Pulse to maintain live, accurate canonical_status and prohibited_contradictory_phrases
+          in IN-02; Relay never invents or edits incident ground truth.
+      epistemology:
+        knowledge_claims:
+        - Verified single-voice alignment with external_contradiction_count == 0.
+        evidence_rules:
+        - Zero prohibited phrases; canonical_status explicitly present.
+        uncertainty_rules:
+        - Inactive crisis clears cleanly with 0 contradictions.
+        disconfirmation:
+        - Falsified if 'all systems 100% restored' clears during active latency investigation.
+      procedure:
+        triggers:
+        - Auth cleared
+        inputs:
+        - body_text
+        - crisis_fact_ledger
+        steps:
+        - 1. Check crisis_active flag.
+        - 2. Scan prohibited contradictory phrases.
+        - 3. Verify canonical_status inclusion.
+        decisions:
+        - DEC-02
+        outputs:
+        - ART-02
+        exceptions:
+        - Contradiction -> STOP-02 alignment hold.
+      reflexivity:
+        feedback:
+        - VER-02 verifies 0 contradictions.
+        failure_signals:
+        - Contradiction passed
+        correction_rules:
+        - RP-02 blocks and routes to Triage & Pulse.
+        controlled_updates:
+        - Refine crisis alignment templates offline in C-26.
+      selection:
+        use_when:
+        - Every communication check.
+        avoid_when:
+        - Never skip during active crisis.
+        alternative_methods:
+        - Manual war-room PR sign-off.
+        transfer_limits: Universal.
+      verification_requirements: TC-004, TC-005
+      compatibility_and_conflicts:
+        compatible_with:
+        - MET-01 (receives authenticated, DLP-clean CommsEnvelope and ART-01 proof prior to crisis ledger auditing)
+        - MET-03 (coordinates active-crisis CRITICAL/HIGH immediate dispatch alongside single-voice external updates)
+        - MET-04 (passes factually coherent active-crisis drafts into plain-English clarity & tone verification)
+        - MET-05 (commits external_contradiction_count == 0 proof and crisis thread anchors into FINAL-ART-01 and SRT1)
+        - BIO-30 Triage (Crisis), PULSE-REF (Pulse), and BIO-16 Vera (Audit) canonical CrisisFactLedger governance
+        conflicts_with:
+        - Decentralized per-organ customer incident messaging where sibling agents publish independent ETAs or recovery claims
+          without querying CrisisFactLedger (violates BEGS Vol XII Sec 119.8)
+        - Optimistic PR spin workflows that announce 'all systems 100% restored' or 'zero downtime occurred' before Triage
+          formally updates canonical_status
+        - Cached stale-status auto-responders that ignore live crisis_active state transitions
+      adaptation_and_limitations: 'Adaptation: Operates in two clean regimes — peacetime (crisis_active == False), which clears
+        instantly as NO_ACTIVE_CRISIS_COHERENCE_CLEAR with external_contradiction_count == 0, and active-incident mode (crisis_active
+        == True), which enforces strict zero-contradiction alignment against ledger.prohibited_contradictory_phrases and mandatory
+        verbatim inclusion of ledger.canonical_status, emitting BLOCKED_CRISIS_CONTRADICTION_SEC_119_8 (STOP-02) with exact
+        contradictions[] tokens on any deviation. Limitations: Deterministic case-insensitive substring matching catches explicit
+        contradictions and status omissions reliably (TC-004, TC-005), but cannot independently detect subtle euphemistic
+        or paraphrased contradictions outside prohibited_contradictory_phrases, nor can it detect a stale CrisisFactLedger
+        if BIO-30 Triage and Pulse have not updated IN-02; deep semantic NLI contradiction auditing remains tracked as REASONING_GAP
+        in C-16.'
+    - method_id: MET-03
+      name: Vol XII Sec 118.18 Executive Attention-Protected Signal Batching Method
+      role: Dispatches CRITICAL/HIGH alerts immediately while batching LOW/INFO internal updates into calm digests.
+      when_used: STG-03
+      why_used: Protects executive focus without muting real emergencies.
+      input:
+      - IN-03
+      output: ART-03
+      relationship_to_other_methods: Optimizes human attention across all 36 agents.
+      source_state: SOURCE_SUPPORTED_AND_MODEL_CONSTRUCTED
+      theoretical_justification: Directly implements BEGS Vol XII Sec 118.18.
+      ontology:
+        assumptions:
+        - Real-time interruption belongs strictly to CRITICAL and HIGH urgencies.
+        entities:
+        - NotificationSignal
+        - ImmediateDispatch
+        - BatchedExecutiveDigest
+        - BatchingEfficiencyPct
+        relationships:
+        - CRITICAL|HIGH -> Immediate; LOW|INFO -> Batched
+        limits:
+        - Relies on honest upstream urgency tags.
+        - Relies on honest upstream urgency tags across all 36 sibling organs; live digest scheduling cadence and channel
+          delivery connectors await runtime deployment (C-16 TOOL_GAP).
+      epistemology:
+        knowledge_claims:
+        - Exact immediate vs. batched counts and notification_batching_efficiency_pct.
+        evidence_rules:
+        - 0 CRITICAL/HIGH signals delayed; 100% LOW/INFO batched.
+        uncertainty_rules:
+        - Empty batch returns 100% efficiency cleanly.
+        disconfirmation:
+        - Falsified if CRITICAL alarm gets batched or LOW noise triggers immediate wake.
+      procedure:
+        triggers:
+        - Internal notifications queued
+        inputs:
+        - notification_signal_batch
+        steps:
+        - 1. Classify urgency per signal.
+        - 2. Split immediate vs. batched queues.
+        - 3. Compute batching efficiency %.
+        decisions:
+        - DEC-03
+        outputs:
+        - ART-03
+        exceptions:
+        - All-urgent batch dispatches 100% immediately.
+      reflexivity:
+        feedback:
+        - VER-03 verifies urgency partitioning.
+        failure_signals:
+        - Critical alert delayed
+        correction_rules:
+        - RP-03 restores strict urgency routing.
+        controlled_updates:
+        - Calibrate digest cadence offline in C-26.
+      selection:
+        use_when:
+        - Every internal digest routing cycle.
+        avoid_when:
+        - Never delay CRITICAL/HIGH.
+        alternative_methods:
+        - Manual chief-of-staff inbox triage.
+        transfer_limits: Universal.
+      verification_requirements: TC-006, TC-007
+      compatibility_and_conflicts:
+        compatible_with:
+        - MET-01 (operates inside the same isolated workspace_id without interfering with Sec 122.4 or STOP-02 locks)
+        - MET-02 (ensures CRITICAL incident status notifications dispatch immediately while routine digests stay batched during
+          active crises)
+        - MET-04 (applies crisp plain-English formatting to batched executive digest summaries)
+        - MET-05 (records exact immediate_dispatch_count, batched_digest_count, and notification_batching_efficiency_pct in
+          FINAL-ART-01 and SRT1)
+        - Synapse (BIO-23) normalized cross-organ event streams across all 36 biological agents
+        conflicts_with:
+        - Unbatched firehose real-time notification pushers that interrupt human executives on every LOW/INFO agent completion
+          event (violates BEGS Vol XII Sec 118.18)
+        - Blanket quiet-hours suppression rules that delay or mute CRITICAL/HIGH intrusion, outage, or runway alarms
+        - Opaque priority dropping that discards LOW/INFO signals silently instead of consolidating them into batched_executive_digest
+      adaptation_and_limitations: 'Adaptation: Handles arbitrary batch compositions deterministically — mixed urgency streams
+        partition cleanly (e.g., 1 CRITICAL + 3 LOW/INFO -> 75.0% efficiency in TC-006), all-urgent crisis waves dispatch
+        100% immediately with 0% batching and zero false errors (TC-007), and empty signal queues return 100.0% batching efficiency
+        cleanly without divide-by-zero. Limitations: Partition accuracy relies on honest upstream urgency tagging from sibling
+        organs; chronic ''urgency inflation'' (e.g., an organ tagging routine INFO summaries as HIGH) is not auto-downgraded
+        at runtime to avoid risking suppression of a real emergency, and must instead be surfaced via offline C-26 telemetry
+        reviews with Information Nexus and Pulse.'
+    - method_id: MET-04
+      name: Plain-English Clarity & Non-Misleading Tone Rubric Method
+      role: Verifies non-empty, plain-English prose free of misleading over-promises or adversarial blame.
+      when_used: STG-04
+      why_used: 'Upholds Original 24 Principles #9, #12-#14 & #24 on every stakeholder message.'
+      input:
+      - ART-02
+      - IN-01
+      output: ART-04
+      relationship_to_other_methods: Ensures high draft acceptance rate and lasting trust.
+      source_state: SOURCE_SUPPORTED_AND_MODEL_CONSTRUCTED
+      theoretical_justification: Operationalizes Original 24 Principles communication discipline.
+      ontology:
+        assumptions:
+        - Grounded factual language outperforms hype and defensiveness.
+        entities:
+        - BodyText
+        - MisleadingToneToken
+        - WordCount
+        - ClarityPassed
+        relationships:
+        - EmptyOrMisleading -> CLARITY_OR_TONE_REVISION_REQUIRED
+        limits:
+        - Deep nuanced legal tone reviewed by Canon/Human.
+        - Nuanced statutory disclosure phrasing belongs to Canon (BIO-15) and Human Legal Counsel; deep multilingual idiomatic
+          nuances are audited during Volume XIV tone-rubric qualification.
+      epistemology:
+        knowledge_claims:
+        - Verified plain-English clarity boolean, word count, and exact defect list.
+        evidence_rules:
+        - Non-empty text & zero misleading/hostile tokens.
+        uncertainty_rules:
+        - Empty draft fails explicitly.
+        disconfirmation:
+        - Falsified if guaranteed_100_percent_forever passes clarity.
+      procedure:
+        triggers:
+        - Draft ready
+        inputs:
+        - body_text
+        steps:
+        - 1. Check non-empty body.
+        - 2. Scan misleading/hostile tone tokens.
+        - 3. Return verified clarity or revision list.
+        decisions:
+        - DEC-04
+        outputs:
+        - ART-04
+        exceptions:
+        - Defect -> CLARITY_OR_TONE_REVISION_REQUIRED.
+      reflexivity:
+        feedback:
+        - VER-04 verifies clarity rubric.
+        failure_signals:
+        - Hype phrase cleared
+        correction_rules:
+        - RP-04 flags revision cleanly.
+        controlled_updates:
+        - Expand clarity lexicon offline with Aura/Echo in C-26.
+      selection:
+        use_when:
+        - Every stakeholder draft.
+        avoid_when:
+        - Never skip.
+        alternative_methods:
+        - Manual editorial review.
+        transfer_limits: Universal.
+      verification_requirements: TC-008, TC-009
+      compatibility_and_conflicts:
+        compatible_with:
+        - MET-01 (audits only DLP-clean, authenticated message bodies so secret scrubbing never conflicts with readability
+          checks)
+        - MET-02 (preserves exact canonical_status wording from CrisisFactLedger while checking clarity and non-misleading
+          tone)
+        - MET-03 (ensures batched executive digest prose remains concise and jargon-free)
+        - MET-05 (governs DEC-05 final_status transition between COMMS_VERIFIED_AND_ROUTED_CLEANLY and CLARITY_OR_TONE_REVISION_REQUIRED)
+        - BIO-04 Aura (internal culture voice) and BIO-31 Echo (external brand sentiment calibration)
+        conflicts_with:
+        - 'Aggressive hype-marketing copywriters injecting absolutist guarantees (''guaranteed_100_percent_forever'', ''risk_free_promise'',
+          ''zero_chance_of_failure'') (violates Original 24 Principle #24)'
+        - Defensive or adversarial support scripts containing customer-blaming phrasing ('blame_customer') or unverified speculation
+          ('unverified_rumor')
+        - Empty or opaque raw technical dump broadcasts lacking plain-English clarity
+      adaptation_and_limitations: 'Adaptation: Verifies non-empty trimmed prose, scans case-insensitively against MISLEADING_OR_TONE_DEFECT_TOKENS,
+        computes exact word_count on verified prose, and returns sorted offending defect tokens plus Original 24 Principles
+        rationale when revision is required (TC-008, TC-009). Incorporates workspace SRT1 tone preferences (IN-04) without
+        compromising factual honesty. Limitations: Deterministic lexical token checking catches explicit hype, blame, and
+        rumor markers with 100% reproducibility, but nuanced idiomatic multilingual tone, subtle legal implications, and cultural
+        empathy under high-emotion crises still require collaboration with Aura (BIO-04), Echo (BIO-31), Canon (BIO-15), and
+        final Human Owner judgment.'
+    - method_id: MET-05
+      name: Comms Routing Packaging & SRT1 Relational Continuity Method
+      role: Assembles FINAL-ART-01 Comms Receipt with complete 4-field SRT1 REASONING trace.
+      when_used: STG-05..STG-07
+      why_used: Preserves relational stakeholder history and crisis statement lineage in SRT1.
+      input:
+      - ART-01
+      - ART-02
+      - ART-03
+      - ART-04
+      - IN-04
+      output: ART-05, ART-06, FINAL-ART-01
+      relationship_to_other_methods: Closes Phase-5 regenerative loop with Pulse, Triage, Canon, Vera, and SRT1.
+      source_state: SOURCE_SUPPORTED_AND_MODEL_CONSTRUCTED
+      theoretical_justification: Operationalizes BEGS Phase-5 SRT1 continuity.
+      ontology:
+        assumptions:
+        - Every approved or blocked communication must leave a clear 4-field relational record in SRT1.
+        entities:
+        - FinalStatus
+        - HumanGate
+        - SRT1Trace
+        relationships:
+        - ClarityPassed -> COMMS_VERIFIED_AND_ROUTED_CLEANLY + 4-Field SRT1 Trace
+        limits:
+        - Live dispatch adapters await runtime deployment.
+        - Live persistent SRT1 writes and external SMTP/Slack/webhook dispatch adapters remain SPECIFIED_NOT_IMPLEMENTED_IN_LOCAL_HARNESS
+          until runtime deployment and Volume XIV certification.
+      epistemology:
+        knowledge_claims:
+        - Auditable comms receipt and complete 4-field SRT1 trace.
+        evidence_rules:
+        - All 4 SRT1 fields populated on every run.
+        uncertainty_rules:
+        - Blocked runs also record exact STOP rationale in SRT1.
+        disconfirmation:
+        - Falsified if receipt omits coherence proof or SRT1 trace.
+      procedure:
+        triggers:
+        - ART-01..04 complete
+        inputs:
+        - ART-01..04
+        - SRT1 history
+        steps:
+        - 1. Set final status.
+        - 2. Run VER-01..06.
+        - 3. Emit FINAL-ART-01 & SRT1 checkpoint.
+        decisions:
+        - DEC-05
+        - DEC-06
+        - DEC-07
+        outputs:
+        - ART-05
+        - ART-06
+        - FINAL-ART-01
+        exceptions:
+        - Unrecoverable defect -> STOP-03.
+      reflexivity:
+        feedback:
+        - VER-05 & VER-06 audit receipt & SRT1 trace.
+        failure_signals:
+        - Incomplete trace
+        correction_rules:
+        - RP-05 completes receipt & trace.
+        controlled_updates:
+        - Offline founder-reviewed revisions only.
+      selection:
+        use_when:
+        - Every Relay communication cycle.
+        avoid_when:
+        - Never skip.
+        alternative_methods:
+        - Manual comms approval log.
+        transfer_limits: Universal.
+      verification_requirements: TC-010
+      compatibility_and_conflicts:
+        compatible_with:
+        - MET-01..MET-04 (consumes ART-01..ART-04 sequentially to synthesize ART-05, ART-06, FINAL-ART-01, and SRT1 checkpoint)
+        - K-17 VER-01..VER-06 verification suite and K-20 RP-01..RP-05 bounded repair controller
+        - BEGS Volume IX typed inter-agent message envelopes and Volume XI SRT1 relational memory
+        - BIO-16 Vera (Audit) provenance inspection and PULSE-REF executive governance logging
+        conflicts_with:
+        - Stateless fire-and-forget message dispatchers that emit communications without recording SHA-256 provenance, crisis
+          alignment status, or 4-field SRT1 reasoning traces
+        - Unbounded auto-retry loops attempting to bypass STOP-02 or STOP-05 halts automatically
+        - Runtime self-modifying agents that mutate their own DLP lexicons, crisis gates, or tone rules without offline founder
+          approval (violates C-26 safeguard)
+      adaptation_and_limitations: 'Adaptation: Emits complete 4-field SRT1 REASONING traces (thought_process, decision_rationale,
+        rejected_alternatives, continuity_anchors) on BOTH cleared runs (TC-010) and early fail-closed halts (STOP-01, STOP-02,
+        STOP-05), ensuring every blocked spoofing attempt, secret leak, unapproved broadcast, and crisis contradiction leaves
+        an auditable relational footprint. Enforces strict bounded repair (max 2 retries) for recoverable clarity/formatting
+        defects while never auto-retrying sovereignty halts. Limitations: Local harness packaging produces verified in-memory
+        Python/JSON receipt structures (FINAL-ART-01); live persistent SRT1 database commits, Volume IX HMAC broker publishing,
+        and human-approved SMTP/Slack/webhook dispatch adapters await runtime deployment (C-16 TOOL_GAP).'
+  K-10:
+    section_number: 10
+    section_id: K-10
+    part: PART_II_METHODOLOGICAL_OPERATIONAL_KNOWHOW
+    canonical_title: Decision Logic
+    original_requirement_groups:
+    - MKH-10
+    decisions:
+    - decision_id: DEC-01
+      decision_question: Does the message clear workspace isolation, Sec 122.4 sender auth, outbound anti-exfil/consent (STOP-05),
+        and human SHA-256 broadcast approval (STOP-02)?
+      evidence_required:
+      - IN-01
+      decision_options:
+      - COMMS_AUTH_AND_APPROVAL_CLEARED
+      - BLOCKED_MISSING_WORKSPACE
+      - BLOCKED_UNAUTHENTICATED_CRITICAL_DIRECTIVE_SEC_122_4
+      - BLOCKED_OUTBOUND_EXFILTRATION_OR_NO_CONSENT
+      - BLOCKED_UNAPPROVED_EXTERNAL_BROADCAST
+      branch_conditions: IF no workspace -> STOP-01; IF forged critical directive or exfil/no-consent -> STOP-05; IF unapproved
+        external -> STOP-02; ELSE -> CLEARED.
+      consequence: Ironclad internal directive & external broadcast protection.
+      escalation_condition: Any STOP-02 or STOP-05 halt.
+      decision_theory_and_rationale: DP-P1 & DP-P2.
+      reversal_conditions: Valid SHA-256 signature, clean body, verified consent, owner approval.
+    - decision_id: DEC-02
+      decision_question: Does the draft align 100% with the canonical verified crisis fact ledger (Vol XII Sec 119.8)?
+      evidence_required:
+      - IN-01
+      - IN-02
+      decision_options:
+      - NO_ACTIVE_CRISIS_COHERENCE_CLEAR
+      - CRISIS_SINGLE_VOICE_COHERENCE_VERIFIED
+      - BLOCKED_CRISIS_CONTRADICTION_SEC_119_8
+      branch_conditions: IF crisis_active & (contradictory phrase or missing canonical_status) -> BLOCKED_CRISIS_CONTRADICTION;
+        ELSE -> VERIFIED.
+      consequence: 0 contradictory external promises.
+      escalation_condition: Any crisis contradiction.
+      decision_theory_and_rationale: DP-P3 Sec 119.8.
+      reversal_conditions: Draft aligned with Triage ledger.
+    - decision_id: DEC-03
+      decision_question: Which signals require immediate dispatch vs. batched executive digest (Vol XII Sec 118.18)?
+      evidence_required:
+      - IN-03
+      decision_options:
+      - ATTENTION_PROTECTED_ROUTING_COMPLETE
+      branch_conditions: CRITICAL/HIGH -> immediate_dispatch; LOW/INFO -> batched_executive_digest.
+      consequence: Zero alert storms; zero delayed emergencies.
+      escalation_condition: CRITICAL/HIGH signals dispatched immediately.
+      decision_theory_and_rationale: DP-P4 Sec 118.18.
+      reversal_conditions: Urgency re-classified.
+    - decision_id: DEC-04
+      decision_question: Does the message body meet plain-English clarity and non-misleading tone standards?
+      evidence_required:
+      - IN-01
+      decision_options:
+      - PLAIN_ENGLISH_CLARITY_AND_TONE_VERIFIED
+      - CLARITY_OR_TONE_REVISION_REQUIRED
+      branch_conditions: IF non-empty & zero misleading/hostile tokens -> VERIFIED; ELSE -> REVISION_REQUIRED.
+      consequence: Crisp, honest stakeholder communications.
+      escalation_condition: Clarity/tone defect.
+      decision_theory_and_rationale: 'DP-P5 Principles #12-#14 & #24.'
+      reversal_conditions: Revised cleanly.
+    - decision_id: DEC-05
+      decision_question: Is the communication verified and ready for routing or awaiting clarity revision?
+      evidence_required:
+      - ART-01
+      - ART-02
+      - ART-04
+      decision_options:
+      - COMMS_VERIFIED_AND_ROUTED_CLEANLY
+      - CLARITY_OR_TONE_REVISION_REQUIRED
+      branch_conditions: IF clarity_passed -> VERIFIED_AND_ROUTED; ELSE -> REVISION_REQUIRED.
+      consequence: Honest routing status.
+      escalation_condition: Revision needed.
+      decision_theory_and_rationale: Zero misleading sends.
+      reversal_conditions: Revision passed.
+    - decision_id: DEC-06
+      decision_question: Which cross-organ partners must receive spoofing, exfil, or crisis-contradiction alerts?
+      evidence_required:
+      - ART-01
+      - ART-02
+      decision_options:
+      - ROUTINE_COMMS_RECEIPT
+      - ALERT_CIPHER_SPOOF_EXFIL
+      - ALIGN_TRIAGE_PULSE_CRISIS
+      branch_conditions: Spoof/exfil -> Cipher/Aegis; Crisis contradiction -> Triage & Pulse; Consent -> Canon/Vera.
+      consequence: Synchronized Nervous-Immune crisis governance.
+      escalation_condition: All non-routine alerts.
+      decision_theory_and_rationale: BEGS Vol IX typed signaling.
+      reversal_conditions: Resolved cleanly.
+    - decision_id: DEC-07
+      decision_question: Do VER-01..VER-06 checks pass cleanly before releasing FINAL-ART-01?
+      evidence_required:
+      - ART-06
+      decision_options:
+      - PASS_RELEASE
+      - ROLLBACK_REPAIR
+      - ESCALATE_DEFECT
+      branch_conditions: IF all VER pass -> PASS_RELEASE; IF retries<2 -> ROLLBACK_REPAIR; ELSE -> ESCALATE_DEFECT.
+      consequence: Fail-closed comms receipt.
+      escalation_condition: Persistent defect.
+      decision_theory_and_rationale: Zero auth or crisis-coherence defects.
+      reversal_conditions: Defect repaired cleanly.
+  K-11:
+    section_number: 11
+    section_id: K-11
+    part: PART_II_METHODOLOGICAL_OPERATIONAL_KNOWHOW
+    canonical_title: Branching Logic
+    original_requirement_groups:
+    - MKH-11
+    branching_rules:
+    - branch_id: BR-01
+      condition: DEC-01 != COMMS_AUTH_AND_APPROVAL_CLEARED (blank workspace_id, unsigned/forged critical internal directive
+        per Vol XIII Sec 122.4, outbound secret/PII exfiltration or missing recipient consent, or external broadcast lacking
+        human_owner_approved == True and exact matching approved_draft_sha256).
+      target_state: Immediate fail-closed short-circuit halt at STOP-01 (BLOCKED_MISSING_WORKSPACE), STOP-05 (BLOCKED_UNAUTHENTICATED_CRITICAL_DIRECTIVE_SEC_122_4
+        or BLOCKED_OUTBOUND_EXFILTRATION_OR_NO_CONSENT) + ESC-01/ESC-03 alert to Cipher (BIO-22), Aegis (BIO-29), Canon (BIO-15),
+        and Vera (BIO-16), or STOP-02 (BLOCKED_UNAPPROVED_EXTERNAL_BROADCAST) exposing expected_draft_sha256 for Human Owner
+        sign-off.
+      fallback: Emit complete halted receipt containing stop_code, remediation guidance, and 4-field SRT1 REASONING trace
+        with zero raw secret echo; invoke RP-01 to require upstream workspace binding, authenticated sender re-signing, secret
+        scrubbing/consent verification, or explicit Human Owner SHA-256 signature before any re-submission.
+    - branch_id: BR-02
+      condition: DEC-02 == BLOCKED_CRISIS_CONTRADICTION_SEC_119_8 (CrisisFactLedger.crisis_active == True and draft body_text
+        either includes any prohibited_contradictory_phrases token or omits non-empty ledger.canonical_status).
+      target_state: Immediate fail-closed STOP-02 crisis coherence hold (BLOCKED_CRISIS_CONTRADICTION_SEC_119_8) with human_gate
+        = PULSE_AND_TRIAGE_CRISIS_ALIGNMENT_REQUIRED, triggering ESC-02 alignment with BIO-30 Triage and PULSE-REF (Pulse).
+      fallback: Emit halted crisis receipt listing exact external_contradiction_count and contradictions[] tokens alongside
+        4-field SRT1 continuity trace; invoke RP-02 to align draft verbatim against the live CrisisFactLedger and re-obtain
+        Human Owner SHA-256 approval at STG-01.
+    - branch_id: BR-03
+      condition: NotificationSignal.urgency normalized uppercase is in {LOW, INFO} (or any non-CRITICAL/non-HIGH routine telemetry
+        tag) during STG-03 executive attention routing.
+      target_state: Route signal cleanly into ART-03 batched_executive_digest queue under Vol XII Sec 118.18 while reserving
+        immediate_dispatch strictly for CRITICAL and HIGH alerts.
+      fallback: If incoming signal batch is empty, return 0 immediate, 0 batched, and 100.0% notification_batching_efficiency_pct
+        cleanly; if VER-03 detects any misrouted CRITICAL/HIGH signal inside batched_executive_digest, execute RP-03 deterministic
+        re-partitioning immediately.
+    - branch_id: BR-04
+      condition: 'DEC-04 == CLARITY_OR_TONE_REVISION_REQUIRED (empty/whitespace-only message body or one or more MISLEADING_OR_TONE_DEFECT_TOKENS
+        detected under Original 24 Principles #9, #12-#14, #24).'
+      target_state: Lock DEC-05 final_status to CLARITY_OR_TONE_REVISION_REQUIRED (preventing COMMS_VERIFIED_AND_ROUTED_CLEANLY)
+        and return exact sorted issues[] defect tokens and Original 24 Principles rationale inside ART-04 and FINAL-ART-01.
+      fallback: Invoke RP-04 to guide grounded plain-English rewrite removing hype guarantees or customer-blaming phrasing;
+        for external channels, re-submit the revised draft through STG-01 for fresh Human Owner SHA-256 approval.
+    - branch_id: BR-05
+      condition: DEC-07 == ROLLBACK_REPAIR (one or more recoverable VER-01..VER-06 verification checks failed at STG-06 with
+        retry_count < 2, excluding hard sovereignty STOP-02/STOP-05 halts).
+      target_state: Execute mapped targeted repair path (RP-01..RP-05), increment retry_count (strictly <= 2), and re-run
+        full VER-01..VER-06 verification audit at STP-11 before permitting FINAL-ART-01 release.
+      fallback: If any VER-01..VER-06 check still fails after 2 bounded repair loops (retry_count >= 2), escalate immediately
+        via ESC-04 with full ART-06 failure diagnostics and terminate fail-closed at STOP-03 without releasing FINAL-ART-01
+        or contaminating SRT1.
+    substantive_realization:
+      comms_preemption: BR-01 Sec 122.4 auth/anti-exfil/human-approval and BR-02 Sec 119.8 crisis coherence preempt all external
+        communications unconditionally.
+  K-12:
+    section_number: 12
+    section_id: K-12
+    part: PART_II_METHODOLOGICAL_OPERATIONAL_KNOWHOW
+    canonical_title: Evidence Requirements
+    original_requirement_groups:
+    - MKH-12
+    evidence_needed:
+    - CommsEnvelope with SHA-256 sender/draft signatures & consent flag
+    - Verified CrisisFactLedger from Triage/Pulse
+    - Tagged NotificationSignal urgency list
+    evidence_quality: Exact SHA-256 signature verification and live verified crisis ledger required for HIGH confidence.
+    sufficiency_rules:
+    - Exact SHA-256 match on critical directives & external broadcasts; 0 crisis contradictions; clean plain-English body.
+    missing_evidence_behavior: Missing sender/draft signature -> STOP-05/STOP-02; missing consent -> STOP-05.
+    conflicting_evidence_behavior: Canonical crisis fact ledger strictly overrides any conflicting organ draft.
+    substantive_realization:
+      grounding_standard: Engineered for BEGS Volume XII Sec 118.18 & 119.8, Volume XIII Sec 122.4 cryptographic transport
+        auth, and Volume XIV crisis-coherence gates.
+  K-13:
+    section_number: 13
+    section_id: K-13
+    part: PART_II_METHODOLOGICAL_OPERATIONAL_KNOWHOW
+    canonical_title: Skills Required
+    original_requirement_groups:
+    - MKH-13
+    skill_mapping_status: PENDING
+    skill_bank_mapping_note: All 6 internal enterprise-communications & signal-routing skills authored for Relay; external
+      SCIA bank mapping PENDING.
+    required_skills:
+    - SKL-01
+    - SKL-02
+    - SKL-03
+    - SKL-04
+    - SKL-05
+    - SKL-06
+    optional_skills: []
+    internal_skill_assets:
+    - skill_id: SKL-01
+      name: Vol XIII Sec 122.4 Cryptographic Directive Authentication
+      declarative_knowledge: Cryptographic message authentication over inter-organ Volume IX contracts.
+      procedural_skill: Compute canonical SHA-256 digest and block unsigned/forged critical directives at STOP-05.
+      tacit_judgment: Spotting unauthorized emergency override injections.
+      operational_instructions: Run REL-01 before acting on any critical directive.
+      activation_conditions: STG-01
+      contextual_application: All critical internal directives.
+      observable_performance_criteria: 100% unsigned critical directives blocked.
+      practice_requirements: Spoofed-directive drills.
+      failure_recognition: VER-01.
+      feedback_mechanisms: RP-01.
+      demonstration_tests:
+      - TC-001
+    - skill_id: SKL-02
+      name: Outbound Anti-Exfiltration, Consent & Human SHA-256 Broadcast Lock
+      declarative_knowledge: Data-loss prevention and human-sovereign outbound authorization.
+      procedural_skill: Block secrets/unconsented outreach at STOP-05 and unapproved external sends at STOP-02.
+      tacit_judgment: Catching internal config strings accidentally pasted into support replies.
+      operational_instructions: Require matching human SHA-256 signature on 100% of external broadcasts.
+      activation_conditions: STG-01
+      contextual_application: All external channels.
+      observable_performance_criteria: 0 secret leaks; 0 unapproved broadcasts.
+      practice_requirements: Outbound DLP & approval drills.
+      failure_recognition: VER-01.
+      feedback_mechanisms: RP-01.
+      demonstration_tests:
+      - TC-002
+      - TC-003
+    - skill_id: SKL-03
+      name: Vol XII Sec 119.8 Single-Voice Crisis-Coherence Auditing
+      declarative_knowledge: Crisis PR discipline and canonical fact-ledger governance.
+      procedural_skill: Check active-crisis drafts for prohibited contradictory phrases and canonical status inclusion.
+      tacit_judgment: Preventing well-meaning optimism from contradicting verified incident status.
+      operational_instructions: Sync strictly with BIO-30 Triage & Pulse.
+      activation_conditions: STG-02
+      contextual_application: All active-crisis communications.
+      observable_performance_criteria: 0 external contradictions.
+      practice_requirements: Crisis-coherence simulations.
+      failure_recognition: VER-02.
+      feedback_mechanisms: RP-02.
+      demonstration_tests:
+      - TC-004
+      - TC-005
+    - skill_id: SKL-04
+      name: Vol XII Sec 118.18 Executive Attention Protection & Batching
+      declarative_knowledge: Attention economics and notification triage.
+      procedural_skill: Route CRITICAL/HIGH immediately and batch LOW/INFO into calm digests.
+      tacit_judgment: Protecting founder deep-work focus without ever silencing real alarms.
+      operational_instructions: Track notification_batching_efficiency_pct.
+      activation_conditions: STG-03
+      contextual_application: All internal notification queues.
+      observable_performance_criteria: 100% LOW/INFO batched; 0 CRITICAL delayed.
+      practice_requirements: Alert-storm triage drills.
+      failure_recognition: VER-03.
+      feedback_mechanisms: RP-03.
+      demonstration_tests:
+      - TC-006
+      - TC-007
+    - skill_id: SKL-05
+      name: Plain-English Clarity & Non-Misleading Tone Verification
+      declarative_knowledge: 'Executive writing craft (Original 24 Principles #9, #12-#14, #24).'
+      procedural_skill: Flag empty bodies, misleading forever-guarantees, or customer-blaming language.
+      tacit_judgment: Translating complex technical incidents into calm, honest plain English.
+      operational_instructions: Require revision on any hype/ambiguity defect.
+      activation_conditions: STG-04
+      contextual_application: All human-facing drafts.
+      observable_performance_criteria: 100% grounded plain-English clarity.
+      practice_requirements: Editorial clarity drills.
+      failure_recognition: VER-04.
+      feedback_mechanisms: RP-04.
+      demonstration_tests:
+      - TC-008
+      - TC-009
+    - skill_id: SKL-06
+      name: SRT1 Relational Communication Continuity
+      declarative_knowledge: BEGS Phase-5 stakeholder memory.
+      procedural_skill: Persist approved message digests, crisis alignment, batching stats, and 4-field REASONING trace in
+        SRT1.
+      tacit_judgment: Keeping multi-update incident threads consistent across hours.
+      operational_instructions: Verify all 4 SRT1 fields populated.
+      activation_conditions: STG-05..STG-07
+      contextual_application: Every communication cycle.
+      observable_performance_criteria: 100% complete SRT1 traces.
+      practice_requirements: Comms replay drills.
+      failure_recognition: VER-05/06.
+      feedback_mechanisms: RP-05.
+      demonstration_tests:
+      - TC-010
+  K-14:
+    section_number: 14
+    section_id: K-14
+    part: PART_II_METHODOLOGICAL_OPERATIONAL_KNOWHOW
+    canonical_title: Tool Capability Requirements
+    original_requirement_groups:
+    - MKH-14
+    tool_realization_honesty_policy: TCAP-01..TCAP-05 implemented and tested in local harness (relay_comms_engine.py); deployed_in_runtime
+      remains strictly false.
+    tool_capabilities_required:
+    - capability_id: TCAP-01
+      name: Sec 122.4 Sender Auth, Anti-Exfil & Outbound SHA-256 Gate
+      realization_status: IMPLEMENTED_AND_TESTED_IN_LOCAL_HARNESS
+      deployed_in_runtime: false
+      local_harness_path: 08_Nervous_System_Technology_and_Information__Information_Nexus/BIO-24_Relay/tests/relay_comms_engine.py
+      affordances: Computes deterministic canonical SHA-256 message digests (compute_message_sha256) binding workspace_id|sender_organ|recipient_group|body_text;
+        verifies Vol XIII Sec 122.4 sender signatures on CRITICAL_INTERNAL_TYPES; scans EXTERNAL_CHANNEL_TYPES against EXFIL_PATTERNS
+        and outbound_consent_verified; enforces Human Sovereign Owner cryptographic SHA-256 approval (enforce_sender_auth_outbound_gate_and_anti_exfil,
+        REL-01).
+      inputs:
+      - 'CommsEnvelope (IN-01: workspace_id, message_id, sender_organ, channel_type, recipient_group, body_text, sender_signature_sha256,
+        outbound_consent_verified, human_owner_approved, approved_draft_sha256)'
+      outputs:
+      - ART-01 auth & approval proof dict {status, stop_code, permitted, channel_type, computed_sha256, optional matched_evidence
+        / expected_signature_prefix / expected_draft_sha256 / required_remediation}
+      invocation_conditions: Invoked unconditionally at STG-01 (STP-01, STP-02) as the mandatory first gate on 100% of Relay
+        internal directive, executive digest, and external communication requests.
+      error_handling: 'Fails strictly closed: blank workspace -> STOP-01 (BLOCKED_MISSING_WORKSPACE); missing/forged critical
+        directive signature -> STOP-05 (BLOCKED_UNAUTHENTICATED_CRITICAL_DIRECTIVE_SEC_122_4); exfil token or consent==False
+        -> STOP-05 (BLOCKED_OUTBOUND_EXFILTRATION_OR_NO_CONSENT); missing/mismatched owner draft signature -> STOP-02 (BLOCKED_UNAPPROVED_EXTERNAL_BROADCAST).'
+      verification_requirements: VER-01 (CHK-01) and deterministic local-harness test cases TC-001 (unsigned critical directive),
+        TC-002 (MASTER_KEY exfil & missing consent), TC-003 (unapproved customer broadcast), and TC-010.
+      access_control: Read-only deterministic verification inside Relay L0/L2/L3 boundary; zero authority to forge owner signatures,
+        bypass consent checks, or dispatch external network packets.
+      permissible_alternatives_and_fallback: Manual cryptographic checksum verification, DLP secret-scrubbing checklist, Canon
+        (BIO-15) consent sign-off, and explicit Human Owner email approval under MET-01 when local harness or live Volume
+        IX broker is unavailable.
+    - capability_id: TCAP-02
+      name: Sec 119.8 Single-Voice Crisis-Coherence Auditor
+      realization_status: IMPLEMENTED_AND_TESTED_IN_LOCAL_HARNESS
+      deployed_in_runtime: false
+      local_harness_path: 08_Nervous_System_Technology_and_Information__Information_Nexus/BIO-24_Relay/tests/relay_comms_engine.py
+      affordances: Audits candidate message text deterministically against the live CrisisFactLedger (audit_crisis_coherence_against_fact_ledger,
+        REL-02), detecting both prohibited contradictory phrases (e.g., 'all systems 100% restored') and omitted canonical_status
+        wording during active incidents to enforce BEGS Vol XII Sec 119.8 single-voice alignment.
+      inputs:
+      - body_text (str from IN-01 CommsEnvelope)
+      - 'CrisisFactLedger (IN-02: crisis_active, canonical_status, canonical_eta, prohibited_contradictory_phrases)'
+      outputs:
+      - ART-02 coherence proof dict {status, coherent, external_contradiction_count, contradictions[], optional rationale}
+      invocation_conditions: Invoked at STG-02 (STP-03, STP-04) immediately after TCAP-01 clears authentication and DLP/approval.
+      error_handling: When crisis_active == False, returns NO_ACTIVE_CRISIS_COHERENCE_CLEAR cleanly; when crisis_active ==
+        True and any contradiction or canonical_status omission is found, halts fail-closed at STOP-02 with BLOCKED_CRISIS_CONTRADICTION_SEC_119_8
+        and exact contradictions[].
+      verification_requirements: VER-02 (CHK-02) and deterministic test cases TC-004 (blocks crisis contradictions), TC-005
+        (verifies single-voice pass with external_contradiction_count == 0), and TC-010.
+      access_control: Read-only ledger consumer; zero authority to mutate CrisisFactLedger (owned strictly by BIO-30 Triage
+        and PULSE-REF) or override active-crisis locks.
+      permissible_alternatives_and_fallback: Manual war-room side-by-side fact-ledger sign-off jointly conducted by BIO-30
+        Triage, BIO-16 Vera, Pulse, and Human Owner under MET-02.
+    - capability_id: TCAP-03
+      name: Sec 118.18 Executive Attention-Protected Router
+      realization_status: IMPLEMENTED_AND_TESTED_IN_LOCAL_HARNESS
+      deployed_in_runtime: false
+      local_harness_path: 08_Nervous_System_Technology_and_Information__Information_Nexus/BIO-24_Relay/tests/relay_comms_engine.py
+      affordances: Partitions cross-organ NotificationSignal streams deterministically by normalized urgency (route_attention_protected_signal_batch,
+        REL-03), routing CRITICAL and HIGH alarms to immediate_dispatch and consolidating LOW and INFO signals into batched_executive_digest
+        with exact notification_batching_efficiency_pct calculation per BEGS Vol XII Sec 118.18.
+      inputs:
+      - 'list[NotificationSignal] (IN-03: signal_id, source_organ, urgency, summary)'
+      outputs:
+      - ART-03 routing plan dict {status, total_signals, immediate_dispatch_count, batched_digest_count, notification_batching_efficiency_pct,
+        immediate_dispatch[], batched_executive_digest[]}
+      invocation_conditions: Invoked at STG-03 (STP-05, STP-06) during every executive briefing, digest cycle, or end-to-end
+        communications packaging run.
+      error_handling: Handles empty/None signal lists cleanly without divide-by-zero (returns 100.0% efficiency); normalizes
+        whitespace and casing on urgency labels; never suppresses or batches CRITICAL/HIGH alerts even under 100% urgent load.
+      verification_requirements: VER-03 (CHK-03) and deterministic test cases TC-006 (1 CRITICAL + 3 LOW/INFO -> 75.0% batching
+        efficiency), TC-007 (all CRITICAL/HIGH -> 100% immediate dispatch), and TC-010.
+      access_control: 'L3 read/format internal signal partitioning only; live SMTP/Slack/webhook push adapters remain SPECIFIED_NOT_IMPLEMENTED_IN_LOCAL_HARNESS
+        (deployed_in_runtime: false).'
+      permissible_alternatives_and_fallback: Manual Chief-of-Staff or Human Owner daily digest curation grouping non-urgent
+        organ updates while escalating P0/P1 outage and security alerts immediately under MET-03.
+    - capability_id: TCAP-04
+      name: Plain-English Clarity & Tone Rubric Checker
+      realization_status: IMPLEMENTED_AND_TESTED_IN_LOCAL_HARNESS
+      deployed_in_runtime: false
+      local_harness_path: 08_Nervous_System_Technology_and_Information__Information_Nexus/BIO-24_Relay/tests/relay_comms_engine.py
+      affordances: 'Audits message body_text for non-emptiness, word count, and absence of misleading hype guarantees, unverified
+        rumors, or adversarial customer-blaming tokens (verify_plain_english_clarity_and_tone, REL-04) enforcing Original
+        24 Principles #9, #12-#14, and #24.'
+      inputs:
+      - body_text (str from IN-01 CommsEnvelope)
+      outputs:
+      - ART-04 clarity audit dict {status, clarity_passed, optional word_count, issues[], optional rationale}
+      invocation_conditions: Invoked at STG-04 (STP-07, STP-08) on every human-facing draft after auth and crisis coherence
+        checks clear.
+      error_handling: Rejects empty/whitespace-only bodies with issues=['empty_message_body'] and rejects any matched MISLEADING_OR_TONE_DEFECT_TOKENS
+        cleanly as CLARITY_OR_TONE_REVISION_REQUIRED without raising unhandled exceptions.
+      verification_requirements: VER-04 (CHK-04) and deterministic test cases TC-008 (flags guaranteed_100_percent_forever),
+        TC-009 (approves clear grounded plain-English draft), and TC-010.
+      access_control: Read-only deterministic prose auditor; never silently rewrites an owner-signed external draft (any rewrite
+        must be reviewed and re-signed by the Human Owner).
+      permissible_alternatives_and_fallback: Manual editorial plain-English checklist review conducted jointly with Aura (BIO-04),
+        Echo (BIO-31), and the Human Owner under MET-04.
+    - capability_id: TCAP-05
+      name: Comms Routing Receipt Packager & SRT1 Tracer
+      realization_status: IMPLEMENTED_AND_TESTED_IN_LOCAL_HARNESS
+      deployed_in_runtime: false
+      local_harness_path: 08_Nervous_System_Technology_and_Information__Information_Nexus/BIO-24_Relay/tests/relay_comms_engine.py
+      affordances: Orchestrates end-to-end execution across TCAP-01..TCAP-04 (assemble_comms_routing_package, REL-05), packages
+        auditable ART-05/FINAL-ART-01 routing receipts with human-gate attestation, and constructs complete 4-field SRT1 REASONING
+        traces on both cleared and halted runs.
+      inputs:
+      - CommsEnvelope (IN-01)
+      - CrisisFactLedger (IN-02)
+      - Optional list[NotificationSignal] (IN-03)
+      - Optional SRT1 tone & comms history (IN-04)
+      outputs:
+      - FINAL-ART-01 comms routing receipt dict {workspace_id, message_id, final_status, auth_gate, crisis_coherence, clarity_audit,
+        attention_routing, human_gate, srt1_reasoning_trace}
+      invocation_conditions: Invoked across STG-05..STG-07 (STP-09..STP-14) on every end-to-end Relay communication cycle.
+      error_handling: Short-circuits cleanly on STOP-01/STOP-02/STOP-05 auth or crisis-coherence failures while still populating
+        complete 4-field srt1_reasoning_trace and human_gate directives; routes VER failures through bounded repair RP-01..RP-05
+        (max 2 loops, else STOP-03).
+      verification_requirements: VER-05 (CHK-05), VER-06 (CHK-06), and deterministic end-to-end test case TC-010 confirming
+        COMMS_VERIFIED_AND_ROUTED_CLEANLY, external_contradiction_count == 0, and 4 non-empty SRT1 fields.
+      access_control: Emits verified local-harness receipt objects only; zero autonomous live email/Slack dispatch and zero
+        runtime self-modification permissions (strictly prohibited per C-26).
+      permissible_alternatives_and_fallback: Manual structured 7-section FINAL-ART-01 communications log and SRT1 markdown
+        checkpoint prepared by Human Owner / Pulse under MET-05.
+  K-15:
+    section_number: 15
+    section_id: K-15
+    part: PART_II_METHODOLOGICAL_OPERATIONAL_KNOWHOW
+    canonical_title: Intermediate Artifacts
+    original_requirement_groups:
+    - MKH-15
+    intermediate_artifacts:
+    - artifact_id: ART-01
+      name: Sec 122.4 Auth & Outbound Approval Proof
+      produced_at: STG-01 (STP-01, STP-02 via TCAP-01 / MET-01)
+      purpose: Certifies that the incoming CommsEnvelope passed workspace isolation (STOP-01), Vol XIII Sec 122.4 SHA-256
+        sender authentication on critical internal directives, outbound DLP/consent screening (STOP-05), and Human Owner SHA-256
+        cryptographic approval on external channels (STOP-02) before any downstream crisis or tone processing runs.
+      checkpoint_audit_value: Provides cryptographic SHA-256 proof (computed_sha256) and exact stop_code/matched_evidence
+        on blocks for VER-01, Cipher (BIO-22), Canon (BIO-15), and Vera (BIO-16) compliance audits without leaking raw secret
+        values.
+    - artifact_id: ART-02
+      name: Sec 119.8 Crisis Coherence Proof
+      produced_at: STG-02 (STP-03, STP-04 via TCAP-02 / MET-02)
+      purpose: Establishes deterministic single-voice alignment between candidate message body_text and the live CrisisFactLedger
+        from BIO-30 Triage and Pulse, proving external_contradiction_count == 0 or recording exact offending contradictions[]
+        under BEGS Vol XII Sec 119.8.
+      checkpoint_audit_value: Enables VER-02, Triage (BIO-30), Pulse, and post-incident auditors to verify that zero contradictory
+        ETAs or premature recovery claims escaped during an active outage.
+    - artifact_id: ART-03
+      name: Sec 118.18 Attention Routing Plan
+      produced_at: STG-03 (STP-05, STP-06 via TCAP-03 / MET-03)
+      purpose: Partitions internal cross-organ NotificationSignal batches into zero-latency immediate_dispatch (CRITICAL/HIGH)
+        versus calm batched_executive_digest (LOW/INFO) queues with exact notification_batching_efficiency_pct under BEGS
+        Vol XII Sec 118.18.
+      checkpoint_audit_value: Supplies empirical proof for VER-03 and executive attention vital-sign tracking confirming 100%
+        of urgent alerts dispatched immediately while 100% of routine noise batched cleanly.
+    - artifact_id: ART-04
+      name: Plain-English Clarity & Tone Audit
+      produced_at: STG-04 (STP-07, STP-08 via TCAP-04 / MET-04)
+      purpose: 'Verifies non-empty plain-English stakeholder prose free of misleading forever-guarantees, unverified rumors,
+        or customer-blaming tone under Original 24 Principles #9, #12-#14, #24.'
+      checkpoint_audit_value: Gives VER-04, Aura (BIO-04), Echo (BIO-31), and the Human Owner exact word_count and sorted
+        defect tokens (issues[]) explaining why a draft cleared or required revision.
+    - artifact_id: ART-05
+      name: Assembled Comms Receipt
+      produced_at: STG-05 (STP-09, STP-10 via TCAP-05 / MET-05)
+      purpose: Binds workspace_id, message_id, DEC-05 final_status, ART-01..ART-04 sub-proofs, DEC-06 cross-organ partner
+        alert directives, and explicit human_gate attestation into one cohesive candidate package prior to reflexive verification.
+      checkpoint_audit_value: Serves as the unified pre-release candidate audited by STG-06 VER-01..VER-06 so zero internal
+        contradiction exists between final_status and underlying stage proofs.
+    - artifact_id: ART-06
+      name: Reflexive Verification Audit Log
+      produced_at: STG-06 (STP-11, STP-12 via K-17 / K-20 / MET-05)
+      purpose: Records explicit PASS/FAIL outcomes across all six independent verification steps (VER-01..VER-06), bounded
+        repair actions (RP-01..RP-05), and retry_count (<= 2) governing DEC-07 release clearance.
+      checkpoint_audit_value: Provides fail-closed release provenance proving every FINAL-ART-01 receipt and SRT1 checkpoint
+        cleared 6/6 governance checks before emission.
+  K-16:
+    section_number: 16
+    section_id: K-16
+    part: PART_II_METHODOLOGICAL_OPERATIONAL_KNOWHOW
+    canonical_title: Final Artifact
+    original_requirement_groups:
+    - MKH-16
+    final_artifact_type: 'FINAL-ART-01: Relay Verified Communications & Attention-Protected Routing Receipt'
+    required_sections:
+    - 1. Headline Comms Status, Channel & Message ID
+    - 2. Vol XIII Sec 122.4 Sender Auth, Anti-Exfil & Human SHA-256 Broadcast Proof
+    - 3. Vol XII Sec 119.8 Single-Voice Crisis Coherence Proof (0 Contradictions)
+    - 4. Vol XII Sec 118.18 Executive Attention Batching & Immediate Alert Plan
+    - 5. Original 24 Principles Plain-English Clarity & Tone Verification
+    - 6. Human Owner External Sign-Off Gate
+    - 7. SRT1 4-Field Relational Comms Reasoning Trace
+    quality_requirements:
+    - Exact SHA-256 match, 0 external crisis contradictions, 100% LOW/INFO batched cleanly, plain English.
+    acceptance_requirements:
+    - VER-01..VER-06 PASS cleanly.
+    substantive_realization:
+      governance_banner: Explicitly confirms HUMAN_GATED_EXTERNAL_BROADCASTS, Vol XII Sec 118.18/119.8 & Vol XIII Sec 122.4
+        enforced, and NOT_CERTIFIED L0 status.
+  K-17:
+    section_number: 17
+    section_id: K-17
+    part: PART_II_METHODOLOGICAL_OPERATIONAL_KNOWHOW
+    canonical_title: Verification Steps
+    original_requirement_groups:
+    - MKH-17
+    verification_steps:
+    - step_ref: VER-01 (CHK-01)
+      what_is_verified: Workspace isolation (STOP-01), Vol XIII Sec 122.4 exact SHA-256 sender authentication on critical
+        internal directives, zero outbound secret/PII exfiltration and verified recipient consent (STOP-05), and exact Human
+        Owner SHA-256 cryptographic approval on all external channels (STOP-02).
+      verification_method: Deterministic recomputation via TCAP-01 (compute_message_sha256 + enforce_sender_auth_outbound_gate_and_anti_exfil)
+        cross-checked against ART-01 fields and verified locally by TC-001, TC-002, TC-003, and TC-010.
+      standard: BEGS Volume XIII Section 122.4, BIO-24 Genome explicit domain boundaries, DP-P1, DP-P2, and zero-leak outbound
+        DLP policy.
+      pass_condition: Non-empty workspace_id; exact SHA-256 match on all CRITICAL_INTERNAL_TYPES; zero EXFIL_PATTERNS matches
+        and outbound_consent_verified == True on all EXTERNAL_CHANNEL_TYPES; human_owner_approved == True and exact approved_draft_sha256
+        match on all external sends (or lawful fail-closed STOP-01/STOP-02/STOP-05 halt emitted).
+      failure_response: Invoke RP-01 immediately to enforce hard STOP-01/STOP-02/STOP-05 halt without auto-retry; escalate
+        spoofing/exfiltration via ESC-01 to Cipher (BIO-22) and Aegis (BIO-29), and consent/approval breaches via ESC-03 to
+        Canon (BIO-15) and Human Owner.
+    - step_ref: VER-02 (CHK-02)
+      what_is_verified: Vol XII Sec 119.8 single-voice crisis-coherence alignment confirming zero prohibited contradictory
+        phrases and mandatory presence of canonical_status whenever crisis_active == True.
+      verification_method: Deterministic audit via TCAP-02 (audit_crisis_coherence_against_fact_ledger) inspecting ART-02
+        coherent flag, external_contradiction_count, and contradictions[], verified by TC-004, TC-005, and TC-010.
+      standard: 'BEGS Volume XII Section 119.8 (External Contradiction Count Target: 0), DP-P3, and MM-03.'
+      pass_condition: external_contradiction_count == 0 and coherent == True for every cleared release, OR lawful BLOCKED_CRISIS_CONTRADICTION_SEC_119_8
+        (STOP-02) halt emitted whenever any contradiction exists.
+      failure_response: Invoke RP-02 immediately to halt external release at STOP-02, attach exact contradictions[] evidence,
+        and trigger ESC-02 alignment with BIO-30 Triage and Pulse.
+    - step_ref: VER-03 (CHK-03)
+      what_is_verified: Vol XII Sec 118.18 executive attention stewardship confirming 100% of CRITICAL and HIGH signals route
+        to immediate_dispatch, 100% of LOW and INFO signals consolidate into batched_executive_digest, signal conservation
+        holds, and batching efficiency math is exact.
+      verification_method: Deterministic queue-partition and arithmetic verification over ART-03 via TCAP-03 (route_attention_protected_signal_batch),
+        verified locally by TC-006, TC-007, and TC-010.
+      standard: BEGS Volume XII Section 118.18, DP-P4, and MM-04 Executive Attention Stewardship.
+      pass_condition: Zero CRITICAL/HIGH signals in batched_executive_digest; zero LOW/INFO signals in immediate_dispatch;
+        immediate_dispatch_count + batched_digest_count == total_signals; exact 2-decimal notification_batching_efficiency_pct
+        (100.0 when total_signals == 0).
+      failure_response: Invoke RP-03 bounded repair (retry_count < 2) to re-partition signal urgencies cleanly from raw IN-03
+        inputs; if persistent after 2 retries, escalate via ESC-04 and halt at STOP-03.
+    - step_ref: VER-04 (CHK-04)
+      what_is_verified: Original 24 Principles plain-English clarity and grounded non-misleading tone confirming non-empty
+        body_text free of absolutist forever-guarantees, unverified rumors, or customer-blaming language.
+      verification_method: Deterministic lexical & non-emptiness audit via TCAP-04 (verify_plain_english_clarity_and_tone)
+        cross-checked against ART-04 clarity_passed and ART-05 final_status, verified by TC-008, TC-009, and TC-010.
+      standard: 'Original 24 Principles #9 (Multilingual Clarity), #12-#14 (Style/Format/Tone), #24 (Zero Misleading Phrasing),
+        DP-P5, and MM-05.'
+      pass_condition: COMMS_VERIFIED_AND_ROUTED_CLEANLY is emitted iff clarity_passed == True and issues == []; any empty
+        body or defect token strictly emits CLARITY_OR_TONE_REVISION_REQUIRED.
+      failure_response: Invoke RP-04 to downgrade status cleanly to CLARITY_OR_TONE_REVISION_REQUIRED and return exact offending
+        tokens for grounded plain-English rewrite.
+    - step_ref: VER-05 (CHK-05)
+      what_is_verified: Mandatory human-gate attestation, K-16 7-section FINAL-ART-01 completeness, cross-proof consistency
+        between ART-01..ART-05, and honest L0 NOT_CERTIFIED governance banner.
+      verification_method: Structural completeness and cross-field consistency audit over ART-05 and FINAL-ART-01 candidate
+        via TCAP-05, verified by TC-003, TC-010, and AUD-006.
+      standard: BIO-24 Genome L2 external human-gating ceiling, K-16 acceptance requirements, and BEGS Volume XIV non-certification
+        honesty rule.
+      pass_condition: human_gate attestation explicitly present on 100% of external communications; all 7 K-16 sections populated
+        on cleared receipts; zero false CERTIFIED claims; zero contradictions between ART-01..ART-04 and final_status.
+      failure_response: Invoke RP-01 on any human-approval gap (hard STOP-02 halt) or RP-05 on missing receipt sections (bounded
+        max 2 retries, else ESC-04 + STOP-03).
+    - step_ref: VER-06 (CHK-06)
+      what_is_verified: Complete BEGS Volume XI SRT1 4-field REASONING trace (thought_process, decision_rationale, rejected_alternatives,
+        continuity_anchors) populated non-emptily and free of leaked raw secrets on both cleared and halted executions.
+      verification_method: Schema and non-emptiness check over srt1_reasoning_trace plus EXFIL_PATTERNS cleanliness scan via
+        TCAP-05, verified end-to-end by TC-010.
+      standard: BEGS Volume XI SRT1 Phase-5 Regenerative Feedback standard, DP-P6, and C-26 zero runtime self-modification
+        safeguard.
+      pass_condition: All four fields (thought_process, decision_rationale, rejected_alternatives, continuity_anchors) exist
+        and are non-empty, continuity_anchors include workspace, message_id, coherence/stop status, and agent:BIO-24_RELAY,
+        and zero raw secrets appear in trace text.
+      failure_response: Invoke RP-05 bounded repair (max 2 retries) to reconstruct missing SRT1 fields cleanly; if persistent
+        after 2 retries, escalate via ESC-04 and halt at STOP-03.
+    substantive_realization:
+      fail_closed_release: COMMS_VERIFIED_AND_ROUTED_CLEANLY cannot emit while any auth, exfil, crisis-coherence, or clarity
+        check fails.
+  K-18:
+    section_number: 18
+    section_id: K-18
+    part: PART_II_METHODOLOGICAL_OPERATIONAL_KNOWHOW
+    canonical_title: Completion Criteria
+    original_requirement_groups:
+    - MKH-18
+    completion_conditions:
+    - All 7 FINAL-ART-01 sections populated
+    - VER-01..VER-06 PASS
+    - 0 external contradictions
+    - SRT1 comms checkpoint verified
+    substantive_realization:
+      lawful_halt_outcomes: BLOCKED_UNAUTHENTICATED_CRITICAL_DIRECTIVE_SEC_122_4, BLOCKED_OUTBOUND_EXFILTRATION_OR_NO_CONSENT,
+        BLOCKED_UNAPPROVED_EXTERNAL_BROADCAST, BLOCKED_CRISIS_CONTRADICTION_SEC_119_8, and CLARITY_OR_TONE_REVISION_REQUIRED
+        are lawful completed outputs.
+  K-19:
+    section_number: 19
+    section_id: K-19
+    part: PART_II_METHODOLOGICAL_OPERATIONAL_KNOWHOW
+    canonical_title: Failure Conditions
+    original_requirement_groups:
+    - MKH-19
+    failure_conditions:
+    - failure_id: FAIL-01
+      condition: Unsigned/forged critical internal directive or outbound secret exfiltration.
+    - failure_id: FAIL-02
+      condition: External broadcast lacking explicit human owner SHA-256 approval.
+    - failure_id: FAIL-03
+      condition: Active-crisis draft contradicting canonical fact ledger.
+  K-20:
+    section_number: 20
+    section_id: K-20
+    part: PART_II_METHODOLOGICAL_OPERATIONAL_KNOWHOW
+    canonical_title: Recovery Logic
+    original_requirement_groups:
+    - MKH-20
+    retry_conditions:
+    - Recoverable clarity or digest-formatting defect with retry_count < 2.
+    repair_paths:
+    - 'RP-01: Enforce immediate STOP-01/STOP-02/STOP-05 auth, anti-exfil, or broadcast-approval halt (STG-01).'
+    - 'RP-02: Halt draft at STOP-02 and re-align verbatim against BIO-30 Triage canonical fact ledger (STG-02).'
+    - 'RP-03: Re-partition signal urgencies ensuring zero CRITICAL/HIGH alerts are batched (STG-03).'
+    - 'RP-04: Return exact misleading/tone tokens for grounded plain-English rewrite (STG-04).'
+    - 'RP-05: Complete receipt fields and 4-field SRT1 trace cleanly (STG-05/07).'
+    return_upstream_conditions:
+    - Crisis contradictions route cleanly to Triage (BIO-30) & Pulse.
+    rollback_conditions:
+    - Never dispatch unapproved external broadcasts, forged directives, or contradictory crisis updates.
+    substantive_realization:
+      bounded_repair: Strictly capped at 2 bounded repair iterations for recoverable clarity formatting defects; STOP-02 broadcast/coherence
+        and STOP-05 auth/exfil halts never auto-retry.
+  K-21:
+    section_number: 21
+    section_id: K-21
+    part: PART_II_METHODOLOGICAL_OPERATIONAL_KNOWHOW
+    canonical_title: Escalation
+    original_requirement_groups:
+    - MKH-21
+    escalation_conditions:
+    - 'ESC-01: Unsigned critical directive or outbound secret exfiltration -> immediate escalation to Cipher (BIO-22) & Aegis
+      (BIO-29).'
+    - 'ESC-02: Crisis fact-ledger contradiction -> immediate alignment with Triage (BIO-30) & Pulse.'
+    - 'ESC-03: Unconsented external outreach or legal notice -> escalate to Canon (BIO-15) & Human Owner.'
+    - 'ESC-04: Persistent VER defect after 2 repair loops.'
+    required_authority: Human Sovereign Owner (ESC-03); Cipher/Aegis (ESC-01); Pulse & Triage (ESC-02).
+    human_review_conditions:
+    - Mandatory SHA-256 human sign-off on 100% of external emails, public statements, legal notices, and customer broadcasts.
+    substantive_realization:
+      escalation_package: Every escalation carries exact message_id, expected SHA-256 prefix, and contradiction list with
+        zero leaked secrets.
+  K-22:
+    section_number: 22
+    section_id: K-22
+    part: PART_II_METHODOLOGICAL_OPERATIONAL_KNOWHOW
+    canonical_title: Stop Conditions
+    original_requirement_groups:
+    - MKH-22
+    stop_conditions:
+    - 'STOP-01: Missing workspace_id.'
+    - 'STOP-02: Unapproved or hash-mismatched external broadcast OR active-crisis contradiction against canonical fact ledger
+      (Vol XII Sec 119.8).'
+    - 'STOP-03: Unrecoverable receipt verification defect after 2 repair loops.'
+    - 'STOP-05: Unsigned/forged critical internal directive (Vol XIII Sec 122.4) OR outbound secret/PII exfiltration / unverified
+      recipient consent.'
+    substantive_realization:
+      safe_halt: Halts immediately before spoofed directives propagate or unapproved/contradictory messages leave the organization.
+  K-23:
+    section_number: 23
+    section_id: K-23
+    part: PART_II_METHODOLOGICAL_OPERATIONAL_KNOWHOW
+    canonical_title: Complementary Methods / Modules
+    original_requirement_groups:
+    - MKH-23
+    complements:
+    - BIO-21 Axon (Channel Uptime)
+    - BIO-22 Cipher (Signed Transport)
+    - BIO-23 Synapse (Normalized Context)
+    - BIO-30 Triage (Crisis Fact Ledger)
+    - BIO-15 Canon & BIO-16 Vera (Consent & Fact Check)
+    - BIO-04 Aura & BIO-31 Echo (Tone & Brand)
+    - PULSE-REF Pulse
+    requires: []
+    optional_extensions:
+    - Live Volume IX HMAC broker and human-approved SMTP/Slack adapters.
+    substantive_realization:
+      handoff_protocol: Transports typed BEGS Vol IX envelopes cleanly across all 36 agents while keeping external outreach
+        strictly human-gated.
+  K-24:
+    section_number: 24
+    section_id: K-24
+    part: PART_II_METHODOLOGICAL_OPERATIONAL_KNOWHOW
+    canonical_title: Conflicts / Substitutions
+    original_requirement_groups:
+    - MKH-24
+    conflicts_with:
+    - Autonomous unapproved customer mass-emailers
+    - Unsigned broadcast override bots
+    - Unbatched real-time alert-spam scripts
+    substitutes:
+    - Human-sent plain-English email/status page using Relay's verified draft when live adapters are offline.
+    alternative_methods:
+    - Manual Pulse executive briefing memo.
+    substantive_realization:
+      comms_guardrail: Never bypass Sec 122.4 sender auth, STOP-02 owner approval, or Sec 119.8 crisis coherence to send external
+        updates faster.
+  K-25:
+    section_number: 25
+    section_id: K-25
+    part: PART_II_METHODOLOGICAL_OPERATIONAL_KNOWHOW
+    canonical_title: Operational Failure Modes
+    original_requirement_groups:
+    - MKH-25
+    operational_failure_modes:
+    - mode_id: OFM-01
+      failure: Two sibling organs send conflicting outage ETAs to customers.
+      mitigation: Mandatory MET-02 Sec 119.8 canonical crisis fact-ledger check.
+    - mode_id: OFM-02
+      failure: Forged critical lockdown directive injected into internal bus.
+      mitigation: Mandatory MET-01 Sec 122.4 SHA-256 sender authentication.
+  K-26:
+    section_number: 26
+    section_id: K-26
+    part: PART_II_METHODOLOGICAL_OPERATIONAL_KNOWHOW
+    canonical_title: Source Assets
+    original_requirement_groups:
+    - MKH-26
+    source_methodologies:
+    - Cryptographic Directive Authentication
+    - Single-Voice Crisis Fact-Ledger Alignment
+    - Executive Attention Batching
+    - BEGS Vol IX, Vol XII Sec 118.18/119.8 & Vol XIII Sec 122.4
+    source_procedures:
+    - 24_BIO-24_Communications_AI_Genome.md
+    - BEGS Volumes I-XV
+    source_skills:
+    - Internal SKL-01..SKL-06 (external bank mapping PENDING)
+    source_verification_assets:
+    - tests/relay_comms_engine.py
+    - tests/test_relay_mikh_verification.py
+    supporting_personas: []
+    substantive_realization:
+      provenance_statement: Requirements are SOURCE_SUPPORTED by BIO-24 Genome and BEGS Vol IX/XII/XIII; formalized SHA-256
+        auth/approval gate, crisis ledger auditor, attention batcher, and clarity rubric MODEL_CONSTRUCTED.
+  K-27:
+    section_number: 27
+    section_id: K-27
+    part: PART_II_METHODOLOGICAL_OPERATIONAL_KNOWHOW
+    canonical_title: Coverage
+    original_requirement_groups:
+    - MKH-27
+    competence_covered:
+    - Vol XIII Sec 122.4 sender auth, outbound anti-exfil/consent & SHA-256 human broadcast gating, Vol XII Sec 119.8 single-voice
+      crisis coherence, Vol XII Sec 118.18 executive attention batching, and plain-English clarity verification.
+    competence_not_covered:
+    - Autonomous external broadcasting (permanently excluded), legal PR rulings (Canon BIO-15), brand sentiment analytics
+      (Echo BIO-31).
+    known_gaps:
+    - Live Volume IX signed message broker and external SMTP/Slack dispatch adapters await runtime deployment.
+    supplemental_modules_needed:
+    - BIO-21 Axon, BIO-22 Cipher, BIO-23 Synapse, BIO-30 Triage, BIO-15 Canon, BIO-16 Vera, BIO-04 Aura, BIO-31 Echo.
+    substantive_realization:
+      coverage_honesty: 100% complete for CB-RELAY-001 enterprise-communications specification; external broadcasts permanently
+        human-gated pending runtime deployment.
+  K-28:
+    section_number: 28
+    section_id: K-28
+    part: PART_II_METHODOLOGICAL_OPERATIONAL_KNOWHOW
+    canonical_title: Validation / Certification
+    original_requirement_groups:
+    - MKH-28
+    lifecycle_state: ASSEMBLED_HARNESS_TESTED_CANDIDATE
+    certification_status: NOT_CERTIFIED
+    certification_authority: PENDING_FOUNDER_AND_VOLUME_XIV_QUALIFICATION_BOARD
+    substantive_realization:
+      validation_summary: All 29 MKH sections, 5 four-organ methodologies, 6 thirteen-field skills, and TC-001..TC-010 verified
+        locally; live Shadow Mode NOT_RUN.
+  K-29:
+    section_number: 29
+    section_id: K-29
+    part: PART_II_METHODOLOGICAL_OPERATIONAL_KNOWHOW
+    canonical_title: Provenance / Lineage
+    original_requirement_groups:
+    - MKH-29
+    method_lineage: Independently authored 29-section MKH (MKH-BIO-24-RELAY-COMMS-V1.0) paired with MI-BIO-24-RELAY-COMMS-V1.0
+      under BEGS Volume VII.
+    theory_of_action_derivation: Derived from coordinated nervous-system signaling biology, crisis PR coherence discipline,
+      and BEGS Sec 118.18/119.8/122.4 controls.
+    procedural_revisions:
+    - 'v1.0.0 (2026-12-13): Initial complete 29-section substantive manufacturing and deterministic harness verification.'
+    test_results_reference: 08_Nervous_System_Technology_and_Information__Information_Nexus/BIO-24_Relay/tests/relay_verification_report.json
+    controlled_improvement_policy: Zero runtime self-modification; changes require offline regression testing and founder
+      approval.

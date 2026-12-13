@@ -1,0 +1,49 @@
+{
+  "canonical_id": "BIO-28",
+  "agent_folder": "BIO-28_Sentinel",
+  "category_folder": "09_Immune_System_Protection_and_Risk__ProtectorWatch",
+  "category_label": "Immune System \u2014 Protection and Risk",
+  "governing_executive": "ProtectorWatch (with Vera & CrisisControllers)",
+  "begs_standard_version": "1.0-consolidated",
+  "mikh_framework_standard": "SCIA Canonical 79-Section Refined Standard (ID-01 + I-02..I-26 + K-02..K-29 + C-02..C-26)",
+  "autonomy_tier": "L0",
+  "components": {
+    "genome": {
+      "file": "genome/28_BIO-28_Risk_Monitoring_AI_Genome.md",
+      "status": "ASSEMBLED"
+    },
+    "mi": {
+      "file": "mi/MI-BIO-28-SENTINEL-MONITOR-V1.0.yaml",
+      "module_id": "MI-BIO-28-SENTINEL-MONITOR-V1.0",
+      "sections": "ID-01 + I-02..I-26 (26 sections)",
+      "sha256": "c463385289dfed816a2ec27a2a02a7beb4174a45e81672b0cf85f2c908000946",
+      "status": "MANUFACTURED_AND_VERIFIED_8_OF_8_V2_STRICT"
+    },
+    "mkh": {
+      "file": "mkh/MKH-BIO-28-SENTINEL-MONITOR-V1.0.yaml",
+      "module_id": "MKH-BIO-28-SENTINEL-MONITOR-V1.0",
+      "sections": "ID-01 + K-02..K-29 (29 sections)",
+      "sha256": "2c482a37f9b567767b690c5ca49767cd1c48d5e49654b14147f17f2de8b023bb",
+      "status": "MANUFACTURED_AND_VERIFIED_11_OF_11_V2_STRICT"
+    },
+    "mikh": {
+      "file": "mikh/MIKH-BIO-28-SENTINEL-MONITOR-79-V1.0.yaml",
+      "module_id": "MIKH-BIO-28-SENTINEL-MONITOR-79-V1.0",
+      "sections": "79 canonical sections (ID-01, I-02..26, K-02..29, C-02..26) + manufacturing_records",
+      "sha256": "f502493c8007e7fca82403621432d017f4b6f078381809c799783de1576aa43b",
+      "certification_status": "NOT_CERTIFIED",
+      "status": "COMPILED_AND_VERIFIED_17_OF_17_V2_STRICT_PENDING_VOL14_CERTIFICATION"
+    },
+    "tests": {
+      "dir": "tests/",
+      "engine": "tests/sentinel_monitor_engine.py",
+      "suite": "tests/test_sentinel_mikh_verification.py",
+      "report": "tests/sentinel_verification_report.json",
+      "status": "VERIFIED_LOCAL_HARNESS_PASS"
+    }
+  },
+  "updated_at": "2026-12-13T15:44:22+00:00",
+  "agent_name": "Sentinel",
+  "modern_title": "Continuous Risk & Threat Monitoring Agent",
+  "legacy_title": "Risk Monitoring AI"
+}

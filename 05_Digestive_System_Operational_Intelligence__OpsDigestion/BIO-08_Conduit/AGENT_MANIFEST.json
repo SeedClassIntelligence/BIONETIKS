@@ -1,0 +1,49 @@
+{
+  "canonical_id": "BIO-08",
+  "agent_folder": "BIO-08_Conduit",
+  "category_folder": "05_Digestive_System_Operational_Intelligence__OpsDigestion",
+  "category_label": "Digestive System \u2014 Operational Intelligence",
+  "governing_executive": "OpsDigestion",
+  "begs_standard_version": "1.0-consolidated",
+  "mikh_framework_standard": "SCIA Canonical 79-Section Refined Standard (ID-01 + I-02..I-26 + K-02..K-29 + C-02..C-26)",
+  "autonomy_tier": "L0",
+  "components": {
+    "genome": {
+      "file": "genome/08_BIO-08_Supply_Chain_AI_Genome.md",
+      "status": "ASSEMBLED"
+    },
+    "mi": {
+      "file": "mi/MI-BIO-08-CONDUIT-SUPPLY-V1.0.yaml",
+      "module_id": "MI-BIO-08-CONDUIT-SUPPLY-V1.0",
+      "sections": "ID-01 + I-02..I-26 (26 sections)",
+      "sha256": "42c5d3b84c75d40b9209a174eec6073161a86a72ef2d2ffd12443d70a581cd79",
+      "status": "MANUFACTURED_AND_VERIFIED_8_OF_8_V2_STRICT"
+    },
+    "mkh": {
+      "file": "mkh/MKH-BIO-08-CONDUIT-SUPPLY-V1.0.yaml",
+      "module_id": "MKH-BIO-08-CONDUIT-SUPPLY-V1.0",
+      "sections": "ID-01 + K-02..K-29 (29 sections)",
+      "sha256": "b50af4d22c91859bfc3068dd64136ac30842cefe8ca3b2f3c67645c6e95a2956",
+      "status": "MANUFACTURED_AND_VERIFIED_11_OF_11_V2_STRICT"
+    },
+    "mikh": {
+      "file": "mikh/MIKH-BIO-08-CONDUIT-SUPPLY-79-V1.0.yaml",
+      "module_id": "MIKH-BIO-08-CONDUIT-SUPPLY-79-V1.0",
+      "sections": "79 canonical sections (ID-01, I-02..26, K-02..29, C-02..26) + manufacturing_records",
+      "sha256": "6a8a391035e73547f130039f106dd044e4d009efe7dbe1a22b8771aefbf54fe7",
+      "certification_status": "NOT_CERTIFIED",
+      "status": "COMPILED_AND_VERIFIED_17_OF_17_V2_STRICT_PENDING_VOL14_CERTIFICATION"
+    },
+    "tests": {
+      "dir": "tests/",
+      "engine": "tests/conduit_supply_engine.py",
+      "suite": "tests/test_conduit_mikh_verification.py",
+      "report": "tests/conduit_verification_report.json",
+      "status": "VERIFIED_LOCAL_HARNESS_PASS"
+    }
+  },
+  "updated_at": "2026-12-13T15:01:17+00:00",
+  "agent_name": "Conduit",
+  "modern_title": "Supply Chain & Vendor Flow Agent",
+  "legacy_title": "Supply Chain AI"
+}

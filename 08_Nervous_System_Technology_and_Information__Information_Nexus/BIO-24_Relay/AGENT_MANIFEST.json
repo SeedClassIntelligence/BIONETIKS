@@ -1,0 +1,49 @@
+{
+  "canonical_id": "BIO-24",
+  "agent_folder": "BIO-24_Relay",
+  "category_folder": "08_Nervous_System_Technology_and_Information__Information_Nexus",
+  "category_label": "Nervous System \u2014 Technology and Information",
+  "governing_executive": "Information Nexus",
+  "begs_standard_version": "1.0-consolidated",
+  "mikh_framework_standard": "SCIA Canonical 79-Section Refined Standard (ID-01 + I-02..I-26 + K-02..K-29 + C-02..C-26)",
+  "autonomy_tier": "L0",
+  "components": {
+    "genome": {
+      "file": "genome/24_BIO-24_Communications_AI_Genome.md",
+      "status": "ASSEMBLED"
+    },
+    "mi": {
+      "file": "mi/MI-BIO-24-RELAY-COMMS-V1.0.yaml",
+      "module_id": "MI-BIO-24-RELAY-COMMS-V1.0",
+      "sections": "ID-01 + I-02..I-26 (26 sections)",
+      "sha256": "62e4773dc0723a99327f100e1df2cb9da0e58e168459fa5572d7b4ae91db538a",
+      "status": "MANUFACTURED_AND_VERIFIED_8_OF_8_V2_STRICT"
+    },
+    "mkh": {
+      "file": "mkh/MKH-BIO-24-RELAY-COMMS-V1.0.yaml",
+      "module_id": "MKH-BIO-24-RELAY-COMMS-V1.0",
+      "sections": "ID-01 + K-02..K-29 (29 sections)",
+      "sha256": "a9485ade5275ccbac244df27e7d8df44459ab856880e69c89e1992c027caa6d8",
+      "status": "MANUFACTURED_AND_VERIFIED_11_OF_11_V2_STRICT"
+    },
+    "mikh": {
+      "file": "mikh/MIKH-BIO-24-RELAY-COMMS-79-V1.0.yaml",
+      "module_id": "MIKH-BIO-24-RELAY-COMMS-79-V1.0",
+      "sections": "79 canonical sections (ID-01, I-02..26, K-02..29, C-02..26) + manufacturing_records",
+      "sha256": "6c7643a80253cfa1dd9410b8e1c3d6a656883f50c189d33452e5f2ab85f8a7de",
+      "certification_status": "NOT_CERTIFIED",
+      "status": "COMPILED_AND_VERIFIED_17_OF_17_V2_STRICT_PENDING_VOL14_CERTIFICATION"
+    },
+    "tests": {
+      "dir": "tests/",
+      "engine": "tests/relay_comms_engine.py",
+      "suite": "tests/test_relay_mikh_verification.py",
+      "report": "tests/relay_verification_report.json",
+      "status": "VERIFIED_LOCAL_HARNESS_PASS"
+    }
+  },
+  "updated_at": "2026-12-13T15:29:55+00:00",
+  "agent_name": "Relay",
+  "modern_title": "Enterprise Communications & Signal Routing Agent",
+  "legacy_title": "Communications AI"
+}

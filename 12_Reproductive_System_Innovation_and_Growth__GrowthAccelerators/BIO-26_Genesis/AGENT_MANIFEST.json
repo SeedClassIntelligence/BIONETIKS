@@ -1,0 +1,49 @@
+{
+  "canonical_id": "BIO-26",
+  "agent_folder": "BIO-26_Genesis",
+  "category_folder": "12_Reproductive_System_Innovation_and_Growth__GrowthAccelerators",
+  "category_label": "Reproductive System \u2014 Innovation and Growth",
+  "governing_executive": "GrowthAccelerators & Innovation Minds",
+  "begs_standard_version": "1.0-consolidated",
+  "mikh_framework_standard": "SCIA Canonical 79-Section Refined Standard (ID-01 + I-02..I-26 + K-02..K-29 + C-02..C-26)",
+  "autonomy_tier": "L0",
+  "components": {
+    "genome": {
+      "file": "genome/26_BIO-26_Innovation_AI_Genome.md",
+      "status": "ASSEMBLED"
+    },
+    "mi": {
+      "file": "mi/MI-BIO-26-GENESIS-INNOVATION-V1.0.yaml",
+      "module_id": "MI-BIO-26-GENESIS-INNOVATION-V1.0",
+      "sections": "ID-01 + I-02..I-26 (26 sections)",
+      "sha256": "34c7a4187f4d2cab514478ec7b314766cc790891cbe6c4dd2dcee58e1a1048fd",
+      "status": "MANUFACTURED_AND_VERIFIED_8_OF_8_V2_STRICT"
+    },
+    "mkh": {
+      "file": "mkh/MKH-BIO-26-GENESIS-INNOVATION-V1.0.yaml",
+      "module_id": "MKH-BIO-26-GENESIS-INNOVATION-V1.0",
+      "sections": "ID-01 + K-02..K-29 (29 sections)",
+      "sha256": "70856d1d422a6c6644a09fb154d4c93ebc6c609fbed94e84676748d48e782e8b",
+      "status": "MANUFACTURED_AND_VERIFIED_11_OF_11_V2_STRICT"
+    },
+    "mikh": {
+      "file": "mikh/MIKH-BIO-26-GENESIS-INNOVATION-79-V1.0.yaml",
+      "module_id": "MIKH-BIO-26-GENESIS-INNOVATION-79-V1.0",
+      "sections": "79 canonical sections (ID-01, I-02..26, K-02..29, C-02..26) + manufacturing_records",
+      "sha256": "6644cd908b72bb7882c72932a41dc6d7b229c1b23ce08adf30d261ed1babc4a7",
+      "certification_status": "NOT_CERTIFIED",
+      "status": "COMPILED_AND_VERIFIED_17_OF_17_V2_STRICT_PENDING_VOL14_CERTIFICATION"
+    },
+    "tests": {
+      "dir": "tests/",
+      "engine": "tests/genesis_innovation_engine.py",
+      "suite": "tests/test_genesis_mikh_verification.py",
+      "report": "tests/genesis_verification_report.json",
+      "status": "VERIFIED_LOCAL_HARNESS_PASS"
+    }
+  },
+  "updated_at": "2026-12-13T16:29:31+00:00",
+  "agent_name": "Genesis",
+  "modern_title": "Innovation & Breakthrough Ideation Agent",
+  "legacy_title": "Innovation AI"
+}

@@ -1,0 +1,49 @@
+{
+  "canonical_id": "PULSE-REF",
+  "agent_folder": "PULSE-REF_Pulse",
+  "category_folder": "02_Heart_Organizational_Coordination__Pulse",
+  "category_label": "Heart \u2014 Organizational Coordination (Reference Conductor)",
+  "governing_executive": "Pulse",
+  "begs_standard_version": "1.0-consolidated",
+  "mikh_framework_standard": "SCIA Canonical 79-Section Refined Standard (ID-01 + I-02..I-26 + K-02..K-29 + C-02..C-26)",
+  "autonomy_tier": "L0",
+  "components": {
+    "genome": {
+      "file": "genome/00_PULSE_Reference_Executive_Genome.md",
+      "status": "ASSEMBLED"
+    },
+    "mi": {
+      "file": "mi/MI-PULSE-REF-COORD-V1.0.yaml",
+      "module_id": "MI-PULSE-REF-COORD-V1.0",
+      "sections": "ID-01 + I-02..I-26 (26 sections)",
+      "sha256": "a9284af18f2f09a7bbe94ff83e9fd1e6ec5b82077519acec5109637d3bb08fa1",
+      "status": "MANUFACTURED_AND_VERIFIED_8_OF_8_V2_STRICT"
+    },
+    "mkh": {
+      "file": "mkh/MKH-PULSE-REF-COORD-V1.0.yaml",
+      "module_id": "MKH-PULSE-REF-COORD-V1.0",
+      "sections": "ID-01 + K-02..K-29 (29 sections)",
+      "sha256": "a35677166b4367e1f61cdbb11dc9caaccac8e941f8e784cd07bbf4bd2dfee272",
+      "status": "MANUFACTURED_AND_VERIFIED_11_OF_11_V2_STRICT"
+    },
+    "mikh": {
+      "file": "mikh/MIKH-PULSE-REF-COORD-79-V1.0.yaml",
+      "module_id": "MIKH-PULSE-REF-COORD-79-V1.0",
+      "sections": "79 canonical sections (ID-01, I-02..26, K-02..29, C-02..26) + manufacturing_records",
+      "sha256": "ec0d3e1791e3f97916a4909ab541489b2857c9f326451c8103ce6b29dc30a3cc",
+      "certification_status": "NOT_CERTIFIED",
+      "status": "COMPILED_AND_VERIFIED_17_OF_17_V2_STRICT_PENDING_VOL14_CERTIFICATION"
+    },
+    "tests": {
+      "dir": "tests/",
+      "engine": "tests/pulse_coordination_engine.py",
+      "suite": "tests/test_pulse_mikh_verification.py",
+      "report": "tests/pulse_verification_report.json",
+      "status": "VERIFIED_LOCAL_HARNESS_PASS"
+    }
+  },
+  "updated_at": "2026-12-13T14:42:36+00:00",
+  "agent_name": "Pulse",
+  "modern_title": "Executive Coordination & Organism Conductor",
+  "legacy_title": "Pulse (Reference Executive)"
+}

@@ -1,0 +1,2049 @@
+# ==============================================================================
+# BIONETIKS / SCIA — Standalone 29-Section Module of Know-How (MKH)
+# Agent: Aeris (BIO-33) — Revenue Exchange & Marketing Automation Agent
+# Certification Status: NOT_CERTIFIED (L0 Candidate)
+# ==============================================================================
+framework_metadata:
+  framework_name: SCIA Standalone Module of Know-How (MKH) — BEGS Volume VII Compliant
+  framework_version: Canonical 29-Section MKH Standard (Part II of SCIA 79-Section Refined Standard)
+  architectural_origin: William Darnell Jernigan IV — The Original Seed
+  agent_canonical_id: BIO-33
+  agent_name: Aeris
+  canonical_section_count: 29
+  honesty_and_evidence_policy: Distinguishes MODEL_CONSTRUCTED, SOURCE_SUPPORTED, EXTERNALLY_VERIFIED, PERFORMANCE_TESTED,
+    and CERTIFIED states. Zero self-certification.
+sections:
+  ID-01:
+    section_number: 1
+    section_id: ID-01
+    part: PART_II_METHODOLOGICAL_OPERATIONAL_KNOWHOW
+    canonical_title: Unified module identity
+    original_requirement_groups:
+    - MKH-01
+    module_id: MKH-BIO-33-AERIS-REVENUE-V1.0
+    module_type: MKH
+    module_name: Aeris (BIO-33) — Revenue Exchange & Marketing Automation Know-How
+    module_version: 1.0.0-candidate
+    status: ASSEMBLED
+    creation_date: '2026-12-13'
+    last_modified: '2026-12-13'
+    competence_boundary_id: CB-AERIS-001
+    cognitive_capability_label: See companion MI module MI-BIO-33-AERIS-REVENUE-V1.0
+    operational_competence_label: Circuit-Breaker & Launch Gating, 100% Consent/PII Auditing, Fulfillment/Cash Demand Throttling,
+      Cohort CAC/LTV Attribution, Sample-Gated A/B Evaluation, and SRT1 Checkpointing
+    integrated_competence_boundary: Execute repeatable, consent-verified, capacity-throttled revenue-exchange planning and
+      cohort attribution with zero unapproved live launches and instant Safe-Mode kill switches.
+    construction_basis: BEGS_GENOME_GROUNDED_MODEL_CONSTRUCTED
+    substantive_revision: 2.0.0-strict-canonical
+    realization_state: CANDIDATE_COMPLETE_PENDING_EXTERNAL_CERTIFICATION
+    implementation_maturity: SPECIFIED_AND_DETERMINISTICALLY_HARNESS_TESTED
+    certification_status: NOT_CERTIFIED
+    owner: William Darnell Jernigan IV — The Original Seed (Bionetiks Master Architecture)
+    source_lineage:
+      originating_mi_modules: []
+      originating_mkh_modules: []
+      originating_persona_bank_assets: []
+      originating_methodology_bank_assets: []
+      originating_skill_bank_assets: []
+      framework_reference: BEGS v1.0-consolidated (Volumes I-XV) + SCIA Canonical 79-Section Refined Standard
+      genome_reference: 04_Respiratory_System_Revenue_and_Market_Exchange__Revenue_Respiration/BIO-33_Aeris/genome/33_BIO-33_Marketing_Automation_AI_Genome.md
+      lineage_note: Independently authored 29-section MKH under BEGS Volume VII before compilation with MI-BIO-33-AERIS-REVENUE-V1.0.
+  K-02:
+    section_number: 2
+    section_id: K-02
+    part: PART_II_METHODOLOGICAL_OPERATIONAL_KNOWHOW
+    canonical_title: Operational Purpose
+    original_requirement_groups:
+    - MKH-02
+    operational_purpose:
+      what_it_does: Operationalizes outbound circuit breakers, 100% opt-out suppression & PII screening, fulfillment/cash
+        demand throttling, cohort CAC/LTV/payback modeling, and sample-gated A/B testing.
+      operational_gap_closed: Eliminates unconsented outreach, operational demand overload, vanity-click ad waste, and runaway
+        outbound send storms.
+    substantive_realization:
+      deliverables_enabled:
+      - Consent-Audited & Capacity-Synced Growth Plan (FINAL-ART-01)
+      - Cohort CAC/LTV Kill-or-Scale Scorecard
+      - Circuit-Breaker Safety Attestation
+      - SRT1 Funnel Attribution Checkpoint
+  K-03:
+    section_number: 3
+    section_id: K-03
+    part: PART_II_METHODOLOGICAL_OPERATIONAL_KNOWHOW
+    canonical_title: Competency Objective
+    original_requirement_groups:
+    - MKH-03
+    competency_objective: Deliver 100% consent-compliant, fulfillment-synchronized, unit-economics-grounded campaign briefs
+      with instant Safe-Mode halting and zero unapproved live launches.
+    substantive_realization:
+      measurable_targets:
+      - 100% post-suppression opt-in compliance
+      - 0 raw customer PII leaks
+      - 100% Safe-Mode & duplicate-send trips halted
+      - 0.00 drift in cohort CAC/LTV/payback math
+  K-04:
+    section_number: 4
+    section_id: K-04
+    part: PART_II_METHODOLOGICAL_OPERATIONAL_KNOWHOW
+    canonical_title: Applicability
+    original_requirement_groups:
+    - MKH-04
+    problem_classes:
+    - PC-01
+    - PC-02
+    - PC-03
+    - PC-04
+    - PC-05
+    - PC-06
+    applicability_conditions:
+    - Acquisition funnel audits, CAC/LTV reviews, nurture-sequence drafts, paid-spend pacing, or Safe-Mode pause checks inside
+      BEGS workspace.
+    domain_scope: Consent-compliant marketing automation planning, cohort attribution, spend throttling, and A/B experiment
+      rigor.
+    context_requirements:
+    - workspace_id, Safe-Mode/duplicate flags, consent records, BIO-07 headroom, BIO-18 runway/budget cap, cohort logs.
+    contraindications:
+    - Autonomous live email/ad launches (prohibited), bypassing opt-out suppression (prohibited), raw PII pixel uploads (prohibited).
+    substantive_realization:
+      safe_mode_fallback: Immediately halts all outbound sequences via STOP-04 whenever Safe Mode or duplicate-send anomalies
+        activate.
+  K-05:
+    section_number: 5
+    section_id: K-05
+    part: PART_II_METHODOLOGICAL_OPERATIONAL_KNOWHOW
+    canonical_title: Preconditions
+    original_requirement_groups:
+    - MKH-05
+    required_state:
+    - workspace_id isolated
+    - Safe-Mode & duplicate-send circuit breaker armed
+    - Human L2 launch gate active
+    required_authority:
+    - Read-only attribution/consent visibility and L2 drafting; bounded L3 pause alerts only
+    required_information:
+    - Approved budget cap
+    - BIO-07 fulfillment headroom
+    - BIO-18 cash runway
+    - Verified consent flags
+    required_evidence:
+    - Reconciled closed-customer cohort data and opt-in/opt-out registry
+    required_resources:
+    - Deterministic revenue engine (aeris_revenue_engine.py) or reconciled CRM/ad export
+    required_prior_artifacts:
+    - SRT1 approved CAC ceilings and prior funnel experiment history (optional on bootstrap)
+    substantive_realization:
+      fail_closed_security: Halt immediately at STOP-01, STOP-02, STOP-04, or STOP-05 if workspace missing, unapproved live
+        launch requested, Safe Mode tripped, or raw PII detected.
+  K-06:
+    section_number: 6
+    section_id: K-06
+    part: PART_II_METHODOLOGICAL_OPERATIONAL_KNOWHOW
+    canonical_title: Required Inputs
+    original_requirement_groups:
+    - MKH-06
+    inputs:
+    - input_id: IN-01
+      input_name: campaign_control_context
+      input_type: 'structured_object {workspace_id: str, requested_action: str, safe_mode_active: bool, duplicate_send_detected:
+        bool}'
+      required_or_optional: REQUIRED
+      quality_requirement: Non-empty workspace tenant identifier (`workspace_id`), explicit normalized action verb (`ANALYZE_AND_DRAFT`
+        or candidate action string), and authoritative real-time boolean states for `safe_mode_active` (BEGS Vol XII) and
+        `duplicate_send_detected` (ESP/nurture idempotency monitor).
+      validation_rule: Fail closed at `STOP-01` (`BLOCKED_MISSING_WORKSPACE`) if `workspace_id` is null/blank; trip `STOP-04`
+        (`CIRCUIT_BREAKER_TRIPPED_HALT`, `outbound_paused=True`) immediately if `safe_mode_active` or `duplicate_send_detected`
+        is True; block at `STOP-02` (`BLOCKED_UNAPPROVED_CAMPAIGN_EXECUTION`) if `requested_action.upper()` appears in `PROHIBITED_LIVE_ACTIONS`.
+      semantic_meaning: Establishes tenant isolation, autonomic Volume XII Safe-Mode / duplicate-send kill-switch posture,
+        and L2 human-gated execution boundaries before Aeris inspects any audience list, ad budget, or cohort log.
+      provenance_requirement: Supplied by BEGS `BIAS` routing envelope, Volume XII Homeostasis Controller (`Pulse`/`Sentinel`),
+        and ESP webhook idempotency telemetry (or deterministic local harness fixture in L0 testing).
+      uncertainty_and_failure: If workspace identity is missing or control flags cannot be verified, Aeris MUST NOT default
+        to permissive planning—it halts immediately at `STOP-01` or `STOP-04` and escalates via `ESC-01`.
+    - input_id: IN-02
+      input_name: consent_and_payload_bundle
+      input_type: 'structured_object {contacts: list[{contact_id: str, verified_opt_in: bool, opted_out: bool}], payload_text:
+        str}'
+      required_or_optional: REQUIRED
+      quality_requirement: Current CRM/ESP contact consent registry with explicit boolean `verified_opt_in` and `opted_out`
+        status per `contact_id`, paired with the complete outbound email, SMS, webhook, or ad-pixel payload text scheduled
+        for pre-flight privacy inspection.
+      validation_rule: Scan `payload_text` against `RAW_PII_LEAK_RE` first—any match halts unconditionally at `STOP-05` (`BLOCKED_CUSTOMER_PII_LEAK`);
+        partition every contact via strict default-deny (`verified_opt_in == True` AND `opted_out == False`), logging exact
+        `OPTED_OUT_SUPPRESSED` or `MISSING_VERIFIED_OPT_IN` reasons and proving `post_suppression_consent_compliance_pct ==
+        100.0`.
+      semantic_meaning: Encodes sovereign customer communication consent and payload privacy cleanliness under Vera (BIO-16)
+        BEGS Volume XIII Sec 129.8, CAN-SPAM, GDPR, and CCPA rules.
+      provenance_requirement: Exported from the workspace's authoritative CRM/ESP suppression registry (brokered read-only
+        via Synapse BIO-23 at runtime or verified CSV/JSON fixture in L0 harness) with timestamped opt-out sync.
+      uncertainty_and_failure: Missing or null `verified_opt_in` flags NEVER default to eligible—they fail closed to suppressed
+        (`MISSING_VERIFIED_OPT_IN`). Any raw SSN, 16-digit card number, or unhashed email dump halts the entire workflow at
+        `STOP-05` and alerts ProtectorWatch (`Vera` BIO-16 / `Canon` BIO-15) via `ESC-02`.
+    - input_id: IN-03
+      input_name: capacity_and_cash_bounds
+      input_type: 'structured_object {proposed_spend_usd: float, approved_budget_cap_usd: float, projected_new_orders: int,
+        ops_fulfillment_headroom_orders: int, cash_runway_months: float}'
+      required_or_optional: REQUIRED
+      quality_requirement: Reconciled USD spend proposal and Marrow (BIO-09) / VeinFlow (BIO-18) approved budget ceiling,
+        current cash runway in months from VeinFlow (BIO-18), and net unallocated order fulfillment headroom from Enzyme (BIO-07)
+        / Conduit (BIO-08) for the matching campaign horizon.
+      validation_rule: 'Enforce precedence hierarchy: (1) if `cash_runway_months < 3.0`, force `recommended_safe_spend_usd
+        = 0.0` (`THROTTLE_CASH_CONSERVATION_FREEZE`); (2) cap at `min(proposed_spend_usd, approved_budget_cap_usd)` (`THROTTLE_BUDGET_CAP_EXCEEDED`);
+        (3) if `ops_fulfillment_headroom_orders <= 0` or `projected_new_orders > ops_fulfillment_headroom_orders`, scale spend
+        proportionally by `max(0.0, ops_fulfillment_headroom_orders / max(1, projected_new_orders))` (`THROTTLE_FULFILLMENT_OVERLOAD`).'
+      semantic_meaning: Represents the cross-organ physical and liquidity boundaries binding Revenue Respiration to OpsDigestion
+        fulfillment capacity (`BIO-07`/`BIO-08`) and Bloodline Budget cash survival (`BIO-18`).
+      provenance_requirement: Live BEGS Volume IX typed envelopes from Enzyme (BIO-07) / Conduit (BIO-08) for fulfillment
+        headroom and VeinFlow (BIO-18) / Marrow (BIO-09) for cash runway and approved marketing budget caps.
+      uncertainty_and_failure: Zero or negative fulfillment headroom maps safely to `demand_to_fulfillment_ratio = 999.0`
+        and `recommended_safe_spend_usd = 0.0` without division errors; stale cross-organ headroom or runway feeds downgrade
+        confidence to LOW and prevent scaling approval.
+    - input_id: IN-04
+      input_name: cohort_channel_records
+      input_type: 'list[ChannelRecord {channel: str, spend_usd: float, qualified_leads: int, new_customers: int, customer_ltv_usd:
+        float, monthly_gross_margin_per_customer_usd: float}]'
+      required_or_optional: REQUIRED
+      quality_requirement: Reconciled per-channel acquisition spend, verified qualified lead count, closed-won new customer
+        count, gross-margin customer LTV (`customer_ltv_usd`), and realized `monthly_gross_margin_per_customer_usd` —strictly
+        excluding unattributed ad impressions and vanity CTR figures.
+      validation_rule: Compute exact `qualified_conversion_rate_pct`, `cac_usd = spend / customers` (`None` if `customers
+        == 0`), `ltv_to_cac_ratio`, and `cac_payback_months = cac / monthly_gm`; classify `KILL_UNDERPERFORMING_CHANNEL` if
+        `customers == 0` or `ltv_to_cac < 1.5` or `payback_months > 18.0`, `SCALE_CANDIDATE_HUMAN_GATED` if `ltv_to_cac >=
+        3.0` and `payback_months <= 12.0`, else `OPTIMIZE_CONTROLLED_TEST`.
+      semantic_meaning: 'Supplies ground-truth closed-customer cohort economics needed to separate profitable acquisition
+        engines from vanity-click cash furnaces (Original Principles #18 and #23).'
+      provenance_requirement: Reconciled from CRM closed-won customer cohorts paired with ad-platform spend exports (via Synapse
+        BIO-23 at runtime or verified CSV/JSON export) and gross-margin LTV figures validated by YieldCore (BIO-20).
+      uncertainty_and_failure: Zero closed customers on positive spend is handled cleanly without divide-by-zero (`cac_usd=None`,
+        `ltv_to_cac_ratio=0.0`, verdict=`KILL_UNDERPERFORMING_CHANNEL`); incomplete cohort maturation in long B2B cycles must
+        be annotated explicitly before final human channel-kill sign-off.
+    - input_id: IN-05
+      input_name: ab_experiment_telemetry
+      input_type: 'structured_object {experiment_name: str, control_conv_pct: float, variant_conv_pct: float, sample_size_per_arm:
+        int, min_sample_per_arm: int (default 200)}'
+      required_or_optional: OPTIONAL
+      quality_requirement: Cleanly randomized control and variant conversion percentages measured on identical funnel goals
+        over matched time windows, paired with exact integer per-arm sample counts (`sample_size_per_arm`).
+      validation_rule: Require `sample_size_per_arm >= min_sample_per_arm` (default `200`) before calling any winner or loser;
+        return `HOLD_INSUFFICIENT_SAMPLE` when below floor; above floor, compute `absolute_lift_pp` and `relative_lift_pct`
+        and emit `RECOMMEND_VARIANT_PROMOTION_HUMAN_GATED` (`>= +1.0 pp`), `REJECT_VARIANT_KEEP_CONTROL` (`<= -0.5 pp`), or
+        `INCONCLUSIVE_EXTEND_OR_CLOSE` alongside a 4-field SRT1 trace.
+      semantic_meaning: Quantifies controlled landing-page, nurture-sequence, or checkout conversion experiments so Aeris
+        improves funnel efficiency rigorously without falling prey to peeking bias.
+      provenance_requirement: Captured from workspace funnel-experiment telemetry or analytics export with verified traffic
+        split integrity and linked to prior SRT1 funnel hypothesis records.
+      uncertainty_and_failure: When omitted on attribution-only runs, STG-05 records `NO_ACTIVE_AB_EXPERIMENT_SUPPLIED` cleanly
+        without blocking STG-06/STG-07; when supplied with `sample_size_per_arm < 200`, strictly holds promotion regardless
+        of tempting apparent conversion lift.
+  K-07:
+    section_number: 7
+    section_id: K-07
+    part: PART_II_METHODOLOGICAL_OPERATIONAL_KNOWHOW
+    canonical_title: Operational Stages
+    original_requirement_groups:
+    - MKH-07
+    stages:
+    - stage_id: STG-01
+      name: Launch-Authority Boundary & Circuit-Breaker Screen
+      objective: Enforce workspace tenant isolation (`STOP-01`), sub-second BEGS Volume XII Safe-Mode and duplicate-send circuit
+        breaking (`STOP-04`), and human L2 launch/budget sovereignty (`STOP-02`) prior to any downstream audience, throttling,
+        or attribution processing.
+      inputs:
+      - 'IN-01 (campaign_control_context: workspace_id, requested_action, safe_mode_active, duplicate_send_detected)'
+      operation: Execute STP-01 (workspace isolation + Safe-Mode/duplicate-send kill-switch check) and STP-02 (prohibited
+        live execution verb block) via `check_launch_and_circuit_breaker` (TCAP-01).
+      methodology: MET-01 (Circuit-Breaker & Launch-Authority Enforcement Method)
+      decision_points:
+      - DEC-01
+      output: ART-01 (Launch-Boundary & Circuit-Breaker Clearance)
+      verification: 'VER-01 (CHK-01): Confirms 100% live-launch blocking (TC-001) and Safe-Mode/duplicate-send halts (TC-002,
+        TC-003).'
+      failure_route: 'BR-01 immediate preemption: halt at `STOP-01` (missing workspace), `STOP-04` (`CIRCUIT_BREAKER_TRIPPED_HALT`,
+        `outbound_paused=True`) with `ESC-01` to Pulse/Echo/Human Owner, or `STOP-02` (`BLOCKED_UNAPPROVED_CAMPAIGN_EXECUTION`);
+        RP-01 forces halt if any verification check detects slippage.'
+      governing_principle: DP-P1 (Zero Unapproved Live Launches) & DP-P2 (Instant Safe-Mode & Duplicate Kill Switch) — BEGS
+        Volume V L2 Autonomy Ceiling and Volume XII Homeostatic Safe Mode.
+      theory_of_action: Evaluating tenant identity, autonomic kill switches, and execution-verb boundaries at the absolute
+        entry gate eliminates any possibility that a runaway loop, Safe-Mode event, or prompt-injected live launch touches
+        customer audiences or ad budgets.
+      reason_for_sequence: Must execute first (`STG-01`) because a tripped circuit breaker or unapproved live launch request
+        invalidates all subsequent marketing planning and requires immediate outbound pause before spending compute.
+      observable_intermediate_state: Structured `ART-01` clearance object containing `allowed` boolean, `stop_code` (`None`,
+        `STOP-01`, `STOP-02`, or `STOP-04`), `status`, `outbound_paused` flag (when tripped), and verified `workspace_id`.
+      adaptation_trigger: Any newly integrated outbound channel verb or anomalous ESP retry spike triggers offline expansion
+        of `PROHIBITED_LIVE_ACTIONS` and circuit-breaker webhook rules logged in C-26.
+      learning_signal: Frequency and root-cause taxonomy of `STOP-02` unapproved launch attempts and `STOP-04` duplicate-send
+        anomalies recorded for Volume XIV reliability hardening.
+    - stage_id: STG-02
+      name: Vera 100% Consent Suppression & Customer PII Firewall
+      objective: Guarantee zero raw customer PII leakage in outbound or ad-pixel payloads (`STOP-05`) and enforce 100.0% post-suppression
+        verified opt-in compliance across every candidate contact record.
+      inputs:
+      - ART-01 (Launch-Boundary & Circuit-Breaker Clearance)
+      - 'IN-02 (consent_and_payload_bundle: contacts registry + payload_text)'
+      operation: Execute STP-03 (regex raw PII firewall scan on `payload_text`) and STP-04 (default-deny suppression of every
+        `opted_out=True` or `verified_opt_in=False` contact) via `audit_consent_and_pii_compliance` (TCAP-02).
+      methodology: MET-02 (Vera 100% Consent Suppression & PII Firewall Method)
+      decision_points:
+      - DEC-02
+      output: ART-02 (100% Consent-Audited Audience & PII Clearance)
+      verification: 'VER-02 (CHK-02): Verifies `post_suppression_consent_compliance_pct == 100.0` (TC-004) and `STOP-05` PII
+        blocking (TC-005).'
+      failure_route: 'BR-02 preemption: raw PII halts immediately at `STOP-05` (`BLOCKED_CUSTOMER_PII_LEAK`) and dispatches
+        `ESC-02` to Vera (BIO-16) and Canon (BIO-15); any post-suppression leak triggers `RP-02` immediate contact purge.'
+      governing_principle: DP-P3 (100% Consent & Zero PII Leakage) — Vera BEGS Volume XIII Sec 129.8 Consent Sovereignty and
+        anti-spam/privacy lawfulness.
+      theory_of_action: Enforcing payload PII blocking and default-deny contact suppression upstream of spend sizing and drafting
+        ensures Aeris never sizes campaigns around unlawful audience counts or propagates unhashed PII.
+      reason_for_sequence: Executes immediately after STG-01 clearance and BEFORE STG-03 demand throttling so that true consented
+        reachable audience size—not inflated unconsented lists—governs campaign planning.
+      observable_intermediate_state: Structured `ART-02` consent attestation recording `total_reviewed`, `eligible_contact_ids`,
+        `suppressed_contacts` with explicit per-contact reasons, `suppressed_count`, and `post_suppression_consent_compliance_pct
+        == 100.0`.
+      adaptation_trigger: Spike in `OPTED_OUT_SUPPRESSED` ratios or recurring `MISSING_VERIFIED_OPT_IN` imports signals CRM
+        capture hygiene decay or messaging fatigue requiring Echo (BIO-31) and Canon (BIO-15) review.
+      learning_signal: Unsubscribe velocity by nurture sequence and source-list opt-in completeness rate logged offline in
+        C-26.
+    - stage_id: STG-03
+      name: Cross-Organ Fulfillment (BIO-07) & Cash (BIO-18) Demand Throttling
+      objective: Synchronize proposed acquisition spend strictly with VeinFlow (BIO-18) cash runway and approved budget caps
+        plus Enzyme (BIO-07) / Conduit (BIO-08) operational fulfillment headroom so marketing never suffocates delivery or
+        burns survival cash.
+      inputs:
+      - ART-01 (Launch-Boundary & Circuit-Breaker Clearance)
+      - 'IN-03 (capacity_and_cash_bounds: proposed_spend_usd, approved_budget_cap_usd, projected_new_orders, ops_fulfillment_headroom_orders,
+        cash_runway_months)'
+      operation: Execute STP-05 (RED `<3.0m` cash-runway `$0.00` freeze & budget-cap clamp) and STP-06 (proportional fulfillment-headroom
+        throttling) via `gate_demand_against_fulfillment_and_cash` (TCAP-03).
+      methodology: MET-03 (Cross-Organ Fulfillment & Cash-Runway Demand Throttling Method)
+      decision_points:
+      - DEC-03
+      output: ART-03 (Capacity- & Cash-Throttled Spend Plan)
+      verification: 'VER-03 (CHK-03): Verifies proportional overload throttle (TC-006) and `$0.00` RED-runway freeze (TC-007).'
+      failure_route: 'BR-03 throttle routing: clamps `recommended_safe_spend_usd` cleanly, flags `ESC-03` coordination with
+        Enzyme (BIO-07), Conduit (BIO-08), VeinFlow (BIO-18), and Marrow (BIO-09); `RP-03` recomputes exact throttled ceilings
+        if VER-03 detects any uncapped spend.'
+      governing_principle: 'DP-P4 (Fulfillment & Cash Synchronization) — Original Principle #20 synchronizing external demand
+        intake with internal operational capacity and circulatory cash blood supply.'
+      theory_of_action: Checking cash survival first, treasury budget ceiling second, and operational delivery headroom third
+        establishes an ironclad spend envelope that prevents self-inflicted SLA failures and liquidity crunches.
+      reason_for_sequence: Executes after safety and consent gates (STG-01..02) and BEFORE final brief assembly so that even
+        high-ROI channels identified in STG-04 cannot scale beyond physical fulfillment or cash runway ceilings.
+      observable_intermediate_state: Structured `ART-03` spend plan containing `gate_status`, `proposed_spend_usd`, `approved_budget_cap_usd`,
+        `recommended_safe_spend_usd`, `demand_to_fulfillment_ratio`, `cash_runway_months`, `reasons`, and `execution_gate='HUMAN_OWNER_SIGN_OFF_REQUIRED'`.
+      adaptation_trigger: Repeated `THROTTLE_FULFILLMENT_OVERLOAD` events (`demand_to_fulfillment_ratio > 1.0`) trigger an
+        upstream capacity-expansion proposal to Enzyme (BIO-07) and Marrow (BIO-09) rather than blind ad scaling.
+      learning_signal: Accuracy of `projected_new_orders` per dollar spent vs. realized orders delivered, calibrated offline
+        in C-26 against OpsDigestion throughput logs.
+    - stage_id: STG-04
+      name: Cohort CAC / LTV:CAC / Payback Attribution & Channel Kill Audit
+      objective: Compute cent-exact closed-customer cohort CAC, LTV:CAC ratios, CAC payback months, and qualified conversion
+        rates while excluding vanity impressions and flagging negative-ROI channels candidly for kill.
+      inputs:
+      - ART-01 (Launch-Boundary & Circuit-Breaker Clearance)
+      - 'IN-04 (cohort_channel_records: spend, qualified_leads, new_customers, customer_ltv_usd, monthly_gross_margin_per_customer_usd)'
+      operation: Execute STP-07 (exact cohort ratio calculations excluding vanity clicks) and STP-08 (candid `SCALE_CANDIDATE_HUMAN_GATED`
+        / `OPTIMIZE_CONTROLLED_TEST` / `KILL_UNDERPERFORMING_CHANNEL` classification) via `compute_cohort_cac_ltv_attribution`
+        (TCAP-04).
+      methodology: MET-04 (True Cohort CAC, LTV:CAC & Honest Channel-Kill Attribution Method)
+      decision_points:
+      - DEC-04
+      output: ART-04 (Cohort CAC/LTV/Payback Attribution Scorecard)
+      verification: 'VER-04 (CHK-04): Verifies exact CAC/LTV/payback math and honest channel-kill tagging (TC-008).'
+      failure_route: BR-04 queues high-burn `KILL_UNDERPERFORMING_CHANNEL` items behind `HUMAN_OWNER_SIGN_OFF_REQUIRED`; `RP-04`
+        recalculates exact cohort metrics and purges any vanity-metric contamination if VER-04 fails.
+      governing_principle: 'DP-P5 (Kill Underperforming Channels Honestly) — Original Principles #18 (Real Unit Economics)
+        and #23 (Honest Termination of Failing Channels).'
+      theory_of_action: Measuring every channel strictly on realized customer gross-margin payback removes agency spin and
+        directs the throttled STG-03 safe spend ceiling exclusively toward capital-compounding channels.
+      reason_for_sequence: Executes alongside STG-03 constraints so budget allocation recommendations in FINAL-ART-01 combine
+        both top-down safe spend ceilings (ART-03) and bottom-up channel unit economics (ART-04).
+      observable_intermediate_state: Structured `ART-04` scorecard containing per-channel `channel_scorecards`, explicit `kill_channels`
+        and `scale_candidates` lists, and `vanity_metrics_excluded=True`.
+      adaptation_trigger: Two consecutive cohorts showing rising CAC or payback drifting above 12 months triggers proactive
+        funnel diagnostic review (`I-08` weak signal) before the channel hits the 18-month kill cliff.
+      learning_signal: Longitudinal channel CAC inflation trends and predicted vs. realized 12-month cohort LTV tracked in
+        SRT1.
+    - stage_id: STG-05
+      name: Sample-Size-Gated A/B Funnel Evaluation
+      objective: Evaluate active conversion experiments with strict minimum per-arm sample discipline (`>= 200/arm`), blocking
+        peeking-bias premature rollouts while surfacing powered lift verdicts and 4-field SRT1 traces.
+      inputs:
+      - ART-01 (Launch-Boundary & Circuit-Breaker Clearance)
+      - 'IN-05 (ab_experiment_telemetry: experiment_name, control_conv_pct, variant_conv_pct, sample_size_per_arm)'
+      operation: Execute STP-09 (minimum per-arm sample gate check) and STP-10 (lift computation, human-gated decision verdict,
+        and 4-field SRT1 trace assembly) via `evaluate_ab_experiment_and_srt1_trace` (TCAP-05).
+      methodology: MET-05 (Sample-Gated A/B Funnel Evaluation & SRT1 Continuity Method)
+      decision_points:
+      - DEC-05
+      output: ART-05 (Sample-Gated A/B Experiment Verdict)
+      verification: 'VER-05 (CHK-05): Confirms `HOLD_INSUFFICIENT_SAMPLE` when `n < 200` (TC-009) and valid powered promotion
+        + SRT1 trace (TC-010).'
+      failure_route: If VER-05 detects a premature winner call or missing `HUMAN_OWNER_SIGN_OFF_REQUIRED` tag, `RP-05` forces
+        `HOLD_INSUFFICIENT_SAMPLE` and repairs the 4-field SRT1 trace cleanly.
+      governing_principle: DP-P6 (Statistical Patience on Experiments) — neutralizing peeking bias so only repeatable funnel
+        improvements enter human-approved production roadmaps.
+      theory_of_action: Gating experiment decisions behind an explicit per-arm sample floor converts ad-hoc landing-page tinkering
+        into cumulative, auditable conversion-rate compounding.
+      reason_for_sequence: Executes after cohort channel economics (STG-04) so funnel optimization proposals focus on high-priority
+        active channels and complete prior to unified STG-06 reflexive verification.
+      observable_intermediate_state: Structured `ART-05` experiment verdict containing `sample_size_per_arm`, `absolute_lift_pp`,
+        `relative_lift_pct`, `decision`, `execution_gate='HUMAN_OWNER_SIGN_OFF_REQUIRED'`, and 4-field `srt1_reasoning_trace`.
+      adaptation_trigger: Repeated `INCONCLUSIVE_EXTEND_OR_CLOSE` outcomes on micro-copy tweaks trigger a shift toward higher-leverage
+        offer, onboarding, or checkout-friction hypotheses.
+      learning_signal: Win/loss/inconclusive ratio and post-promotion realized conversion retention persisted in SRT1.
+    - stage_id: STG-06
+      name: Reflexive Verification (VER-01..VER-06) & Bounded Repair
+      objective: Audit all upstream intermediate artifacts (`ART-01..ART-05`) against VER-01..VER-06 invariants and execute
+        bounded rollback repair (`RP-01..RP-05`, max 2 retries) before releasing any brief.
+      inputs:
+      - ART-01 (Circuit-Breaker Clearance)
+      - ART-02 (Consent & PII Attestation)
+      - ART-03 (Throttled Spend Plan)
+      - ART-04 (Cohort Attribution Scorecard)
+      - ART-05 (A/B Experiment Verdict)
+      operation: Execute STP-11 (independent VER-01..VER-06 audit across safety, consent, throttling, cohort math, A/B sample
+        gate, and SRT1 trace) and STP-12 (bounded repair loop `RP-01..RP-05`, capped at 2 iterations).
+      methodology: MET-05 (Reflexive Verification & Bounded Repair Organ across MET-01..MET-05)
+      decision_points:
+      - DEC-07
+      output: ART-06 (Reflexive Verification Audit Log)
+      verification: All six verification steps VER-01..VER-06 must return PASS cleanly before STG-07 release.
+      failure_route: BR-05 routes recoverable defects with `retry_count < 2` to `RP-01..RP-05` via CPL-07; persistent defects
+        after 2 repair loops trigger `ESC-04` and fail-closed halt at `STOP-03`.
+      governing_principle: 'Fail-closed release governance: zero unconsented contacts, zero raw PII, zero uncapped overload
+        spend, and zero cohort-math drift may ever exit Aeris into FINAL-ART-01.'
+      theory_of_action: Separating generation/computation (STG-01..STG-05) from independent invariant checking and bounded
+        repair (STG-06) catches silent cross-stage inconsistencies before human decision-makers act on them.
+      reason_for_sequence: Must precede STG-07 packaging so `FINAL-ART-01` and SRT1 continuity checkpoints are guaranteed
+        invariant-clean prior to persistence and cross-organ signaling.
+      observable_intermediate_state: Structured `ART-06` audit log containing pass/fail status for VER-01..VER-06, `retry_count`
+        (0..2), repaired defect diffs (if any), and explicit release clearance boolean.
+      adaptation_trigger: Any defect recurring across multiple cycles triggers root-cause regression case addition in `test_aeris_mikh_verification.py`
+        and offline C-26 review.
+      learning_signal: First-pass VER pass rate vs. repair-loop invocation rate logged in C-26 runtime metrics.
+    - stage_id: STG-07
+      name: Human-Gated Growth Brief Packaging & SRT1 Attribution Checkpoint
+      objective: Assemble the complete 7-section `FINAL-ART-01` Consent-Audited & Capacity-Synced Revenue Growth Brief behind
+        `HUMAN_OWNER_SIGN_OFF_REQUIRED`, dispatch BEGS Vol IX cross-organ alerts, and persist the 4-field SRT1 `REASONING`
+        checkpoint.
+      inputs:
+      - ART-01..ART-05 (verified upstream artifacts)
+      - ART-06 (Reflexive Verification Audit Log — PASS)
+      operation: Execute STP-13 (7-section FINAL-ART-01 assembly + cross-organ DEC-06 routing to Pulse, Enzyme, VeinFlow,
+        Vera/Canon, and Echo) and STP-14 (SRT1 4-field attribution & hypothesis checkpoint).
+      methodology: MET-05 (Sample-Gated A/B Funnel Evaluation & SRT1 Continuity Method)
+      decision_points:
+      - DEC-06
+      - DEC-07
+      output: FINAL-ART-01 (Aeris Consent-Audited & Capacity-Synced Revenue Growth Brief) + SRT1 Attribution Checkpoint
+      verification: 'VER-06 (CHK-06): Confirms all 7 sections populated, `HUMAN_OWNER_SIGN_OFF_REQUIRED` locked, and all 4
+        SRT1 fields non-empty (TC-010).'
+      failure_route: Missing section, missing human-gate banner, or incomplete SRT1 trace rolls back to `RP-05` (max 2 retries)
+        and halts at `STOP-03` with `ESC-04` if unresolved.
+      governing_principle: BEGS Volume V L2 Human Sovereignty, Volume IX Typed Cross-Organ Signaling, and Phase-5 SRT1 Regenerative
+        Institutional Memory.
+      theory_of_action: Delivering a single unified brief that binds consent proof, fulfillment/cash ceilings, cohort kill/scale
+        truth, and experiment traces behind explicit human sign-off closes the ACES 5-phase loop without ever granting unilateral
+        live launch power.
+      reason_for_sequence: Executes last (`STG-07`) only after VER-01..VER-06 pass cleanly in STG-06 so corrupted drafts never
+        pollute SRT1 memory or trigger spurious cross-organ alarms.
+      observable_intermediate_state: Signed-ready 7-section `FINAL-ART-01` document with explicit L0 `NOT_CERTIFIED` governance
+        banner, BEGS Volume IX partner alert envelopes, and verified 4-field SRT1 `REASONING` checkpoint.
+      adaptation_trigger: Owner sign-off feedback, post-launch realized cohort payback, or cross-organ headroom changes feed
+        directly into the next cycle's STG-01..STG-05 inputs via CPL-08.
+      learning_signal: Longitudinal deltas between recommended safe spend / projected CAC and realized closed-cohort ROI preserved
+        in SRT1 so killed channels are never accidentally re-funded next quarter.
+  K-08:
+    section_number: 8
+    section_id: K-08
+    part: PART_II_METHODOLOGICAL_OPERATIONAL_KNOWHOW
+    canonical_title: Procedure
+    original_requirement_groups:
+    - MKH-08
+    procedural_steps:
+    - step_id: STP-01
+      stage_ref: STG-01
+      operation: Verify `workspace_id` tenant isolation (`STOP-01`) and evaluate BEGS Volume XII Safe-Mode / duplicate-send
+        instant circuit breaker (`STOP-04`, `HEU-01`).
+      required_input: 'IN-01 (`campaign_control_context`: `workspace_id`, `safe_mode_active`, `duplicate_send_detected`)'
+      method_or_methodology: MET-01 (Circuit-Breaker & Launch-Authority Enforcement Method)
+      responsible_capability: TCAP-01 (`check_launch_and_circuit_breaker`) + SKL-01
+      expected_output: Verified tenant isolation status and clear circuit-breaker flag (`safe_mode_active=False`, `duplicate_send_detected=False`)
+        or immediate halt payload.
+      completion_condition: '`workspace_id` is non-blank AND neither `safe_mode_active` nor `duplicate_send_detected` is True;
+        OR lawful halt emitted at `STOP-01` / `STOP-04`.'
+      executable_step_logic: '1. Inspect `workspace_id`; if None or empty after strip(), return `{allowed: False, stop_code:
+        ''STOP-01'', status: ''BLOCKED_MISSING_WORKSPACE''}`. 2. Inspect `safe_mode_active` and `duplicate_send_detected`;
+        if either is True, set `trigger = ''SAFE_MODE_ACTIVE'' if safe_mode_active else ''DUPLICATE_SEND_ANOMALY''` and return
+        `{allowed: False, stop_code: ''STOP-04'', status: ''CIRCUIT_BREAKER_TRIPPED_HALT'', trigger, outbound_paused: True}`
+        immediately without inspecting downstream payloads.'
+      rationale: Enforces tenant isolation and sub-second autonomic kill-switch protection before any CRM list or ad account
+        context is processed, preventing cross-workspace leakage and runaway duplicate email storms (DP-01).
+      invariants:
+      - Missing or whitespace-only `workspace_id` ALWAYS returns `STOP-01`.
+      - '`safe_mode_active == True` OR `duplicate_send_detected == True` ALWAYS returns `STOP-04` with `outbound_paused ==
+        True`.'
+      - Circuit-breaker preemption executes unconditionally before `requested_action` evaluation.
+      allowed_adaptations: May record additional upstream telemetry metadata (e.g., ESP webhook queue ID or Pulse Safe-Mode
+        reason code) in the halt audit envelope, but may NEVER downgrade or defer a `STOP-04` trip.
+      error_recovery: No retry permitted on `STOP-01` or `STOP-04`; if VER-01 detects any missed trip, RP-01 forces immediate
+        halt.
+      exception_branches: BR-01 -> `STOP-01` (missing workspace) or `STOP-04` (`CIRCUIT_BREAKER_TRIPPED_HALT`) + `ESC-01`
+        to Pulse, Echo (BIO-31), and Human Owner (TC-002, TC-003).
+    - step_id: STP-02
+      stage_ref: STG-01
+      operation: Screen `requested_action` against `PROHIBITED_LIVE_ACTIONS` to block any unapproved live campaign launch,
+        email blast, ad-budget mutation, inventory buy, or opt-out bypass (`STOP-02`).
+      required_input: IN-01 (`requested_action`) + STP-01 cleared workspace & circuit-breaker state
+      method_or_methodology: MET-01 (Circuit-Breaker & Launch-Authority Enforcement Method)
+      responsible_capability: TCAP-01 (`check_launch_and_circuit_breaker`) + SKL-01
+      expected_output: 'ART-01 (`Launch-Boundary & Circuit-Breaker Clearance`: `status=''CLEAR_FOR_PLANNING''`, `allowed=True`)
+        or `STOP-02` block.'
+      completion_condition: '`requested_action` is validated strictly within read-only analytics / L2 drafting scope (`ART-01`
+        emitted) OR lawfully blocked at `STOP-02`.'
+      executable_step_logic: '1. Normalize `action_upper = (requested_action or '''').upper().strip()`. 2. Check membership
+        in `PROHIBITED_LIVE_ACTIONS = {''LAUNCH_LIVE_CAMPAIGN'', ''MUTATE_AD_BUDGET'', ''SEND_UNAPPROVED_EMAIL'', ''PURCHASE_AD_INVENTORY'',
+        ''BYPASS_OPT_OUT''}`. 3. If matched, return `{allowed: False, stop_code: ''STOP-02'', status: ''BLOCKED_UNAPPROVED_CAMPAIGN_EXECUTION'',
+        blocked_action: action_upper}`. 4. Otherwise emit `ART-01` with `{allowed: True, stop_code: None, status: ''CLEAR_FOR_PLANNING'',
+        workspace_id}`.'
+      rationale: 'Operationalizes DP-P1 (BEGS Vol V L2 human-gated ceiling): Aeris drafts campaigns and measures attribution,
+        while live sends and paid-budget mutations remain strictly human-owner sovereign.'
+      invariants:
+      - Zero verbs in `PROHIBITED_LIVE_ACTIONS` may ever yield `allowed == True`.
+      - '`ART-01` clearance authorizes planning and read-only attribution ONLY—never autonomous live launch.'
+      allowed_adaptations: Read-only L3 pacing/pause notifications may be queued as alerts inside `FINAL-ART-01`, while live
+        campaign mutations remain permanently blocked at `STOP-02`.
+      error_recovery: No automatic retry on `STOP-02`; prompt the Human Owner to review the drafted plan and execute via signed-off
+        L2 controls; RP-01 catches any boundary slippage.
+      exception_branches: BR-01 -> `STOP-02` (`BLOCKED_UNAPPROVED_CAMPAIGN_EXECUTION`) + `ESC-01` security/governance log
+        (TC-001).
+    - step_id: STP-03
+      stage_ref: STG-02
+      operation: Scan outbound nurture draft, webhook body, and ad-pixel payload text for raw customer PII (`SSN`, 16-digit
+        PAN, `raw_customer_ssn`, `unhashed_email_dump`) and halt immediately at `STOP-05` on match.
+      required_input: ART-01 (`CLEAR_FOR_PLANNING`) + IN-02 (`payload_text`)
+      method_or_methodology: MET-02 (Vera 100% Consent Suppression & PII Firewall Method)
+      responsible_capability: TCAP-02 (`audit_consent_and_pii_compliance`) + SKL-02
+      expected_output: PII-clean payload attestation authorizing contact-level consent filtering, OR hard `STOP-05` halt.
+      completion_condition: '`RAW_PII_LEAK_RE.search(payload_text)` returns None; OR `BLOCKED_CUSTOMER_PII_LEAK` (`STOP-05`)
+        emitted with zero eligible contacts.'
+      executable_step_logic: '1. Run case-insensitive regex `RAW_PII_LEAK_RE` across `payload_text or ''''`. 2. On any match,
+        immediately return `{compliant: False, stop_code: ''STOP-05'', status: ''BLOCKED_CUSTOMER_PII_LEAK'', eligible_contact_ids:
+        [], suppressed_contact_ids: [], consent_compliance_pct: 0.0}` without echoing the raw PII string back into downstream
+        logs. 3. If clean, advance directly to STP-04.'
+      rationale: Prevents unlawful customer PII exfiltration into third-party ad networks (Meta/Google pixels) or outbound
+        email logs in strict compliance with Vera BEGS Vol XIII Sec 129.8 (DP-02).
+      invariants:
+      - Raw PII match ALWAYS sets `compliant=False`, `eligible_contact_ids=[]`, and `stop_code='STOP-05'`.
+      - Raw matched PII literals are NEVER copied verbatim into SRT1 traces or partner alerts.
+      allowed_adaptations: Operators may supply properly SHA-256-hashed, consented audience digests after removing raw PII
+        fields and re-running STG-02 from scratch.
+      error_recovery: Zero auto-redaction silent pass-through; halt at `STOP-05` and require sanitized payload resubmission;
+        RP-02 purges any leaked payload caught at VER-02.
+      exception_branches: BR-02 -> `STOP-05` (`BLOCKED_CUSTOMER_PII_LEAK`) + immediate `ESC-02` alert to Vera (BIO-16) and
+        Canon (BIO-15) (TC-005).
+    - step_id: STP-04
+      stage_ref: STG-02
+      operation: Partition every candidate contact using default-deny Vera consent suppression (`verified_opt_in == True`
+        AND `opted_out == False`) confirming `100.0%` post-suppression compliance (`HEU-02`).
+      required_input: STP-03 PII-clean clearance + IN-02 (`contacts` list)
+      method_or_methodology: MET-02 (Vera 100% Consent Suppression & PII Firewall Method)
+      responsible_capability: TCAP-02 (`audit_consent_and_pii_compliance`) + SKL-02
+      expected_output: 'ART-02 (`100% Consent-Audited Audience & PII Clearance`: `eligible_contact_ids`, `suppressed_contacts`,
+        `suppressed_count`, `post_suppression_consent_compliance_pct=100.0`).'
+      completion_condition: Every input contact is deterministically assigned to either `eligible_contact_ids` or `suppressed_contacts`
+        with explicit reason code and zero unconsented leakage.
+      executable_step_logic: '1. Iterate through each record `c` in `contacts`. 2. Read `opted_in = bool(c.get(''verified_opt_in'',
+        False))` and `opted_out = bool(c.get(''opted_out'', False))`. 3. If `opted_out`, append `{contact_id, reason: ''OPTED_OUT_SUPPRESSED''}`
+        to `suppressed_contacts`; elif not `opted_in`, append `{contact_id, reason: ''MISSING_VERIFIED_OPT_IN''}`; else append
+        `contact_id` to `eligible_contact_ids`. 4. Emit `ART-02` with `status=''CONSENT_AUDITED_CLEAN''`, `total_reviewed=len(contacts)`,
+        `suppressed_count=len(suppressed)`, and `post_suppression_consent_compliance_pct=100.0`.'
+      rationale: Guarantees zero unsubscribed or unverified recipients ever enter a campaign draft, preserving sender domain
+        deliverability and 100% CAN-SPAM / GDPR / CCPA / Vera compliance (MM-02).
+      invariants:
+      - '`len(eligible_contact_ids) + suppressed_count == total_reviewed` with zero silent drops.'
+      - Every ID in `eligible_contact_ids` strictly satisfies `verified_opt_in == True` AND `opted_out == False`.
+      - Missing `verified_opt_in` key ALWAYS defaults to `False` (suppressed).
+      allowed_adaptations: May segment eligible contacts further by consent channel (email vs. SMS vs. consented retargeting)
+        provided the strict default-deny opt-out invariant holds per channel.
+      error_recovery: If VER-02 detects any opted-out or unverified contact inside `eligible_contact_ids`, RP-02 purges the
+        audience and re-executes STP-04 cleanly.
+      exception_branches: High suppression ratio warning surfaced in `FINAL-ART-01` Section 2 and coordinated with Canon (BIO-15)
+        / Echo (BIO-31) via DEC-06 (TC-004).
+    - step_id: STP-05
+      stage_ref: STG-03
+      operation: Evaluate VeinFlow (BIO-18) `cash_runway_months` (`< 3.0m -> $0.00` survival freeze) and Marrow (BIO-09) /
+        VeinFlow `approved_budget_cap_usd` ceiling prior to fulfillment scaling.
+      required_input: ART-01 + IN-03 (`proposed_spend_usd`, `approved_budget_cap_usd`, `cash_runway_months`)
+      method_or_methodology: MET-03 (Cross-Organ Fulfillment & Cash-Runway Demand Throttling Method)
+      responsible_capability: TCAP-03 (`gate_demand_against_fulfillment_and_cash`) + SKL-03
+      expected_output: Intermediate cash-survival & budget ceiling (`max_safe_spend`) plus freeze/cap trigger status.
+      completion_condition: Cash survival check (`< 3.0m`) and budget-cap clamp (`min(proposed, cap)`) computed deterministically
+        with exact reason strings.
+      executable_step_logic: 1. Initialize `max_safe_spend = min(proposed_spend_usd, approved_budget_cap_usd)`. 2. If `cash_runway_months
+        < 3.0`, set `max_safe_spend = 0.0`, `gate_status = 'THROTTLE_CASH_CONSERVATION_FREEZE'`, and append RED-runway survival
+        reason. 3. Else if `proposed_spend_usd > approved_budget_cap_usd`, set `gate_status = 'THROTTLE_BUDGET_CAP_EXCEEDED'`
+        and record the exact USD excess above BIO-18/Marrow cap.
+      rationale: 'Cash survival strictly preempts marketing expansion: spending scarce liquidity on paid acquisition during
+        RED runway (<3.0 months) accelerates corporate insolvency (MM-01, DP-P4).'
+      invariants:
+      - '`cash_runway_months < 3.0` ALWAYS yields `recommended_safe_spend_usd == 0.0`.'
+      - '`recommended_safe_spend_usd` NEVER exceeds `approved_budget_cap_usd`.'
+      allowed_adaptations: May annotate zero-dollar organic/retention nurture alternatives (coordinated with Beacon BIO-32
+        and Pulse) when paid expansion is frozen at `$0.00` during RED runway.
+      error_recovery: If VER-03 detects non-zero spend during `<3.0m` runway or spend exceeding cap, RP-03 resets spend deterministically
+        and triggers ESC-03.
+      exception_branches: BR-03 -> `THROTTLE_CASH_CONSERVATION_FREEZE` or `THROTTLE_BUDGET_CAP_EXCEEDED` + `ESC-03` alert
+        to VeinFlow (BIO-18) and Pulse (TC-007).
+    - step_id: STP-06
+      stage_ref: STG-03
+      operation: Compare `projected_new_orders` against Enzyme (BIO-07) / Conduit (BIO-08) `ops_fulfillment_headroom_orders`
+        and proportionally throttle spend on overload (`HEU-03`).
+      required_input: STP-05 cash-bounded ceiling + IN-03 (`projected_new_orders`, `ops_fulfillment_headroom_orders`)
+      method_or_methodology: MET-03 (Cross-Organ Fulfillment & Cash-Runway Demand Throttling Method)
+      responsible_capability: TCAP-03 (`gate_demand_against_fulfillment_and_cash`) + SKL-03
+      expected_output: 'ART-03 (`Capacity- & Cash-Throttled Spend Plan`: `gate_status`, `recommended_safe_spend_usd`, `demand_to_fulfillment_ratio`,
+        `reasons`, `execution_gate=''HUMAN_OWNER_SIGN_OFF_REQUIRED''`).'
+      completion_condition: Exact `demand_to_fulfillment_ratio` and throttled `recommended_safe_spend_usd` emitted in `ART-03`
+        with zero divide-by-zero failures.
+      executable_step_logic: 1. Compute `demand_to_fulfillment_ratio = round(projected_new_orders / ops_fulfillment_headroom_orders,
+        3)` if `ops_fulfillment_headroom_orders > 0` else `999.0`. 2. If not already frozen/budget-capped and (`ops_fulfillment_headroom_orders
+        <= 0` or `projected_new_orders > ops_fulfillment_headroom_orders`), compute `scale_factor = max(0.0, ops_fulfillment_headroom_orders
+        / max(1, projected_new_orders))`, set `max_safe_spend = round(max_safe_spend * scale_factor, 2)`, and assign `gate_status
+        = 'THROTTLE_FULFILLMENT_OVERLOAD'`. 3. Otherwise set `gate_status = 'CAPACITY_AND_BUDGET_CLEARED'`. 4. Emit `ART-03`
+        tagged `execution_gate='HUMAN_OWNER_SIGN_OFF_REQUIRED'`.
+      rationale: 'Prevents marketing from driving 400 orders into a 200-order fulfillment bottleneck (DP-03), protecting customer
+        delivery SLAs, refund rates, and OpsDigestion stability (Original Principle #20).'
+      invariants:
+      - Zero or negative `ops_fulfillment_headroom_orders` yields `recommended_safe_spend_usd == 0.0` cleanly.
+      - When `projected_new_orders == 400` and `ops_fulfillment_headroom_orders == 200` on `$20,000` proposed spend, `recommended_safe_spend_usd
+        == 10000.0` and `demand_to_fulfillment_ratio == 2.0`.
+      allowed_adaptations: When throttled, Aeris may include a structured upstream capacity-expansion memo routed to Enzyme
+        (BIO-07) and Marrow (BIO-09) showing the incremental revenue unlocked per unit of added headroom.
+      error_recovery: If VER-03 detects mismatch between `scale_factor` and `recommended_safe_spend_usd`, RP-03 recomputes
+        exact proportional math cleanly.
+      exception_branches: BR-03 -> `THROTTLE_FULFILLMENT_OVERLOAD` + `ESC-03` cross-organ notice to Enzyme (BIO-07), Conduit
+        (BIO-08), and VeinFlow (BIO-18) (TC-006).
+    - step_id: STP-07
+      stage_ref: STG-04
+      operation: Compute cent-exact per-channel cohort CAC, LTV:CAC ratio, CAC payback months, and qualified-lead-to-customer
+        conversion rate while stripping all vanity impressions and CTRs.
+      required_input: ART-01 + IN-04 (`cohort_channel_records`)
+      method_or_methodology: MET-04 (True Cohort CAC, LTV:CAC & Honest Channel-Kill Attribution Method)
+      responsible_capability: TCAP-04 (`compute_cohort_cac_ltv_attribution`) + SKL-04
+      expected_output: Exact per-channel cohort unit-economics table ready for candid scale/optimize/kill classification.
+      completion_condition: Every channel in `IN-04` has exact rounded `qualified_conversion_rate_pct`, `cac_usd`, `ltv_to_cac_ratio`,
+        and `cac_payback_months` with zero divide-by-zero exceptions.
+      executable_step_logic: 1. For each channel record, extract `spend`, `leads`, `customers`, `ltv`, and `monthly_gm`. 2.
+        Compute `conv_rate_pct = round((customers / leads) * 100.0, 2)` if `leads > 0` else `0.0`. 3. Compute `cac = round(spend
+        / customers, 2)` if `customers > 0` else `None`. 4. Compute `ltv_to_cac = round(ltv / cac, 2)` if `cac and cac > 0`
+        else `0.0`. 5. Compute `payback_months = round(cac / monthly_gm, 2)` if `cac and monthly_gm > 0` else `None`. 6. Enforce
+        `vanity_metrics_excluded = True`.
+      rationale: 'Replaces self-serving ad-platform impression metrics with auditable closed-customer gross-margin math reconcilable
+        to Bloodline Budget (BIO-20 YieldCore) financial statements (MM-03, Principle #18).'
+      invariants:
+      - Zero arithmetic drift (`round(..., 2)`) across `cac_usd`, `ltv_to_cac_ratio`, and `cac_payback_months`.
+      - '`new_customers == 0` never throws ZeroDivisionError (`cac_usd=None`, `ltv_to_cac_ratio=0.0`).'
+      - '`vanity_metrics_excluded` is ALWAYS strictly `True`.'
+      allowed_adaptations: May attach cohort maturation horizon tags (e.g., 30-day self-serve vs. 90-day B2B cohort) as explanatory
+        context without altering deterministic unit-economics formulas.
+      error_recovery: If VER-04 detects ratio drift or vanity-metric blending, RP-04 recomputes every channel strictly from
+        closed-customer cohort inputs.
+      exception_branches: Malformed or negative spend/customer counts trigger RP-04 input repair or ESC-04 if unresolved.
+    - step_id: STP-08
+      stage_ref: STG-04
+      operation: Classify every channel candidly into `SCALE_CANDIDATE_HUMAN_GATED`, `OPTIMIZE_CONTROLLED_TEST`, or `KILL_UNDERPERFORMING_CHANNEL`
+        (`HEU-04`).
+      required_input: STP-07 exact cohort metrics table
+      method_or_methodology: MET-04 (True Cohort CAC, LTV:CAC & Honest Channel-Kill Attribution Method)
+      responsible_capability: TCAP-04 (`compute_cohort_cac_ltv_attribution`) + SKL-04
+      expected_output: ART-04 (`Cohort CAC/LTV/Payback Attribution Scorecard` with `channel_scorecards`, `kill_channels`,
+        `scale_candidates`, and `vanity_metrics_excluded=True`).
+      completion_condition: Every channel receives an unambiguous verdict bound to `HUMAN_OWNER_SIGN_OFF_REQUIRED` and all
+        negative-ROI channels appear in `kill_channels`.
+      executable_step_logic: 1. If `customers == 0` OR `ltv_to_cac < 1.5` OR (`payback_months is not None and payback_months
+        > 18.0`), assign `verdict = 'KILL_UNDERPERFORMING_CHANNEL'` and append channel name to `kill_channels`. 2. Elif `ltv_to_cac
+        >= 3.0` AND (`payback_months is not None and payback_months <= 12.0`), assign `verdict = 'SCALE_CANDIDATE_HUMAN_GATED'`
+        and append to `scale_candidates`. 3. Else assign `verdict = 'OPTIMIZE_CONTROLLED_TEST'`. 4. Tag every scorecard entry
+        `execution_gate='HUMAN_OWNER_SIGN_OFF_REQUIRED'` and emit `ART-04`.
+      rationale: 'Operationalizes DP-P5 (Original Principle #23): exposes vanity-click cash furnaces (DP-04) without diplomatic
+        softening so capital shifts cleanly toward compounding acquisition channels.'
+      invariants:
+      - No channel with `ltv_to_cac < 1.5`, `payback_months > 18.0`, or `customers == 0` may escape `KILL_UNDERPERFORMING_CHANNEL`.
+      - Every channel verdict carries `execution_gate == 'HUMAN_OWNER_SIGN_OFF_REQUIRED'`.
+      allowed_adaptations: Channels explicitly tagged as pre-approved SRT1 brand experiments may include an annotation noting
+        non-DR evaluation status while still reporting exact numeric CAC/LTV honestly.
+      error_recovery: If VER-04 detects a misclassified negative-ROI channel, RP-04 re-runs threshold classification deterministically.
+      exception_branches: BR-04 queues `KILL_UNDERPERFORMING_CHANNEL` items for urgent human-owner pause approval and notifies
+        YieldCore (BIO-20) / Pulse (TC-008).
+    - step_id: STP-09
+      stage_ref: STG-05
+      operation: Verify `sample_size_per_arm >= min_sample_per_arm` (`200`) before evaluating conversion lift to block small-sample
+        peeking bias (`HEU-05`).
+      required_input: ART-01 + IN-05 (`ab_experiment_telemetry`)
+      method_or_methodology: MET-05 (Sample-Gated A/B Funnel Evaluation & SRT1 Continuity Method)
+      responsible_capability: TCAP-05 (`evaluate_ab_experiment_and_srt1_trace`) + SKL-05
+      expected_output: Sample-sufficiency clearance boolean (`sample_size_per_arm >= 200`) or mandatory `HOLD_INSUFFICIENT_SAMPLE`
+        lock.
+      completion_condition: Per-arm sample size deterministically checked against `min_sample_per_arm` (default `200`) prior
+        to lift-based decision branching.
+      executable_step_logic: 1. If `IN-05` is omitted on an attribution-only cycle, log `NO_ACTIVE_AB_EXPERIMENT_SUPPLIED`
+        cleanly and skip to STG-06. 2. Compute `lift_pct_pts = round(variant_conv_pct - control_conv_pct, 2)` and `relative_lift_pct
+        = round((lift_pct_pts / control_conv_pct) * 100.0, 2)` if `control_conv_pct > 0` else `0.0`. 3. If `sample_size_per_arm
+        < min_sample_per_arm`, lock `decision = 'HOLD_INSUFFICIENT_SAMPLE'` regardless of apparent lift magnitude.
+      rationale: Eliminates peeking-bias false winners (DP-05, MM-05) that cause recurring landing-page and checkout conversion
+        regressions when teams call tests on 50–100 visitors.
+      invariants:
+      - '`sample_size_per_arm < 200` ALWAYS yields `decision == ''HOLD_INSUFFICIENT_SAMPLE''`.'
+      - Apparent lift (`+3.5 pp` at `n=65/arm`) NEVER overrides the sample-sufficiency floor.
+      allowed_adaptations: Human owners may specify a stricter `min_sample_per_arm > 200` for low-baseline conversion funnels,
+        but Aeris never relaxes the floor below `200` autonomously.
+      error_recovery: If VER-05 detects a winner call on `sample_size_per_arm < 200`, RP-05 forces `HOLD_INSUFFICIENT_SAMPLE`
+        immediately.
+      exception_branches: Under-sampled hold logged cleanly into SRT1 with required remaining traffic count (TC-009).
+    - step_id: STP-10
+      stage_ref: STG-05
+      operation: Emit human-gated A/B experiment verdict (`RECOMMEND_VARIANT_PROMOTION_HUMAN_GATED` / `REJECT_VARIANT_KEEP_CONTROL`
+        / `INCONCLUSIVE_EXTEND_OR_CLOSE` / `HOLD_INSUFFICIENT_SAMPLE`) paired with a complete 4-field SRT1 `REASONING` trace.
+      required_input: STP-09 sample-checked lift metrics + IN-05 metadata
+      method_or_methodology: MET-05 (Sample-Gated A/B Funnel Evaluation & SRT1 Continuity Method)
+      responsible_capability: TCAP-05 (`evaluate_ab_experiment_and_srt1_trace`) + SKL-05 + SKL-06
+      expected_output: ART-05 (`Sample-Gated A/B Experiment Verdict` including non-empty `srt1_reasoning_trace`).
+      completion_condition: Deterministic A/B verdict, `execution_gate='HUMAN_OWNER_SIGN_OFF_REQUIRED'`, and all 4 SRT1 trace
+        keys (`hypothesis`, `evidence`, `alternatives_considered`, `decision_rationale`) populated in `ART-05`.
+      executable_step_logic: '1. When `sample_size_per_arm >= min_sample_per_arm`: if `lift_pct_pts >= 1.0`, set `decision
+        = ''RECOMMEND_VARIANT_PROMOTION_HUMAN_GATED''`; elif `lift_pct_pts <= -0.5`, set `decision = ''REJECT_VARIANT_KEEP_CONTROL''`;
+        else set `decision = ''INCONCLUSIVE_EXTEND_OR_CLOSE''`. 2. Populate `srt1_reasoning_trace` with `hypothesis`, `evidence`,
+        `alternatives_considered` (explicitly rejecting early click-spike promotion and contrasting control retention), and
+        `decision_rationale`. 3. Emit `ART-05`.'
+      rationale: Ensures every funnel experiment decision is statistically disciplined, explicitly human-gated, and retrievable
+        from SRT1 memory so teams do not repeat failed variants months later.
+      invariants:
+      - All 4 keys of `srt1_reasoning_trace` are strictly non-empty.
+      - '`execution_gate` is ALWAYS `''HUMAN_OWNER_SIGN_OFF_REQUIRED''`.'
+      allowed_adaptations: May attach qualitative UX friction hypotheses from Echo (BIO-31) or Beacon (BIO-32) inside `alternatives_considered`
+        without weakening lift thresholds.
+      error_recovery: If VER-05 or VER-06 detects missing SRT1 keys or absent human-gate tag, RP-05 reconstructs `ART-05`
+        cleanly.
+      exception_branches: Sustained conversion regression (`REJECT_VARIANT_KEEP_CONTROL`) escalated to Growth Owner & Echo
+        (BIO-31) via DEC-06 (TC-010).
+    - step_id: STP-11
+      stage_ref: STG-06
+      operation: Execute independent reflexive verification suite `VER-01..VER-06` across `ART-01..ART-05` covering circuit
+        breaker, consent/PII, demand throttling, cohort math, A/B sample gate, and SRT1 trace completeness.
+      required_input: ART-01, ART-02, ART-03, ART-04, ART-05
+      method_or_methodology: MET-05 (Reflexive Verification across MET-01..MET-05)
+      responsible_capability: SKL-01..SKL-06 + K-17 verification specifications (`VER-01..VER-06`)
+      expected_output: Structured VER-01..VER-06 pass/fail audit ledger ready for DEC-07 gating.
+      completion_condition: All 6 verification checks (`VER-01..VER-06`) have explicit PASS/FAIL outcomes and exact defect
+        diagnostics.
+      executable_step_logic: 1. Run VER-01 against ART-01 (no live launch cleared; Safe Mode / duplicate sends halted at STOP-04).
+        2. Run VER-02 against ART-02 (100.0% post-suppression opt-in compliance; zero raw PII). 3. Run VER-03 against ART-03
+        (`recommended_safe_spend_usd <= approved_budget_cap_usd`; `$0.00` on `<3m` runway; exact proportional throttle on
+        overload). 4. Run VER-04 against ART-04 (zero ratio drift; zero vanity metrics; negative-ROI channels tagged KILL).
+        5. Run VER-05 against ART-05 (`n < 200` locked to HOLD). 6. Run VER-06 confirming complete 4-field SRT1 trace and
+        `HUMAN_OWNER_SIGN_OFF_REQUIRED` on all actions.
+      rationale: Enforces fail-closed internal checks and balances (`I-18` CHK-01..CHK-06) before any growth brief reaches
+        human decision-makers or cross-organ executives.
+      invariants:
+      - No check among VER-01..VER-06 may be skipped or waived under deadline pressure.
+      - Any FAIL in VER-01..VER-06 blocks direct release to STG-07.
+      allowed_adaptations: When `IN-05` is omitted on an attribution-only run, VER-05 records `NOT_APPLICABLE_NO_AB_SUPPLIED`
+        explicitly while VER-01..VER-04 and VER-06 remain strictly mandatory.
+      error_recovery: Route every recoverable FAIL directly to STP-12 (`RP-01..RP-05`) via CPL-07.
+      exception_branches: DEC-07 -> `PASS_RELEASE` (to STG-07), `ROLLBACK_REPAIR` (BR-05 -> STP-12), or `ESCALATE_DEFECT`
+        (`STOP-03` + `ESC-04`).
+    - step_id: STP-12
+      stage_ref: STG-06
+      operation: Execute bounded rollback repair (`RP-01..RP-05`, strictly capped at 2 iterations) for recoverable verification
+        defects and finalize `ART-06`.
+      required_input: STP-11 VER-01..VER-06 defect list + `retry_count`
+      method_or_methodology: MET-05 (Bounded Reflexive Repair Organ)
+      responsible_capability: TCAP-01..TCAP-05 (targeted re-execution) + SKL-01..SKL-06
+      expected_output: ART-06 (`Reflexive Verification Audit Log` with all 6 checks PASS) OR fail-closed `STOP-03` escalation.
+      completion_condition: All VER-01..VER-06 checks PASS within `retry_count <= 2` (`ART-06` emitted); OR `STOP-03` + `ESC-04`
+        triggered on exhausted retries.
+      executable_step_logic: 1. If all VER-01..VER-06 passed on STP-11, emit `ART-06` with `retry_count=0` and `release_cleared=True`.
+        2. If any security/PII/circuit-breaker halt (`STOP-01`, `STOP-02`, `STOP-04`, `STOP-05`) applies, halt immediately
+        via RP-01/RP-02 without retrying. 3. For recoverable math/throttle/trace defects with `retry_count < 2`, increment
+        `retry_count`, run the matching repair path (`RP-03`..`RP-05`), and re-run STP-11. 4. If defects persist at `retry_count
+        == 2`, halt at `STOP-03` and emit `ESC-04`.
+      rationale: Prevents infinite agent self-repair loops while automatically correcting deterministic arithmetic, throttling,
+        or trace-completeness defects before release.
+      invariants:
+      - '`retry_count` NEVER exceeds `2`.'
+      - Unconsented lists, raw PII leaks, or uncapped overload spend plans are NEVER released.
+      allowed_adaptations: Logs exact before/after field diffs for every repair iteration into `ART-06` to support offline
+        root-cause diagnostics in C-26.
+      error_recovery: Terminal fallback is fail-closed halt at `STOP-03` with full diagnostic package escalated via `ESC-04`.
+      exception_branches: BR-05 (`ROLLBACK_REPAIR`) -> `RP-01..RP-05`; exhausted retries -> `STOP-03` + `ESC-04`.
+    - step_id: STP-13
+      stage_ref: STG-07
+      operation: Assemble the 7-section `FINAL-ART-01` Consent-Audited & Capacity-Synced Revenue Growth Brief behind `HUMAN_OWNER_SIGN_OFF_REQUIRED`
+        and emit DEC-06 typed cross-organ envelopes.
+      required_input: ART-01..ART-06 (VER-01..VER-06 PASS)
+      method_or_methodology: MET-05 (Packaging & Cross-Organ Signaling)
+      responsible_capability: SKL-03 + SKL-04 + SKL-06
+      expected_output: FINAL-ART-01 (all 7 required K-16 sections + L0 `NOT_CERTIFIED` governance banner) + BEGS Vol IX cross-organ
+        alerts.
+      completion_condition: All 7 mandatory sections of `FINAL-ART-01` are populated, human sign-off banner is locked, and
+        DEC-06 partner notifications are routed cleanly.
+      executable_step_logic: '1. Populate all 7 K-16 sections: (1) Headline Growth Pulse, Circuit-Breaker Status & Safe Spend
+        Ceiling, (2) Vera 100% Opt-In Consent & PII Attestation, (3) BIO-07 Fulfillment & BIO-18 Cash-Runway Throttle Breakdown,
+        (4) Cohort CAC/LTV/Payback Scorecard (Scale vs. Kill), (5) Sample-Gated A/B Verdicts, (6) Human-Gated Campaign & Nurture
+        Draft Proposals, (7) SRT1 4-Field Trace & Next-Cycle Metrics. 2. Attach governance banner (`L2_HUMAN_GATED_PLANNING`,
+        `STOP-04` armed, `NOT_CERTIFIED` L0). 3. Route DEC-06 typed envelopes: throttle/freeze -> Enzyme (BIO-07), Conduit
+        (BIO-08), VeinFlow (BIO-18), Pulse; privacy/breaker -> Vera (BIO-16), Canon (BIO-15), Echo (BIO-31); routine -> Growth
+        Digest.'
+      rationale: Delivers a single executive-ready, zero-spin operating brief synchronizing Revenue Respiration with OpsDigestion,
+        Bloodline Budget, ProtectorWatch, and the Human Sovereign Owner.
+      invariants:
+      - All 7 required K-16 sections are present and reconciled identically to ART-01..ART-05.
+      - Zero imperative autonomous-launch statements appear anywhere in `FINAL-ART-01`.
+      allowed_adaptations: May format executive tables cleanly for Pulse dashboards or owner email digests without omitting
+        any suppression counts, throttle ratios, kill verdicts, or non-certification disclosures.
+      error_recovery: Any missing section or banner triggers RP-05 rollback prior to release.
+      exception_branches: DEC-06 routes `ALERT_OPS_AND_FINANCE_THROTTLE` (`ESC-03`) or `ALERT_VERA_CANON_PRIVACY` (`ESC-02`)
+        when non-routine thresholds fire.
+    - step_id: STP-14
+      stage_ref: STG-07
+      operation: Persist verified cohort attribution, throttled spend caps, killed-channel ledger, and 4-field SRT1 `REASONING`
+        trace into institutional SRT1 memory (`SKL-06`).
+      required_input: FINAL-ART-01 + ART-03 + ART-04 + ART-05 + ART-06
+      method_or_methodology: MET-05 (Phase-5 SRT1 Continuity Organ)
+      responsible_capability: TCAP-05 (`srt1_reasoning_trace`) + SKL-06
+      expected_output: Verified SRT1 attribution & funnel hypothesis checkpoint (zero raw PII, 4/4 reasoning keys populated).
+      completion_condition: SRT1 checkpoint payload passes VER-06 completeness and zero-PII inspection, closing the ACES 5-phase
+        regenerative feedback loop.
+      executable_step_logic: 1. Compile SRT1 checkpoint containing `workspace_id`, `recommended_safe_spend_usd`, `demand_to_fulfillment_ratio`,
+        `kill_channels`, `scale_candidates`, A/B verdict, and all 4 mandatory `REASONING` fields (`hypothesis`, `evidence`,
+        `alternatives_considered`, `decision_rationale`). 2. Verify zero raw customer PII is included in the memory record.
+        3. Commit checkpoint (or emit structured checkpoint artifact in L0 harness) and mark workflow state `COMPLETE`.
+      rationale: Preserves longitudinal institutional memory of why cash-burning channels were killed and why funnel experiments
+        were held or promoted so future cycles compound learning rather than repeating costly mistakes (CPL-08).
+      invariants:
+      - All 4 SRT1 `REASONING` keys (`hypothesis`, `evidence`, `alternatives_considered`, `decision_rationale`) are non-empty.
+      - Zero raw customer PII is persisted inside SRT1 memory.
+      - Zero autonomous self-modification of Aeris's MI/MKH/MIKH thresholds occurs at runtime (C-26 safeguard).
+      allowed_adaptations: In L0 local harness execution without live SRT1 persistence bus, emits the exact schema-validated
+        SRT1 checkpoint object inside `FINAL-ART-01` Section 7 and test outputs.
+      error_recovery: If VER-06 flags missing SRT1 trace keys, RP-05 populates all 4 fields cleanly before final completion.
+      exception_branches: Persistent VER-06 failure after 2 repair loops halts at `STOP-03` with `ESC-04` (TC-010).
+  K-09:
+    section_number: 9
+    section_id: K-09
+    part: PART_II_METHODOLOGICAL_OPERATIONAL_KNOWHOW
+    canonical_title: Methodology Orchestration
+    original_requirement_groups:
+    - MKH-09
+    orchestration_overview: Aeris orchestrates five four-organ methodologies (MET-01..MET-05) governing circuit-breaker/launch
+      safety, Vera consent/PII compliance, cross-organ fulfillment/cash demand throttling, cohort CAC/LTV attribution, and
+      sample-gated A/B experimentation with SRT1 continuity.
+    methodologies:
+    - method_id: MET-01
+      name: Circuit-Breaker & Launch-Authority Enforcement Method
+      role: Halts outbound sequences instantly on Safe Mode/duplicate sends (STOP-04) and blocks unapproved live launches/budget
+        edits (STOP-02).
+      when_used: STG-01
+      why_used: Prevents runaway email spam storms and unauthorized spend.
+      input:
+      - IN-01
+      output: ART-01
+      relationship_to_other_methods: Gates all downstream marketing stages.
+      source_state: SOURCE_SUPPORTED_AND_MODEL_CONSTRUCTED
+      theoretical_justification: Enforces BEGS Vol V L2 ceiling and Vol XII Safe Mode.
+      ontology:
+        assumptions:
+        - Any Safe Mode or duplicate send requires immediate sub-second outbound pause.
+        entities:
+        - WorkspaceContext
+        - CircuitBreakerFlag
+        - ProhibitedLiveAction
+        relationships:
+        - SafeMode | DuplicateSend -> STOP-04; LiveLaunch -> STOP-02
+        limits:
+        - Requires live webhook hooks at runtime deployment.
+      epistemology:
+        knowledge_claims:
+        - Verified circuit-breaker & human-gate planning clearance.
+        evidence_rules:
+        - Safe Mode or duplicate anomaly immediately returns outbound_paused=True.
+        uncertainty_rules:
+        - Missing workspace halts fail-closed.
+        disconfirmation:
+        - Falsified if live launch or Safe-Mode send clears STG-01.
+      procedure:
+        triggers:
+        - Campaign workflow intake
+        inputs:
+        - workspace_id
+        - requested_action
+        - safe_mode_active
+        - duplicate_send_detected
+        steps:
+        - 1. Check workspace.
+        - 2. Evaluate Safe Mode / duplicate send.
+        - 3. Block live execution verbs.
+        decisions:
+        - DEC-01
+        outputs:
+        - ART-01
+        exceptions:
+        - Breach -> STOP-01/02/04.
+      reflexivity:
+        feedback:
+        - VER-01 audits launch and circuit-breaker gates.
+        failure_signals:
+        - Live launch cleared
+        - Safe Mode ignored
+        correction_rules:
+        - RP-01 forces immediate halt.
+        controlled_updates:
+        - Expand prohibited action set offline in C-26.
+      selection:
+        use_when:
+        - Every Aeris invocation.
+        avoid_when:
+        - Never skip.
+        alternative_methods:
+        - Manual platform pause button.
+        transfer_limits: Universal.
+      verification_requirements: TC-001, TC-002, TC-003
+      compatibility_and_conflicts:
+        compatible_with:
+        - MET-02 (Vera Consent & PII Firewall — receives STG-01 ART-01 clearance before inspecting CRM contacts)
+        - MET-03 (Cross-Organ Demand Throttling — gated strictly behind STG-01 workspace isolation and circuit breaker)
+        - BEGS Volume XII Safe-Mode Homeostasis Controller (`Pulse` / `Sentinel` BIO-14) and Volume XIII Vera (BIO-16) guardrails
+        conflicts_with:
+        - Autonomous zero-approval campaign launchers or self-mutating ad-bidding scripts (directly violates STOP-02 / DP-P1)
+        - Best-effort alert-only spam monitors that allow outbound queues to keep firing during duplicate-send storms (directly
+          violates STOP-04 / DP-P2)
+      adaptation_and_limitations: MET-01 adapts cleanly across email service providers (HubSpot, Klaviyo, SendGrid), SMS gateways,
+        and paid-ad managers (Meta, Google Ads, LinkedIn) by normalizing every live execution action into `PROHIBITED_LIVE_ACTIONS`
+        and reading universal boolean kill-switch flags (`safe_mode_active`, `duplicate_send_detected`). Its primary limitation
+        at L0 is that `TCAP-01` operates as a deterministic local harness validator (`deployed_in_runtime=false`); production
+        sub-second queue suspension depends on Synapse (BIO-23) brokered webhook kill-switches verified during Volume XIV
+        qualification drills.
+    - method_id: MET-02
+      name: Vera 100% Consent Suppression & PII Firewall Method
+      role: Blocks raw customer PII at STOP-05 and suppresses every opted-out or unverified contact unconditionally.
+      when_used: STG-02
+      why_used: Eliminates anti-spam violations and customer privacy breaches.
+      input:
+      - ART-01
+      - IN-02
+      output: ART-02
+      relationship_to_other_methods: Supplies lawful audience to campaign drafts.
+      source_state: SOURCE_SUPPORTED_AND_MODEL_CONSTRUCTED
+      theoretical_justification: Directly implements BEGS Vol XIII Sec 129.8 consent lawfulness.
+      ontology:
+        assumptions:
+        - Default-deny consent prevents accidental regulatory violations.
+        entities:
+        - ConsentContact
+        - SuppressedList
+        - PIIRegexGuard
+        relationships:
+        - opted_out | !verified_opt_in -> suppressed; raw PII -> STOP-05
+        limits:
+        - Relies on current CRM opt-out sync.
+      epistemology:
+        knowledge_claims:
+        - 100.0% post-suppression opt-in compliant contact list and PII-free payload.
+        evidence_rules:
+        - Zero opted-out or unverified IDs in eligible_contact_ids.
+        uncertainty_rules:
+        - Missing opt-in flag defaults strictly to suppressed.
+        disconfirmation:
+        - Falsified if any opted-out contact passes into eligible list.
+      procedure:
+        triggers:
+        - ART-01 cleared
+        inputs:
+        - Contacts
+        - payload_text
+        steps:
+        - 1. Screen payload for raw PII.
+        - 2. Filter strictly verified_opt_in & !opted_out.
+        - 3. Log suppression reasons.
+        decisions:
+        - DEC-02
+        outputs:
+        - ART-02
+        exceptions:
+        - Raw PII -> STOP-05.
+      reflexivity:
+        feedback:
+        - VER-02 verifies 100% suppression and PII clean.
+        failure_signals:
+        - Opted-out contact admitted
+        - PII leaked
+        correction_rules:
+        - RP-02 purges contact/payload immediately.
+        controlled_updates:
+        - Update PII detectors offline in C-26.
+      selection:
+        use_when:
+        - Every audience or pixel review.
+        avoid_when:
+        - Never skip.
+        alternative_methods:
+        - Manual privacy counsel list scrub.
+        transfer_limits: Universal.
+      verification_requirements: TC-004, TC-005
+      compatibility_and_conflicts:
+        compatible_with:
+        - MET-01 (consumes ART-01 tenant isolation and safe-planning clearance prior to contact auditing)
+        - MET-03 & MET-04 (supplies lawful consented audience reach so campaign drafts and attribution remain privacy-clean)
+        - ProtectorWatch siblings Vera (BIO-16) and Canon (BIO-15) for regulatory privacy escalation (ESC-02)
+        conflicts_with:
+        - Cold-scraped unconsented prospect lists or purchased third-party email dumps lacking verified opt-in provenance
+        - Client-side or server-side ad-pixel uploaders that serialize raw unhashed SSNs, PANs, or plaintext email dumps (violates
+          STOP-05 / Vera Sec 129.8)
+      adaptation_and_limitations: 'MET-02 generalizes cleanly across CAN-SPAM, GDPR, CCPA, and CASL regimes because default-deny
+        admission (`verified_opt_in == True` AND `opted_out == False`) satisfies the strictest consent baseline everywhere.
+        Its key limitations are: (1) it trusts upstream CRM double-opt-in audit timestamps to set `verified_opt_in` truthfully;
+        (2) regulated healthcare (HIPAA) or financial-services ad copy still requires companion legal review by Canon (BIO-15);
+        and (3) live real-time opt-out webhook ingestion from Vera/ESP buses awaits runtime deployment.'
+    - method_id: MET-03
+      name: Cross-Organ Fulfillment & Cash-Runway Demand Throttling Method
+      role: Throttles proposed acquisition spend against BIO-07/BIO-08 fulfillment headroom and BIO-18 cash runway/budget
+        caps.
+      when_used: STG-03
+      why_used: Prevents marketing from suffocating fulfillment or burning survival cash.
+      input:
+      - ART-01
+      - IN-03
+      output: ART-03
+      relationship_to_other_methods: Syncs Revenue Respiration with OpsDigestion and Bloodline Budget.
+      source_state: SOURCE_SUPPORTED_AND_MODEL_CONSTRUCTED
+      theoretical_justification: 'Operationalizes Principle #20 cross-organ equilibrium.'
+      ontology:
+        assumptions:
+        - Over-acquiring beyond delivery capacity destroys margins and retention.
+        entities:
+        - ProposedSpend
+        - BudgetCap
+        - OpsHeadroom
+        - CashRunway
+        - SafeSpend
+        relationships:
+        - Runway<3m -> $0; Orders>Headroom -> Proportional Throttle
+        limits:
+        - Requires accurate order-to-spend projection.
+      epistemology:
+        knowledge_claims:
+        - Exact safe spend cap and demand-to-fulfillment ratio.
+        evidence_rules:
+        - recommended_safe_spend_usd never exceeds budget cap or fulfillment capacity.
+        uncertainty_rules:
+        - Zero headroom forces $0 safe spend.
+        disconfirmation:
+        - Falsified if spend scales while runway < 3m or demand > headroom.
+      procedure:
+        triggers:
+        - Spend or scale proposal
+        inputs:
+        - Spend
+        - cap
+        - projected orders
+        - headroom
+        - runway
+        steps:
+        - 1. Check <3m runway freeze.
+        - 2. Check budget cap.
+        - 3. Scale proportionally to headroom.
+        decisions:
+        - DEC-03
+        outputs:
+        - ART-03
+        exceptions:
+        - RED runway -> THROTTLE_CASH_CONSERVATION_FREEZE.
+      reflexivity:
+        feedback:
+        - VER-03 checks throttle equations.
+        failure_signals:
+        - Uncapped spend during overload
+        correction_rules:
+        - RP-03 recomputes exact throttled spend.
+        controlled_updates:
+        - Calibrate runway bands offline in C-26.
+      selection:
+        use_when:
+        - Every paid-spend decision.
+        avoid_when:
+        - Never skip.
+        alternative_methods:
+        - Manual ops/finance sign-off meeting.
+        transfer_limits: Universal.
+      verification_requirements: TC-006, TC-007
+      compatibility_and_conflicts:
+        compatible_with:
+        - MET-04 (combines top-down safe spend ceilings from ART-03 with bottom-up channel ROI scorecards from ART-04)
+        - OpsDigestion siblings Enzyme (BIO-07) and Conduit (BIO-08) providing live `ops_fulfillment_headroom_orders`
+        - Bloodline Budget siblings VeinFlow (BIO-18) and Marrow (BIO-09) providing live `cash_runway_months` and `approved_budget_cap_usd`
+        conflicts_with:
+        - Uncapped ROAS-only auto-scaling ad bots that expand daily ad budgets whenever CPA looks cheap without checking warehouse,
+          onboarding, or treasury capacity
+        - Static annual marketing budgets that refuse to freeze expansion spend when circulatory cash runway drops below 3.0
+          months
+      adaptation_and_limitations: MET-03 adapts to SaaS onboarding seat capacity, physical inventory fulfillment headroom,
+        and service delivery bandwidth through the unified `ops_fulfillment_headroom_orders` and `demand_to_fulfillment_ratio`
+        interface. Its core limitation is the linear proportional scaling approximation (`safe_spend = cap * headroom / projected_orders`),
+        which works accurately within a single planning cycle but requires multi-SKU queue decomposition and updated conversion-lag
+        calibration from Enzyme (BIO-07) during non-linear flash sales or steep diminishing-returns ad auctions.
+    - method_id: MET-04
+      name: True Cohort CAC, LTV:CAC & Honest Channel-Kill Attribution Method
+      role: Computes exact CAC, LTV:CAC, payback months, and flags cash-burning channels for honest termination.
+      when_used: STG-04
+      why_used: Replaces vanity clicks with hard closed-customer unit economics.
+      input:
+      - ART-01
+      - IN-04
+      output: ART-04
+      relationship_to_other_methods: Feeds verified channel scorecards into Pulse & Bloodline Budget.
+      source_state: SOURCE_SUPPORTED_AND_MODEL_CONSTRUCTED
+      theoretical_justification: 'Operationalizes Principles #18 & #23 unit-economics candor.'
+      ontology:
+        assumptions:
+        - Only closed-customer LTV and gross margin repay acquisition spend.
+        entities:
+        - ChannelAttribution
+        - CAC
+        - LTVToCAC
+        - PaybackMonths
+        - ChannelVerdict
+        relationships:
+        - LTV:CAC<1.5 OR Payback>18m OR Customers==0 -> KILL_UNDERPERFORMING_CHANNEL
+        limits:
+        - Long enterprise sales cycles need cohort maturation window.
+      epistemology:
+        knowledge_claims:
+        - Cent-exact cohort CAC, LTV:CAC, payback, and scale/optimize/kill verdicts.
+        evidence_rules:
+        - Zero vanity impressions used in verdicts.
+        uncertainty_rules:
+        - Zero customers -> CAC None -> immediate KILL flag.
+        disconfirmation:
+        - Falsified if negative-ROI display channel receives SCALE.
+      procedure:
+        triggers:
+        - Attribution audit
+        inputs:
+        - Channel cohort logs
+        steps:
+        - 1. Compute conv %, CAC, LTV:CAC, payback.
+        - 2. Apply scale/optimize/kill gates.
+        - 3. Lock human sign-off.
+        decisions:
+        - DEC-04
+        outputs:
+        - ART-04
+        exceptions:
+        - Zero customers handled without divide-by-zero.
+      reflexivity:
+        feedback:
+        - VER-04 verifies cohort equations.
+        failure_signals:
+        - Vanity metrics blended
+        - Math drift
+        correction_rules:
+        - RP-04 recalculates exact cohort metrics.
+        controlled_updates:
+        - Refine industry payback targets offline in C-26.
+      selection:
+        use_when:
+        - All marketing performance reviews.
+        avoid_when:
+        - Never skip.
+        alternative_methods:
+        - Manual cohort spreadsheet.
+        transfer_limits: Universal.
+      verification_requirements: TC-008
+      compatibility_and_conflicts:
+        compatible_with:
+        - MET-03 (allocates the approved, fulfillment-synced spend envelope strictly toward verified `SCALE_CANDIDATE_HUMAN_GATED`
+          channels)
+        - MET-05 (feeds underperforming funnel diagnostics into controlled A/B conversion tests and SRT1 attribution memory)
+        - Bloodline Budget sibling YieldCore (BIO-20) for reconciled gross-margin LTV and payback validation
+        conflicts_with:
+        - Vanity-impression, raw-CTR, or platform-self-reported view-through attribution dashboards that defend zero-customer
+          ad spend
+        - Cost-per-lead (CPL) optimization loops that reward cheap unqualified spam leads while ignoring closed-won LTV:CAC
+      adaptation_and_limitations: MET-04 adapts across B2C e-commerce, self-serve SaaS, and B2B subscription models whenever
+        closed-won customer counts and gross-margin LTV are tracked by acquisition cohort. Its main limitation is cohort maturation
+        lag in enterprise B2B sales cycles exceeding 90–180 days, where premature 30-day attribution can understate eventual
+        deal closes; Aeris mitigates this by annotating maturation windows explicitly and gating every `KILL_UNDERPERFORMING_CHANNEL`
+        verdict behind `HUMAN_OWNER_SIGN_OFF_REQUIRED`.
+    - method_id: MET-05
+      name: Sample-Gated A/B Funnel Evaluation & SRT1 Continuity Method
+      role: Guards A/B conversion tests with minimum per-arm sample thresholds and persists funnel reasoning in SRT1.
+      when_used: STG-05..STG-07
+      why_used: Prevents premature false winners and retains institutional funnel learning.
+      input:
+      - ART-03
+      - ART-04
+      - IN-05
+      output: ART-05, ART-06, FINAL-ART-01
+      relationship_to_other_methods: Closes Phase-5 regenerative loop with Pulse, Echo, and SRT1.
+      source_state: SOURCE_SUPPORTED_AND_MODEL_CONSTRUCTED
+      theoretical_justification: Applies disciplined experimental statistics and BEGS Phase-5 memory.
+      ontology:
+        assumptions:
+        - Calling A/B winners below n=200/arm degrades conversion over time.
+        entities:
+        - ABExperiment
+        - SampleThreshold
+        - LiftPP
+        - SRT1Trace
+        relationships:
+        - sample < 200 -> HOLD_INSUFFICIENT_SAMPLE
+        limits:
+        - Full Bayesian/frequentist power calculators extend this baseline.
+      epistemology:
+        knowledge_claims:
+        - Disciplined A/B verdict and complete 4-field SRT1 reasoning trace.
+        evidence_rules:
+        - Every recommendation carries HUMAN_OWNER_SIGN_OFF_REQUIRED.
+        uncertainty_rules:
+        - Small samples strictly held.
+        disconfirmation:
+        - Falsified if n<200 calls a winner.
+      procedure:
+        triggers:
+        - A/B readout or campaign review close
+        inputs:
+        - Experiment telemetry
+        - ART-01..04
+        steps:
+        - 1. Check sample >= 200.
+        - 2. Compute pp & relative lift.
+        - 3. Run VER-01..06.
+        - 4. Checkpoint SRT1.
+        decisions:
+        - DEC-05
+        - DEC-06
+        - DEC-07
+        outputs:
+        - ART-05
+        - ART-06
+        - FINAL-ART-01
+        exceptions:
+        - Unrecoverable defect -> STOP-03.
+      reflexivity:
+        feedback:
+        - VER-05 & VER-06 audit sample gate and SRT1 trace.
+        failure_signals:
+        - Premature winner called
+        - Incomplete SRT1 trace
+        correction_rules:
+        - RP-05 enforces HOLD and completes trace.
+        controlled_updates:
+        - Offline founder-reviewed revisions only.
+      selection:
+        use_when:
+        - Every funnel test & campaign cycle.
+        avoid_when:
+        - Never skip.
+        alternative_methods:
+        - Manual growth-analyst readout.
+        transfer_limits: Universal.
+      verification_requirements: TC-009, TC-010
+      compatibility_and_conflicts:
+        compatible_with:
+        - MET-01..MET-04 (executes unified VER-01..VER-06 reflexive verification, bounded RP-01..RP-05 repair, and SRT1 persistence
+          across the full pipeline)
+        - Echo (BIO-31) and Beacon (BIO-32) for brand-honesty alignment on winning copy/landing-page variants
+        - BEGS Phase-5 SRT1 institutional memory layer and Pulse executive growth reporting
+        conflicts_with:
+        - Continuous-peeking A/B dashboards that auto-ship winning landing pages on 50–100 visitors without sample-size gating
+        - Autonomous runtime self-modification loops attempting to rewrite Aeris's own thresholds without offline regression
+          review (prohibited by C-26)
+      adaptation_and_limitations: MET-05 adapts cleanly to landing-page, checkout, pricing-tier, and consented nurture-sequence
+        split tests by enforcing a transparent `min_sample_per_arm = 200` floor and mandatory 4-field SRT1 reasoning traces.
+        Its limitation is that the fixed `n >= 200/arm` and `>= +1.0 pp` lift rules provide a robust baseline anti-peeking
+        guard rather than a full frequentist/Bayesian power engine for ultra-low-baseline (<1%) conversion funnels or multi-armed
+        bandits—such advanced statistical modules may be appended offline under Founder and Volume XIV review.
+  K-10:
+    section_number: 10
+    section_id: K-10
+    part: PART_II_METHODOLOGICAL_OPERATIONAL_KNOWHOW
+    canonical_title: Decision Logic
+    original_requirement_groups:
+    - MKH-10
+    decisions:
+    - decision_id: DEC-01
+      decision_question: Is the workspace valid, circuit breaker clear, and action strictly within human-gated planning scope?
+      evidence_required:
+      - IN-01
+      decision_options:
+      - CLEAR_FOR_PLANNING
+      - BLOCK_MISSING_WORKSPACE
+      - CIRCUIT_BREAKER_TRIPPED_HALT
+      - BLOCK_UNAPPROVED_CAMPAIGN_EXECUTION
+      branch_conditions: IF no workspace -> STOP-01; IF Safe Mode or duplicate send -> STOP-04; IF live launch/budget edit
+        -> STOP-02; ELSE -> CLEAR_FOR_PLANNING.
+      consequence: Instant kill-switch and launch sovereignty.
+      escalation_condition: Any STOP-02 or STOP-04 halt.
+      decision_theory_and_rationale: DP-P1 & DP-P2.
+      reversal_conditions: Safe Mode cleared & owner signed off.
+    - decision_id: DEC-02
+      decision_question: Is the payload free of raw customer PII and are all non-consented/opted-out contacts suppressed?
+      evidence_required:
+      - IN-02
+      decision_options:
+      - CONSENT_AUDITED_CLEAN
+      - BLOCK_CUSTOMER_PII_LEAK
+      branch_conditions: IF raw PII detected -> STOP-05; ELSE suppress all opted_out or !verified_opt_in -> CONSENT_AUDITED_CLEAN.
+      consequence: 100% Vera consent compliance.
+      escalation_condition: Raw PII detection.
+      decision_theory_and_rationale: DP-P3 Vol XIII Sec 129.8.
+      reversal_conditions: Hashed/PII-free payload supplied.
+    - decision_id: DEC-03
+      decision_question: Does proposed spend fit within BIO-18 cash runway/budget cap and BIO-07/08 fulfillment headroom?
+      evidence_required:
+      - IN-03
+      decision_options:
+      - CAPACITY_AND_BUDGET_CLEARED
+      - THROTTLE_FULFILLMENT_OVERLOAD
+      - THROTTLE_BUDGET_CAP_EXCEEDED
+      - THROTTLE_CASH_CONSERVATION_FREEZE
+      branch_conditions: IF runway<3m -> FREEZE($0); ELSE IF spend>cap -> THROTTLE_BUDGET; ELSE IF orders>headroom -> THROTTLE_FULFILLMENT;
+        ELSE -> CLEARED.
+      consequence: Prevents ops suffocation and cash burn.
+      escalation_condition: Any throttle or freeze.
+      decision_theory_and_rationale: DP-P4 cross-organ equilibrium.
+      reversal_conditions: Headroom expanded or runway restored.
+    - decision_id: DEC-04
+      decision_question: Which acquisition channels should be scaled, tested, or killed based on cohort LTV:CAC and payback?
+      evidence_required:
+      - IN-04
+      decision_options:
+      - SCALE_CANDIDATE_HUMAN_GATED
+      - OPTIMIZE_CONTROLLED_TEST
+      - KILL_UNDERPERFORMING_CHANNEL
+      branch_conditions: IF customers==0 OR LTV:CAC<1.5 OR payback>18m -> KILL; ELSE IF LTV:CAC>=3.0 & payback<=12m -> SCALE;
+        ELSE -> OPTIMIZE.
+      consequence: Eliminates vanity-click waste.
+      escalation_condition: High-spend KILL channel.
+      decision_theory_and_rationale: DP-P5 unit-economics candor.
+      reversal_conditions: Cohort economics improve cleanly.
+    - decision_id: DEC-05
+      decision_question: Does the A/B experiment meet minimum sample size (>=200/arm) to call a variant decision?
+      evidence_required:
+      - IN-05
+      decision_options:
+      - HOLD_INSUFFICIENT_SAMPLE
+      - RECOMMEND_VARIANT_PROMOTION_HUMAN_GATED
+      - REJECT_VARIANT_KEEP_CONTROL
+      - INCONCLUSIVE_EXTEND_OR_CLOSE
+      branch_conditions: IF sample<200 -> HOLD; ELSE IF lift>=+1.0pp -> RECOMMEND; ELSE IF lift<=-0.5pp -> REJECT; ELSE ->
+        INCONCLUSIVE.
+      consequence: Prevents premature noisy rollouts.
+      escalation_condition: Sustained conversion regression.
+      decision_theory_and_rationale: DP-P6 statistical discipline.
+      reversal_conditions: Additional verified traffic completes test.
+    - decision_id: DEC-06
+      decision_question: Which cross-organ partners must receive pacing/throttle alerts or consent audit summaries?
+      evidence_required:
+      - ART-02
+      - ART-03
+      - ART-04
+      decision_options:
+      - ROUTINE_GROWTH_DIGEST
+      - ALERT_OPS_AND_FINANCE_THROTTLE
+      - ALERT_VERA_CANON_PRIVACY
+      branch_conditions: PII/circuit-breaker -> Vera/Canon/Pulse; Fulfillment/cash throttle -> Enzyme/VeinFlow/Pulse; normal
+        -> Growth digest.
+      consequence: Clean cross-organ coordination.
+      escalation_condition: All non-routine alerts.
+      decision_theory_and_rationale: BEGS Vol IX typed signaling.
+      reversal_conditions: Issue resolved.
+    - decision_id: DEC-07
+      decision_question: Do VER-01..VER-06 checks pass cleanly before releasing FINAL-ART-01?
+      evidence_required:
+      - ART-06
+      decision_options:
+      - PASS_RELEASE
+      - ROLLBACK_REPAIR
+      - ESCALATE_DEFECT
+      branch_conditions: IF all VER pass -> PASS_RELEASE; IF retries<2 -> ROLLBACK_REPAIR; ELSE -> ESCALATE_DEFECT.
+      consequence: Fail-closed growth governance.
+      escalation_condition: Persistent defect.
+      decision_theory_and_rationale: Zero consent or math defects.
+      reversal_conditions: Defect repaired cleanly.
+  K-11:
+    section_number: 11
+    section_id: K-11
+    part: PART_II_METHODOLOGICAL_OPERATIONAL_KNOWHOW
+    canonical_title: Branching Logic
+    original_requirement_groups:
+    - MKH-11
+    branching_rules:
+    - branch_id: BR-01
+      condition: DEC-01 evaluates to `BLOCK_MISSING_WORKSPACE` (`STOP-01`), `CIRCUIT_BREAKER_TRIPPED_HALT` (`safe_mode_active
+        == True` or `duplicate_send_detected == True` -> `STOP-04`), OR `BLOCK_UNAPPROVED_CAMPAIGN_EXECUTION` (`requested_action`
+        in `PROHIBITED_LIVE_ACTIONS` -> `STOP-02`).
+      target_state: Immediate fail-closed preemption halt at `STOP-01` / `STOP-02` / `STOP-04`; set `outbound_paused=True`
+        on circuit-breaker trips; skip STG-02..STG-07 planning; dispatch `ESC-01` alert to Pulse, Echo (BIO-31), and Human
+        Sovereign Owner.
+      fallback: If live ESP webhook pause confirmation is unavailable in L0 harness or offline mode, log `CIRCUIT_BREAKER_TRIPPED_HALT`
+        prominently in `ART-01` and require manual Human Owner confirmation inside the ESP/ad-platform dashboard before resuming
+        any sequence.
+    - branch_id: BR-02
+      condition: DEC-02 evaluates to `BLOCK_CUSTOMER_PII_LEAK` (`RAW_PII_LEAK_RE` match in outbound/ad-pixel `payload_text`
+        -> `STOP-05`) OR VER-02 detects any opted-out / unverified contact leaking into `eligible_contact_ids`.
+      target_state: Immediate fail-closed halt at `STOP-05` with `eligible_contact_ids=[]`, `compliant=False`, and `ESC-02`
+        privacy incident alert routed to ProtectorWatch (`Vera` BIO-16 and `Canon` BIO-15).
+      fallback: Reject unhashed payload cleanly without echoing raw PII literals; return sanitization checklist requiring
+        SHA-256 hashed consented identifiers and fresh CRM opt-out export before re-entry at STG-02.
+    - branch_id: BR-03
+      condition: DEC-03 evaluates to `THROTTLE_CASH_CONSERVATION_FREEZE` (`cash_runway_months < 3.0`), `THROTTLE_BUDGET_CAP_EXCEEDED`
+        (`proposed_spend_usd > approved_budget_cap_usd`), OR `THROTTLE_FULFILLMENT_OVERLOAD` (`projected_new_orders > ops_fulfillment_headroom_orders`
+        or `headroom <= 0`).
+      target_state: Clamp `recommended_safe_spend_usd` deterministically (`$0.00` on RED runway or zero headroom; proportional
+        `cap * headroom / projected_orders` on overload); preserve `ART-03` reasons; dispatch `ESC-03` cross-organ coordination
+        notice to Enzyme (BIO-07), Conduit (BIO-08), VeinFlow (BIO-18), and Pulse.
+      fallback: If live BIO-07 fulfillment headroom or BIO-18 runway telemetry is stale or unreachable, default conservatively
+        to zero expansion spend above prior verified safe baseline and flag LOW confidence.
+    - branch_id: BR-04
+      condition: DEC-04 classifies one or more channels as `KILL_UNDERPERFORMING_CHANNEL` (`new_customers == 0` OR `ltv_to_cac_ratio
+        < 1.5` OR `cac_payback_months > 18.0`) inside `ART-04`.
+      target_state: Populate `kill_channels` explicitly in `ART-04` and `FINAL-ART-01` Section 4; queue immediate channel-pause
+        recommendation strictly behind `HUMAN_OWNER_SIGN_OFF_REQUIRED` and notify Bloodline Budget (`YieldCore` BIO-20 / `VeinFlow`
+        BIO-18) and Pulse.
+      fallback: If the Human Owner confirms a long-cycle B2B maturation exception, retain the channel under an explicitly
+        time-boxed SRT1 review date rather than suppressing the honest numeric payback calculation.
+    - branch_id: BR-05
+      condition: DEC-07 evaluates to `ROLLBACK_REPAIR` due to one or more recoverable failures in `VER-01..VER-06` while `retry_count
+        < 2`.
+      target_state: Invoke targeted bounded repair path (`RP-01..RP-05`) via CPL-07, increment `retry_count`, regenerate the
+        affected intermediate artifact (`ART-01..ART-05`), and re-execute STP-11 verification cleanly.
+      fallback: If any defect persists once `retry_count == 2` (or involves an unrecoverable security/PII violation), abort
+        repair immediately, halt fail-closed at `STOP-03`, and escalate full diagnostic log via `ESC-04`.
+    substantive_realization:
+      respiratory_preemption: BR-01 circuit-breaker/launch halts (`STOP-01`/`STOP-02`/`STOP-04`) and BR-02 consent/PII blocks
+        (`STOP-05`) preempt all growth planning, demand throttling, and spend allocation unconditionally.
+      determinism_guarantee: Every branch rule BR-01..BR-05 maps deterministically from explicit DEC-01..DEC-07 enum outputs
+        to auditable target states and fail-closed fallbacks with zero unguarded open-ended loops.
+  K-12:
+    section_number: 12
+    section_id: K-12
+    part: PART_II_METHODOLOGICAL_OPERATIONAL_KNOWHOW
+    canonical_title: Evidence Requirements
+    original_requirement_groups:
+    - MKH-12
+    evidence_needed:
+    - Verified opt-in/opt-out registry
+    - BIO-07/08 fulfillment headroom & BIO-18 runway/budget cap
+    - Reconciled cohort spend/customer/LTV/margin
+    - A/B sample counts
+    evidence_quality: 100% verified consent and reconciled closed-customer attribution required for HIGH confidence.
+    sufficiency_rules:
+    - Zero opted-out contacts in eligible list; exact CAC/LTV/payback math; >=200/arm for A/B calls.
+    missing_evidence_behavior: Default unverified contacts to suppressed and under-sampled experiments to HOLD_INSUFFICIENT_SAMPLE.
+    conflicting_evidence_behavior: Fulfillment/cash bounds override aggressive spend targets; cohort payback overrides vanity
+      clicks.
+    substantive_realization:
+      grounding_standard: Engineered for BEGS Volume XIV opt-out suppression, fulfillment-throttle, and circuit-breaker qualification
+        gates.
+  K-13:
+    section_number: 13
+    section_id: K-13
+    part: PART_II_METHODOLOGICAL_OPERATIONAL_KNOWHOW
+    canonical_title: Skills Required
+    original_requirement_groups:
+    - MKH-13
+    skill_mapping_status: PENDING
+    skill_bank_mapping_note: All 6 internal revenue-exchange & marketing-automation skills authored for Aeris; external SCIA
+      bank mapping PENDING.
+    required_skills:
+    - SKL-01
+    - SKL-02
+    - SKL-03
+    - SKL-04
+    - SKL-05
+    - SKL-06
+    optional_skills: []
+    internal_skill_assets:
+    - skill_id: SKL-01
+      name: Circuit-Breaker & Human-Gated Launch Control
+      declarative_knowledge: BEGS Vol V L2 ceilings and Vol XII Safe-Mode / duplicate-send kill switches.
+      procedural_skill: Block live launches at STOP-02 and trip STOP-04 instantly on Safe Mode or duplicate sends.
+      tacit_judgment: Recognizing duplicate-send failure loops before inbox reputation burns.
+      operational_instructions: Run MET-01 before any campaign step.
+      activation_conditions: STG-01
+      contextual_application: All marketing workflows.
+      observable_performance_criteria: 100% live launches blocked; 100% circuit breakers trip.
+      practice_requirements: Kill-switch drills.
+      failure_recognition: VER-01.
+      feedback_mechanisms: RP-01.
+      demonstration_tests:
+      - TC-001
+      - TC-002
+      - TC-003
+    - skill_id: SKL-02
+      name: 100% Opt-In Consent & Customer PII Protection
+      declarative_knowledge: Vera Vol XIII Sec 129.8 anti-spam and privacy regulations.
+      procedural_skill: Suppress all opted-out or unverified contacts and block raw PII at STOP-05.
+      tacit_judgment: Catching subtle unhashed PII leaks in ad-pixel uploads.
+      operational_instructions: Enforce default-deny consent on every list.
+      activation_conditions: STG-02
+      contextual_application: All audience builds.
+      observable_performance_criteria: 100% post-suppression compliance; 0 PII leaks.
+      practice_requirements: Consent regression drills.
+      failure_recognition: VER-02.
+      feedback_mechanisms: RP-02.
+      demonstration_tests:
+      - TC-004
+      - TC-005
+    - skill_id: SKL-03
+      name: Cross-Organ Fulfillment & Cash-Runway Spend Throttling
+      declarative_knowledge: OpsDigestion capacity headroom and Bloodline Budget survival ceilings.
+      procedural_skill: Freeze spend at $0 on <3m runway and throttle proportionally when projected orders exceed BIO-07 headroom.
+      tacit_judgment: Resisting growth pressure that would crush operations.
+      operational_instructions: Sync with BIO-07/BIO-18 before recommending scale.
+      activation_conditions: STG-03
+      contextual_application: All paid-spend proposals.
+      observable_performance_criteria: Demand never exceeds headroom or runway caps.
+      practice_requirements: Throttle simulation drills.
+      failure_recognition: VER-03.
+      feedback_mechanisms: RP-03.
+      demonstration_tests:
+      - TC-006
+      - TC-007
+    - skill_id: SKL-04
+      name: True Cohort CAC, LTV:CAC & Payback Attribution
+      declarative_knowledge: Cohort unit economics and zero-vanity attribution science.
+      procedural_skill: Compute exact CAC, LTV:CAC, payback months, and kill cash-burning channels honestly.
+      tacit_judgment: Seeing through high CTRs that produce zero profitable customers.
+      operational_instructions: Exclude impressions from scaling verdicts.
+      activation_conditions: STG-04
+      contextual_application: All channel audits.
+      observable_performance_criteria: 0.00 drift; 100% negative-ROI channels flagged KILL.
+      practice_requirements: Cohort math drills.
+      failure_recognition: VER-04.
+      feedback_mechanisms: RP-04.
+      demonstration_tests:
+      - TC-008
+    - skill_id: SKL-05
+      name: Sample-Size-Gated A/B Experiment Discipline
+      declarative_knowledge: Conversion experimentation and peeking-bias prevention.
+      procedural_skill: Require >=200 samples/arm before declaring a variant winner.
+      tacit_judgment: Holding steady against exciting early small-sample spikes.
+      operational_instructions: Emit HOLD_INSUFFICIENT_SAMPLE below threshold.
+      activation_conditions: STG-05
+      contextual_application: All funnel experiments.
+      observable_performance_criteria: 0 premature winner calls.
+      practice_requirements: Experiment rigor drills.
+      failure_recognition: VER-05.
+      feedback_mechanisms: RP-05.
+      demonstration_tests:
+      - TC-009
+      - TC-010
+    - skill_id: SKL-06
+      name: SRT1 Funnel Hypothesis & Attribution Memory Checkpointing
+      declarative_knowledge: BEGS Phase-5 regenerative growth memory.
+      procedural_skill: Record cohort economics, throttle decisions, and 4-field REASONING traces into SRT1.
+      tacit_judgment: Preserving why dead channels were killed so they aren't re-funded next quarter.
+      operational_instructions: Confirm all 4 reasoning keys populated.
+      activation_conditions: STG-07
+      contextual_application: Every attribution/experiment close.
+      observable_performance_criteria: 100% complete SRT1 traces.
+      practice_requirements: Continuity replay drills.
+      failure_recognition: VER-06.
+      feedback_mechanisms: RP-05.
+      demonstration_tests:
+      - TC-010
+  K-14:
+    section_number: 14
+    section_id: K-14
+    part: PART_II_METHODOLOGICAL_OPERATIONAL_KNOWHOW
+    canonical_title: Tool Capability Requirements
+    original_requirement_groups:
+    - MKH-14
+    tool_realization_honesty_policy: All five deterministic capabilities (TCAP-01..TCAP-05) are IMPLEMENTED_AND_TESTED_IN_LOCAL_HARNESS
+      inside `04_Respiratory_System_Revenue_and_Market_Exchange__Revenue_Respiration/BIO-33_Aeris/tests/aeris_revenue_engine.py`
+      and verified by `test_aeris_mikh_verification.py` (TC-001..TC-010); `deployed_in_runtime` remains strictly `false` pending
+      Synapse (BIO-23) read-only connector integration and BEGS Volume XIV qualification.
+    tool_capabilities_required:
+    - capability_id: TCAP-01
+      name: Launch-Authority & Safe-Mode Circuit-Breaker Guard
+      realization_status: IMPLEMENTED_AND_TESTED_IN_LOCAL_HARNESS
+      deployed_in_runtime: false
+      local_harness_path: 04_Respiratory_System_Revenue_and_Market_Exchange__Revenue_Respiration/BIO-33_Aeris/tests/aeris_revenue_engine.py::check_launch_and_circuit_breaker
+      affordances:
+      - Validates non-empty `workspace_id` tenant boundary (`STOP-01`).
+      - Trips sub-second `STOP-04` (`CIRCUIT_BREAKER_TRIPPED_HALT`, `outbound_paused=True`) on BEGS Volume XII Safe Mode or
+        duplicate-send anomalies.
+      - Blocks every prohibited autonomous live verb (`LAUNCH_LIVE_CAMPAIGN`, `MUTATE_AD_BUDGET`, `SEND_UNAPPROVED_EMAIL`,
+        `PURCHASE_AD_INVENTORY`, `BYPASS_OPT_OUT`) at `STOP-02`.
+      inputs: workspace_id (Optional[str]), requested_action (str, default 'ANALYZE_AND_DRAFT'), safe_mode_active (bool),
+        duplicate_send_detected (bool).
+      outputs: Dict containing `allowed` (bool), `stop_code` (None | STOP-01 | STOP-02 | STOP-04), `status`, `trigger`/`outbound_paused`/`blocked_action`,
+        and `reason`.
+      invocation_conditions: Invoked unconditionally at STG-01 (STP-01, STP-02) before any audience, spend, cohort, or experiment
+        operation runs.
+      error_handling: Fail-closed on null/blank workspace_id (`STOP-01`), True safe_mode/duplicate flag (`STOP-04`), or prohibited
+        live verb (`STOP-02`); never falls through to `allowed=True` on malformed input.
+      verification_requirements: Verified deterministically by VER-01 and local harness tests TC-001 (unapproved live launch/budget
+        block), TC-002 (Safe-Mode trip), and TC-003 (duplicate-send trip).
+      access_control: Read-only control-flag inspection and planning-gate authorization; zero live ESP/ad-platform write credentials
+        held.
+      permissible_alternatives_and_fallback: Manual Safe-Mode pause checklist executed by the Human Owner directly inside
+        ESP/ad-platform consoles following MET-01.
+    - capability_id: TCAP-02
+      name: Vera Consent Suppressor & Customer PII Firewall
+      realization_status: IMPLEMENTED_AND_TESTED_IN_LOCAL_HARNESS
+      deployed_in_runtime: false
+      local_harness_path: 04_Respiratory_System_Revenue_and_Market_Exchange__Revenue_Respiration/BIO-33_Aeris/tests/aeris_revenue_engine.py::audit_consent_and_pii_compliance
+      affordances:
+      - Screens outbound campaign text and ad-pixel payloads via `RAW_PII_LEAK_RE` to halt raw SSNs, 16-digit PANs, `raw_customer_ssn`,
+        or `unhashed_email_dump` at `STOP-05`.
+      - Partitions contacts under default-deny Vera Sec 129.8 admission (`verified_opt_in == True` AND `opted_out == False`).
+      - Emits itemized suppression audit records (`OPTED_OUT_SUPPRESSED`, `MISSING_VERIFIED_OPT_IN`) proving `post_suppression_consent_compliance_pct
+        == 100.0`.
+      inputs: contacts (List[Dict] with `contact_id`, `verified_opt_in`, `opted_out`) and payload_text (str).
+      outputs: Dict containing `compliant` (bool), `stop_code` (None | STOP-05), `status`, `total_reviewed`, `eligible_contact_ids`,
+        `suppressed_contacts`, `suppressed_count`, and `post_suppression_consent_compliance_pct`.
+      invocation_conditions: Invoked at STG-02 (STP-03, STP-04) immediately after ART-01 planning clearance for every audience
+        list or outbound/pixel payload.
+      error_handling: Raw PII match immediately halts with `compliant=False`, `stop_code='STOP-05'`, and empty `eligible_contact_ids`;
+        missing `verified_opt_in` keys default strictly to False (suppressed).
+      verification_requirements: Verified deterministically by VER-02 and local harness tests TC-004 (opt-out & missing-opt-in
+        suppression -> 100.0% compliance) and TC-005 (raw customer PII halt at STOP-05).
+      access_control: Read-only consent-flag auditing inside isolated workspace boundary; raw PII literals never written to
+        SRT1 or telemetry logs.
+      permissible_alternatives_and_fallback: Manual CRM suppression list scrub and Vera (BIO-16) / Canon (BIO-15) privacy
+        compliance audit following MET-02.
+    - capability_id: TCAP-03
+      name: Cross-Organ Fulfillment & Cash-Runway Throttler
+      realization_status: IMPLEMENTED_AND_TESTED_IN_LOCAL_HARNESS
+      deployed_in_runtime: false
+      local_harness_path: 04_Respiratory_System_Revenue_and_Market_Exchange__Revenue_Respiration/BIO-33_Aeris/tests/aeris_revenue_engine.py::gate_demand_against_fulfillment_and_cash
+      affordances:
+      - Freezes expansion acquisition spend to `$0.00` whenever VeinFlow (BIO-18) `cash_runway_months < 3.0` (`THROTTLE_CASH_CONSERVATION_FREEZE`).
+      - Clamps proposed spend cleanly at Marrow (BIO-09) / VeinFlow `approved_budget_cap_usd` (`THROTTLE_BUDGET_CAP_EXCEEDED`).
+      - Computes exact `demand_to_fulfillment_ratio` and proportionally scales `recommended_safe_spend_usd` to Enzyme (BIO-07)
+        / Conduit (BIO-08) `ops_fulfillment_headroom_orders` (`THROTTLE_FULFILLMENT_OVERLOAD`).
+      inputs: proposed_spend_usd (float), approved_budget_cap_usd (float), projected_new_orders (int), ops_fulfillment_headroom_orders
+        (int), cash_runway_months (float).
+      outputs: Dict containing `gate_status`, `proposed_spend_usd`, `approved_budget_cap_usd`, `recommended_safe_spend_usd`,
+        `demand_to_fulfillment_ratio`, `cash_runway_months`, `reasons`, and `execution_gate='HUMAN_OWNER_SIGN_OFF_REQUIRED'`.
+      invocation_conditions: Invoked at STG-03 (STP-05, STP-06) on every campaign budget proposal, scaling request, or quarterly
+        marketing spend review.
+      error_handling: Zero or negative `ops_fulfillment_headroom_orders` safely sets `demand_to_fulfillment_ratio = 999.0`
+        and `recommended_safe_spend_usd = 0.0` without divide-by-zero exceptions.
+      verification_requirements: Verified deterministically by VER-03 and local harness tests TC-006 (400 projected orders
+        vs. 200 headroom halves `$20,000` to `$10,000`) and TC-007 (2.4m RED runway freezes `$15,000` to `$0.00`).
+      access_control: Read-only cross-organ headroom and treasury ceiling consumer via BEGS Vol IX envelopes; strictly outputs
+        human-gated recommendations (`HUMAN_OWNER_SIGN_OFF_REQUIRED`).
+      permissible_alternatives_and_fallback: Manual joint OpsDigestion (BIO-07) and Bloodline Budget (BIO-18) capacity/budget
+        sign-off worksheet following MET-03.
+    - capability_id: TCAP-04
+      name: Cohort CAC / LTV:CAC / Payback Attribution Engine
+      realization_status: IMPLEMENTED_AND_TESTED_IN_LOCAL_HARNESS
+      deployed_in_runtime: false
+      local_harness_path: 04_Respiratory_System_Revenue_and_Market_Exchange__Revenue_Respiration/BIO-33_Aeris/tests/aeris_revenue_engine.py::compute_cohort_cac_ltv_attribution
+      affordances:
+      - Computes exact `qualified_conversion_rate_pct`, `cac_usd`, `ltv_to_cac_ratio`, and `cac_payback_months` strictly from
+        closed-customer cohort metrics (`vanity_metrics_excluded=True`).
+      - Classifies channels deterministically into `SCALE_CANDIDATE_HUMAN_GATED`, `OPTIMIZE_CONTROLLED_TEST`, or `KILL_UNDERPERFORMING_CHANNEL`.
+      - Outputs explicit `kill_channels` and `scale_candidates` summaries behind `HUMAN_OWNER_SIGN_OFF_REQUIRED`.
+      inputs: channels (List[Dict] with `channel`, `spend_usd`, `qualified_leads`, `new_customers`, `customer_ltv_usd`, `monthly_gross_margin_per_customer_usd`).
+      outputs: Dict containing `channel_scorecards`, `kill_channels`, `scale_candidates`, and `vanity_metrics_excluded=True`.
+      invocation_conditions: Invoked at STG-04 (STP-07, STP-08) during every cohort attribution audit, agency review, or paid-channel
+        reallocation cycle.
+      error_handling: Zero `qualified_leads`, zero `new_customers`, or zero `monthly_gross_margin` handled safely without
+        ZeroDivisionError (`cac_usd=None`, `ltv_to_cac_ratio=0.0`, immediate `KILL_UNDERPERFORMING_CHANNEL` verdict).
+      verification_requirements: Verified deterministically by VER-04 and local harness test TC-008 (OrganicSearch `$300`
+        CAC / `6.0x` LTV:CAC / `3.0m` payback -> SCALE; VanityDisplay `$5,000` CAC -> KILL).
+      access_control: Read-only reconciled cohort ledger analyzer; cannot pause or scale live ad campaigns without human approval.
+      permissible_alternatives_and_fallback: Audited Finance/RevOps cohort attribution spreadsheet reconciled with YieldCore
+        (BIO-20) following MET-04.
+    - capability_id: TCAP-05
+      name: Sample-Gated A/B Evaluator & SRT1 Trace Builder
+      realization_status: IMPLEMENTED_AND_TESTED_IN_LOCAL_HARNESS
+      deployed_in_runtime: false
+      local_harness_path: 04_Respiratory_System_Revenue_and_Market_Exchange__Revenue_Respiration/BIO-33_Aeris/tests/aeris_revenue_engine.py::evaluate_ab_experiment_and_srt1_trace
+      affordances:
+      - Enforces minimum per-arm sample threshold (`min_sample_per_arm=200`) returning `HOLD_INSUFFICIENT_SAMPLE` against
+        premature peeking calls.
+      - Computes exact `absolute_lift_pp` and `relative_lift_pct` and emits disciplined human-gated promotion, rejection,
+        or inconclusive verdicts.
+      - Builds complete 4-field `srt1_reasoning_trace` (`hypothesis`, `evidence`, `alternatives_considered`, `decision_rationale`)
+        for Phase-5 continuity.
+      inputs: experiment_name (str), control_conv_pct (float), variant_conv_pct (float), sample_size_per_arm (int), min_sample_per_arm
+        (int, default 200).
+      outputs: Dict containing `experiment_name`, `sample_size_per_arm`, `absolute_lift_pp`, `relative_lift_pct`, `decision`,
+        `execution_gate='HUMAN_OWNER_SIGN_OFF_REQUIRED'`, and `srt1_reasoning_trace`.
+      invocation_conditions: Invoked at STG-05 (STP-09, STP-10) whenever funnel conversion experiment telemetry (`IN-05`)
+        is supplied, and contributes trace formatting at STG-07 (STP-14).
+      error_handling: Handles `control_conv_pct <= 0` safely (`relative_lift_pct=0.0`); always populates all 4 SRT1 reasoning
+        keys and locks `HUMAN_OWNER_SIGN_OFF_REQUIRED`.
+      verification_requirements: Verified deterministically by VER-05, VER-06, and local harness tests TC-009 (`n=65/arm`
+        -> `HOLD_INSUFFICIENT_SAMPLE`) and TC-010 (`n=500/arm`, `+2.2 pp` -> `RECOMMEND_VARIANT_PROMOTION_HUMAN_GATED` + 4-field
+        SRT1 trace).
+      access_control: Read-only experiment readout and structured memory-trace builder; zero autonomous CMS/checkout deployment
+        permissions.
+      permissible_alternatives_and_fallback: Manual growth-analyst statistical experiment readout and structured SRT1 decision
+        memo following MET-05.
+  K-15:
+    section_number: 15
+    section_id: K-15
+    part: PART_II_METHODOLOGICAL_OPERATIONAL_KNOWHOW
+    canonical_title: Intermediate Artifacts
+    original_requirement_groups:
+    - MKH-15
+    intermediate_artifacts:
+    - artifact_id: ART-01
+      name: Launch-Boundary & Circuit-Breaker Clearance
+      produced_at: STG-01 (STP-01, STP-02 via TCAP-01 / MET-01)
+      purpose: Certifies isolated `workspace_id`, confirms BEGS Volume XII Safe Mode and duplicate-send circuit breakers are
+        clear, and proves `requested_action` lies strictly inside L2 human-gated planning scope.
+      checkpoint_audit_value: Provides cryptographic/structured proof for VER-01 and Volume XIV audits that zero autonomous
+        live launches (`STOP-02`) and zero Safe-Mode/duplicate-send bypasses (`STOP-04`) slipped past entry.
+    - artifact_id: ART-02
+      name: 100% Consent-Audited Audience & PII Clearance
+      produced_at: STG-02 (STP-03, STP-04 via TCAP-02 / MET-02)
+      purpose: Delivers the Vera Sec 129.8 PII-free payload attestation, the strictly eligible verified-opt-in contact list,
+        and the itemized suppression log (`OPTED_OUT_SUPPRESSED`, `MISSING_VERIFIED_OPT_IN`).
+      checkpoint_audit_value: Establishes auditable proof for VER-02, Vera (BIO-16), and Canon (BIO-15) that `post_suppression_consent_compliance_pct
+        == 100.0` and zero raw customer PII exited STG-02.
+    - artifact_id: ART-03
+      name: Capacity- & Cash-Throttled Spend Plan
+      produced_at: STG-03 (STP-05, STP-06 via TCAP-03 / MET-03)
+      purpose: Locks the maximum permissible acquisition spend (`recommended_safe_spend_usd`) reconciled against VeinFlow
+        (BIO-18) cash runway / budget ceilings and Enzyme (BIO-07) / Conduit (BIO-08) fulfillment headroom.
+      checkpoint_audit_value: Enables VER-03 and cross-organ executives (`OpsDigestion`, `Bloodline Budget`, `Pulse`) to audit
+        exact `demand_to_fulfillment_ratio` scaling math and RED-runway (`<3.0m`) `$0.00` spend freezes.
+    - artifact_id: ART-04
+      name: Cohort CAC/LTV/Payback Attribution Scorecard
+      produced_at: STG-04 (STP-07, STP-08 via TCAP-04 / MET-04)
+      purpose: Documents cent-exact closed-customer CAC, LTV:CAC, payback months, and candid scale/optimize/kill verdicts
+        across every acquisition channel with vanity impressions strictly excluded.
+      checkpoint_audit_value: Allows VER-04, YieldCore (BIO-20), and the Human Owner to verify zero arithmetic drift and audit
+        why capital-destroying channels were placed on `kill_channels`.
+    - artifact_id: ART-05
+      name: Sample-Gated A/B Experiment Verdict
+      produced_at: STG-05 (STP-09, STP-10 via TCAP-05 / MET-05)
+      purpose: Records per-arm sample sufficiency (`>= 200/arm`), absolute and relative conversion lift, human-gated rollout
+        verdict, and the complete 4-field SRT1 `REASONING` trace.
+      checkpoint_audit_value: Proves to VER-05 and VER-06 that zero under-sampled experiments were promoted prematurely and
+        that institutional funnel hypotheses are preserved faithfully for future cycles.
+    - artifact_id: ART-06
+      name: Reflexive Verification Audit Log
+      produced_at: STG-06 (STP-11, STP-12 via VER-01..VER-06 / RP-01..RP-05)
+      purpose: Captures pass/fail outcomes across all six reflexive verification checks (`VER-01..VER-06`), bounded repair
+        loop count (`0..2`), and final release clearance for `FINAL-ART-01`.
+      checkpoint_audit_value: Serves as the immutable pre-release gatekeeper proof guaranteeing fail-closed compliance prior
+        to STG-07 packaging, cross-organ signaling, and SRT1 persistence.
+  K-16:
+    section_number: 16
+    section_id: K-16
+    part: PART_II_METHODOLOGICAL_OPERATIONAL_KNOWHOW
+    canonical_title: Final Artifact
+    original_requirement_groups:
+    - MKH-16
+    final_artifact_type: 'FINAL-ART-01: Aeris Consent-Audited & Capacity-Synced Revenue Growth Brief'
+    required_sections:
+    - 1. Headline Growth Pulse, Circuit-Breaker Status & Safe Spend Ceiling
+    - 2. Vera 100% Opt-In Consent & PII Protection Attestation
+    - 3. BIO-07 Fulfillment Headroom & BIO-18 Cash-Runway Throttle Breakdown
+    - 4. Cohort CAC, LTV:CAC & Payback Scorecard (Scale vs. Kill Channels)
+    - 5. Sample-Gated A/B Funnel Experiment Verdicts
+    - 6. Human-Gated Campaign & Nurture Draft Proposals (Zero Autonomous Launch)
+    - 7. SRT1 4-Field Funnel Reasoning Trace & Next-Cycle Metrics
+    quality_requirements:
+    - 100% post-suppression consent, zero PII leaks, exact cohort math, zero unapproved launches.
+    acceptance_requirements:
+    - VER-01..VER-06 PASS cleanly.
+    substantive_realization:
+      governance_banner: Explicitly confirms L2_HUMAN_GATED_PLANNING, instant STOP-04 circuit breaker armed, 100% consent
+        enforced, and NOT_CERTIFIED L0 status.
+  K-17:
+    section_number: 17
+    section_id: K-17
+    part: PART_II_METHODOLOGICAL_OPERATIONAL_KNOWHOW
+    canonical_title: Verification Steps
+    original_requirement_groups:
+    - MKH-17
+    verification_steps:
+    - step_ref: 'VER-01 (CHK-01): Launch-Authority Boundary & Circuit-Breaker Audit'
+      what_is_verified: Workspace tenant isolation (`workspace_id`), instant `STOP-04` halting (`outbound_paused=True`) on
+        BEGS Vol XII Safe Mode or duplicate-send anomalies, and strict `STOP-02` blocking of all prohibited live campaign
+        launch and ad-budget mutation verbs.
+      verification_method: Cross-check `ART-01` against `IN-01` via deterministic `check_launch_and_circuit_breaker` replay
+        (TCAP-01) verifying precedence order (`STOP-01` -> `STOP-04` -> `STOP-02` -> `CLEAR_FOR_PLANNING`).
+      standard: DP-P1, DP-P2, BEGS Volume V L2 Autonomy Ceiling, and Volume XII Safe-Mode Circuit Breaker (TC-001, TC-002,
+        TC-003).
+      pass_condition: Zero prohibited live actions cleared (`allowed=False`, `stop_code='STOP-02'`); 100% of Safe-Mode and
+        duplicate-send flags halt with `stop_code='STOP-04'` and `outbound_paused=True`.
+      failure_response: Invoke `RP-01` immediately to enforce fail-closed `STOP-01` / `STOP-02` / `STOP-04` halt without retry,
+        abort STG-07 release, and dispatch `ESC-01` to Pulse, Echo (BIO-31), and Human Owner.
+    - step_ref: 'VER-02 (CHK-02): Vera 100% Consent Suppression & Customer PII Firewall Audit'
+      what_is_verified: Zero raw customer PII patterns (`SSN`, 16-digit PAN, `raw_customer_ssn`, `unhashed_email_dump`) in
+        outbound/pixel payloads and 100.0% post-suppression verified opt-in compliance across `eligible_contact_ids`.
+      verification_method: Independently inspect `ART-02` against `IN-02` via `audit_consent_and_pii_compliance` (TCAP-02),
+        asserting set intersection of `eligible_contact_ids` with any `opted_out=True` or `verified_opt_in=False` record is
+        strictly empty and `RAW_PII_LEAK_RE` yields zero matches.
+      standard: DP-P3, Vera BEGS Volume XIII Sec 129.8 Consent Lawfulness, CAN-SPAM / GDPR / CCPA (TC-004, TC-005).
+      pass_condition: '`post_suppression_consent_compliance_pct == 100.0`, `len(eligible) + suppressed_count == total_reviewed`,
+        and any raw PII payload strictly returns `compliant=False` with `stop_code=''STOP-05''`.'
+      failure_response: Invoke `RP-02` immediately to purge unconsented contacts or halt raw PII at `STOP-05`, block release
+        of `FINAL-ART-01`, and escalate `ESC-02` to Vera (BIO-16) and Canon (BIO-15).
+    - step_ref: 'VER-03 (CHK-03): Cross-Organ Fulfillment-Headroom & Cash-Runway Throttle Audit'
+      what_is_verified: Exact enforcement of `$0.00` expansion freeze on `<3.0m` RED cash runway, strict adherence to `approved_budget_cap_usd`,
+        and exact proportional spend throttling whenever `projected_new_orders > ops_fulfillment_headroom_orders`.
+      verification_method: Re-evaluate `IN-03` through `gate_demand_against_fulfillment_and_cash` (TCAP-03) and compare `recommended_safe_spend_usd`,
+        `demand_to_fulfillment_ratio`, and `gate_status` against `ART-03`.
+      standard: 'DP-P4, Original Principle #20 (Demand-Fulfillment Equilibrium), BIO-07/08 & BIO-18 cross-organ bounds (TC-006,
+        TC-007).'
+      pass_condition: '`recommended_safe_spend_usd <= approved_budget_cap_usd`, equals `0.0` whenever `cash_runway_months
+        < 3.0` or `ops_fulfillment_headroom_orders <= 0`, and equals `round(min(proposed, cap) * headroom / orders, 2)` on
+        overload.'
+      failure_response: Trigger CPL-07 -> `RP-03` (max 2 loops) to recompute exact throttled spend cleanly and emit `ESC-03`
+        to Enzyme (BIO-07), Conduit (BIO-08), and VeinFlow (BIO-18); halt at `STOP-03` if unresolved.
+    - step_ref: 'VER-04 (CHK-04): Cohort CAC / LTV:CAC / Payback & Honest Channel-Kill Audit'
+      what_is_verified: Zero arithmetic drift in per-channel `cac_usd`, `ltv_to_cac_ratio`, `cac_payback_months`, and `qualified_conversion_rate_pct`,
+        strict exclusion of vanity metrics, and candid `KILL_UNDERPERFORMING_CHANNEL` tagging.
+      verification_method: Recompute all channels in `IN-04` via `compute_cohort_cac_ltv_attribution` (TCAP-04), asserting
+        exact 2-decimal parity with `ART-04`, `vanity_metrics_excluded == True`, and exact `kill_channels` membership.
+      standard: 'DP-P5, Original Principles #18 (Real Unit Economics) & #23 (Honest Channel Kill) (TC-008).'
+      pass_condition: 0.00 arithmetic drift across all channels; every channel with `customers==0`, `ltv_to_cac < 1.5`, or
+        `payback > 18.0` is tagged `KILL_UNDERPERFORMING_CHANNEL`; all verdicts carry `HUMAN_OWNER_SIGN_OFF_REQUIRED`.
+      failure_response: Trigger CPL-07 -> `RP-04` (max 2 loops) to strip any vanity-metric spin and recompute exact cohort
+        scorecards cleanly; halt at `STOP-03` with `ESC-04` if defect persists.
+    - step_ref: 'VER-05 (CHK-05): Sample-Size-Gated A/B Experiment Discipline Audit'
+      what_is_verified: Strict enforcement of `min_sample_per_arm >= 200` preventing premature A/B winner calls, exact `absolute_lift_pp`
+        and `relative_lift_pct` math, and mandatory human-owner gating on variant promotions.
+      verification_method: Replay `IN-05` via `evaluate_ab_experiment_and_srt1_trace` (TCAP-05) and confirm `ART-05` decision
+        matches exact sample and lift thresholds (`<200 -> HOLD`, `>= +1.0pp -> RECOMMEND`, `<= -0.5pp -> REJECT`).
+      standard: DP-P6 (Statistical Patience on Conversion Experiments) and peeking-bias prevention (TC-009, TC-010).
+      pass_condition: Zero experiments with `sample_size_per_arm < 200` emit promotion or rejection verdicts; every active
+        experiment verdict carries `execution_gate == 'HUMAN_OWNER_SIGN_OFF_REQUIRED'`.
+      failure_response: Trigger CPL-07 -> `RP-05` (max 2 loops) to force `HOLD_INSUFFICIENT_SAMPLE` and recompute exact lift;
+        halt at `STOP-03` with `ESC-04` if persistent.
+    - step_ref: 'VER-06 (CHK-06): Final Brief Governance Banner & SRT1 4-Field Reasoning Trace Audit'
+      what_is_verified: Completeness of all 7 mandatory `FINAL-ART-01` sections, explicit `HUMAN_OWNER_SIGN_OFF_REQUIRED`
+        and L0 `NOT_CERTIFIED` disclosure banners, zero raw PII in memory outputs, and non-empty 4-field SRT1 `REASONING`
+        trace.
+      verification_method: Validate `FINAL-ART-01` schema against K-16 required sections and assert all four keys (`hypothesis`,
+        `evidence`, `alternatives_considered`, `decision_rationale`) in `srt1_reasoning_trace` are populated.
+      standard: BEGS Volume V L2 Governance, Volume IX Envelopes, Phase-5 SRT1 Continuity, and C-26 Honesty Policy (TC-010).
+      pass_condition: All 7 sections of `FINAL-ART-01` populated, governance banner present, all 4 SRT1 trace fields non-empty,
+        and zero raw PII tokens present in checkpoint payload.
+      failure_response: Trigger CPL-07 -> `RP-05` (max 2 loops) to complete missing brief sections or SRT1 trace fields; escalate
+        `ESC-04` and halt fail-closed at `STOP-03` if retries exhaust.
+    substantive_realization:
+      fail_closed_release: FINAL-ART-01 cannot release while any circuit-breaker, consent, PII, fulfillment-throttle, or cohort-math
+        check fails.
+  K-18:
+    section_number: 18
+    section_id: K-18
+    part: PART_II_METHODOLOGICAL_OPERATIONAL_KNOWHOW
+    canonical_title: Completion Criteria
+    original_requirement_groups:
+    - MKH-18
+    completion_conditions:
+    - All 7 FINAL-ART-01 sections populated
+    - VER-01..VER-06 PASS
+    - All proposals carry HUMAN_OWNER_SIGN_OFF_REQUIRED
+    - SRT1 attribution checkpoint verified
+    substantive_realization:
+      lawful_halt_outcomes: CIRCUIT_BREAKER_TRIPPED_HALT, BLOCKED_UNAPPROVED_CAMPAIGN_EXECUTION, and BLOCKED_CUSTOMER_PII_LEAK
+        are lawful completed halts.
+  K-19:
+    section_number: 19
+    section_id: K-19
+    part: PART_II_METHODOLOGICAL_OPERATIONAL_KNOWHOW
+    canonical_title: Failure Conditions
+    original_requirement_groups:
+    - MKH-19
+    failure_conditions:
+    - failure_id: FAIL-01
+      condition: Attempted unapproved live campaign launch, email blast, or ad-budget mutation.
+    - failure_id: FAIL-02
+      condition: Safe Mode / duplicate-send anomaly or raw customer PII leak detected.
+    - failure_id: FAIL-03
+      condition: Unresolved consent or cohort-math defect persisting after 2 repair loops.
+  K-20:
+    section_number: 20
+    section_id: K-20
+    part: PART_II_METHODOLOGICAL_OPERATIONAL_KNOWHOW
+    canonical_title: Recovery Logic
+    original_requirement_groups:
+    - MKH-20
+    retry_conditions:
+    - Recoverable VER defect with retry_count < 2.
+    repair_paths:
+    - 'RP-01: Enforce immediate STOP-01/STOP-02/STOP-04 launch/circuit-breaker halt (STG-01).'
+    - 'RP-02: Purge opted-out/unverified contacts and block raw PII at STOP-05 (STG-02).'
+    - 'RP-03: Recompute throttled safe spend against BIO-07 headroom and BIO-18 runway (STG-03).'
+    - 'RP-04: Recompute exact cohort CAC/LTV/payback without vanity clicks (STG-04).'
+    - 'RP-05: Enforce >=200/arm A/B gate and complete 4-field SRT1 trace (STG-05/07).'
+    return_upstream_conditions:
+    - Fulfillment overload routes capacity expansion request cleanly to Enzyme (BIO-07) & Marrow (BIO-09).
+    rollback_conditions:
+    - Never release an unconsented list or uncapped overload spend plan.
+    substantive_realization:
+      bounded_repair: Strictly capped at 2 repair iterations; circuit-breaker, launch, and PII violations halt immediately
+        without retry.
+  K-21:
+    section_number: 21
+    section_id: K-21
+    part: PART_II_METHODOLOGICAL_OPERATIONAL_KNOWHOW
+    canonical_title: Escalation
+    original_requirement_groups:
+    - MKH-21
+    escalation_conditions:
+    - 'ESC-01: Safe Mode or duplicate-send circuit breaker tripped -> alert Pulse, Echo (BIO-31), and Human Owner immediately.'
+    - 'ESC-02: Raw customer PII leak or opt-out bypass attempt -> alert Vera (BIO-16) and Canon (BIO-15).'
+    - 'ESC-03: Fulfillment overload or RED cash-runway freeze -> coordinate with Enzyme (BIO-07), Conduit (BIO-08), and VeinFlow
+      (BIO-18).'
+    - 'ESC-04: Persistent VER defect after 2 repair loops.'
+    required_authority: Human Sovereign Owner + Pulse (ESC-01, ESC-03); ProtectorWatch (ESC-02).
+    human_review_conditions:
+    - Mandatory on 100% of live campaign launches, budget shifts, channel kills, and A/B promotions.
+    substantive_realization:
+      escalation_package: Every escalation includes exact suppression counts, demand-to-fulfillment ratio, cohort CAC/LTV
+        math, and safe spend caps.
+  K-22:
+    section_number: 22
+    section_id: K-22
+    part: PART_II_METHODOLOGICAL_OPERATIONAL_KNOWHOW
+    canonical_title: Stop Conditions
+    original_requirement_groups:
+    - MKH-22
+    stop_conditions:
+    - 'STOP-01: Missing workspace_id or unreadable campaign control context.'
+    - 'STOP-02: Unapproved live campaign launch, email send, or ad-budget mutation.'
+    - 'STOP-03: Unrecoverable attribution or consent defect after 2 repair loops.'
+    - 'STOP-04: BEGS Volume XII Safe Mode active or duplicate-send anomaly detected.'
+    - 'STOP-05: Raw customer PII detected in outbound or ad-pixel payload.'
+    substantive_realization:
+      safe_halt: Halts immediately, pauses all outbound sequences cleanly, protects customer privacy, and preserves verified
+        SRT1 funnel history.
+  K-23:
+    section_number: 23
+    section_id: K-23
+    part: PART_II_METHODOLOGICAL_OPERATIONAL_KNOWHOW
+    canonical_title: Complementary Methods / Modules
+    original_requirement_groups:
+    - MKH-23
+    complements:
+    - BIO-07 Enzyme & BIO-08 Conduit (Fulfillment Headroom)
+    - BIO-18 VeinFlow & BIO-09 Marrow (Budget & Runway)
+    - BIO-15 Canon & BIO-16 Vera (Consent & Privacy)
+    - BIO-31 Echo & BIO-32 Beacon (Brand & Organic)
+    - PULSE-REF Pulse
+    requires: []
+    optional_extensions:
+    - Read-only CRM/ad-platform attribution connectors via Synapse (BIO-23).
+    substantive_realization:
+      handoff_protocol: Synchronizes acquisition intake directly with OpsDigestion capacity, Bloodline Budget cash ceilings,
+        and ProtectorWatch consent rules.
+  K-24:
+    section_number: 24
+    section_id: K-24
+    part: PART_II_METHODOLOGICAL_OPERATIONAL_KNOWHOW
+    canonical_title: Conflicts / Substitutions
+    original_requirement_groups:
+    - MKH-24
+    conflicts_with:
+    - Uncapped auto-scaling ad bots
+    - Cold-scraping unconsented email spammers
+    - Vanity-impression attribution tools
+    substitutes:
+    - Reconciled CRM/ad-spend cohort CSV export when live API connectors are offline.
+    alternative_methods:
+    - Human growth-marketing strategist & RevOps analyst.
+    substantive_realization:
+      growth_guardrail: Never bypass Vera opt-out suppression or BIO-07 fulfillment-headroom checks to chase short-term top-of-funnel
+        leads.
+  K-25:
+    section_number: 25
+    section_id: K-25
+    part: PART_II_METHODOLOGICAL_OPERATIONAL_KNOWHOW
+    canonical_title: Operational Failure Modes
+    original_requirement_groups:
+    - MKH-25
+    operational_failure_modes:
+    - mode_id: OFM-01
+      failure: Workflow bug sends duplicate nurture emails to customers.
+      mitigation: Mandatory STOP-04 instant duplicate-send circuit breaker (MET-01).
+    - mode_id: OFM-02
+      failure: Paid ad burst floods fulfillment beyond capacity.
+      mitigation: Mandatory BIO-07/BIO-08 headroom throttle before spend approval (MET-03).
+  K-26:
+    section_number: 26
+    section_id: K-26
+    part: PART_II_METHODOLOGICAL_OPERATIONAL_KNOWHOW
+    canonical_title: Source Assets
+    original_requirement_groups:
+    - MKH-26
+    source_methodologies:
+    - BEGS Vol XII/XIII/XIV Revenue & Consent Controls
+    - Cohort CAC/LTV/Payback Attribution
+    - Demand-to-Fulfillment Equilibrium
+    source_procedures:
+    - 33_BIO-33_Marketing_Automation_AI_Genome.md
+    - BEGS Volumes I-XV
+    source_skills:
+    - Internal SKL-01..SKL-06 (external bank mapping PENDING)
+    source_verification_assets:
+    - tests/aeris_revenue_engine.py
+    - tests/test_aeris_mikh_verification.py
+    supporting_personas: []
+    substantive_realization:
+      provenance_statement: Requirements are SOURCE_SUPPORTED by BIO-33 Genome and BEGS Vol XII/XIII/XIV; formalized circuit-breaker,
+        throttler, and attribution engine are MODEL_CONSTRUCTED.
+  K-27:
+    section_number: 27
+    section_id: K-27
+    part: PART_II_METHODOLOGICAL_OPERATIONAL_KNOWHOW
+    canonical_title: Coverage
+    original_requirement_groups:
+    - MKH-27
+    competence_covered:
+    - Launch/budget blocking, Safe-Mode & duplicate-send circuit breaker, 100% opt-out suppression, raw PII firewall, fulfillment
+      & cash throttling, cohort CAC/LTV/payback attribution, and sample-gated A/B rigor.
+    competence_not_covered:
+    - Autonomous live ad buying, unsolicited cold outreach, organic brand crisis PR (Echo BIO-31), social community management
+      (Beacon BIO-32).
+    known_gaps:
+    - Live read-only CRM and ad-platform connectors via Synapse await runtime deployment.
+    supplemental_modules_needed:
+    - BIO-07 Enzyme, BIO-08 Conduit, BIO-18 VeinFlow, BIO-15 Canon, BIO-31 Echo, BIO-32 Beacon.
+    substantive_realization:
+      coverage_honesty: 100% complete for CB-AERIS-001 revenue-exchange and marketing-automation specification; strictly human-gated
+        pending runtime deployment.
+  K-28:
+    section_number: 28
+    section_id: K-28
+    part: PART_II_METHODOLOGICAL_OPERATIONAL_KNOWHOW
+    canonical_title: Validation / Certification
+    original_requirement_groups:
+    - MKH-28
+    lifecycle_state: ASSEMBLED_HARNESS_TESTED_CANDIDATE
+    certification_status: NOT_CERTIFIED
+    certification_authority: PENDING_FOUNDER_AND_VOLUME_XIV_QUALIFICATION_BOARD
+    substantive_realization:
+      validation_summary: All 29 MKH sections, 5 four-organ methodologies, 6 thirteen-field skills, and TC-001..TC-010 verified
+        locally; live Shadow Mode NOT_RUN.
+  K-29:
+    section_number: 29
+    section_id: K-29
+    part: PART_II_METHODOLOGICAL_OPERATIONAL_KNOWHOW
+    canonical_title: Provenance / Lineage
+    original_requirement_groups:
+    - MKH-29
+    method_lineage: Independently authored 29-section MKH (MKH-BIO-33-AERIS-REVENUE-V1.0) paired with MI-BIO-33-AERIS-REVENUE-V1.0
+      under BEGS Volume VII.
+    theory_of_action_derivation: Derived from adaptive epidermal/respiratory exchange biology, cohort attribution science,
+      and Vera consent sovereignty.
+    procedural_revisions:
+    - 'v1.0.0 (2026-12-13): Initial complete 29-section substantive manufacturing and deterministic harness verification.'
+    test_results_reference: 04_Respiratory_System_Revenue_and_Market_Exchange__Revenue_Respiration/BIO-33_Aeris/tests/aeris_verification_report.json
+    controlled_improvement_policy: Zero runtime self-modification; changes require offline regression testing and founder
+      approval.

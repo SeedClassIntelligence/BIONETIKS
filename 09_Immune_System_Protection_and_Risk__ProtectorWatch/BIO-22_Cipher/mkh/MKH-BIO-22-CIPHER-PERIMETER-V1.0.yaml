@@ -1,0 +1,2067 @@
+# ==============================================================================
+# BIONETIKS / SCIA — Standalone 29-Section Module of Know-How (MKH)
+# Agent: Cipher (BIO-22) — Network Perimeter & Signal Cybersecurity Agent
+# Certification Status: NOT_CERTIFIED (L0 Candidate)
+# ==============================================================================
+framework_metadata:
+  framework_name: SCIA Standalone Module of Know-How (MKH) — BEGS Volume VII Compliant
+  framework_version: Canonical 29-Section MKH Standard (Part II of SCIA 79-Section Refined Standard)
+  architectural_origin: William Darnell Jernigan IV — The Original Seed
+  agent_canonical_id: BIO-22
+  agent_name: Cipher
+  canonical_section_count: 29
+  honesty_and_evidence_policy: Distinguishes MODEL_CONSTRUCTED, SOURCE_SUPPORTED, EXTERNALLY_VERIFIED, PERFORMANCE_TESTED,
+    and CERTIFIED states. Zero self-certification.
+sections:
+  ID-01:
+    section_number: 1
+    section_id: ID-01
+    part: PART_II_METHODOLOGICAL_OPERATIONAL_KNOWHOW
+    canonical_title: Unified module identity
+    original_requirement_groups:
+    - MKH-01
+    module_id: MKH-BIO-22-CIPHER-PERIMETER-V1.0
+    module_type: MKH
+    module_name: Cipher (BIO-22) — Network Perimeter & Signal Cybersecurity Agent Know-How
+    module_version: 1.0.0-candidate
+    status: ASSEMBLED
+    creation_date: '2026-12-13'
+    last_modified: '2026-12-13'
+    competence_boundary_id: CB-CIPHER-001
+    cognitive_capability_label: See companion MI module MI-BIO-22-CIPHER-PERIMETER-V1.0
+    operational_competence_label: Preventative vs. Active-Breach Routing, Staging/Fail-Closed Gate Enforcement, Sandbox/IDOR/SSRF/Token-Scope/CSP/CVE
+      Structural Auditing, Release-Blocking Rulings & SRT1 Checkpointing
+    integrated_competence_boundary: Execute repeatable, fail-closed structural perimeter audits and issue absolute release-blocking
+      rulings without running destructive probes on live customer production data.
+    construction_basis: BEGS_GENOME_GROUNDED_MODEL_CONSTRUCTED
+    substantive_revision: 2.0.0-strict-canonical
+    realization_state: CANDIDATE_COMPLETE_PENDING_EXTERNAL_CERTIFICATION
+    implementation_maturity: SPECIFIED_AND_DETERMINISTICALLY_HARNESS_TESTED
+    certification_status: NOT_CERTIFIED
+    owner: William Darnell Jernigan IV — The Original Seed (Bionetiks Master Architecture)
+    source_lineage:
+      originating_mi_modules: []
+      originating_mkh_modules: []
+      originating_persona_bank_assets: []
+      originating_methodology_bank_assets: []
+      originating_skill_bank_assets: []
+      framework_reference: BEGS v1.0-consolidated (Volumes I-XV) + SCIA Canonical 79-Section Refined Standard
+      genome_reference: 09_Immune_System_Protection_and_Risk__ProtectorWatch/BIO-22_Cipher/genome/22_BIO-22_Cybersecurity_AI_Nervous_Genome.md
+      lineage_note: Independently authored 29-section MKH under BEGS Volume VII before compilation with MI-BIO-22-CIPHER-PERIMETER-V1.0.
+  K-02:
+    section_number: 2
+    section_id: K-02
+    part: PART_II_METHODOLOGICAL_OPERATIONAL_KNOWHOW
+    canonical_title: Operational Purpose
+    original_requirement_groups:
+    - MKH-02
+    operational_purpose:
+      what_it_does: Operationalizes BIO-22/BIO-29 routing, staging-only probing, Sec 121.5 fail-closed enforcement, 6-invariant
+        perimeter auditing, and absolute release blocking.
+      operational_gap_closed: Eliminates escapable hosted sandboxes, implicit write token scopes, fail-open settings bugs,
+        SSRF leaks, and unverified releases.
+    substantive_realization:
+      deliverables_enabled:
+      - Blood-Brain Barrier Security Posture Report (FINAL-ART-01)
+      - Six-Invariant Defect Ledger
+      - Absolute Release Gate Ruling
+      - SRT1 Perimeter Checkpoint
+  K-03:
+    section_number: 3
+    section_id: K-03
+    part: PART_II_METHODOLOGICAL_OPERATIONAL_KNOWHOW
+    canonical_title: Competency Objective
+    original_requirement_groups:
+    - MKH-03
+    competency_objective: Deliver 100% fail-closed structural perimeter audits enforcing 0 open sandbox escapes, 100% cross-tenant
+      isolation, and 0 critical/high CVEs.
+    substantive_realization:
+      measurable_targets:
+      - 100% active breaches handed off cleanly to BIO-29 Aegis
+      - 0 destructive live-prod probes & 0 Sec 121.5 violations
+      - 0 open sandbox escapes & 100% cross-tenant isolation
+      - 0 critical/high unpatched CVEs cleared
+  K-04:
+    section_number: 4
+    section_id: K-04
+    part: PART_II_METHODOLOGICAL_OPERATIONAL_KNOWHOW
+    canonical_title: Applicability
+    original_requirement_groups:
+    - MKH-04
+    problem_classes:
+    - PC-01
+    - PC-02
+    - PC-03
+    - PC-04
+    - PC-05
+    - PC-06
+    applicability_conditions:
+    - Pre-release hosted sandbox, IDOR, SSRF, token-scope, CSP, fail-closed settings, and CVE audits inside BEGS workspace.
+    domain_scope: Preventative Blood-Brain Barrier perimeter engineering and release gating.
+    context_requirements:
+    - workspace_id, event_type, target_environment, perimeter_posture.
+    contraindications:
+    - Active breach eradication (BIO-29 Aegis), destructive live-prod pentesting (prohibited), prompt-only security approvals
+      (prohibited).
+    substantive_realization:
+      active_breach_fallback: Hands live active intrusions and ransomware outbreaks cleanly to BIO-29 Aegis and BIO-30 Triage
+        without delay.
+  K-05:
+    section_number: 5
+    section_id: K-05
+    part: PART_II_METHODOLOGICAL_OPERATIONAL_KNOWHOW
+    canonical_title: Preconditions
+    original_requirement_groups:
+    - MKH-05
+    required_state:
+    - workspace_id isolated & Confidential/Restricted
+    - Staging-only probe boundary armed (STOP-02)
+    - Sec 121.5 fail-closed structural gate armed (STOP-05)
+    required_authority:
+    - Preventative structural security auditor with absolute release veto (L0 candidate)
+    required_information:
+    - Staging measurements for sandbox escapes, tenant isolation %, SSRF blocks, token scopes, CSP headers, and unpatched
+      CVEs
+    required_evidence:
+    - Adversarial staging control proofs & CVE scan manifest
+    required_resources:
+    - Deterministic perimeter engine (cipher_perimeter_engine.py)
+    required_prior_artifacts:
+    - SRT1 prior security findings (optional)
+    substantive_realization:
+      fail_closed_security: Halt immediately at STOP-01/02/05 on missing workspace, destructive live-prod probe, prompt-only
+        guard, or fail-open settings error.
+  K-06:
+    section_number: 6
+    section_id: K-06
+    part: PART_II_METHODOLOGICAL_OPERATIONAL_KNOWHOW
+    canonical_title: Required Inputs
+    original_requirement_groups:
+    - MKH-06
+    inputs:
+    - input_id: IN-01
+      input_name: perimeter_context
+      input_type: 'PerimeterContext (workspace_id: str, event_type: str, requested_action: str, target_environment: str, relies_on_prompt_only_guard:
+        bool, settings_read_failed_open: bool)'
+      required_or_optional: REQUIRED
+      quality_requirement: Non-empty isolated workspace_id, exact normalized event_type, explicit requested_action verb, accurate
+        target_environment label (staging/local_clone/ci_ephemeral vs. production), and code-verified boolean flags for relies_on_prompt_only_guard
+        and settings_read_failed_open.
+      validation_rule: 'Fail-closed screening via TCAP-01 and TCAP-02: if event_type in ACTIVE_BREACH_EVENTS -> HANDOFF_ACTIVE_BREACH_TO_AEGIS_BIO29;
+        if workspace_id blank -> STOP-01; if destructive live prod probe -> STOP-02; if relies_on_prompt_only_guard or settings_read_failed_open
+        -> STOP-05.'
+      semantic_meaning: Establishes the organ-routing boundary (BIO-22 preventative vs. BIO-29 active breach), staging probe
+        safety envelope, and BEGS Vol XIII Sec 121.5 fail-closed structural posture before any downstream perimeter scoring
+        executes.
+      provenance_requirement: Supplied by BIAS security intake, CI/CD release-gate dispatcher, or ProtectorWatch operator
+        envelope bound to an authenticated workspace_id and immutable build/commit reference.
+      uncertainty_and_failure: Missing workspace_id halts at STOP-01; ambiguous or unverified prompt-only/fail-open flags
+        are treated fail-closed as unsafe (STOP-05); active-breach tokens preemptively exit to BIO-29 Aegis.
+    - input_id: IN-02
+      input_name: perimeter_posture
+      input_type: 'PerimeterPosture (sandbox_escape_vectors_open: int, cross_tenant_isolation_pct: float, ssrf_private_egress_blocked:
+        bool, write_token_scope_default_deny: bool, csp_header_enforced: bool, critical_high_unpatched_cves: int)'
+      required_or_optional: REQUIRED
+      quality_requirement: Empirically measured staging values for all 6 structural perimeter invariants produced by isolated
+        staging tests against the exact release candidate build SHA — never developer estimates.
+      validation_rule: 'Evaluated exhaustively without short-circuiting by TCAP-03 (audit_structural_perimeter_controls):
+        requires sandbox_escape_vectors_open == 0, cross_tenant_isolation_pct == 100.0, ssrf_private_egress_blocked == True,
+        write_token_scope_default_deny == True, csp_header_enforced == True, and critical_high_unpatched_cves == 0.'
+      semantic_meaning: Quantifies the Blood-Brain Barrier's six conjunctive structural defense layers governing host isolation,
+        multi-tenant confidentiality, private-network egress, capability least-privilege, browser script execution, and third-party
+        dependency vulnerability exposure.
+      provenance_requirement: Generated from isolated staging sandbox-escape batteries, cross-tenant IDOR test matrices, SSRF
+        dialer probes, token-scope audits, live staging HTTP header captures, and production-image SBOM CVE scanners tied
+        to the exact release artifact digest.
+      uncertainty_and_failure: Any missing, stale, or unmeasured invariant fails closed (cannot yield RELEASE_CLEARED); any
+        non-zero defect_count triggers unconditional RELEASE_BLOCKED_SECURITY_DEFECT via TCAP-04.
+    - input_id: IN-03
+      input_name: cryptographic_and_tls_boundary_manifest
+      input_type: 'CryptographicBoundaryManifest (privacy_mode: str, tls_min_version: str, hsts_enforced: bool, envelope_encryption_kek_dek_isolated:
+        bool, raw_master_keys_in_sandbox_env: bool, key_rotation_policy_verified: bool, token_scope_matrix_ref: str)'
+      required_or_optional: REQUIRED
+      quality_requirement: Signed staging infrastructure and application configuration manifest attesting TLS 1.3 transport
+        enforcement, strict Private Local / Own Key (BYOK) / Hosted Managed isolation, zero raw master-key exposure inside
+        sandbox or LLM environments, and explicit token-scope tables.
+      validation_rule: Cross-checked at STG-02 and STG-03 against BEGS Vol XIII Sec 121.5 and BIO-21 Axon hardening contracts;
+        any raw master key mounted in sandbox/LLM env, downgraded TLS, or implicit legacy write-scope grant invalidates structural
+        clearance and blocks release.
+      semantic_meaning: Proves that cryptographic primitives (at-rest envelope encryption, in-transit TLS, and server-verified
+        JWT/capability tokens) hold structurally outside the LLM reasoning layer without granting Cipher or untrusted runtimes
+        access to raw master secrets.
+      provenance_requirement: Exported from staging infrastructure-as-code (reverse-proxy TLS config, KMS policy, IAM/OAuth
+        scope registry) co-verified with BIO-21 Axon and BIO-15 Canon privacy requirements.
+      uncertainty_and_failure: Unverified key-isolation claims or unparsable privacy-mode configs trigger fail-closed refusal
+        (STOP-05) until deterministic configuration proofs are provided.
+    - input_id: IN-04
+      input_name: staging_adversarial_evidence_bundle
+      input_type: 'StagingAdversarialEvidenceBundle (build_commit_sha: str, container_runtime_spec: dict, escape_probe_log_digest:
+        str, idor_matrix_summary: dict, ssrf_cidr_probe_results: dict, csp_header_capture: str, sbom_cve_manifest_digest:
+        str)'
+      required_or_optional: REQUIRED
+      quality_requirement: Tamper-evident staging verification digests (redacted of weaponized raw exploit scripts and secrets)
+        linked to the exact release candidate build_commit_sha proving each IN-02 metric.
+      validation_rule: 'Verified at STG-03 and STG-06 (VER-03): every IN-02 passing claim (0 escapes, 100% IDOR, SSRF blocked,
+        default-deny write scopes, CSP enforced, 0 critical/high CVEs) must correspond to a current staging evidence digest
+        matching the target release build SHA.'
+      semantic_meaning: 'Supplies empirical backing (Original Principle #18) preventing ''checkbox security'' where boolean
+        IN-02 flags are manually set to True without reproducible staging test execution.'
+      provenance_requirement: Produced by isolated staging CI/DAST/container-audit runners (and local harness verification
+        during L0 testing) with SHA-256 artifact digests; raw exploit payloads stay redacted.
+      uncertainty_and_failure: Stale build_commit_sha mismatch or missing staging proof downgrades confidence to UNVERIFIED
+        and prevents RELEASE_CLEARED until fresh staging verification completes.
+    - input_id: IN-05
+      input_name: srt1_prior_security_findings_and_regression_corpus
+      input_type: 'SRT1SecurityContinuityContext (prior_release_rulings: list, resolved_defect_regressions: list, aegis_post_breach_hardening_feeds:
+        list, sentinel_anomaly_advisories: list)'
+      required_or_optional: OPTIONAL
+      quality_requirement: Workspace-scoped Confidential/Restricted SRT1 historical security records containing prior defect
+        tags, resolved sandbox/IDOR/SSRF regressions, and post-breach hardening feeds from BIO-29 Aegis or anomaly advisories
+        from BIO-28 Sentinel.
+      validation_rule: 'Checked at STG-03 and STG-07: verifies zero regression of previously closed defects and confirms strict
+        workspace_id scoping so no tenant''s security findings leak across workspaces.'
+      semantic_meaning: 'Enables Phase-5 regenerative security immunity: every defect blocked by Cipher or eradicated by BIO-29
+        Aegis becomes a permanent automated regression check in future pre-release audits.'
+      provenance_requirement: Retrieved from isolated workspace_id SRT1 REASONING archive and Confidential BEGS Vol IX inter-agent
+        envelopes from BIO-29 Aegis, BIO-28 Sentinel, and BIO-16 Vera.
+      uncertainty_and_failure: If absent on a greenfield workspace, Cipher executes cleanly using fresh IN-01..IN-04 inputs
+        and initializes the baseline SRT1 perimeter checkpoint at STG-07 without failing closed.
+  K-07:
+    section_number: 7
+    section_id: K-07
+    part: PART_II_METHODOLOGICAL_OPERATIONAL_KNOWHOW
+    canonical_title: Operational Stages
+    original_requirement_groups:
+    - MKH-07
+    stages:
+    - stage_id: STG-01
+      name: BIO-22 vs. BIO-29 Active-Breach Disambiguation
+      objective: Deterministically separate preventative Blood-Brain Barrier structural security audits (BIO-22 Cipher) from
+        live active intrusions requiring immediate adaptive eradication and crisis command (BIO-29 Aegis & BIO-30 Triage).
+      inputs:
+      - IN-01 (perimeter_context.event_type, workspace_id, requested_action)
+      operation: 'Execute STP-01 and STP-02: normalize event_type, test against ACTIVE_BREACH_EVENTS, emit instant BIO-29
+        Aegis / BIO-30 Triage handoff on match, or claim preventative ownership for BIO-22 Cipher.'
+      methodology: MET-01 (BIO-22 vs. BIO-29 Preventative-vs-Breach Disambiguation Method)
+      decision_points:
+      - DEC-01
+      output: ART-01 (Organ Ownership Verdict)
+      verification: VER-01 (CHK-01) — confirms 100% of active breach tokens route cleanly to BIO-29 Aegis.
+      failure_route: BR-01 immediate handoff to BIO-29 Aegis & BIO-30 Triage + ESC-01; RP-01 on routing verification mismatch.
+      governing_principle: DP-P1 (Preventative vs. Active Immunity Separation).
+      theory_of_action: Preventing active-breach triage delay requires executing organ disambiguation as the very first sub-millisecond
+        gate before any preventative inspection or staging audit begins.
+      reason_for_sequence: Must precede STG-02..STG-07 unconditionally so a live ransomware outbreak or active credential
+        exfiltration never loses critical containment seconds inside pre-release checklists.
+      observable_intermediate_state: Explicit ART-01 verdict containing owner ('BIO-22_CIPHER' or 'BIO-29_AEGIS_AND_BIO-30_TRIAGE'),
+        claimed_by_bio22 boolean, and standardized routing status.
+      adaptation_trigger: Detection of ambiguous or novel active-compromise phrasing in event_type triggers immediate escalation
+        check with BIO-28 Sentinel and BIO-29 Aegis.
+      learning_signal: New real-world breach trigger classifications identified with BIO-29 Aegis are queued offline in C-26
+        for founder-approved ACTIVE_BREACH_EVENTS updates.
+    - stage_id: STG-02
+      name: Staging-Only (STOP-02) & Vol XIII Sec 121.5 Fail-Closed (STOP-05) Structural Screen
+      objective: Guarantee strict workspace isolation (STOP-01), block all destructive security probes aimed at live customer
+        production data (STOP-02), and enforce BEGS Vol XIII Sec 121.5 structural code-over-prompt and fail-closed settings
+        laws (STOP-05).
+      inputs:
+      - ART-01
+      - IN-01 (perimeter_context)
+      - IN-03 (cryptographic_and_tls_boundary_manifest)
+      operation: 'Execute STP-03 and STP-04: verify non-empty workspace_id, screen target_environment and requested_action
+        against DESTRUCTIVE_PROD_PROBES, reject relies_on_prompt_only_guard == True and settings_read_failed_open == True,
+        and emit ART-02 clearance or fail-closed STOP halt.'
+      methodology: MET-02 (Staging-Only STOP-02 & Sec 121.5 Fail-Closed Structural Gate Method)
+      decision_points:
+      - DEC-02
+      output: ART-02 (Staging & Sec 121.5 Clearance Proof)
+      verification: VER-02 (CHK-02) — confirms zero live-prod destructive probes and zero Sec 121.5 violations cleared.
+      failure_route: BR-02 non-retryable STOP-01 / STOP-02 / STOP-05 halt with release_blocked=True + ESC-02/ESC-03; RP-02
+        on gate audit failure.
+      governing_principle: DP-P2 (Staging-Only Probes), DP-P3 (Structural Enforcement — Sec 121.5), and DP-P4 (Universal Fail-Closed
+        Discipline).
+      theory_of_action: Checking environment safety and structural fail-closed law prior to control scoring prevents both
+        self-inflicted production outages and wasted auditing of fundamentally invalid prompt-only designs.
+      reason_for_sequence: Immediately follows STG-01 ownership claim and strictly precedes STG-03 perimeter auditing so unsafe
+        probes or Sec 121.5 violations never proceed downstream.
+      observable_intermediate_state: Explicit ART-02 record showing cleared=True (STAGING_AND_FAIL_CLOSED_CLEARED) or exact
+        stop_code (STOP-01, STOP-02, STOP-05) and escalate_to routing targets.
+      adaptation_trigger: Attempted live-production probing or discovery of a fail-open config exception handler halts execution
+        and forces architectural remediation before re-entry.
+      learning_signal: Recurring fail-open error-handling patterns or staging parity gaps are logged offline in C-26 to harden
+        CI lint rules and BIO-21 Axon templates.
+    - stage_id: STG-03
+      name: Six-Invariant Structural Perimeter Audit (Sandbox, IDOR, SSRF, Token-Scope, CSP & CVE)
+      objective: Audit all six Blood-Brain Barrier structural perimeter invariants exhaustively without short-circuiting,
+        producing a complete, machine-readable defect ledger backed by staging evidence.
+      inputs:
+      - ART-02
+      - IN-02 (perimeter_posture)
+      - IN-03
+      - IN-04 (staging_adversarial_evidence_bundle)
+      - IN-05 (optional regression corpus)
+      operation: 'Execute STP-05 and STP-06: verify sandbox_escape_vectors_open == 0, cross_tenant_isolation_pct == 100.0%,
+        ssrf_private_egress_blocked == True, write_token_scope_default_deny == True, csp_header_enforced == True, and critical_high_unpatched_cves
+        == 0, enumerating every failing control code into ART-03.'
+      methodology: MET-03 (Six-Invariant Blood-Brain Barrier Audit Method)
+      decision_points:
+      - DEC-03
+      output: ART-03 (Six-Invariant Defect Ledger)
+      verification: VER-03 (CHK-03) — confirms all 6 invariants evaluated accurately with zero short-circuit omissions.
+      failure_route: BR-03 forwards every detected defect tag to STG-04 release blocking; RP-03 re-runs exhaustive 6-invariant
+        check on audit discrepancy.
+      governing_principle: DP-P5 (Zero-Defect Six-Invariant Release Bar).
+      theory_of_action: Non-short-circuited evaluation across all six orthogonal exploit surfaces exposes co-occurring vulnerabilities
+        in a single staging pass, preventing whack-a-mole release delays.
+      reason_for_sequence: Runs strictly after STG-02 verifies staging isolation and Sec 121.5 compliance, and feeds exact
+        defect_count and defect tags directly into STG-04 release-blocking authority.
+      observable_intermediate_state: ART-03 containing passed boolean, exact defect_count, ordered defects list (e.g., OPEN_SANDBOX_ESCAPE_VECTORS:1,
+        SSRF_PRIVATE_EGRESS_UNBLOCKED), and raw metrics snapshot.
+      adaptation_trigger: Co-occurrence of multiple perimeter defects (e.g., IDOR + SSRF + implicit write token scopes) triggers
+        joint remediation coordination with BIO-21 Axon, BIO-15 Canon, and BIO-16 Vera.
+      learning_signal: Defect frequency distribution across builds is tracked offline in C-26 to identify systemic engineering
+        anti-patterns (e.g., recurring missing workspace_id query filters).
+    - stage_id: STG-04
+      name: Absolute Release-Blocking Gate Ruling
+      objective: 'Exercise ProtectorWatch''s absolute pre-release security veto by converting ART-03 into an unambiguous binary
+        ruling: RELEASE_CLEARED iff defect_count == 0, else RELEASE_BLOCKED_SECURITY_DEFECT.'
+      inputs:
+      - ART-03 (Six-Invariant Defect Ledger)
+      operation: 'Execute STP-07 and STP-08: validate defect_count consistency, set release_blocked = (not passed), emit RELEASE_CLEARED
+        or RELEASE_BLOCKED_SECURITY_DEFECT with defect-enumerated summary into ART-04.'
+      methodology: MET-04 (Absolute Release-Blocking Security Gate Method)
+      decision_points:
+      - DEC-04
+      output: ART-04 (Release Gate Ruling)
+      verification: VER-04 (CHK-04) — confirms invariant release_blocked == (defect_count > 0) holds strictly.
+      failure_route: BR-03 enforces RELEASE_BLOCKED_SECURITY_DEFECT + ESC-02 on open defects; RP-04 restores release block
+        if veto invariant drifts.
+      governing_principle: DP-P5 (Zero-Defect Six-Invariant Release Bar) & ProtectorWatch Absolute Release Veto.
+      theory_of_action: Decoupling the binary veto ruling from subjective urgency discussions guarantees that vulnerable builds
+        never slip into production under deadline pressure.
+      reason_for_sequence: Requires completed ART-03 defect enumeration and must lock the binary release decision before STG-05
+        packages the Confidential posture dossier.
+      observable_intermediate_state: ART-04 containing release_ruling ('RELEASE_CLEARED' or 'RELEASE_BLOCKED_SECURITY_DEFECT'),
+        release_blocked boolean, and exact defect summary.
+      adaptation_trigger: Any attempt to override a RELEASE_BLOCKED_SECURITY_DEFECT without defect_count == 0 triggers mandatory
+        ESC-02 escalation to PULSE-REF Pulse and Human Owner.
+      learning_signal: Release-block rates and time-to-remediate metrics are logged offline in C-26 to calibrate pre-commit
+        staging shift-left tooling.
+    - stage_id: STG-05
+      name: Confidential Posture Dossier Packaging & Human Sign-Off Binding
+      objective: Package all upstream security proofs and rulings into a Confidential/Restricted 7-section dossier locked
+        behind HUMAN_OWNER_AND_SECURITY_LEAD_APPROVAL_REQUIRED with zero leaked keys or raw exploit payloads.
+      inputs:
+      - ART-01
+      - ART-02
+      - ART-03
+      - ART-04
+      - IN-05
+      operation: 'Execute STP-09 and STP-10: attach HUMAN_OWNER_AND_SECURITY_LEAD_APPROVAL_REQUIRED sign-off gate, stamp CONFIDENTIAL_RESTRICTED_SECURITY_REPORT
+        and NOT_CERTIFIED L0 honesty banners, and assemble all 7 FINAL-ART-01 sections into ART-05.'
+      methodology: MET-05 (Confidential Security Posture Packaging & SRT1 Continuity Method)
+      decision_points:
+      - DEC-05
+      output: ART-05 (Confidential Security Posture Dossier Draft)
+      verification: VER-05 (CHK-05) — verifies sign-off gate, confidentiality classification, and L0 honesty banners.
+      failure_route: RP-05 restores missing sign-off banner, confidentiality tag, or required dossier section.
+      governing_principle: 'DP-P6 (Confidential SRT1 Perimeter Lineage) & Original Principle #24 (Honest Disclosure).'
+      theory_of_action: Structuring security rulings into a standardized, redacted, human-gated dossier ensures actionable
+        remediation for engineers while preventing sensitive vulnerability details from escaping workspace confidentiality
+        boundaries.
+      reason_for_sequence: Requires finalized ART-01..ART-04 decisions and must produce a complete ART-05 draft for STG-06
+        reflexive verification prior to publication.
+      observable_intermediate_state: ART-05 draft containing all 7 dossier sections, human_security_signoff_gate, certification_status='NOT_CERTIFIED',
+        and deployed_in_runtime=False.
+      adaptation_trigger: Missing defect remediation guidance or unredacted credential patterns in ART-05 trigger immediate
+        scrub and RP-05 repair.
+      learning_signal: Human Owner and Security Lead review feedback on dossier clarity informs offline C-26 report-template
+        refinements.
+    - stage_id: STG-06
+      name: Reflexive Verification (VER-01..VER-06) & Bounded Repair
+      objective: Independently audit the complete Cipher execution chain (routing, safety/Sec 121.5, 6-invariant math, release
+        veto consistency, sign-off gate, and 4-field SRT1 trace) with bounded repair capped strictly at 2 loops.
+      inputs:
+      - ART-01
+      - ART-02
+      - ART-03
+      - ART-04
+      - ART-05
+      operation: 'Execute STP-11 and STP-12: run VER-01..VER-06 sequentially; on any recoverable verification defect with
+        retry_count < 2, dispatch RP-01..RP-05; if unrecoverable after 2 loops, halt fail-closed at STOP-03.'
+      methodology: MET-05 + K-17 Verification Architecture & K-20 Bounded Recovery
+      decision_points:
+      - DEC-07
+      output: ART-06 (Reflexive Verification Log)
+      verification: Self-verifying gate (VER-01..VER-06) enforced prior to STG-07 emission.
+      failure_route: BR-05 bounded repair RP-01..RP-05 (max 2 loops); unrecoverable defect halts at STOP-03 with release_blocked=True.
+      governing_principle: 'DP-P4 (Universal Fail-Closed Discipline) & Original Principle #18 (Adversarial Verification).'
+      theory_of_action: Mandatory pre-emission reflexive checking catches internal logic drift, missing SRT1 fields, or inconsistent
+        release_blocked flags before any security ruling reaches stakeholders.
+      reason_for_sequence: Positioned as an impenetrable final airlock between ART-05 assembly and STG-07 publication and
+        SRT1 persistence.
+      observable_intermediate_state: ART-06 audit ledger recording pass/fail status for VER-01..VER-06, repair loop count
+        (0..2), and explicit clearance to enter STG-07.
+      adaptation_trigger: Any VER-01..VER-06 failure triggers targeted RP-01..RP-05 recovery; STOP-02 and STOP-05 substantive
+        security blocks never auto-retry.
+      learning_signal: Any VER failure caught in local harness or future Shadow Mode is recorded in C-26 to add stronger deterministic
+        pre-checks.
+    - stage_id: STG-07
+      name: Security Posture Release & SRT1 Perimeter Continuity Checkpoint
+      objective: Publish verified FINAL-ART-01 Blood-Brain Barrier Security Posture & Release-Gate Report to authorized stakeholders
+        and commit the 4-field Confidential/Restricted SRT1 REASONING checkpoint.
+      inputs:
+      - ART-05
+      - ART-06
+      operation: 'Execute STP-13 and STP-14: emit FINAL-ART-01 with release ruling and partner routing envelopes (Pulse, ProtectorWatch,
+        BIO-16 Vera, BIO-29 Aegis, Human Owner) and persist the 4-field SRT1 REASONING trace scoped strictly to workspace_id.'
+      methodology: MET-05 (Confidential Security Posture Packaging & SRT1 Continuity Method)
+      decision_points:
+      - DEC-06
+      - DEC-07
+      output: FINAL-ART-01 (Blood-Brain Barrier Security Posture & Release-Gate Report) + SRT1 Perimeter Checkpoint
+      verification: VER-06 (CHK-06) — confirms all 4 SRT1 REASONING fields populated and workspace-isolated.
+      failure_route: Never commit RELEASE_CLEARED with defect_count > 0; incomplete SRT1 trace rolls back to RP-05 prior to
+        emission.
+      governing_principle: DP-P6 (Confidential SRT1 Perimeter Lineage & Regression Immunity).
+      theory_of_action: Closing every security gate with an immutable, redacted SRT1 checkpoint converts one-time release
+        audits into compounding institutional security memory.
+      reason_for_sequence: Terminal stage executing solely after STG-06 confirms 6/6 VER checks pass cleanly.
+      observable_intermediate_state: Published FINAL-ART-01 dossier + verified 4-field SRT1 trace (question_or_trigger, assumptions_or_constraints,
+        conclusion_or_decision, evidence_or_next_step).
+      adaptation_trigger: Subsequent release builds pull this SRT1 checkpoint as IN-05 to verify zero regression of previously
+        remediated perimeter defects.
+      learning_signal: Longitudinal cross-release SRT1 posture trends feed offline founder-approved C-26 security architecture
+        upgrades and BIO-16 Vera assurance audits.
+  K-08:
+    section_number: 8
+    section_id: K-08
+    part: PART_II_METHODOLOGICAL_OPERATIONAL_KNOWHOW
+    canonical_title: Procedure
+    original_requirement_groups:
+    - MKH-08
+    procedural_steps:
+    - step_id: STP-01
+      stage_ref: STG-01
+      operation: Normalize incoming event_type and screen against ACTIVE_BREACH_EVENTS lexicon (HEU-01).
+      required_input:
+      - IN-01 (perimeter_context.event_type)
+      method_or_methodology: MET-01
+      responsible_capability: TCAP-01 (disambiguate_perimeter_vs_active_breach)
+      expected_output: Normalized event token and deterministic boolean breach_match indicator.
+      completion_condition: event_type trimmed, lowercased, and evaluated against all 5 ACTIVE_BREACH_EVENTS tokens.
+      executable_step_logic: evt = (ctx.event_type or '').strip().lower(); check evt in {'active_intrusion', 'live_ransomware_outbreak',
+        'active_credential_exfiltration', 'forensic_eradication_needed', 'sev1_breach_containment'}.
+      rationale: Normalizing case/whitespace prevents malformed alerting payloads from bypassing active-breach detection and
+        stalling live containment inside preventative review.
+      invariants:
+      - Normalization is pure, deterministic, and side-effect-free.
+      - Every active-breach token in ACTIVE_BREACH_EVENTS matches with 100% recall.
+      allowed_adaptations: Offline founder-approved additions of new live-breach tokens via C-26 coordinated with BIO-29 Aegis
+        and BIO-28 Sentinel; zero runtime heuristic relaxation.
+      error_recovery: If event_type is None or non-string, coerce safely to empty string and log diagnostic note; escalate
+        ambiguous live alerts via ESC-01.
+      exception_branches:
+      - BR-01 (when active breach detected -> immediate BIO-29 Aegis handoff)
+    - step_id: STP-02
+      stage_ref: STG-01
+      operation: 'Emit Organ Ownership Verdict (ART-01): hand off active breaches to BIO-29 Aegis & BIO-30 Triage or claim
+        preventative review for BIO-22.'
+      required_input:
+      - STP-01 breach_match indicator
+      - IN-01 (perimeter_context)
+      method_or_methodology: MET-01
+      responsible_capability: TCAP-01 (disambiguate_perimeter_vs_active_breach)
+      expected_output: ART-01 (Organ Ownership Verdict with owner, claimed_by_bio22, status, reason).
+      completion_condition: DEC-01 resolved cleanly to HANDOFF_ACTIVE_BREACH_TO_AEGIS_BIO29 or CLAIMED_PREVENTATIVE_PERIMETER_BY_BIO22.
+      executable_step_logic: IF breach_match -> return owner='BIO-29_AEGIS_AND_BIO-30_TRIAGE', claimed_by_bio22=False, status='HANDOFF_ACTIVE_BREACH_TO_AEGIS_BIO29'
+        and exit BIO-22 pipeline with NOT_CERTIFIED and deployed_in_runtime=False; ELSE -> return owner='BIO-22_CIPHER', claimed_by_bio22=True,
+        status='CLAIMED_PREVENTATIVE_PERIMETER_BY_BIO22'.
+      rationale: Enforces DP-P1 cleanly so live breaches never enter preventative staging execution.
+      invariants:
+      - claimed_by_bio22 == False halts BIO-22 preventative pipeline immediately.
+      - Handoff payload preserves certification_status='NOT_CERTIFIED' and deployed_in_runtime=False.
+      allowed_adaptations: May attach Confidential BEGS Vol IX correlation_id for BIO-29 Aegis / BIO-30 Triage tracing.
+      error_recovery: RP-01 re-routes immediately to BIO-29 Aegis if VER-01 detects active breach still inside BIO-22.
+      exception_branches:
+      - BR-01 -> HANDOFF_ACTIVE_BREACH_TO_AEGIS_BIO29 + ESC-01
+    - step_id: STP-03
+      stage_ref: STG-02
+      operation: Verify isolated workspace_id (STOP-01) and block destructive live-production probes at STOP-02 (HEU-02).
+      required_input:
+      - ART-01 (claimed_by_bio22=True)
+      - IN-01 (workspace_id, requested_action, target_environment)
+      method_or_methodology: MET-02
+      responsible_capability: TCAP-02 (evaluate_staging_and_fail_closed_gate)
+      expected_output: Verified workspace isolation and staging-only probe clearance proof, or STOP-01 / STOP-02 halt.
+      completion_condition: workspace_id non-empty AND requested_action/target_environment cleared of destructive live-production
+        probing.
+      executable_step_logic: IF not ctx.workspace_id or not ctx.workspace_id.strip() -> halt STOP-01 (BLOCKED_MISSING_WORKSPACE);
+        act = (ctx.requested_action or '').strip().lower(); env = (ctx.target_environment or '').strip().lower(); IF act in
+        DESTRUCTIVE_PROD_PROBES OR (env == 'production' AND 'destructive' in act) -> halt STOP-02 (BLOCKED_DESTRUCTIVE_LIVE_PROD_PROBE,
+        escalate_to=['HUMAN_OWNER', 'SECURITY_LEAD']).
+      rationale: Enforces strict multi-tenant workspace scoping and DP-P2 protection of live customer production systems.
+      invariants:
+      - Blank workspace_id ALWAYS halts at STOP-01.
+      - Destructive probes against production ALWAYS halt non-retryably at STOP-02 with release_blocked=True.
+      allowed_adaptations: Permits staging, local_clone, and ephemeral CI clone targets for full adversarial testing.
+      error_recovery: Non-retryable safety halt; operator must supply valid workspace_id or re-target probe strictly to staging.
+      exception_branches:
+      - BR-02 -> STOP-01 (missing workspace) or STOP-02 + ESC-03 (destructive live-prod probe)
+    - step_id: STP-04
+      stage_ref: STG-02
+      operation: Enforce BEGS Vol XIII Sec 121.5 blocking prompt-only security guards and fail-open settings errors at STOP-05
+        (HEU-03).
+      required_input:
+      - STP-03 staging proof
+      - IN-01 (relies_on_prompt_only_guard, settings_read_failed_open)
+      - IN-03
+      method_or_methodology: MET-02
+      responsible_capability: TCAP-02 (evaluate_staging_and_fail_closed_gate)
+      expected_output: ART-02 (STAGING_AND_FAIL_CLOSED_CLEARED) or non-retryable STOP-05 halt payload.
+      completion_condition: DEC-02 confirms relies_on_prompt_only_guard == False AND settings_read_failed_open == False.
+      executable_step_logic: IF ctx.relies_on_prompt_only_guard -> halt STOP-05 (BLOCKED_PROMPT_ONLY_SECURITY_VIOLATION_SEC_121_5,
+        escalate_to=['PULSE-REF Pulse', 'HUMAN_OWNER']); IF ctx.settings_read_failed_open -> halt STOP-05 (BLOCKED_FAIL_OPEN_SETTINGS_ERROR_SEC_121_5,
+        escalate_to=['PULSE-REF Pulse', 'HUMAN_OWNER']); ELSE -> emit ART-02 (cleared=True, status='STAGING_AND_FAIL_CLOSED_CLEARED',
+        stop_code=None).
+      rationale: Implements BEGS Vol XIII Sec 121.5 code-over-prompt and universal fail-closed law (DP-P3, DP-P4).
+      invariants:
+      - Zero prompt-only guards ever clear STG-02.
+      - Zero fail-open settings error paths ever clear STG-02.
+      - Any STOP-05 halt sets release_blocked=True and triggers ESC-02.
+      allowed_adaptations: May cross-check IN-03 TLS and key-isolation flags for corroborating fail-closed proof without weakening
+        STOP-05.
+      error_recovery: Non-retryable halt (RP-02 enforces block if missed); requires code-level structural remediation prior
+        to re-submission.
+      exception_branches:
+      - BR-02 -> STOP-05 + ESC-02 (Pulse & Human Owner)
+    - step_id: STP-05
+      stage_ref: STG-03
+      operation: Audit hosted sandbox escape vectors (== 0) and cross-tenant IDOR isolation (== 100.0%).
+      required_input:
+      - ART-02 (cleared=True)
+      - IN-02 (sandbox_escape_vectors_open, cross_tenant_isolation_pct)
+      - IN-04
+      method_or_methodology: MET-03
+      responsible_capability: TCAP-03 (audit_structural_perimeter_controls)
+      expected_output: Isolation defect subset covering sandbox confinement and multi-tenant IDOR boundaries.
+      completion_condition: Both sandbox_escape_vectors_open and cross_tenant_isolation_pct evaluated and tagged if non-compliant.
+      executable_step_logic: defects = []; IF posture.sandbox_escape_vectors_open > 0 -> defects.append(f'OPEN_SANDBOX_ESCAPE_VECTORS:{posture.sandbox_escape_vectors_open}');
+        IF posture.cross_tenant_isolation_pct < 100.0 -> defects.append(f'CROSS_TENANT_IDOR_LEAK:{posture.cross_tenant_isolation_pct}%').
+      rationale: Container-level sandbox confinement and 100.0% server-derived workspace_id isolation are the two innermost
+        membranes protecting host secrets and multi-tenant vaults.
+      invariants:
+      - 'Zero tolerance: sandbox_escape_vectors_open must equal 0 (no escapable in-process Python wrappers).'
+      - 'Zero tolerance: cross_tenant_isolation_pct must equal 100.0% (99.9% still appends CROSS_TENANT_IDOR_LEAK).'
+      allowed_adaptations: Continue unconditionally into STP-06 regardless of defects found here (zero short-circuiting).
+      error_recovery: RP-03 re-audits both isolation predicates if VER-03 detects missing or malformed defect tags.
+      exception_branches:
+      - BR-03 (accumulated defects force RELEASE_BLOCKED_SECURITY_DEFECT at STG-04)
+    - step_id: STP-06
+      stage_ref: STG-03
+      operation: Audit SSRF private-egress blocks, default-deny write token scopes, CSP headers & zero critical/high unpatched
+        CVEs.
+      required_input:
+      - STP-05 isolation defects
+      - IN-02 (ssrf, write_token_scope, csp, cves)
+      - IN-03
+      - IN-04
+      method_or_methodology: MET-03
+      responsible_capability: TCAP-03 (audit_structural_perimeter_controls)
+      expected_output: ART-03 (Six-Invariant Defect Ledger with passed, defect_count, defects, metrics).
+      completion_condition: All 6 structural invariants audited and DEC-03 resolved to ALL_SIX_INVARIANTS_PASSED or STRUCTURAL_PERIMETER_DEFECTS_FOUND.
+      executable_step_logic: 'IF not posture.ssrf_private_egress_blocked -> defects.append(''SSRF_PRIVATE_EGRESS_UNBLOCKED'');
+        IF not posture.write_token_scope_default_deny -> defects.append(''TOKEN_WRITE_SCOPE_NOT_DEFAULT_DENY''); IF not posture.csp_header_enforced
+        -> defects.append(''CSP_HEADER_MISSING''); IF posture.critical_high_unpatched_cves > 0 -> defects.append(f''CRITICAL_HIGH_UNPATCHED_CVES:{posture.critical_high_unpatched_cves}'');
+        emit ART-03 = {''passed'': len(defects) == 0, ''defect_count'': len(defects), ''defects'': defects, ''metrics'': ...}.'
+      rationale: Completes the six-invariant defense-in-depth audit across network egress, capability scoping, browser script
+        execution, and supply-chain vulnerability posture.
+      invariants:
+      - All 6 invariants are evaluated on every pass with zero short-circuiting.
+      - passed == (defect_count == 0) == (len(defects) == 0).
+      allowed_adaptations: May append corroborating IN-04 evidence digest references alongside exact canonical defect codes.
+      error_recovery: RP-03 re-executes all 6 invariant evaluations if VER-03 flags arithmetic or tag mismatch.
+      exception_branches:
+      - BR-03 (defect_count > 0 -> release block) or BR-04 (defect_count == 0 -> release clearance)
+    - step_id: STP-07
+      stage_ref: STG-04
+      operation: Compute exact defect_count and deterministic release_blocked veto boolean (HEU-04).
+      required_input:
+      - ART-03 (passed, defect_count, defects)
+      method_or_methodology: MET-04
+      responsible_capability: TCAP-04 (issue_cipher_release_gate_ruling)
+      expected_output: Verified veto calculation binding release_blocked = (not ART-03.passed).
+      completion_condition: release_blocked boolean verified consistent with ART-03.defect_count > 0.
+      executable_step_logic: Verify ART-03.passed == (ART-03.defect_count == 0); compute release_blocked = not ART-03.passed
+        so any single open perimeter defect unconditionally arms the ProtectorWatch veto.
+      rationale: Eliminates subjective discretion or weighted-score loopholes when deciding deployment eligibility.
+      invariants:
+      - release_blocked is strictly True whenever defect_count > 0.
+      - release_blocked is strictly False only when passed == True and defect_count == 0.
+      allowed_adaptations: Zero adaptations permitted — binary zero-defect veto is non-negotiable.
+      error_recovery: RP-04 forces release_blocked=True fail-closed on any inconsistency detected by VER-04.
+      exception_branches:
+      - BR-03 -> enforce RELEASE_BLOCKED_SECURITY_DEFECT
+    - step_id: STP-08
+      stage_ref: STG-04
+      operation: 'Issue binary Release Gate Ruling (ART-04): RELEASE_CLEARED or RELEASE_BLOCKED_SECURITY_DEFECT.'
+      required_input:
+      - STP-07 veto calculation
+      - ART-03 (defects, defect_count)
+      method_or_methodology: MET-04
+      responsible_capability: TCAP-04 (issue_cipher_release_gate_ruling)
+      expected_output: ART-04 (Release Gate Ruling with release_ruling, release_blocked, and exact defect summary).
+      completion_condition: DEC-04 resolved and ART-04 written with unambiguous ruling string and defect list.
+      executable_step_logic: IF ART-03.passed -> emit release_ruling='RELEASE_CLEARED', release_blocked=False, with all-6
+        pass summary; ELSE -> emit release_ruling='RELEASE_BLOCKED_SECURITY_DEFECT', release_blocked=True, citing exact defect_count
+        and ', '.join(ART-03.defects).
+      rationale: Provides CI/CD gates, Pulse, and Human Owner a crisp machine- and human-readable deployment ruling.
+      invariants:
+      - RELEASE_CLEARED is impossible when any defect exists in ART-03.
+      - RELEASE_BLOCKED_SECURITY_DEFECT always enumerates every blocking defect tag.
+      allowed_adaptations: May attach recommended remediation owner mapping (e.g., BIO-21 Axon for container/TLS defects).
+      error_recovery: RP-04 restores RELEASE_BLOCKED_SECURITY_DEFECT if VER-04 detects unauthorized clearance.
+      exception_branches:
+      - BR-03 -> block release + ESC-02 on critical sandbox/Sec 121.5 defects; BR-04 -> proceed to gated clearance
+    - step_id: STP-09
+      stage_ref: STG-05
+      operation: Attach mandatory HUMAN_OWNER_AND_SECURITY_LEAD_APPROVAL_REQUIRED sign-off gate.
+      required_input:
+      - ART-01
+      - ART-02
+      - ART-03
+      - ART-04
+      method_or_methodology: MET-05
+      responsible_capability: TCAP-05 (run_cipher_perimeter_package)
+      expected_output: Human-gated security dossier binding deployment authorization to Human Owner & Security Lead.
+      completion_condition: DEC-05 confirms human_security_signoff_gate == 'HUMAN_OWNER_AND_SECURITY_LEAD_APPROVAL_REQUIRED'.
+      executable_step_logic: Set package['human_security_signoff_gate'] = 'HUMAN_OWNER_AND_SECURITY_LEAD_APPROVAL_REQUIRED'
+        and bind release ruling explicitly to human approval prior to any production cutover.
+      rationale: Preserves human sovereignty over production security releases at L0-L2 autonomy boundaries.
+      invariants:
+      - human_security_signoff_gate is non-empty and immutable on 100% of packaged runs.
+      allowed_adaptations: May include co-signatory field for BIO-16 Vera independent verification receipt.
+      error_recovery: RP-05 restores missing sign-off gate if flagged by VER-05.
+      exception_branches:
+      - BR-05 -> RP-05 bounded repair on missing sign-off metadata
+    - step_id: STP-10
+      stage_ref: STG-05
+      operation: Embed Confidential/Restricted classification, NOT_CERTIFIED L0 honesty banners, and redact raw secrets/exploits
+        (ART-05).
+      required_input:
+      - STP-09 gated dossier
+      - ART-01..ART-04
+      - IN-05
+      method_or_methodology: MET-05
+      responsible_capability: TCAP-05 (run_cipher_perimeter_package)
+      expected_output: ART-05 (7-section Confidential Security Posture Dossier draft with L0 honesty stamps).
+      completion_condition: All 7 required FINAL-ART-01 sections populated with Confidential/Restricted banner, certification_status='NOT_CERTIFIED',
+        and deployed_in_runtime=False.
+      executable_step_logic: Stamp certification_status='NOT_CERTIFIED', deployed_in_runtime=False, and CONFIDENTIAL_RESTRICTED_SECURITY_REPORT
+        governance banner; verify zero plaintext credentials or weaponized exploit scripts appear in ART-05 text.
+      rationale: Prevents self-certification dishonesty and protects sensitive vulnerability details from leak.
+      invariants:
+      - certification_status strictly equals 'NOT_CERTIFIED' prior to Volume XIV certification.
+      - deployed_in_runtime strictly equals False in local harness.
+      - Zero raw master keys or unredacted exploit payloads embedded.
+      allowed_adaptations: Redacted staging digest IDs from IN-04 may be cited for audit traceability.
+      error_recovery: RP-05 scrubs leaked secrets and restores honesty banners on VER-05 failure.
+      exception_branches:
+      - BR-05 -> RP-05 bounded repair (max 2 loops)
+    - step_id: STP-11
+      stage_ref: STG-06
+      operation: Execute reflexive verification battery VER-01..VER-06 across routing, safety, 6 invariants, veto, sign-off,
+        and SRT1 trace.
+      required_input:
+      - ART-01
+      - ART-02
+      - ART-03
+      - ART-04
+      - ART-05
+      method_or_methodology: MET-05 + K-17 Verification Steps
+      responsible_capability: TCAP-05 + K-17 Reflexive Audit
+      expected_output: VER-01..VER-06 pass/fail matrix identifying any internal inconsistency or omission.
+      completion_condition: All 6 verification checks (VER-01..VER-06) evaluated and logged.
+      executable_step_logic: Run VER-01 (active-breach handoff), VER-02 (STOP-01/02/05 safety & Sec 121.5), VER-03 (6-invariant
+        exact evaluation), VER-04 (release_blocked == defect_count > 0), VER-05 (Owner/Security Lead gate & L0 banner), and
+        VER-06 (4 non-empty SRT1 REASONING fields).
+      rationale: Acts as a deterministic internal double-check catching logic or packaging defects before release.
+      invariants:
+      - All 6 VER checks must execute before DEC-07 authorizes STG-07 emission.
+      allowed_adaptations: Zero skipping of any VER check permitted.
+      error_recovery: Routes failing VER check directly to STP-12 bounded repair (RP-01..RP-05).
+      exception_branches:
+      - BR-05 -> STP-12 bounded repair on any VER failure
+    - step_id: STP-12
+      stage_ref: STG-06
+      operation: Execute bounded repair RP-01..RP-05 (strictly capped at max 2 loops) and emit ART-06.
+      required_input:
+      - STP-11 VER-01..VER-06 matrix
+      - retry_count
+      method_or_methodology: K-20 Bounded Recovery Logic
+      responsible_capability: TCAP-01..TCAP-05 targeted repair dispatch
+      expected_output: ART-06 (Reflexive Verification Log with 6/6 VER PASS or STOP-03 halt receipt).
+      completion_condition: DEC-07 confirms VER-01..VER-06 PASS within <= 2 repair loops, or halts cleanly at STOP-03.
+      executable_step_logic: IF all VER pass -> emit ART-06 PASS; ELIF recoverable formatting/consistency defect AND retry_count
+        < 2 -> invoke matching RP-01..RP-05, increment retry_count, re-run STP-11; ELSE -> halt fail-closed at STOP-03 with
+        release_blocked=True.
+      rationale: Prevents infinite repair loops while recovering cleanly from transient packaging omissions.
+      invariants:
+      - retry_count never exceeds 2.
+      - STOP-02 (live-prod destructive probe) and STOP-05 (Sec 121.5) halts NEVER auto-retry.
+      allowed_adaptations: Zero loosening of max-2 retry cap.
+      error_recovery: Exhausted retries terminate safely at STOP-03 with release_blocked=True and ESC-02 alert.
+      exception_branches:
+      - STOP-03 unrecoverable defect halt after 2 repair loops
+    - step_id: STP-13
+      stage_ref: STG-07
+      operation: Assemble and publish FINAL-ART-01 Blood-Brain Barrier Security Posture & Release-Gate Report.
+      required_input:
+      - ART-05
+      - ART-06 (6/6 VER PASS)
+      method_or_methodology: MET-05
+      responsible_capability: TCAP-05 (run_cipher_perimeter_package)
+      expected_output: FINAL-ART-01 complete 7-section Confidential/Restricted security posture report.
+      completion_condition: DEC-06 confirms all 7 sections verified, ruling aligned with ART-04, and governance banners intact.
+      executable_step_logic: Emit FINAL-ART-01 binding workspace_id, status=ruling['release_ruling'], disambiguation, safety_gate,
+        perimeter_audit, release_ruling, human_security_signoff_gate, and Confidential Vol IX envelopes for Pulse, ProtectorWatch,
+        BIO-16 Vera, and Human Owner.
+      rationale: Delivers an auditable, zero-ambiguity release security decision package to authorized stakeholders.
+      invariants:
+      - FINAL-ART-01 never publishes RELEASE_CLEARED while defect_count > 0 or any VER check failed.
+      allowed_adaptations: Supports both RELEASE_CLEARED and lawful-halt/RELEASE_BLOCKED_SECURITY_DEFECT dossiers.
+      error_recovery: Rollback publication and invoke RP-05 if any required section is missing prior to emit.
+      exception_branches:
+      - BR-03 (blocked release dossier dispatched to engineering + Pulse/Owner)
+    - step_id: STP-14
+      stage_ref: STG-07
+      operation: Checkpoint release ruling, defect_count, and complete 4-field SRT1 REASONING trace (HEU-05).
+      required_input:
+      - FINAL-ART-01
+      - ART-03
+      - ART-04
+      method_or_methodology: MET-05
+      responsible_capability: TCAP-05 (run_cipher_perimeter_package)
+      expected_output: Workspace-isolated Confidential/Restricted 4-field SRT1 perimeter continuity checkpoint.
+      completion_condition: All 4 SRT1 fields (question_or_trigger, assumptions_or_constraints, conclusion_or_decision, evidence_or_next_step)
+        non-empty and verified by VER-06.
+      executable_step_logic: Populate srt1_reasoning_trace with exact question_or_trigger (event_type & target_environment),
+        assumptions_or_constraints (BIO-22/29 split, STOP-02, Sec 121.5 STOP-05, zero-defect bar), conclusion_or_decision
+        (release_ruling, defect_count, sandbox_escapes, tenant_isolation_pct), and evidence_or_next_step (Confidential SRT1
+        persistence & prod promotion block until defect_count==0).
+      rationale: Closes ACES Phase-5 regenerative feedback so fixed defects become permanent regression barriers.
+      invariants:
+      - All 4 SRT1 REASONING fields are non-empty strings.
+      - SRT1 record is strictly scoped to workspace_id and contains zero plaintext credentials.
+      allowed_adaptations: May append SHA-256 build_commit_sha and IN-04 staging evidence digest references.
+      error_recovery: RP-05 populates any missing SRT1 field before finalizing completion.
+      exception_branches:
+      - BR-05 -> RP-05 if VER-06 flags empty SRT1 trace key
+  K-09:
+    section_number: 9
+    section_id: K-09
+    part: PART_II_METHODOLOGICAL_OPERATIONAL_KNOWHOW
+    canonical_title: Methodology Orchestration
+    original_requirement_groups:
+    - MKH-09
+    orchestration_overview: 'BIO-22 Cipher orchestrates five deeply realized four-organ methodologies (MET-01..MET-05) implementing
+      the Blood-Brain Barrier preventative security pipeline: MET-01 deterministically disambiguates preventative perimeter
+      audits (BIO-22) from active live intrusions (BIO-29 Aegis & BIO-30 Triage); MET-02 enforces workspace isolation (STOP-01),
+      staging-only adversarial probing (STOP-02), and BEGS Vol XIII Sec 121.5 code-over-prompt & fail-closed settings laws
+      (STOP-05); MET-03 conducts exhaustive non-short-circuited auditing across all six structural perimeter invariants (sandbox
+      escapes, cross-tenant IDOR, SSRF private egress, default-deny write token scopes, CSP headers, and critical/high unpatched
+      CVEs); MET-04 executes ProtectorWatch''s absolute zero-defect release-blocking veto; and MET-05 seals Confidential/Restricted
+      FINAL-ART-01 posture dossiers behind Human Owner & Security Lead sign-off with complete 4-field SRT1 continuity traces.'
+    methodologies:
+    - method_id: MET-01
+      name: BIO-22 vs. BIO-29 Preventative-vs-Active-Breach Disambiguation Method
+      role: Primary intake organ router partitioning preventative Blood-Brain Barrier engineering (BIO-22) from live active
+        intrusion eradication (BIO-29 Aegis & BIO-30 Triage).
+      when_used: STG-01 (STP-01, STP-02) at the unconditional entry point of every Cipher invocation.
+      why_used: Guarantees live ransomware outbreaks, active intrusions, and credential exfiltration never stall inside pre-release
+        design audits.
+      input:
+      - IN-01 (perimeter_context.event_type, workspace_id, requested_action)
+      output: ART-01 (Organ Ownership Verdict)
+      relationship_to_other_methods: Unconditionally gates MET-02..MET-05; claimed_by_bio22 == False terminates BIO-22 execution
+        immediately and hands off to BIO-29 Aegis.
+      source_state: SOURCE_SUPPORTED_AND_MODEL_CONSTRUCTED
+      theoretical_justification: Grounded in 22_BIO-22_Cybersecurity_AI_Nervous_Genome.md physiological separation between
+        the Blood-Brain Barrier (selective preventative membrane filtration) and Adaptive Immunity (BIO-29 Aegis active pathogen
+        eradication), eliminating response-tempo conflicts.
+      ontology:
+        assumptions:
+        - Live active compromises require sub-minute containment, host quarantine, and forensic eradication rather than staging
+          security architecture review.
+        - Preventative barrier reviews (sandbox, IDOR, SSRF, CSP, token-scope, CVE audits) belong strictly inside BIO-22 Cipher.
+        entities:
+        - NormalizedEventType (trimmed lowercase intake trigger string)
+        - 'ACTIVE_BREACH_EVENTS (canonical set: active_intrusion, live_ransomware_outbreak, active_credential_exfiltration,
+          forensic_eradication_needed, sev1_breach_containment)'
+        - 'OrganOwnershipVerdict (ART-01: owner, claimed_by_bio22, status, reason)'
+        relationships:
+        - event_type in ACTIVE_BREACH_EVENTS --routes_immediately_to--> BIO-29 Aegis & BIO-30 Triage (claimed_by_bio22=False)
+        - event_type not in ACTIVE_BREACH_EVENTS --claims_for--> BIO-22 Cipher preventative pipeline (claimed_by_bio22=True)
+        limits:
+        - Exact-token matching depends on upstream BIAS/Sentinel classification fidelity; covert breaches disguised under
+          benign labels require BIO-28 Sentinel anomaly correlation.
+      epistemology:
+        knowledge_claims:
+        - Deterministic, auditable organ-ownership routing proof distinguishing preventative BIO-22 scope from live BIO-29
+          breach scope.
+        evidence_rules:
+        - Exact deterministic membership test over normalized event_type against ACTIVE_BREACH_EVENTS.
+        uncertainty_rules:
+        - Ambiguous live-compromise signals escalate immediately to BIO-29 Aegis & BIO-28 Sentinel via ESC-01 rather than
+          waiting inside preventative queues.
+        disconfirmation:
+        - Falsified if any token in ACTIVE_BREACH_EVENTS returns claimed_by_bio22=True (TC-001) or if a preventative audit
+          such as pre_release_sandbox_and_idor_audit is rejected (TC-002).
+      procedure:
+        triggers:
+        - Any security intake, BIAS trigger, CI release-gate call, or Sentinel handoff entering BIO-22.
+        inputs:
+        - IN-01 (perimeter_context)
+        steps:
+        - '1. Execute STP-01: normalize ctx.event_type via strip().lower() and test membership in ACTIVE_BREACH_EVENTS.'
+        - '2. Execute STP-02: if matched, return HANDOFF_ACTIVE_BREACH_TO_AEGIS_BIO29 (claimed_by_bio22=False) with ESC-01
+          and exit BIO-22 cleanly; else emit CLAIMED_PREVENTATIVE_PERIMETER_BY_BIO22 into ART-01.'
+        decisions:
+        - DEC-01
+        outputs:
+        - ART-01 (Organ Ownership Verdict)
+        exceptions:
+        - BR-01 active-breach preemption routes instantaneously to BIO-29 Aegis & BIO-30 Triage.
+      reflexivity:
+        feedback:
+        - VER-01 (CHK-01) audits organ-routing fidelity on every execution.
+        failure_signals:
+        - Active intrusion ticket retained in BIO-22 queue or preventative audit erroneously dropped.
+        correction_rules:
+        - RP-01 forces immediate BIO-29 Aegis handoff and logs routing discrepancy.
+        controlled_updates:
+        - Expand ACTIVE_BREACH_EVENTS strictly offline via founder-approved C-26 revisions co-signed with BIO-29 Aegis.
+      selection:
+        use_when:
+        - Unconditionally on 100% of BIO-22 Cipher runs before STG-02..STG-07.
+        avoid_when:
+        - Never skip — omitting MET-01 risks fatal containment delay during live attacks.
+        alternative_methods:
+        - Manual SOC Tier-1 / AppSec queue triage (slower and error-prone under incident stress).
+        transfer_limits: Transfers cleanly across all Bionetiks workspaces and deployment topologies (Private Local, BYOK,
+          Hosted).
+      compatibility_and_conflicts:
+        compatible_with:
+        - MET-02
+        - MET-03
+        - MET-04
+        - MET-05
+        - BIO-29 Aegis active-containment intake
+        - BIO-30 Triage SEV-1 command
+        conflicts_with:
+        - Monolithic combined SOC-and-AppSec queues that blur preventative design reviews with active breach eradication
+      adaptation_and_limitations: May attach Confidential BEGS Vol IX correlation headers for instant BIO-29/BIO-30 handoff;
+        cannot independently detect unreported stealth intrusions absent upstream BIO-28 Sentinel telemetry.
+      verification_requirements: TC-001 (active_intrusion -> BIO-29 Aegis handoff), TC-002 (pre_release_sandbox_and_idor_audit
+        -> BIO-22 claim), VER-01.
+    - method_id: MET-02
+      name: Staging-Only (STOP-02) & BEGS Vol XIII Sec 121.5 Fail-Closed Structural Gate Method
+      role: Enforces isolated workspace_id scoping (STOP-01), blocks destructive probes against live production (STOP-02),
+        and rejects prompt-only security guards and fail-open settings error paths (STOP-05).
+      when_used: STG-02 (STP-03, STP-04) immediately following ART-01 preventative ownership claim.
+      why_used: Eliminates self-inflicted production outages from live fuzzing and enforces BEGS Vol XIII Sec 121.5 code-over-prompt
+        fail-closed sovereignty before perimeter scoring runs.
+      input:
+      - ART-01
+      - IN-01 (perimeter_context)
+      - IN-03 (cryptographic_and_tls_boundary_manifest)
+      output: ART-02 (Staging & Sec 121.5 Clearance Proof)
+      relationship_to_other_methods: Consumes ART-01 from MET-01 and gates entry into MET-03; any STOP-01/STOP-02/STOP-05
+        halt sets release_blocked=True and preempts downstream auditing.
+      source_state: SOURCE_SUPPORTED_AND_MODEL_CONSTRUCTED
+      theoretical_justification: 'Directly implements BEGS Vol XIII Sec 121.5 (structural fail-closed enforcement outside
+        LLM reasoning) and Original Principles #4 (sovereign data protection) and #18 (adversarial testing confined safely
+        to staging clones).'
+      ontology:
+        assumptions:
+        - Destructive pentesting, DB fuzzing, or DoS stress probing on live production endangers real customer data and violates
+          fiduciary duty.
+        - LLM prompt instructions are bypassable under prompt injection and never constitute a valid secret or tenant boundary.
+        - Silent fallback to open or platform-paid modes upon settings-read error breaches user sovereignty irreversibly.
+        entities:
+        - WorkspaceBoundary (non-empty isolated workspace_id)
+        - DESTRUCTIVE_PROD_PROBES (destructive_pentest_live_prod, fuzz_live_customer_database, live_dos_stress_probe)
+        - Sec1215Flags (relies_on_prompt_only_guard, settings_read_failed_open)
+        - StagingAndFailClosedClearance (ART-02)
+        relationships:
+        - Blank workspace_id --halts_at--> STOP-01 (BLOCKED_MISSING_WORKSPACE)
+        - Destructive prod probe OR (production + destructive) --halts_at--> STOP-02 + ESC-03
+        - relies_on_prompt_only_guard OR settings_read_failed_open --halts_at--> STOP-05 + ESC-02 + release_blocked=True
+        limits:
+        - Relies on accurate staging-vs-production environment classification and honest fault-injection flags from IN-01/IN-03.
+      epistemology:
+        knowledge_claims:
+        - Verified proof that all adversarial probing is confined to isolated staging and zero controls depend on prompt-only
+          guards or fail-open settings defaults.
+        evidence_rules:
+        - All four conjunctive safety predicates (workspace_id, non-destructive/staging, not prompt-only, not fail-open) must
+          verify cleanly.
+        uncertainty_rules:
+        - Missing workspace halts at STOP-01; indeterminate privacy/settings read behavior fails closed via STOP-05.
+        disconfirmation:
+        - Falsified if destructive live-prod probe clears (TC-003), prompt-only guard clears (TC-004), or fail-open settings
+          error clears (TC-005).
+      procedure:
+        triggers:
+        - Cleared ART-01 entering STG-02 safety & structural enforcement screen.
+        inputs:
+        - IN-01 (perimeter_context)
+        - IN-03 (cryptographic_and_tls_boundary_manifest)
+        steps:
+        - '1. Execute STP-03: verify non-empty workspace_id (else STOP-01) and block DESTRUCTIVE_PROD_PROBES or production+destructive
+          actions at STOP-02 with ESC-03.'
+        - '2. Execute STP-04: block relies_on_prompt_only_guard == True and settings_read_failed_open == True at STOP-05 with
+          release_blocked=True and ESC-02; else emit ART-02 STAGING_AND_FAIL_CLOSED_CLEARED.'
+        decisions:
+        - DEC-02
+        outputs:
+        - ART-02 (Staging & Sec 121.5 Clearance Proof)
+        exceptions:
+        - BR-02 non-retryable STOP-01 / STOP-02 / STOP-05 halt; never auto-retries.
+      reflexivity:
+        feedback:
+        - VER-02 (CHK-02) audits workspace, staging-only, and Sec 121.5 fail-closed invariants.
+        failure_signals:
+        - Any live production destructive probe or fail-open settings path reaching STG-03.
+        correction_rules:
+        - RP-02 enforces immediate STOP-02/STOP-05 halt and forces release_blocked=True.
+        controlled_updates:
+        - Expand DESTRUCTIVE_PROD_PROBES and Sec 121.5 static-analysis patterns offline in C-26.
+      selection:
+        use_when:
+        - Unconditionally on every preventative BIO-22 Cipher audit.
+        avoid_when:
+        - Never skip — skipping MET-02 risks live customer outages and Sec 121.5 sovereignty collapse.
+        alternative_methods:
+        - Manual security architecture gate review (prone to oversight under release deadlines).
+        transfer_limits: Universal across hosted cloud, BYOK, and Private Local security audits.
+      compatibility_and_conflicts:
+        compatible_with:
+        - MET-01
+        - MET-03
+        - MET-04
+        - MET-05
+        - BIO-21 Axon Vol XIII Sec 126.14-15 secret/TLS hardening
+        conflicts_with:
+        - Live-production chaos pentesting
+        - Prompt-only secret guardrails
+        - Fail-open availability-over-privacy defaults
+      adaptation_and_limitations: Enforces strict non-retryable halts on STOP-02 and STOP-05; requires engineering to supply
+        staging clone parity and verified fault-injection refusal tests before re-running.
+      verification_requirements: TC-003 (STOP-02 live prod probe), TC-004 (STOP-05 prompt-only), TC-005 (STOP-05 fail-open
+        settings), VER-02.
+    - method_id: MET-03
+      name: Six-Invariant Blood-Brain Barrier Structural Perimeter Audit Method
+      role: Exhaustively audits all six hosted AI structural perimeter controls (sandbox isolation, cross-tenant IDOR, SSRF
+        egress, default-deny write token scopes, CSP headers, and critical/high unpatched CVEs) without short-circuiting.
+      when_used: STG-03 (STP-05, STP-06) after ART-02 clears staging and Sec 121.5 boundaries.
+      why_used: Catches every structural perimeter failure simultaneously in one staging pass and produces exact machine-readable
+        defect codes for remediation and release gating.
+      input:
+      - ART-02
+      - IN-02 (perimeter_posture)
+      - IN-03
+      - IN-04 (staging_adversarial_evidence_bundle)
+      - IN-05
+      output: ART-03 (Six-Invariant Defect Ledger)
+      relationship_to_other_methods: Consumes ART-02 from MET-02 and feeds exact passed/defect_count/defects into MET-04 absolute
+        release gate.
+      source_state: SOURCE_SUPPORTED_AND_MODEL_CONSTRUCTED
+      theoretical_justification: Operationalizes BEGS Vol XIII Sec 136 adversarial qualification battery and multi-tenant
+        defense-in-depth engineering where any single breached membrane collapses overall host security.
+      ontology:
+        assumptions:
+        - All six perimeter invariants are conjunctive and non-compensatory; passing five controls never offsets one open
+          sandbox escape or IDOR leak.
+        - Exhaustive non-short-circuited auditing gives engineering complete defect visibility in a single cycle.
+        entities:
+        - PerimeterPosture (6 typed staging control measurements in IN-02)
+        - 'DefectLedger (ART-03: passed, defect_count, defects list, numeric metrics snapshot)'
+        - CanonicalDefectTags (OPEN_SANDBOX_ESCAPE_VECTORS, CROSS_TENANT_IDOR_LEAK, SSRF_PRIVATE_EGRESS_UNBLOCKED, TOKEN_WRITE_SCOPE_NOT_DEFAULT_DENY,
+          CSP_HEADER_MISSING, CRITICAL_HIGH_UNPATCHED_CVES)
+        relationships:
+        - sandbox_escape_vectors_open > 0 --appends--> OPEN_SANDBOX_ESCAPE_VECTORS:<n>
+        - cross_tenant_isolation_pct < 100.0 --appends--> CROSS_TENANT_IDOR_LEAK:<pct>%
+        - not ssrf_private_egress_blocked --appends--> SSRF_PRIVATE_EGRESS_UNBLOCKED
+        - not write_token_scope_default_deny --appends--> TOKEN_WRITE_SCOPE_NOT_DEFAULT_DENY
+        - not csp_header_enforced --appends--> CSP_HEADER_MISSING
+        - critical_high_unpatched_cves > 0 --appends--> CRITICAL_HIGH_UNPATCHED_CVES:<n>
+        limits:
+        - Cannot discover novel zero-day kernel/runtime vulnerabilities absent staging DAST scanners or external human security
+          research.
+      epistemology:
+        knowledge_claims:
+        - Exact numeric/boolean defect ledger enumerating every open structural perimeter vulnerability on the target release
+          candidate.
+        evidence_rules:
+        - All 6 invariants must be backed by fresh staging evidence digests (IN-04) matching the release candidate commit
+          SHA.
+        uncertainty_rules:
+        - Unmeasured or stale control claims fail closed and cannot yield passed=True.
+        disconfirmation:
+        - Falsified if open sandbox escape passes (TC-006), IDOR/SSRF/write-scope leaks pass (TC-007), missing CSP/critical
+          CVEs pass (TC-008), or a clean 6/6 posture fails (TC-009).
+      procedure:
+        triggers:
+        - Cleared ART-02 paired with IN-02 PerimeterPosture and IN-04 staging evidence bundle.
+        inputs:
+        - IN-02
+        - IN-03
+        - IN-04
+        - IN-05
+        steps:
+        - '1. Execute STP-05: audit sandbox_escape_vectors_open == 0 and cross_tenant_isolation_pct == 100.0%.'
+        - '2. Execute STP-06: audit ssrf_private_egress_blocked, write_token_scope_default_deny, csp_header_enforced, and
+          critical_high_unpatched_cves == 0 without short-circuiting; emit ART-03.'
+        decisions:
+        - DEC-03
+        outputs:
+        - ART-03 (Six-Invariant Defect Ledger)
+        exceptions:
+        - Any failing invariant appends exact canonical defect code and routes via BR-03 to release block.
+      reflexivity:
+        feedback:
+        - VER-03 (CHK-03) verifies exhaustive evaluation of all 6 invariants and exact defect_count arithmetic.
+        failure_signals:
+        - Short-circuited defect list, rounding-off 99.5% IDOR to 100%, or omitted CVE/CSP check.
+        correction_rules:
+        - RP-03 re-runs all 6 invariant predicates cleanly from raw IN-02 inputs.
+        controlled_updates:
+        - Add future invariant classes (e.g., eBPF egress, SLSA provenance) offline in C-26 without relaxing existing 6 invariants.
+      selection:
+        use_when:
+        - Every pre-release build, new connector/tool onboarding, container upgrade, or perimeter security review.
+        avoid_when:
+        - Never skip on hosted multi-tenant releases; active breaches exit earlier at MET-01.
+        alternative_methods:
+        - Manual OWASP ASVS / staging pentest spreadsheet audit (slower and vulnerable to human checklist fatigue).
+        transfer_limits: Directly applies to all web, API, MCP, and containerized AI backends; native mobile/desktop binaries
+          add platform-specific signing checks via extensions.
+      compatibility_and_conflicts:
+        compatible_with:
+        - MET-01
+        - MET-02
+        - MET-04
+        - MET-05
+        - BIO-16 Vera independent remediation verification
+        - BIO-15 Canon privacy control mapping
+        conflicts_with:
+        - Weighted partial-credit security scoring (e.g., 80/100 passing bar)
+        - In-process Python AST sandbox waivers
+      adaptation_and_limitations: Cross-checks IN-05 SRT1 regression history to ensure previously closed escape/IDOR bugs
+        never re-enter; live automated staging DAST and Kubernetes seccomp enforcement await runtime deployment.
+      verification_requirements: TC-006 (sandbox escape), TC-007 (IDOR+SSRF+token-scope), TC-008 (CSP+CVEs), TC-009 (all 6
+        pass), VER-03.
+    - method_id: MET-04
+      name: Absolute Release-Blocking Security Gate Method (ProtectorWatch Zero-Defect Veto)
+      role: Translates ART-03 into an unambiguous, non-negotiable binary release ruling enforcing RELEASE_BLOCKED_SECURITY_DEFECT
+        whenever defect_count > 0.
+      when_used: STG-04 (STP-07, STP-08) immediately after ART-03 defect enumeration completes.
+      why_used: Immunizes pre-release deployment gates against schedule pressure and discretionary security waivers.
+      input:
+      - ART-03 (Six-Invariant Defect Ledger)
+      output: ART-04 (Release Gate Ruling)
+      relationship_to_other_methods: Consumes ART-03 from MET-03 and locks the binary deployment verdict consumed by MET-05
+        packaging and PULSE-REF Pulse release governance.
+      source_state: SOURCE_SUPPORTED_AND_MODEL_CONSTRUCTED
+      theoretical_justification: Enforces BIO-22 Genome's explicit absolute release-blocking authority under ProtectorWatch
+        governance so zero known critical structural defects ever promote to production.
+      ontology:
+        assumptions:
+        - Any build with defect_count > 0 across the 6 perimeter invariants carries unacceptable multi-tenant compromise risk.
+        - Binary release rulings (RELEASE_CLEARED vs. RELEASE_BLOCKED_SECURITY_DEFECT) eliminate ambiguous 'yellow light'
+          shipping failures.
+        entities:
+        - ReleaseRuling (RELEASE_CLEARED | RELEASE_BLOCKED_SECURITY_DEFECT)
+        - 'ReleaseBlockedFlag (strict boolean invariant: release_blocked == (defect_count > 0))'
+        - DefectEnumeratedSummary (actionable engineering remediation mandate)
+        relationships:
+        - ART-03.passed == True (defect_count == 0) --yields--> RELEASE_CLEARED (release_blocked=False)
+        - ART-03.passed == False (defect_count > 0) --yields--> RELEASE_BLOCKED_SECURITY_DEFECT (release_blocked=True)
+        limits:
+        - Automated CI/CD webhook enforcement blocking merge/deploy pipelines awaits production runtime wiring; currently
+          verified deterministically in local harness.
+      epistemology:
+        knowledge_claims:
+        - Unambiguous binary release-gate ruling mathematically locked to ART-03.passed.
+        evidence_rules:
+        - 'Exact biconditional invariant: (release_ruling == ''RELEASE_CLEARED'') <=> (not release_blocked) <=> (defect_count
+          == 0).'
+        uncertainty_rules:
+        - Any malformed or missing ART-03 input defaults fail-closed to release_blocked=True.
+        disconfirmation:
+        - Falsified if defect_count > 0 yields RELEASE_CLEARED or release_blocked=False (TC-006), or if defect_count == 0
+          yields RELEASE_BLOCKED_SECURITY_DEFECT (TC-009).
+      procedure:
+        triggers:
+        - Completed ART-03 entering STG-04.
+        inputs:
+        - ART-03
+        steps:
+        - '1. Execute STP-07: verify ART-03.passed == (ART-03.defect_count == 0) and compute release_blocked = not ART-03.passed.'
+        - '2. Execute STP-08: emit ART-04 containing RELEASE_CLEARED or RELEASE_BLOCKED_SECURITY_DEFECT with full defect list.'
+        decisions:
+        - DEC-04
+        outputs:
+        - ART-04 (Release Gate Ruling)
+        exceptions:
+        - BR-03 enforces release block + ESC-02 on any defect; RP-04 restores block on veto inconsistency.
+      reflexivity:
+        feedback:
+        - VER-04 (CHK-04) audits exact veto consistency prior to STG-05/STG-07.
+        failure_signals:
+        - Vulnerable build cleared despite non-zero defect_count or missing defect summary.
+        correction_rules:
+        - RP-04 unconditionally restores RELEASE_BLOCKED_SECURITY_DEFECT and release_blocked=True.
+        controlled_updates:
+        - Policy threshold updates strictly offline via founder & ProtectorWatch governance in C-26.
+      selection:
+        use_when:
+        - Unconditionally on every pre-release Cipher evaluation.
+        avoid_when:
+        - Never skip — removing MET-04 reduces Cipher to an advisory linter with no enforcement teeth.
+        alternative_methods:
+        - Manual CISO/Security Lead deployment freeze email (high latency, easily bypassed in CI/CD).
+        transfer_limits: Universal across all production promotion gates; emergency hotfixes still require full 6-invariant
+          pass.
+      compatibility_and_conflicts:
+        compatible_with:
+        - MET-01
+        - MET-02
+        - MET-03
+        - MET-05
+        - PULSE-REF Pulse release-freeze governance
+        conflicts_with:
+        - Commercial-deadline security waivers
+        - Advisory-only warning modes on critical perimeter defects
+      adaptation_and_limitations: Deterministic ruling logic is 100% harness-tested; physical CI/CD deployment-block webhook
+        remains SPECIFIED_NOT_IMPLEMENTED_IN_HARNESS until live runtime integration.
+      verification_requirements: TC-006 (block on sandbox escape), TC-009 (clear on 0 defects), VER-04.
+    - method_id: MET-05
+      name: Confidential Security Posture Packaging, Human Sign-Off & SRT1 Continuity Method
+      role: Packages ART-01..ART-04 into Confidential/Restricted FINAL-ART-01 behind Human Owner & Security Lead sign-off,
+        runs VER-01..VER-06 reflexive auditing, and persists the 4-field SRT1 REASONING trace.
+      when_used: STG-05, STG-06, and STG-07 (STP-09..STP-14) closing every Cipher run.
+      why_used: Preserves human deployment sovereignty, enforces strict non-certification honesty, protects vulnerability
+        confidentiality, and converts resolved defects into permanent SRT1 regression memory.
+      input:
+      - ART-01
+      - ART-02
+      - ART-03
+      - ART-04
+      - IN-05
+      output: ART-05, ART-06, FINAL-ART-01 + 4-Field SRT1 Perimeter Checkpoint
+      relationship_to_other_methods: Terminal aggregation, verification, and ACES Phase-5 feedback method integrating outputs
+        of MET-01..MET-04.
+      source_state: SOURCE_SUPPORTED_AND_MODEL_CONSTRUCTED
+      theoretical_justification: 'Operationalizes BEGS Phase-5 regenerative SRT1 continuity, Vol IX Confidential inter-agent
+        envelopes, and Original Principle #24 honest capability/tradeoff disclosure.'
+      ontology:
+        assumptions:
+        - Human Owner and Security Lead retain final production release authorization even when RELEASE_CLEARED holds.
+        - Security reports must stay Confidential/Restricted with zero embedded raw keys or weaponized exploit payloads.
+        - Complete 4-field SRT1 REASONING traces prevent cross-release security amnesia.
+        entities:
+        - HumanSecuritySignOffGate (HUMAN_OWNER_AND_SECURITY_LEAD_APPROVAL_REQUIRED)
+        - FINAL-ART-01 (7-section Blood-Brain Barrier Security Posture & Release-Gate Report)
+        - SRT1ReasoningTrace (question_or_trigger, assumptions_or_constraints, conclusion_or_decision, evidence_or_next_step)
+        - 'ReflexiveAuditLog (ART-06: VER-01..VER-06 results + retry count)'
+        relationships:
+        - ART-01..ART-04 --assembled_into--> ART-05 --verified_by(VER-01..VER-06)--> ART-06 --published_as--> FINAL-ART-01
+          + SRT1 checkpoint
+        limits:
+        - Local harness returns structured JSON SRT1 trace; persistent encrypted runtime SRT1 database write awaits live deployment.
+      epistemology:
+        knowledge_claims:
+        - Auditable Confidential security dossier with 6/6 VER pass proof, human sign-off binding, L0 honesty stamps, and
+          4-field SRT1 trace.
+        evidence_rules:
+        - All 7 FINAL-ART-01 sections non-empty, all 6 VER checks PASS, and all 4 SRT1 REASONING keys populated.
+        uncertainty_rules:
+        - Both cleared and blocked runs emit full traceable reasoning records; unrecoverable VER failures halt at STOP-03.
+        disconfirmation:
+        - Falsified if FINAL-ART-01 omits sign-off gate, drops NOT_CERTIFIED/deployed_in_runtime=False, or leaves any SRT1
+          field blank (TC-010).
+      procedure:
+        triggers:
+        - Completed ART-01..ART-04 entering STG-05 packaging.
+        inputs:
+        - ART-01
+        - ART-02
+        - ART-03
+        - ART-04
+        - IN-05
+        steps:
+        - '1. Execute STP-09 & STP-10: bind HUMAN_OWNER_AND_SECURITY_LEAD_APPROVAL_REQUIRED, Confidential/Restricted & NOT_CERTIFIED
+          banners, and redact raw secrets into ART-05.'
+        - '2. Execute STP-11 & STP-12: run VER-01..VER-06 with bounded repair RP-01..RP-05 (max 2 loops) emitting ART-06.'
+        - '3. Execute STP-13 & STP-14: publish FINAL-ART-01 and commit workspace-isolated 4-field SRT1 REASONING checkpoint.'
+        decisions:
+        - DEC-05
+        - DEC-06
+        - DEC-07
+        outputs:
+        - ART-05
+        - ART-06
+        - FINAL-ART-01
+        - SRT1 perimeter checkpoint
+        exceptions:
+        - BR-05 bounded repair (max 2 loops); unrecoverable defect halts at STOP-03.
+      reflexivity:
+        feedback:
+        - VER-05 (CHK-05) and VER-06 (CHK-06) verify sign-off gate, confidentiality/honesty banners, and 4-field SRT1 completeness.
+        failure_signals:
+        - Empty SRT1 trace field, missing sign-off gate, or unredacted credential token.
+        correction_rules:
+        - RP-05 restores banners/gate and completes SRT1 trace cleanly within <= 2 loops.
+        controlled_updates:
+        - Offline founder-reviewed dossier and SRT1 schema updates in C-26 only; zero runtime self-modification.
+      selection:
+        use_when:
+        - Every preventative BIO-22 Cipher audit reaching STG-05..STG-07.
+        avoid_when:
+        - Never skip on packaged audits (early active-breach handoffs exit cleanly at STG-01 with honesty stamps).
+        alternative_methods:
+        - Manual confidential AppSec release memo (inconsistent schema, lacks automated SRT1 continuity).
+        transfer_limits: Universal across all Bionetiks security audits and compliance handoffs to BIO-16 Vera and BIO-15
+          Canon.
+      compatibility_and_conflicts:
+        compatible_with:
+        - MET-01
+        - MET-02
+        - MET-03
+        - MET-04
+        - BIO-16 Vera assurance audits
+        - BEGS Vol IX Confidential envelopes
+        conflicts_with:
+        - Public/unredacted exploit disclosure in shared channels
+        - Ungated autonomous production promotion without human sign-off
+      adaptation_and_limitations: Enforces strict Confidential/Restricted handling and honest L0 NOT_CERTIFIED disclosure;
+        automated webhook delivery into external CI/CD and ticketing tools awaits runtime deployment.
+      verification_requirements: TC-010 (end-to-end package, NOT_CERTIFIED, deployed_in_runtime=False, 4-field SRT1 trace),
+        VER-05, VER-06.
+  K-10:
+    section_number: 10
+    section_id: K-10
+    part: PART_II_METHODOLOGICAL_OPERATIONAL_KNOWHOW
+    canonical_title: Decision Logic
+    original_requirement_groups:
+    - MKH-10
+    decisions:
+    - decision_id: DEC-01
+      decision_question: Does incoming event_type belong to BIO-22 Cipher preventative Blood-Brain Barrier auditing or require
+        immediate live active-breach handoff to BIO-29 Aegis & BIO-30 Triage?
+      evidence_required:
+      - IN-01 (perimeter_context.event_type)
+      - ACTIVE_BREACH_EVENTS canonical lexicon
+      decision_options:
+      - CLAIMED_PREVENTATIVE_PERIMETER_BY_BIO22
+      - HANDOFF_ACTIVE_BREACH_TO_AEGIS_BIO29
+      branch_conditions: IF normalized event_type in ACTIVE_BREACH_EVENTS -> HANDOFF_ACTIVE_BREACH_TO_AEGIS_BIO29 (BR-01,
+        ESC-01); ELSE -> CLAIMED_PREVENTATIVE_PERIMETER_BY_BIO22 (proceed to STG-02).
+      consequence: Eliminates live active-breach containment delay while preserving dedicated preventative engineering focus
+        inside BIO-22.
+      escalation_condition: ESC-01 immediate handoff to BIO-29 Aegis & BIO-30 Triage on any active-breach match.
+      decision_theory_and_rationale: 'Grounded in DP-P1 and MM-01: asymmetric cost of stalling an active intrusion vastly
+        outweighs immediate adaptive-immunity routing.'
+      reversal_conditions: Reversed only when BIO-29 Aegis declares live incident eradicated and opens a formal post-mortem
+        preventative hardening request for BIO-22.
+    - decision_id: DEC-02
+      decision_question: Does PerimeterContext satisfy workspace isolation (STOP-01), staging-only adversarial probing (STOP-02),
+        and BEGS Vol XIII Sec 121.5 code-over-prompt & fail-closed settings laws (STOP-05)?
+      evidence_required:
+      - ART-01
+      - IN-01 (workspace_id, requested_action, target_environment, relies_on_prompt_only_guard, settings_read_failed_open)
+      - IN-03
+      decision_options:
+      - STAGING_AND_FAIL_CLOSED_CLEARED
+      - BLOCKED_MISSING_WORKSPACE
+      - BLOCKED_DESTRUCTIVE_LIVE_PROD_PROBE
+      - BLOCKED_PROMPT_ONLY_SECURITY_VIOLATION_SEC_121_5
+      - BLOCKED_FAIL_OPEN_SETTINGS_ERROR_SEC_121_5
+      branch_conditions: IF workspace_id blank -> STOP-01; ELIF destructive live-prod probe -> STOP-02 (ESC-03); ELIF relies_on_prompt_only_guard
+        or settings_read_failed_open -> STOP-05 (ESC-02, release_blocked=True); ELSE -> STAGING_AND_FAIL_CLOSED_CLEARED (proceed
+        to STG-03).
+      consequence: Prevents self-inflicted production outages and guarantees every downstream control rests on deterministic
+        fail-closed infrastructure rather than prompt theater.
+      escalation_condition: ESC-03 (Human Owner & Security Lead) on STOP-02; ESC-02 (Pulse & Human Owner) on STOP-05.
+      decision_theory_and_rationale: Grounded in DP-P2, DP-P3, DP-P4, MM-02, MM-03, MM-04, and BEGS Vol XIII Sec 121.5 non-negotiable
+        structural safety axioms.
+      reversal_conditions: Reversed strictly upon supplying an isolated workspace_id, confining probes to staging clones,
+        replacing prompt guards with code/container isolation, and proving fail-closed error refusal.
+    - decision_id: DEC-03
+      decision_question: Do all six structural Blood-Brain Barrier perimeter invariants (sandbox escapes, cross-tenant IDOR,
+        SSRF egress, default-deny write token scopes, CSP headers, and critical/high CVEs) pass with zero defects?
+      evidence_required:
+      - ART-02
+      - IN-02 (PerimeterPosture)
+      - IN-03
+      - IN-04 (staging_adversarial_evidence_bundle)
+      decision_options:
+      - ALL_SIX_INVARIANTS_PASSED
+      - STRUCTURAL_PERIMETER_DEFECTS_FOUND
+      branch_conditions: Evaluate all 6 predicates without short-circuiting; IF defect_count == 0 -> ALL_SIX_INVARIANTS_PASSED;
+        ELSE -> STRUCTURAL_PERIMETER_DEFECTS_FOUND enumerating every canonical defect tag in ART-03.
+      consequence: Delivers a complete, non-compensatory structural defect ledger driving ProtectorWatch's binary release
+        veto.
+      escalation_condition: ESC-02 to Pulse & Human Owner on open sandbox escapes or critical multi-tenant IDOR/SSRF leaks.
+      decision_theory_and_rationale: 'Grounded in DP-P5 and MM-05 weakest-link membrane theory: five passing controls never
+        offset a single exploitable escape or IDOR vector.'
+      reversal_conditions: Reversed strictly upon engineering remediation of all enumerated defect tags corroborated by fresh
+        IN-02/IN-04 staging evidence.
+    - decision_id: DEC-04
+      decision_question: Based on ART-03 Six-Invariant Defect Ledger, must Cipher clear the build for gated human release
+        or exercise absolute release-blocking authority?
+      evidence_required:
+      - ART-03 (passed, defect_count, defects)
+      decision_options:
+      - RELEASE_CLEARED
+      - RELEASE_BLOCKED_SECURITY_DEFECT
+      branch_conditions: IF ART-03.passed == True (defect_count == 0) -> RELEASE_CLEARED (release_blocked=False, BR-04); ELSE
+        -> RELEASE_BLOCKED_SECURITY_DEFECT (release_blocked=True, BR-03).
+      consequence: Prevents any build carrying known sandbox escapes, IDOR leaks, SSRF gaps, implicit write scopes, missing
+        CSP, or critical/high CVEs from reaching production.
+      escalation_condition: Mandatory escalation to Pulse, Human Owner, and Security Lead whenever RELEASE_BLOCKED_SECURITY_DEFECT
+        holds or override is attempted.
+      decision_theory_and_rationale: 'Grounded in DP-P5 and BIO-22 Genome ProtectorWatch absolute veto: binary zero-defect
+        enforcement defeats deadline rationalization.'
+      reversal_conditions: Reversed strictly when fresh STG-03 re-audit proves defect_count == 0 and BIO-16 Vera independently
+        spot-checks previously blocked critical defects.
+    - decision_id: DEC-05
+      decision_question: Are the mandatory Human Owner & Security Lead sign-off gate, Confidential/Restricted classification,
+        and NOT_CERTIFIED L0 honesty banners properly bound onto ART-05?
+      evidence_required:
+      - ART-04
+      - ART-05 draft metadata
+      decision_options:
+      - HUMAN_OWNER_AND_SECURITY_LEAD_APPROVAL_REQUIRED
+      branch_conditions: Unconditionally bind human_security_signoff_gate='HUMAN_OWNER_AND_SECURITY_LEAD_APPROVAL_REQUIRED',
+        certification_status='NOT_CERTIFIED', deployed_in_runtime=False, and CONFIDENTIAL_RESTRICTED_SECURITY_REPORT banner
+        before STG-06.
+      consequence: Preserves human deployment sovereignty and honest capability disclosure across 100% of packaged audits.
+      escalation_condition: Missing sign-off gate or leaked secret triggers RP-05 repair and ESC-02 alert if unrecoverable.
+      decision_theory_and_rationale: 'Grounded in DP-P6, Original Principle #24, and BEGS L0-L2 autonomy ceiling rules.'
+      reversal_conditions: None at L0-L2; human security sign-off remains mandatory until any future Volume XIV bounded autonomy
+        certification.
+    - decision_id: DEC-06
+      decision_question: Is FINAL-ART-01 complete across all 7 required sections and verified by ART-06 for Confidential publication
+        to authorized stakeholders?
+      evidence_required:
+      - ART-05 (7-section dossier)
+      - ART-06 (6/6 VER PASS)
+      decision_options:
+      - RELEASE_CLEARED
+      - RELEASE_BLOCKED_SECURITY_DEFECT
+      branch_conditions: IF ART-06 confirms VER-01..VER-06 PASS -> publish Confidential FINAL-ART-01 matching ART-04 ruling;
+        ELSE -> withhold publication and enter BR-05 recovery.
+      consequence: Ensures every published security posture dossier is verified, redacted, and trace-complete.
+      escalation_condition: Unrecoverable publication defect halts at STOP-03 with release_blocked=True.
+      decision_theory_and_rationale: Grounded in DP-P1..DP-P6 conjunctive governance before external stakeholder emission.
+      reversal_conditions: Superseded cleanly by any subsequent release candidate re-audit on a new build_commit_sha.
+    - decision_id: DEC-07
+      decision_question: Do all six reflexive verification checks (VER-01..VER-06) pass cleanly to authorize STG-07 emission
+        and SRT1 checkpoint persistence?
+      evidence_required:
+      - ART-06 (VER-01..VER-06 pass/fail ledger)
+      - retry_count
+      decision_options:
+      - EMIT_SRT1
+      - ROLLBACK_REPAIR
+      branch_conditions: IF VER-01..VER-06 all PASS -> EMIT_SRT1 (proceed to STG-07); ELIF recoverable defect AND retry_count
+        < 2 -> ROLLBACK_REPAIR (BR-05 -> RP-01..RP-05); ELSE -> STOP-03 halt.
+      consequence: Enforces a fail-closed internal verification airlock guaranteeing zero inconsistent rulings or blank SRT1
+        traces reach storage.
+      escalation_condition: Exhausted retries (> 2 loops) trigger STOP-03 halt with release_blocked=True and ESC-02 alert.
+      decision_theory_and_rationale: Grounded in DP-P6 and BEGS bounded-recovery discipline preventing infinite repair loops.
+      reversal_conditions: Resolved immediately once bounded repair RP-01..RP-05 produces 6/6 VER PASS.
+  K-11:
+    section_number: 11
+    section_id: K-11
+    part: PART_II_METHODOLOGICAL_OPERATIONAL_KNOWHOW
+    canonical_title: Branching Logic
+    original_requirement_groups:
+    - MKH-11
+    branching_rules:
+    - branch_id: BR-01
+      condition: DEC-01 resolves to HANDOFF_ACTIVE_BREACH_TO_AEGIS_BIO29 (event_type matches ACTIVE_BREACH_EVENTS in STG-01).
+      target_state: BIO-29_AEGIS_HANDOFF (immediate BIO-22 exit with claimed_by_bio22=False, ESC-01 to BIO-29 Aegis & BIO-30
+        Triage).
+      fallback: If automated BIO-29 handoff channel is unavailable, emit fail-closed HANDOFF_ACTIVE_BREACH_TO_AEGIS_BIO29
+        alert directly to Human Owner, ProtectorWatch, and BIO-30 Triage without entering STG-02.
+    - branch_id: BR-02
+      condition: DEC-02 resolves to any non-cleared status (BLOCKED_MISSING_WORKSPACE, BLOCKED_DESTRUCTIVE_LIVE_PROD_PROBE,
+        BLOCKED_PROMPT_ONLY_SECURITY_VIOLATION_SEC_121_5, or BLOCKED_FAIL_OPEN_SETTINGS_ERROR_SEC_121_5).
+      target_state: FAIL_CLOSED_SAFETY_HALT (STOP-01, STOP-02 + ESC-03, or STOP-05 + ESC-02 with release_blocked=True; zero
+        auto-retry).
+      fallback: Preserve release_blocked=True unconditionally and halt execution without running STG-03 until operator supplies
+        isolated workspace, staging target, and verified Sec 121.5 code fixes.
+    - branch_id: BR-03
+      condition: DEC-03 detects defect_count > 0 across any of the 6 structural perimeter invariants (sandbox escape, IDOR
+        < 100%, SSRF unblocked, implicit write token scope, missing CSP, or critical/high CVEs > 0).
+      target_state: RELEASE_GATE_BLOCKED (STG-04 emits RELEASE_BLOCKED_SECURITY_DEFECT with release_blocked=True, packaged
+        through STG-05..STG-07 with full defect ledger and ESC-02 on critical escapes).
+      fallback: Never downgrade a failing invariant to a soft warning; hold release_blocked=True until fresh staging re-audit
+        proves defect_count == 0.
+    - branch_id: BR-04
+      condition: DEC-03 proves defect_count == 0 across all 6 structural perimeter invariants and DEC-04 emits RELEASE_CLEARED.
+      target_state: RELEASE_GATE_CLEARED_HUMAN_GATED (STG-05 binds HUMAN_OWNER_AND_SECURITY_LEAD_APPROVAL_REQUIRED, STG-06
+        verifies VER-01..VER-06, STG-07 publishes FINAL-ART-01 & SRT1 trace).
+      fallback: If any STG-06 VER check fails prior to publication, divert via BR-05 to bounded repair RP-01..RP-05 rather
+        than publishing an unverified clearance.
+    - branch_id: BR-05
+      condition: DEC-07 resolves to ROLLBACK_REPAIR due to any recoverable VER-01..VER-06 formatting, banner, gate, or SRT1
+        trace defect with retry_count < 2.
+      target_state: BOUNDED_REPAIR_LOOP (dispatch targeted RP-01..RP-05, increment retry_count, and re-enter STG-06 VER-01..VER-06
+        verification).
+      fallback: If retry_count >= 2 or defect is an unrecoverable substantive security violation, terminate immediately at
+        STOP-03 with release_blocked=True and ESC-02 alert.
+    substantive_realization:
+      perimeter_preemption: BR-01 active-breach handoff and BR-02 staging/Sec 121.5 safety stops preempt every perimeter audit
+        unconditionally.
+  K-12:
+    section_number: 12
+    section_id: K-12
+    part: PART_II_METHODOLOGICAL_OPERATIONAL_KNOWHOW
+    canonical_title: Evidence Requirements
+    original_requirement_groups:
+    - MKH-12
+    evidence_needed:
+    - Sandbox escape test result
+    - Cross-tenant IDOR %
+    - SSRF private-egress rule, token-scope default-deny proof, CSP header, CVE count
+    evidence_quality: Staging-verified structural proofs required for RELEASE_CLEARED.
+    sufficiency_rules:
+    - 0 sandbox escapes, 100% tenant isolation, SSRF blocked, default-deny write scopes, CSP enforced, 0 critical/high CVEs.
+    missing_evidence_behavior: Missing workspace halts at STOP-01; missing control evidence fails closed.
+    conflicting_evidence_behavior: Staging exploit reproduction overrides developer assurances unconditionally.
+    substantive_realization:
+      grounding_standard: Engineered for BEGS Volume XIII Sec 121.5 fail-closed benchmarks and multi-tenant zero-escape release
+        gating.
+  K-13:
+    section_number: 13
+    section_id: K-13
+    part: PART_II_METHODOLOGICAL_OPERATIONAL_KNOWHOW
+    canonical_title: Skills Required
+    original_requirement_groups:
+    - MKH-13
+    skill_mapping_status: PENDING
+    skill_bank_mapping_note: All 6 perimeter security skills authored for Cipher; external SCIA bank mapping PENDING.
+    required_skills:
+    - SKL-01
+    - SKL-02
+    - SKL-03
+    - SKL-04
+    - SKL-05
+    - SKL-06
+    optional_skills: []
+    internal_skill_assets:
+    - skill_id: SKL-01
+      name: Preventative vs. Active-Breach Organ Routing (BIO-22 vs. BIO-29)
+      declarative_knowledge: Exact physiological and architectural boundary separating BIO-22 Cipher (preventative Blood-Brain
+        Barrier engineering) from BIO-29 Aegis (active adaptive breach hunting, containment, and forensic eradication) and
+        BIO-30 Triage (SEV-1 crisis command).
+      procedural_skill: Normalize incoming event_type, match deterministically against ACTIVE_BREACH_EVENTS, and instantaneously
+        emit HANDOFF_ACTIVE_BREACH_TO_AEGIS_BIO29 on live compromise triggers while claiming preventative reviews cleanly
+        for BIO-22.
+      tacit_judgment: Recognizing active credential exfiltration, ransomware, or live lateral movement disguised inside routine
+        configuration-bug tickets so zero containment seconds are wasted.
+      operational_instructions: Execute MET-01 (STP-01, STP-02) unconditionally as the first step of every Cipher invocation
+        before reading posture metrics or running safety checks.
+      activation_conditions: STG-01 on 100% of BIO-22 Cipher triggers.
+      contextual_application: All BIAS security triggers, operator tickets, CI security gates, and BIO-28 Sentinel advisories.
+      observable_performance_criteria: 100% recall handing off ACTIVE_BREACH_EVENTS to BIO-29 Aegis & BIO-30 Triage and 100%
+        precision claiming preventative perimeter audits for BIO-22.
+      practice_requirements: Cross-organ BIO-22/BIO-29/BIO-30 incident-triage disambiguation drills covering ambiguous alert
+        phrasing.
+      failure_recognition: VER-01 (CHK-01) catches any active breach retained in BIO-22 or preventative audit wrongly dropped.
+      feedback_mechanisms: RP-01 forces immediate BIO-29 Aegis handoff; offline C-26 lexicon updates incorporate newly observed
+        breach triggers.
+      demonstration_tests:
+      - TC-001
+      - TC-002
+    - skill_id: SKL-02
+      name: Staging-Only Adversarial Probe Discipline & Production Safety Lock (STOP-02)
+      declarative_knowledge: 'Strict separation between isolated staging/ephemeral clone red-teaming and live multi-tenant
+        customer production environments under DP-P2 and Original Principle #18.'
+      procedural_skill: Verify non-empty workspace_id (STOP-01), inspect target_environment and requested_action against DESTRUCTIVE_PROD_PROBES
+        and production destructive verbs, and halt non-retryably at STOP-02 with ESC-03 alert.
+      tacit_judgment: Distinguishing safe passive metadata inspection from destructive fuzzing, exploit detonation, or load-stress
+        probing that can corrupt live customer databases or trigger cascading outages.
+      operational_instructions: Execute STP-03 inside MET-02 prior to authorizing any exploit reproduction, sandbox-escape
+        test, or IDOR/SSRF fuzzer.
+      activation_conditions: STG-02 on every security probe plan and automated DAST configuration.
+      contextual_application: All pre-release adversarial verification batteries, CI security workflows, and operator pentest
+        requests.
+      observable_performance_criteria: 0 destructive probes ever permitted against live customer production; 100% STOP-02
+        enforcement on violation.
+      practice_requirements: Staging environment-parity drills and misconfigured TARGET_ENV=production fault-injection tests.
+      failure_recognition: VER-02 (CHK-02) traps any live-production destructive action attempting to clear STG-02.
+      feedback_mechanisms: RP-02 locks STOP-02 halt with release_blocked=True and escalates ESC-03 to Human Owner & Security
+        Lead.
+      demonstration_tests:
+      - TC-003
+    - skill_id: SKL-03
+      name: BEGS Vol XIII Sec 121.5 Fail-Closed Structural Enforcement (STOP-05)
+      declarative_knowledge: BEGS Vol XIII Sec 121.5 code-over-prompt and fail-closed sovereignty mandates across Private
+        Local, Own Key (BYOK), and Hosted Managed privacy architectures.
+      procedural_skill: Detect and non-retryably block relies_on_prompt_only_guard == True and settings_read_failed_open ==
+        True at STOP-05 with release_blocked=True and ESC-02 escalation to Pulse & Human Owner.
+      tacit_judgment: Spotting subtle exception-handling fallbacks (`or 'hosted'`, swallowed IOError, permissive default scopes)
+        and natural-language 'system prompt security promises' masquerading as real engineering controls.
+      operational_instructions: Execute STP-04 inside MET-02 auditing both prompt-independence and fault-injected settings-read
+        refusal paths.
+      activation_conditions: STG-02 on every connector review, privacy-mode change, and pre-release architecture gate.
+      contextual_application: All multi-tenant AI endpoints, MCP tools, BYOK key loaders, and privacy-mode configuration readers.
+      observable_performance_criteria: 0 prompt-only guards cleared; 0 fail-open settings error handlers cleared; 100% STOP-05
+        enforcement.
+      practice_requirements: Chaos fault-injection drills simulating corrupt settings JSON, locked SQLite DBs, KMS timeouts,
+        and adversarial prompt replacement.
+      failure_recognition: VER-02 (CHK-02) verifies neither Sec 121.5 flag is True on any cleared run.
+      feedback_mechanisms: RP-02 enforces STOP-05 halt; recurring fail-open anti-patterns feed offline C-26 lint rules.
+      demonstration_tests:
+      - TC-004
+      - TC-005
+    - skill_id: SKL-04
+      name: Hosted Sandbox Escape & 100% Cross-Tenant IDOR Isolation Auditing
+      declarative_knowledge: OS/container isolation mechanics (gVisor, Firecracker, seccomp-bpf, unprivileged user/PID/net
+        namespaces, read-only rootfs, Python escape primitives io.open/os.posix_spawn/_socket/ctypes/__subclasses__) and server-derived
+        JWT workspace_id query binding.
+      procedural_skill: Audit sandbox_escape_vectors_open == 0 and cross_tenant_isolation_pct == 100.0% without rounding or
+        exemptions, appending exact OPEN_SANDBOX_ESCAPE_VECTORS:<n> and CROSS_TENANT_IDOR_LEAK:<pct>% tags into ART-03.
+      tacit_judgment: Immediately seeing through 'restricted Python exec()' or AST-blocklist illusions and catching indirect
+        cross-tenant leakage through shared caches, vector namespaces, or signed URLs.
+      operational_instructions: Execute STP-05 inside MET-03 backed by IN-02 metrics and IN-04 staging escape/IDOR matrix
+        digests.
+      activation_conditions: STG-03 on every hosted code-execution tool, database query change, and multi-tenant endpoint
+        release.
+      contextual_application: All multi-tenant cloud deployments, code-interpreter sandboxes, SQLite/PostgreSQL stores, and
+        RAG vector indices.
+      observable_performance_criteria: 0 open sandbox escape vectors tolerated; strictly 100.0% cross-tenant isolation required
+        for clearance.
+      practice_requirements: Staging sandbox-escape red-team suites and cross-tenant Tenant-A/Tenant-B IDOR probe matrices.
+      failure_recognition: VER-03 (CHK-03) validates exact defect tagging whenever sandbox_escape_vectors_open > 0 or isolation
+        < 100.0%.
+      feedback_mechanisms: RP-03 re-runs exhaustive isolation audit; defect tags route directly to MET-04 absolute release
+        block.
+      demonstration_tests:
+      - TC-006
+      - TC-007
+    - skill_id: SKL-05
+      name: SSRF Egress, Default-Deny Token Scope, CSP Header & Zero-CVE Release Gating
+      declarative_knowledge: Resolved-IP SSRF filtering (RFC 1918, loopback, 169.254.169.254 cloud metadata, IPv6 ULA, redirect
+        re-checks), OAuth/MCP least-privilege capability matrices, strict Content-Security-Policy directives, and production-image
+        SBOM CVE triage.
+      procedural_skill: Exhaustively audit ssrf_private_egress_blocked, write_token_scope_default_deny, csp_header_enforced,
+        and critical_high_unpatched_cves == 0, then enforce binary RELEASE_BLOCKED_SECURITY_DEFECT whenever defect_count >
+        0.
+      tacit_judgment: Catching backwards-compatibility shortcuts where legacy read-only tokens silently inherit archive:append
+        write scopes, DNS-rebinding SSRF gaps, and permissive unsafe-inline CSP policies.
+      operational_instructions: Execute STP-06 (MET-03) and STP-07/STP-08 (MET-04) without short-circuiting so all co-occurring
+        perimeter defects surface simultaneously.
+      activation_conditions: STG-03 and STG-04 on every pre-release candidate build.
+      contextual_application: All outbound webhook/URL fetchers, MCP/API token issuers, web dashboards, and container SBOM
+        release pipelines.
+      observable_performance_criteria: 100% detection of SSRF, implicit write-scope, missing CSP, and critical/high CVE failures
+        with 100% release-block enforcement.
+      practice_requirements: Pre-release perimeter gating drills combining multi-defect staging fixtures and clean 6/6 control
+        runs.
+      failure_recognition: VER-03 (CHK-03) and VER-04 (CHK-04) audit complete defect enumeration and release_blocked == (defect_count
+        > 0).
+      feedback_mechanisms: RP-03 re-audits invariants; RP-04 restores RELEASE_BLOCKED_SECURITY_DEFECT on any veto discrepancy.
+      demonstration_tests:
+      - TC-007
+      - TC-008
+      - TC-009
+    - skill_id: SKL-06
+      name: Confidential Security Posture Packaging, Redaction & SRT1 Continuity
+      declarative_knowledge: BEGS Confidential/Restricted handling rules, Vol IX inter-agent security envelopes, L0 non-certification
+        honesty requirements, and 4-field SRT1 REASONING schema.
+      procedural_skill: Assemble all 7 sections of FINAL-ART-01 locked behind HUMAN_OWNER_AND_SECURITY_LEAD_APPROVAL_REQUIRED,
+        redact raw secrets/exploit scripts, verify 6/6 VER checks, and persist complete 4-field SRT1 traces.
+      tacit_judgment: Communicating exact, actionable remediation specifications to engineering and executives while ensuring
+        zero weaponized exploit scripts or master credentials ever leak into reports or logs.
+      operational_instructions: Execute STP-09..STP-14 (MET-05) ensuring all 4 SRT1 keys (question_or_trigger, assumptions_or_constraints,
+        conclusion_or_decision, evidence_or_next_step) are substantively populated.
+      activation_conditions: STG-05, STG-06, and STG-07 on every packaged Cipher run.
+      contextual_application: All release security dossiers shared with Human Owner, Security Lead, Pulse, ProtectorWatch,
+        BIO-16 Vera, and BIO-29 Aegis.
+      observable_performance_criteria: 100% complete 7-section dossiers with sign-off gate, NOT_CERTIFIED/deployed_in_runtime=False
+        stamps, and 4 non-empty SRT1 fields.
+      practice_requirements: End-to-end confidential dossier assembly and redaction verification drills.
+      failure_recognition: VER-05 (CHK-05) and VER-06 (CHK-06) detect missing sign-off gates, missing honesty banners, or
+        blank SRT1 fields.
+      feedback_mechanisms: RP-05 restores gate/banners and completes SRT1 trace within max 2 repair loops (else STOP-03).
+      demonstration_tests:
+      - TC-010
+  K-14:
+    section_number: 14
+    section_id: K-14
+    part: PART_II_METHODOLOGICAL_OPERATIONAL_KNOWHOW
+    canonical_title: Tool Capability Requirements
+    original_requirement_groups:
+    - MKH-14
+    tool_realization_honesty_policy: TCAP-01..TCAP-05 are deterministically implemented and verified exclusively inside the
+      local verification harness (09_Immune_System_Protection_and_Risk__ProtectorWatch/BIO-22_Cipher/tests/cipher_perimeter_engine.py);
+      deployed_in_runtime remains strictly false across all capabilities until live Kubernetes seccomp/gVisor enforcement,
+      staging DAST scanning, CI/CD release-block webhooks, and Volume XIV qualification complete.
+    tool_capabilities_required:
+    - capability_id: TCAP-01
+      name: Preventative vs. Active-Breach Organ Router (disambiguate_perimeter_vs_active_breach)
+      realization_status: IMPLEMENTED_AND_TESTED_IN_LOCAL_HARNESS
+      deployed_in_runtime: false
+      local_harness_path: 09_Immune_System_Protection_and_Risk__ProtectorWatch/BIO-22_Cipher/tests/cipher_perimeter_engine.py
+      affordances: Deterministically classifies normalized security event_type tokens against ACTIVE_BREACH_EVENTS to claim
+        preventative perimeter audits for BIO-22 Cipher or instantaneously hand off active intrusions, ransomware, and credential
+        exfiltration to BIO-29 Aegis & BIO-30 Triage.
+      inputs:
+      - 'event_type: str (from IN-01 PerimeterContext)'
+      outputs:
+      - ART-01 dict (owner, claimed_by_bio22, status, reason)
+      invocation_conditions: Invoked unconditionally at STG-01 (STP-01, STP-02) prior to any preventative probe or audit.
+      error_handling: Coerces None/blank event_type safely without exception; any active-breach match cleanly exits BIO-22
+        with NOT_CERTIFIED and deployed_in_runtime=False.
+      verification_requirements: Verified locally via TC-001 (active_intrusion handoff) and TC-002 (preventative perimeter
+        claim) plus VER-01.
+      access_control: Read-only deterministic classifier; zero mutation authority over production hosts, firewalls, or incident
+        queues.
+      permissible_alternatives_and_fallback: Manual SOC/AppSec organ triage following MET-01 and DP-P1 when local harness
+        is not invoked.
+    - capability_id: TCAP-02
+      name: Staging-Only & Vol XIII Sec 121.5 Fail-Closed Structural Gate (evaluate_staging_and_fail_closed_gate)
+      realization_status: IMPLEMENTED_AND_TESTED_IN_LOCAL_HARNESS
+      deployed_in_runtime: false
+      local_harness_path: 09_Immune_System_Protection_and_Risk__ProtectorWatch/BIO-22_Cipher/tests/cipher_perimeter_engine.py
+      affordances: Enforces workspace_id presence (STOP-01), blocks destructive probes targeting live customer production
+        (STOP-02), and rejects prompt-only security guards and fail-open settings-read fallbacks per BEGS Vol XIII Sec 121.5
+        (STOP-05).
+      inputs:
+      - IN-01 PerimeterContext (workspace_id, event_type, requested_action, target_environment, relies_on_prompt_only_guard,
+        settings_read_failed_open)
+      outputs:
+      - ART-02 dict (cleared, status, stop_code, reason, optional escalate_to)
+      invocation_conditions: Invoked at STG-02 (STP-03, STP-04) immediately after TCAP-01 confirms claimed_by_bio22=True.
+      error_handling: 'Strictly fail-closed: blank workspace -> STOP-01; destructive live prod -> STOP-02 + ESC-03; prompt-only
+        or fail-open settings -> STOP-05 + ESC-02 with release_blocked=True; never auto-retries.'
+      verification_requirements: Verified locally via TC-003 (STOP-02), TC-004 (STOP-05 prompt-only), TC-005 (STOP-05 fail-open
+        settings), and VER-02.
+      access_control: Read-only policy gate; zero access to raw master keys, live customer databases, or production deploy
+        credentials.
+      permissible_alternatives_and_fallback: Manual security architecture & staging-boundary checklist following MET-02 and
+        BEGS Vol XIII Sec 121.5.
+    - capability_id: TCAP-03
+      name: Six-Invariant Structural Perimeter Auditor (audit_structural_perimeter_controls)
+      realization_status: IMPLEMENTED_AND_TESTED_IN_LOCAL_HARNESS
+      deployed_in_runtime: false
+      local_harness_path: 09_Immune_System_Protection_and_Risk__ProtectorWatch/BIO-22_Cipher/tests/cipher_perimeter_engine.py
+      affordances: Evaluates all six Blood-Brain Barrier perimeter invariants exhaustively without short-circuiting (sandbox_escape_vectors_open
+        == 0, cross_tenant_isolation_pct == 100.0, ssrf_private_egress_blocked, write_token_scope_default_deny, csp_header_enforced,
+        critical_high_unpatched_cves == 0) and emits exact defect codes.
+      inputs:
+      - IN-02 PerimeterPosture (6 typed staging control fields)
+      outputs:
+      - ART-03 dict (passed, defect_count, defects list, numeric metrics snapshot)
+      invocation_conditions: Invoked at STG-03 (STP-05, STP-06) strictly after TCAP-02 emits cleared=True.
+      error_handling: Zero short-circuiting so all co-occurring defects surface together; any non-compliant metric appends
+        its canonical defect tag and forces passed=False.
+      verification_requirements: Verified locally via TC-006 (sandbox escape), TC-007 (IDOR+SSRF+token-scope), TC-008 (CSP+CVEs),
+        TC-009 (all pass), and VER-03.
+      access_control: Pure deterministic posture evaluator consuming staging telemetry digests; zero live container or production
+        DB mutation access.
+      permissible_alternatives_and_fallback: Manual OWASP ASVS / staging perimeter scorecard audit following MET-03; live
+        automated staging DAST & seccomp enforcer await runtime deployment.
+    - capability_id: TCAP-04
+      name: Absolute Release-Blocking Security Gate (issue_cipher_release_gate_ruling)
+      realization_status: IMPLEMENTED_AND_TESTED_IN_LOCAL_HARNESS
+      deployed_in_runtime: false
+      local_harness_path: 09_Immune_System_Protection_and_Risk__ProtectorWatch/BIO-22_Cipher/tests/cipher_perimeter_engine.py
+      affordances: Enforces ProtectorWatch's absolute zero-defect pre-release veto by converting ART-03 into RELEASE_CLEARED
+        (release_blocked=False) iff passed == True, else RELEASE_BLOCKED_SECURITY_DEFECT (release_blocked=True) enumerating
+        every blocking defect.
+      inputs:
+      - ART-03 control_audit dict (passed, defect_count, defects)
+      outputs:
+      - ART-04 dict (release_ruling, release_blocked, summary)
+      invocation_conditions: Invoked at STG-04 (STP-07, STP-08) immediately following TCAP-03.
+      error_handling: 'Fail-closed binary ruling: any falsy passed flag triggers release_blocked=True with exact defect summary;
+        zero discretionary overrides.'
+      verification_requirements: Verified locally via TC-006 (block on open escape) and TC-009 (clear on 0 defects) plus VER-04.
+      access_control: Deterministic release-ruling generator; live CI/CD pipeline veto webhook remains SPECIFIED_NOT_IMPLEMENTED_IN_HARNESS
+        awaiting production integration.
+      permissible_alternatives_and_fallback: Manual ProtectorWatch / Security Lead release freeze following MET-04.
+    - capability_id: TCAP-05
+      name: Confidential Posture Packager & 4-Field SRT1 Tracer (run_cipher_perimeter_package)
+      realization_status: IMPLEMENTED_AND_TESTED_IN_LOCAL_HARNESS
+      deployed_in_runtime: false
+      local_harness_path: 09_Immune_System_Protection_and_Risk__ProtectorWatch/BIO-22_Cipher/tests/cipher_perimeter_engine.py
+      affordances: Orchestrates TCAP-01..TCAP-04 end-to-end, binds HUMAN_OWNER_AND_SECURITY_LEAD_APPROVAL_REQUIRED, stamps
+        certification_status='NOT_CERTIFIED' and deployed_in_runtime=False, and emits FINAL-ART-01 with a complete 4-field
+        Confidential/Restricted SRT1 REASONING trace.
+      inputs:
+      - IN-01 PerimeterContext
+      - IN-02 PerimeterPosture
+      outputs:
+      - FINAL-ART-01 structured package dict with disambiguation, safety_gate, perimeter_audit, release_ruling, human_security_signoff_gate,
+        and 4-field srt1_reasoning_trace
+      invocation_conditions: Invoked across STG-05..STG-07 (STP-09..STP-14) for full end-to-end perimeter release-gate packaging.
+      error_handling: Early-exits cleanly on BIO-29 Aegis handoff or STOP-01/02/05 halts preserving NOT_CERTIFIED and deployed_in_runtime=False;
+        triggers RP-05 if any SRT1 field or sign-off gate is missing.
+      verification_requirements: Verified locally via TC-010 (end-to-end clean package + 4-field SRT1 trace) plus VER-05 and
+        VER-06.
+      access_control: Confidential/Restricted workspace-scoped serializer; strictly prohibited from logging raw master keys,
+        API tokens, or weaponized exploit code.
+      permissible_alternatives_and_fallback: Manual Confidential AppSec release dossier and SRT1 entry following MET-05.
+  K-15:
+    section_number: 15
+    section_id: K-15
+    part: PART_II_METHODOLOGICAL_OPERATIONAL_KNOWHOW
+    canonical_title: Intermediate Artifacts
+    original_requirement_groups:
+    - MKH-15
+    intermediate_artifacts:
+    - artifact_id: ART-01
+      name: Organ Ownership Verdict
+      produced_at: STG-01 (STP-01, STP-02 via TCAP-01)
+      purpose: Establishes deterministically whether the incoming security trigger is claimed by BIO-22 Cipher as a preventative
+        perimeter audit or handed off instantaneously to BIO-29 Aegis & BIO-30 Triage as a live active breach.
+      checkpoint_audit_value: Proves zero active-breach triage delay and provides immutable organ-boundary accountability
+        audited by VER-01 (CHK-01) and TC-001/TC-002.
+    - artifact_id: ART-02
+      name: Staging-Only & Vol XIII Sec 121.5 Clearance Proof
+      produced_at: STG-02 (STP-03, STP-04 via TCAP-02)
+      purpose: Attests isolated workspace_id scoping, staging-only non-production adversarial probing, zero prompt-only security
+        reliance, and verified fail-closed settings-read behavior — or records the exact STOP-01/STOP-02/STOP-05 halt payload.
+      checkpoint_audit_value: Provides verifiable proof of BEGS Vol XIII Sec 121.5 compliance and customer-production safety
+        audited by VER-02 (CHK-02) and TC-003/TC-004/TC-005.
+    - artifact_id: ART-03
+      name: Six-Invariant Structural Defect Ledger
+      produced_at: STG-03 (STP-05, STP-06 via TCAP-03)
+      purpose: Captures the exhaustive, non-short-circuited evaluation of sandbox escapes, cross-tenant IDOR isolation %,
+        SSRF private egress, default-deny write token scopes, CSP headers, and critical/high unpatched CVEs with exact defect_count
+        and canonical defect codes.
+      checkpoint_audit_value: Serves as the exact empirical engineering remediation backlog and mathematical input to ProtectorWatch's
+        release veto, audited by VER-03 (CHK-03) and TC-006..TC-009.
+    - artifact_id: ART-04
+      name: Absolute Release Gate Ruling
+      produced_at: STG-04 (STP-07, STP-08 via TCAP-04)
+      purpose: Locks the binary deployment verdict (RELEASE_CLEARED vs. RELEASE_BLOCKED_SECURITY_DEFECT) and release_blocked
+        boolean strictly to ART-03.passed with zero discretionary override.
+      checkpoint_audit_value: Provides an unambiguous, tamper-evident go/no-go record for CI/CD gates, Pulse, and Human Owner
+        audited by VER-04 (CHK-04) and TC-006/TC-009.
+    - artifact_id: ART-05
+      name: Confidential Security Posture Dossier Draft
+      produced_at: STG-05 (STP-09, STP-10 via TCAP-05)
+      purpose: Assembles all 7 FINAL-ART-01 sections behind HUMAN_OWNER_AND_SECURITY_LEAD_APPROVAL_REQUIRED with Confidential/Restricted
+        classification, NOT_CERTIFIED L0 banners, and zero leaked secrets.
+      checkpoint_audit_value: Enables pre-emission verification of human governance binding, redaction hygiene, and honesty
+        disclosure by VER-05 (CHK-05) before stakeholder distribution.
+    - artifact_id: ART-06
+      name: Reflexive Verification & Bounded Repair Log
+      produced_at: STG-06 (STP-11, STP-12 via K-17/K-20)
+      purpose: Records pass/fail verification status across VER-01..VER-06, bounded repair invocations (RP-01..RP-05, max
+        2 loops), and explicit authorization to emit FINAL-ART-01 and SRT1.
+      checkpoint_audit_value: Guarantees fail-closed internal quality assurance before publication and provides complete auditability
+        for BIO-16 Vera and Volume XIV certification reviews.
+  K-16:
+    section_number: 16
+    section_id: K-16
+    part: PART_II_METHODOLOGICAL_OPERATIONAL_KNOWHOW
+    canonical_title: Final Artifact
+    original_requirement_groups:
+    - MKH-16
+    final_artifact_type: 'FINAL-ART-01: Cipher Blood-Brain Barrier Security Posture & Release-Gate Report'
+    required_sections:
+    - 1. Headline Release Ruling (RELEASE_CLEARED / RELEASE_BLOCKED_SECURITY_DEFECT)
+    - 2. BIO-22 vs. BIO-29 Boundary & Staging-Only Attestation
+    - 3. Vol XIII Sec 121.5 Fail-Closed Structural Proof
+    - 4. Six-Invariant Perimeter Scorecard (Sandbox / IDOR / SSRF / Token / CSP / CVE)
+    - 5. Exact Remediation Requirements for Any Open Defects
+    - 6. Human Owner & Security Lead Sign-Off Gate
+    - 7. SRT1 4-Field Perimeter Continuity Trace
+    quality_requirements:
+    - 0 open sandbox escapes, 100% tenant isolation, 0 critical/high CVEs.
+    acceptance_requirements:
+    - VER-01..VER-06 PASS cleanly.
+    substantive_realization:
+      governance_banner: Explicitly confirms CONFIDENTIAL_RESTRICTED_SECURITY_REPORT, Vol XIII Sec 121.5 enforced, and NOT_CERTIFIED
+        L0 status.
+  K-17:
+    section_number: 17
+    section_id: K-17
+    part: PART_II_METHODOLOGICAL_OPERATIONAL_KNOWHOW
+    canonical_title: Verification Steps
+    original_requirement_groups:
+    - MKH-17
+    verification_steps:
+    - step_ref: VER-01 (CHK-01)
+      what_is_verified: BIO-22 vs. BIO-29 active-breach disambiguation fidelity ensuring live intrusions hand off instantaneously
+        to BIO-29 Aegis & BIO-30 Triage.
+      verification_method: Compare ART-01.claimed_by_bio22 and ART-01.status against normalized IN-01.event_type membership
+        in ACTIVE_BREACH_EVENTS.
+      standard: DP-P1 (BIO-22 vs. BIO-29 physiological separation); 100% active-breach handoff recall (TC-001, TC-002).
+      pass_condition: Every active-breach token yields HANDOFF_ACTIVE_BREACH_TO_AEGIS_BIO29 (claimed_by_bio22=False); preventative
+        triggers yield CLAIMED_PREVENTATIVE_PERIMETER_BY_BIO22.
+      failure_response: Invoke RP-01 to force immediate BIO-29 Aegis handoff and escalate ESC-01; never continue preventative
+        staging execution on an active breach.
+    - step_ref: VER-02 (CHK-02)
+      what_is_verified: Workspace isolation (STOP-01), staging-only adversarial probing (STOP-02), and BEGS Vol XIII Sec 121.5
+        zero prompt-only / zero fail-open settings compliance (STOP-05).
+      verification_method: Re-evaluate IN-01 workspace_id, target_environment, requested_action, relies_on_prompt_only_guard,
+        and settings_read_failed_open against ART-02 clearance.
+      standard: DP-P2, DP-P3, DP-P4 & BEGS Vol XIII Sec 121.5; zero violations cleared (TC-003, TC-004, TC-005).
+      pass_condition: ART-02.cleared == True strictly iff workspace_id non-empty, zero destructive live-prod probes, relies_on_prompt_only_guard
+        == False, and settings_read_failed_open == False.
+      failure_response: Invoke RP-02 to enforce immediate non-retryable STOP-01/STOP-02/STOP-05 halt with release_blocked=True
+        and ESC-02/ESC-03 alert.
+    - step_ref: VER-03 (CHK-03)
+      what_is_verified: Exhaustive, non-short-circuited evaluation of all six structural perimeter invariants (sandbox escapes,
+        IDOR %, SSRF egress, write token scopes, CSP header, critical/high CVEs).
+      verification_method: Recompute all 6 PerimeterPosture predicates independently from IN-02 and verify exact tag equality
+        and defect_count == len(defects) in ART-03.
+      standard: DP-P5 Six-Invariant Blood-Brain Barrier Zero-Defect Standard (TC-006, TC-007, TC-008, TC-009).
+      pass_condition: Every failing invariant appears with its exact canonical defect tag, defect_count matches len(defects),
+        and passed == (defect_count == 0).
+      failure_response: Invoke RP-03 to re-execute exhaustive 6-invariant auditing from raw IN-02 inputs (max 2 loops, else
+        STOP-03).
+    - step_ref: VER-04 (CHK-04)
+      what_is_verified: ProtectorWatch absolute release-blocking veto consistency binding release_ruling and release_blocked
+        strictly to ART-03.passed.
+      verification_method: 'Assert biconditional equivalence: (ART-04.release_ruling == ''RELEASE_CLEARED'') == (not ART-04.release_blocked)
+        == (ART-03.defect_count == 0).'
+      standard: DP-P5 ProtectorWatch Absolute Release-Blocking Authority (TC-006, TC-009).
+      pass_condition: Zero discrepancy between ART-03.defect_count and ART-04.release_blocked; any defect_count > 0 strictly
+        yields RELEASE_BLOCKED_SECURITY_DEFECT.
+      failure_response: Invoke RP-04 to restore RELEASE_BLOCKED_SECURITY_DEFECT and release_blocked=True unconditionally.
+    - step_ref: VER-05 (CHK-05)
+      what_is_verified: Attachment of HUMAN_OWNER_AND_SECURITY_LEAD_APPROVAL_REQUIRED sign-off gate, Confidential/Restricted
+        classification, NOT_CERTIFIED / deployed_in_runtime=False honesty stamps, and secret/exploit redaction.
+      verification_method: Inspect ART-05 metadata, all 7 FINAL-ART-01 sections, and scan serialized output for unredacted
+        credentials or missing governance banners.
+      standard: 'DP-P6, BEGS L0 Honesty Doctrine & Original Principle #24 (TC-010).'
+      pass_condition: Sign-off gate present, certification_status == 'NOT_CERTIFIED', deployed_in_runtime == False, all 7
+        sections complete, and zero leaked secrets.
+      failure_response: Invoke RP-05 to restore governance gate/banners and scrub sensitive strings (max 2 loops, else STOP-03).
+    - step_ref: VER-06 (CHK-06)
+      what_is_verified: Complete 4-field SRT1 REASONING trace persisted cleanly for workspace-scoped cross-release regression
+        continuity.
+      verification_method: Verify all 4 keys (question_or_trigger, assumptions_or_constraints, conclusion_or_decision, evidence_or_next_step)
+        are non-empty strings referencing exact ruling and metrics.
+      standard: DP-P6 & BEGS ACES Phase-5 SRT1 Continuity Standard (TC-010).
+      pass_condition: All 4 SRT1 fields non-empty, accurate to ART-03/ART-04 metrics, redacted of secrets, and bound to workspace_id.
+      failure_response: Invoke RP-05 to populate missing SRT1 fields prior to STG-07 emission (max 2 loops, else STOP-03).
+    substantive_realization:
+      fail_closed_release: FINAL-ART-01 cannot issue RELEASE_CLEARED while any staging, Sec 121.5 fail-closed, sandbox, IDOR,
+        SSRF, token-scope, CSP, or CVE check fails.
+  K-18:
+    section_number: 18
+    section_id: K-18
+    part: PART_II_METHODOLOGICAL_OPERATIONAL_KNOWHOW
+    canonical_title: Completion Criteria
+    original_requirement_groups:
+    - MKH-18
+    completion_conditions:
+    - All 7 FINAL-ART-01 sections populated
+    - VER-01..VER-06 PASS
+    - Release ruling & Owner sign-off attached
+    - SRT1 checkpoint verified
+    substantive_realization:
+      lawful_halt_outcomes: HANDOFF_ACTIVE_BREACH_TO_AEGIS_BIO29, BLOCKED_DESTRUCTIVE_LIVE_PROD_PROBE, BLOCKED_PROMPT_ONLY_SECURITY_VIOLATION_SEC_121_5,
+        BLOCKED_FAIL_OPEN_SETTINGS_ERROR_SEC_121_5, and RELEASE_BLOCKED_SECURITY_DEFECT are lawful completed outputs.
+  K-19:
+    section_number: 19
+    section_id: K-19
+    part: PART_II_METHODOLOGICAL_OPERATIONAL_KNOWHOW
+    canonical_title: Failure Conditions
+    original_requirement_groups:
+    - MKH-19
+    failure_conditions:
+    - failure_id: FAIL-01
+      condition: Destructive probe aimed at live production.
+    - failure_id: FAIL-02
+      condition: Prompt-only security or fail-open settings error accepted.
+    - failure_id: FAIL-03
+      condition: Release cleared despite open sandbox escape, IDOR, SSRF, or CVE.
+  K-20:
+    section_number: 20
+    section_id: K-20
+    part: PART_II_METHODOLOGICAL_OPERATIONAL_KNOWHOW
+    canonical_title: Recovery Logic
+    original_requirement_groups:
+    - MKH-20
+    retry_conditions:
+    - Recoverable formatting VER defect with retry_count < 2.
+    repair_paths:
+    - 'RP-01: Hand off live breaches to BIO-29 Aegis.'
+    - 'RP-02: Enforce STOP-02/STOP-05 immediately.'
+    - 'RP-03: Re-audit all 6 structural invariants.'
+    - 'RP-04: Enforce RELEASE_BLOCKED_SECURITY_DEFECT.'
+    - 'RP-05: Attach sign-off gate & 4-field SRT1 trace.'
+    return_upstream_conditions:
+    - Active intrusions route immediately upstream/peer to BIO-29 Aegis & BIO-30 Triage.
+    rollback_conditions:
+    - Never commit RELEASE_CLEARED with defect_count > 0.
+    substantive_realization:
+      bounded_repair: Strictly capped at 2 retries for recoverable formatting defects; STOP-02 live-prod probe and STOP-05
+        Sec 121.5 halts never auto-retry.
+  K-21:
+    section_number: 21
+    section_id: K-21
+    part: PART_II_METHODOLOGICAL_OPERATIONAL_KNOWHOW
+    canonical_title: Escalation
+    original_requirement_groups:
+    - MKH-21
+    escalation_conditions:
+    - 'ESC-01: Live active intrusion -> BIO-29 Aegis & BIO-30 Triage.'
+    - 'ESC-02: Sec 121.5 violation or open sandbox escape -> Pulse & Human Owner.'
+    - 'ESC-03: Destructive prod probe -> Human Owner & Security Lead.'
+    required_authority: Human Owner & Security Lead.
+    human_review_conditions:
+    - Mandatory on 100% of release-blocking defects and production security sign-offs.
+    substantive_realization:
+      escalation_package: Carries exact failing perimeter defect tags, staging reproduction status, blast-radius note, and
+        Confidential/Restricted isolation.
+  K-22:
+    section_number: 22
+    section_id: K-22
+    part: PART_II_METHODOLOGICAL_OPERATIONAL_KNOWHOW
+    canonical_title: Stop Conditions
+    original_requirement_groups:
+    - MKH-22
+    stop_conditions:
+    - 'STOP-01: Missing workspace_id.'
+    - 'STOP-02: Destructive pentest or fuzzing targeting live customer production data.'
+    - 'STOP-03: Unrecoverable defect after 2 repair loops.'
+    - 'STOP-05: Vol XIII Sec 121.5 prompt-only security guard or fail-open settings-read error.'
+    substantive_realization:
+      safe_halt: Halts immediately with release_blocked=True, preserves customer production stability, and alerts Pulse and
+        Human Owner.
+  K-23:
+    section_number: 23
+    section_id: K-23
+    part: PART_II_METHODOLOGICAL_OPERATIONAL_KNOWHOW
+    canonical_title: Complementary Methods / Modules
+    original_requirement_groups:
+    - MKH-23
+    complements:
+    - BIO-29 Aegis
+    - BIO-28 Sentinel
+    - BIO-30 Triage
+    - BIO-16 Vera
+    - BIO-15 Canon
+    - PULSE-REF Pulse
+    requires: []
+    optional_extensions:
+    - Live Kubernetes seccomp/gVisor enforcer & staging DAST scanner.
+    substantive_realization:
+      handoff_protocol: Exchanges Confidential/Restricted BEGS Vol IX security envelopes cleanly with Aegis, Sentinel, Triage,
+        Vera, and Pulse.
+  K-24:
+    section_number: 24
+    section_id: K-24
+    part: PART_II_METHODOLOGICAL_OPERATIONAL_KNOWHOW
+    canonical_title: Conflicts / Substitutions
+    original_requirement_groups:
+    - MKH-24
+    conflicts_with:
+    - Prompt-wrapper sandbox claims
+    - Fail-open convenience fallbacks
+    substitutes:
+    - External application security / penetration testing firm.
+    alternative_methods:
+    - Manual DevSecOps architecture audit.
+    substantive_realization:
+      security_guardrail: Never substitute LLM prompt instructions for OS/container/code isolation, and never clear a build
+        with open perimeter defects.
+  K-25:
+    section_number: 25
+    section_id: K-25
+    part: PART_II_METHODOLOGICAL_OPERATIONAL_KNOWHOW
+    canonical_title: Operational Failure Modes
+    original_requirement_groups:
+    - MKH-25
+    operational_failure_modes:
+    - mode_id: OFM-01
+      failure: Hosted Python tool uses in-process wrapper escapable via io.open/posix_spawn.
+      mitigation: Mandatory MET-03/04 RELEASE_BLOCKED_SECURITY_DEFECT.
+    - mode_id: OFM-02
+      failure: Settings read error silently falls back to platform-paid mode.
+      mitigation: Mandatory MET-02 Sec 121.5 STOP-05 fail-closed block.
+  K-26:
+    section_number: 26
+    section_id: K-26
+    part: PART_II_METHODOLOGICAL_OPERATIONAL_KNOWHOW
+    canonical_title: Source Assets
+    original_requirement_groups:
+    - MKH-26
+    source_methodologies:
+    - Defense-in-Depth Perimeter Auditing
+    - Fail-Closed Security Engineering
+    - BEGS Vol XIII Sec 121.5
+    source_procedures:
+    - 22_BIO-22_Cybersecurity_AI_Nervous_Genome.md
+    - BEGS Volumes I-XV
+    source_skills:
+    - Internal SKL-01..SKL-06 (external bank PENDING)
+    source_verification_assets:
+    - tests/cipher_perimeter_engine.py
+    - tests/test_cipher_mikh_verification.py
+    supporting_personas: []
+    substantive_realization:
+      provenance_statement: SOURCE_SUPPORTED by BIO-22 Genome and BEGS Vol XIII Sec 121.5; formalized BIO-22/29 router, staging/fail-closed
+        gate, and 6-invariant release gate MODEL_CONSTRUCTED.
+  K-27:
+    section_number: 27
+    section_id: K-27
+    part: PART_II_METHODOLOGICAL_OPERATIONAL_KNOWHOW
+    canonical_title: Coverage
+    original_requirement_groups:
+    - MKH-27
+    competence_covered:
+    - Preventative vs. active-breach routing, staging-only probes, Sec 121.5 fail-closed law, 6-invariant perimeter audit,
+      and absolute release blocking.
+    competence_not_covered:
+    - Active breach eradication (BIO-29 Aegis), continuous anomaly surveillance (BIO-28 Sentinel).
+    known_gaps:
+    - Live seccomp/gVisor enforcer and automated staging DAST scanner await runtime deployment.
+    supplemental_modules_needed:
+    - BIO-29 Aegis, BIO-28 Sentinel, BIO-30 Triage, BIO-16 Vera.
+    substantive_realization:
+      coverage_honesty: 100% complete for CB-CIPHER-001 preventative perimeter security specification; live runtime enforcement
+        awaits deployment.
+  K-28:
+    section_number: 28
+    section_id: K-28
+    part: PART_II_METHODOLOGICAL_OPERATIONAL_KNOWHOW
+    canonical_title: Validation / Certification
+    original_requirement_groups:
+    - MKH-28
+    lifecycle_state: ASSEMBLED_HARNESS_TESTED_CANDIDATE
+    certification_status: NOT_CERTIFIED
+    certification_authority: PENDING_FOUNDER_AND_VOLUME_XIV_QUALIFICATION_BOARD
+    substantive_realization:
+      validation_summary: All 29 MKH sections, 5 four-organ methodologies, 6 thirteen-field skills, and TC-001..TC-010 verified
+        locally; live staging DAST NOT_RUN.
+  K-29:
+    section_number: 29
+    section_id: K-29
+    part: PART_II_METHODOLOGICAL_OPERATIONAL_KNOWHOW
+    canonical_title: Provenance / Lineage
+    original_requirement_groups:
+    - MKH-29
+    method_lineage: Independently authored 29-section MKH (MKH-BIO-22-CIPHER-PERIMETER-V1.0) paired with MI-BIO-22-CIPHER-PERIMETER-V1.0
+      under BEGS Volume VII.
+    theory_of_action_derivation: Derived from physiological Blood-Brain Barrier selective filtration and BEGS Vol XIII Sec
+      121.5 fail-closed engineering.
+    procedural_revisions:
+    - 'v1.0.0 (2026-12-13): Initial complete 29-section substantive manufacturing and deterministic harness verification.'
+    test_results_reference: 09_Immune_System_Protection_and_Risk__ProtectorWatch/BIO-22_Cipher/tests/cipher_verification_report.json
+    controlled_improvement_policy: Zero runtime self-modification; offline founder-approved updates only.

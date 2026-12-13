@@ -1,0 +1,49 @@
+{
+  "canonical_id": "BIO-17",
+  "agent_folder": "BIO-17_Vertebra",
+  "category_folder": "06_Skeletal_System_Organizational_Structure__BoneMuscle_Synergy_Structural",
+  "category_label": "Skeletal System \u2014 Organizational Structure",
+  "governing_executive": "BoneMuscle Synergy \u2014 Structural Division",
+  "begs_standard_version": "1.0-consolidated",
+  "mikh_framework_standard": "SCIA Canonical 79-Section Refined Standard (ID-01 + I-02..I-26 + K-02..K-29 + C-02..C-26)",
+  "autonomy_tier": "L0",
+  "components": {
+    "genome": {
+      "file": "genome/17_BIO-17_Organizational_Design_AI_Genome.md",
+      "status": "ASSEMBLED"
+    },
+    "mi": {
+      "file": "mi/MI-BIO-17-VERTEBRA-ORGDESIGN-V1.0.yaml",
+      "module_id": "MI-BIO-17-VERTEBRA-ORGDESIGN-V1.0",
+      "sections": "ID-01 + I-02..I-26 (26 sections)",
+      "sha256": "9f364e905cbee210b7829ed5889a15b4002f3d48a5a8c066ea18775245c450e6",
+      "status": "MANUFACTURED_AND_VERIFIED_8_OF_8_V2_STRICT"
+    },
+    "mkh": {
+      "file": "mkh/MKH-BIO-17-VERTEBRA-ORGDESIGN-V1.0.yaml",
+      "module_id": "MKH-BIO-17-VERTEBRA-ORGDESIGN-V1.0",
+      "sections": "ID-01 + K-02..K-29 (29 sections)",
+      "sha256": "3cfd7c858f941bb2a3a22b2dcfbef35d74759c5167b44fde72871c20ef23e0a3",
+      "status": "MANUFACTURED_AND_VERIFIED_11_OF_11_V2_STRICT"
+    },
+    "mikh": {
+      "file": "mikh/MIKH-BIO-17-VERTEBRA-ORGDESIGN-79-V1.0.yaml",
+      "module_id": "MIKH-BIO-17-VERTEBRA-ORGDESIGN-79-V1.0",
+      "sections": "79 canonical sections (ID-01, I-02..26, K-02..29, C-02..26) + manufacturing_records",
+      "sha256": "f510baa4b8133eca61958649202e6cf0c95f2c142abe668fd6d8f5a215f30b11",
+      "certification_status": "NOT_CERTIFIED",
+      "status": "COMPILED_AND_VERIFIED_17_OF_17_V2_STRICT_PENDING_VOL14_CERTIFICATION"
+    },
+    "tests": {
+      "dir": "tests/",
+      "engine": "tests/vertebra_orgdesign_engine.py",
+      "suite": "tests/test_vertebra_mikh_verification.py",
+      "report": "tests/vertebra_verification_report.json",
+      "status": "VERIFIED_LOCAL_HARNESS_PASS"
+    }
+  },
+  "updated_at": "2026-12-13T15:13:48+00:00",
+  "agent_name": "Vertebra",
+  "modern_title": "Organizational Design & Structural Architecture Agent",
+  "legacy_title": "Organizational Design AI"
+}

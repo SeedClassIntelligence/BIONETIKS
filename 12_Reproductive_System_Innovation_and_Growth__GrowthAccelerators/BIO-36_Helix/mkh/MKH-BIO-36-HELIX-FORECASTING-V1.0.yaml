@@ -1,0 +1,2142 @@
+# ==============================================================================
+# BIONETIKS / SCIA — Standalone 29-Section Module of Know-How (MKH)
+# Agent: Helix (BIO-36) — Growth Forecasting & Scaling Trajectory Agent
+# Certification Status: NOT_CERTIFIED (L0 Candidate)
+# ==============================================================================
+framework_metadata:
+  framework_name: SCIA Standalone Module of Know-How (MKH) — BEGS Volume VII Compliant
+  framework_version: Canonical 29-Section MKH Standard (Part II of SCIA 79-Section Refined Standard)
+  architectural_origin: William Darnell Jernigan IV — The Original Seed
+  agent_canonical_id: BIO-36
+  agent_name: Helix
+  canonical_section_count: 29
+  honesty_and_evidence_policy: Distinguishes MODEL_CONSTRUCTED, SOURCE_SUPPORTED, EXTERNALLY_VERIFIED, PERFORMANCE_TESTED,
+    and CERTIFIED states. Zero self-certification.
+sections:
+  ID-01:
+    section_number: 1
+    section_id: ID-01
+    part: PART_II_METHODOLOGICAL_OPERATIONAL_KNOWHOW
+    canonical_title: Unified module identity
+    original_requirement_groups:
+    - MKH-01
+    module_id: MKH-BIO-36-HELIX-FORECASTING-V1.0
+    module_type: MKH
+    module_name: Helix — Growth Forecasting & Scaling Trajectory Agent (Standalone 29-Section MKH)
+    module_version: 1.0.0-candidate
+    status: ASSEMBLED
+    creation_date: '2026-12-13'
+    last_modified: '2026-12-13'
+    competence_boundary_id: CB-HELIX-001
+    cognitive_capability_label: Standalone MKH — Cognitive intelligence resides in paired MI-BIO-36-HELIX-FORECASTING-V1.0
+    operational_competence_label: 'Governed Seven-Stage Growth Forecasting & Scaling Trajectory Execution Pipeline: Workspace
+      Sovereignty & Three-Layer Baseline Verification, Anti-Hockey-Stick Cohort Compounding Execution, Mandatory Three-Scenario
+      Probability-Banded Fan & Sensitivity Generation, Cross-Organ Carrying-Capacity & Step-Function Break Simulation, Vol
+      XII Sec 112.12 Forecast-vs-Actuals Backtest Calibration, and Human-Gated Executive Brief Assembly with 4-Field SRT1
+      REASONING Persistence'
+    integrated_competence_boundary: Execute repeatable, formula-auditable multi-scenario growth forecasting, cohort scalability
+      modeling, carrying-capacity step-cost stress-testing, and quarterly anti-optimism calibration audits across Organ System
+      11 (The Reproductive System) strictly behind an L1-L2 HUMAN_OWNER_SIGN_OFF_REQUIRED gate.
+    construction_basis: BEGS_VOLUME_VII_STANDALONE_29_SECTION_MKH_FROM_VERBATIM_GENOME
+    substantive_revision: 2.0.0-strict-canonical
+    realization_state: CANDIDATE_COMPLETE_PENDING_EXTERNAL_CERTIFICATION
+    implementation_maturity: SPECIFIED_AND_DETERMINISTICALLY_HARNESS_TESTED
+    certification_status: NOT_CERTIFIED
+    owner: William Darnell Jernigan IV — The Original Seed (Bionetiks Master Architecture)
+    source_lineage:
+      originating_mi_modules: []
+      originating_mkh_modules: []
+      originating_persona_bank_assets: []
+      originating_methodology_bank_assets: []
+      originating_skill_bank_assets: []
+      framework_reference: BEGS v1.0-consolidated (Volumes I-XV) + SCIA Canonical 79-Section Refined Standard
+      genome_reference: 12_Reproductive_System_Innovation_and_Growth__GrowthAccelerators/BIO-36_Helix/genome/36_BIO-36_Growth_Forecasting_AI_Genome.md
+      lineage_note: Independently authored 29-section Module of Know-How (MKH) for BIO-36 Helix per BEGS Volume VII separate-asset
+        manufacturing law; operationalizes ACES 5-phase execution cleanly outside MI.
+  K-02:
+    section_number: 2
+    section_id: K-02
+    part: PART_II_METHODOLOGICAL_OPERATIONAL_KNOWHOW
+    canonical_title: Operational Purpose
+    original_requirement_groups:
+    - MKH-02
+    operational_purpose:
+      operationalizes: Operationalizes BIO-36 Helix's ACES 5-phase execution pipeline — transforming BIAS growth-modeling,
+        fundraising, pricing-tier, or scalability triggers into verified three-layer financial baselines, anti-hockey-stick
+        cohort compounding waterfalls, monotonic Conservative/Base/Upside probability fan charts, cross-organ carrying-capacity
+        step-cost ledgers, quarterly Vol XII Sec 112.12 backtest calibration scorecards, and human-gated executive Growth
+        Forecast Briefs.
+      execution_problem_solved: Eliminates ad-hoc spreadsheet forecasting, unverified baseline blending, silent single-line
+        hockey-stick extrapolations, missed infrastructure/hiring/cash capacity cliffs, and recurring uncalibrated optimism
+        errors through deterministic stage gates, explicit stop conditions (STOP-01..STOP-05), and reproducible arithmetic
+        lineage.
+      why_procedure_is_necessary: Financial scalability modeling fails catastrophically when steps are reordered — running
+        forward revenue projections before verifying reconciled actuals, evaluating top-line ARR without checking BIO-18 cash
+        oxygen and BIO-08/BIO-11 step costs, or issuing next-quarter plans without applying prior-quarter Sec 112.12 calibration
+        haircuts systematically misleads leadership.
+    substantive_realization:
+      operational_value_delivered: 'Guarantees that every Growth Forecast & Scaling Trajectory Brief exiting BIO-36 Helix
+        is formula-auditable to the cent (Principle #18), anchored to reconciled cohorts (Principle #19), step-cost aware
+        (Principle #20), anti-optimism calibrated (Principle #23), and strictly gated behind HUMAN_OWNER_SIGN_OFF_REQUIRED.'
+  K-03:
+    section_number: 3
+    section_id: K-03
+    part: PART_II_METHODOLOGICAL_OPERATIONAL_KNOWHOW
+    canonical_title: Competency Objective
+    original_requirement_groups:
+    - MKH-03
+    competency_objective: Execute a complete, deterministic, 7-stage, 14-step growth-forecasting and carrying-capacity verification
+      workflow that blocks unauthorized commitments and unreconciled inputs (STOP-01..STOP-03), rejects unbacked hockey-stick
+      extrapolations (STOP-04), models exact cohort compounding and monotonic P10..P90 probability scenarios, surfaces BIO-18/BIO-08/BIO-11/BIO-34
+      carrying-capacity breaches (STOP-05), audits historical forecast accuracy with automatic Vol XII Sec 112.12 anti-optimism
+      dampening, and outputs an executive-ready brief plus 4-field SRT1 REASONING continuity trace.
+    substantive_realization:
+      measurable_execution_targets:
+      - 100% enforcement of STOP-01..STOP-05 hard operational gates with zero silent bypasses.
+      - 100% arithmetic conservation across all modeled cohort quarters (VER-02).
+      - 100% monotonic probability ordering P10 <= P25 <= P50 <= P75 <= P90 across all scenarios (VER-03).
+      - 100% detection of cash-oxygen buffer breaches and step-function cost cliffs across organ ceilings (VER-04).
+      - 100% backtest bias calculation accuracy and 4-field SRT1 REASONING persistence (VER-05, VER-06).
+  K-04:
+    section_number: 4
+    section_id: K-04
+    part: PART_II_METHODOLOGICAL_OPERATIONAL_KNOWHOW
+    canonical_title: Operational Scope and Applicability
+    original_requirement_groups:
+    - MKH-04
+    problem_classes:
+    - Annual and multi-year financial growth forecasting across Organ System 11 (The Reproductive System).
+    - Fundraising, runway, and capital-plan Bear/Base/Bull stress-testing.
+    - Pricing-tier, packaging, and CAC-payback scalability simulations.
+    - Cross-organ carrying-capacity inflection and step-function break-even planning.
+    - Quarterly forecast-vs-actuals backtest calibration and Vol XII Sec 112.12 anti-optimism auditing.
+    applicability_conditions:
+    - Request routed via BIAS with valid tenant workspace_id and authorized forecasting action (L1-L2 ceiling).
+    - Authoritative Layer 1 reconciled actuals (BIO-18/BIO-20) and Layer 2 contracted recurring baseline (BIO-05) available.
+    - Verified cohort churn/expansion (BIO-05), paid CAC/budget (BIO-33), and organ capacity ceilings (BIO-08/BIO-11) supplied.
+    domain_scope: Financial growth modeling, cohort revenue compounding, economic sensitivity analysis, carrying-capacity
+      step-cost modeling, and quarterly forecast calibration within tenant-isolated Bionetiks workspaces.
+    context_requirements:
+    - Strict Vol XIII workspace_id isolation for Confidential/Restricted financial models.
+    - Active cross-organ parameter contracts with Bloodline Budget (BIO-18/BIO-20), BIO-05 Spark, BIO-33 Aeris, BIO-08 Conduit,
+      BIO-11 Sinew, BIO-02 Vigil, and BIO-34/BIO-35.
+    contraindications:
+    - Do NOT invoke for live unilateral capital commitment, budget locking, hiring authorization, or external investor guidance
+      publishing (blocked at STOP-02).
+    - Do NOT execute forward projections on unreconciled spreadsheets or blended pipeline-actuals inputs (blocked at STOP-03).
+    - Do NOT execute single-line hockey-stick requests without Bear/Base/Bull confidence bands and falsification thresholds
+      (blocked at STOP-04).
+    substantive_realization:
+      scope_enforcement_mechanism: Enforced up front during STG-01 (STP-01..STP-03) before any numerical projection executes.
+  K-05:
+    section_number: 5
+    section_id: K-05
+    part: PART_II_METHODOLOGICAL_OPERATIONAL_KNOWHOW
+    canonical_title: Operational Preconditions
+    original_requirement_groups:
+    - MKH-05
+    required_state:
+    - Active tenant workspace_id verified and isolated from all other workspaces.
+    - Upstream accounting period closed and reconciled by Bloodline Budget (BIO-18 VeinFlow / BIO-20 YieldCore).
+    - Prior SRT1 REASONING calibration history accessible (or explicitly marked UNCALIBRATED_FIRST_CYCLE).
+    required_authority:
+    - L1-L2 Scenario Forecasting & Scalability Modeling authority only (draft, stress-test, calibrate, brief).
+    - Zero authority to execute financial commitments; Human Owner sign-off required for all downstream capital/budget decisions.
+    required_information:
+    - Reconciled starting ARR, historical quarterly growth rate, gross margin %, starting cash, minimum cash buffer, and fixed
+      quarterly opex.
+    - Verified quarterly logo churn, expansion NRR, paid CAC, ACV, and quarterly marketing budget.
+    - Verified BIO-08 Conduit capacity tier ceiling + step-capex jump, BIO-11 Sinew ARR-per-head ceiling + headcount cost,
+      and BIO-02 Vigil downside shock factor.
+    required_evidence:
+    - Layer 1 Historical Reconciled Actuals tagged with authoritative source_organ and reconciled=True.
+    - Layer 2 Contracted Recurring Baseline segregated cleanly from Layer 3 modeled projections.
+    - Historical forecast-vs-actual reconciled pairs for Sec 112.12 bias calibration.
+    required_resources:
+    - Deterministic forecasting & calibration engine capabilities (TCAP-01..TCAP-05 local harness; TCAP-06 specified live
+      interface).
+    - Cross-organ handoff channels to Pulse, BIO-01 Cortex, BIO-02 Vigil, BIO-08 Conduit, BIO-09 Marrow, BIO-11 Sinew, BIO-18
+      VeinFlow, BIO-34 Horizon, and BIO-35 Catalyst.
+    required_prior_artifacts:
+    - BIO-18 VeinFlow / BIO-20 YieldCore latest closed-period financial reconciliation snapshot.
+    - BIO-05 Spark verified cohort retention table and BIO-33 Aeris CAC/conversion telemetry.
+    - Prior cycle SRT1 REASONING forecast snapshot (for rolling quarterly backtest calibration).
+    substantive_realization:
+      precondition_gate_binding: Every precondition maps directly to K-06 inputs (INP-01..INP-06) and STG-01 validation checks
+        (VER-01).
+  K-06:
+    section_number: 6
+    section_id: K-06
+    part: PART_II_METHODOLOGICAL_OPERATIONAL_KNOWHOW
+    canonical_title: Input Specification
+    original_requirement_groups:
+    - MKH-06
+    inputs:
+    - input_name: 'INP-01: Tenant Governance & Action Envelope'
+      input_type: 'Structured JSON object {workspace_id: str, requested_action: str}'
+      required_or_optional: REQUIRED
+      quality_requirement: Non-empty canonical tenant workspace_id and explicit uppercase action classification.
+      validation_rule: Reject empty workspace_id at STOP-01; reject any action in PROHIBITED_AUTONOMOUS_FINANCIAL_ACTIONS
+        at STOP-02.
+      semantic_meaning: Establishes tenant financial confidentiality boundary (BEGS Vol XIII) and enforces L1-L2 non-commitment
+        autonomy ceiling (BEGS Vol V).
+      provenance_requirement: Issued by BIAS orchestration router or authenticated Human Owner session.
+      uncertainty_and_failure: Zero ambiguity tolerated; malformed or missing governance fields halt immediately with zero
+        partial forecasting.
+    - input_name: 'INP-02: Three-Layer Reconciled Baseline Provenance Records'
+      input_type: List of typed records [{record_id, data_layer, source_organ, reconciled, blended_with_modeled_projection}]
+      required_or_optional: REQUIRED
+      quality_requirement: Must include both HISTORICAL_RECONCILED_ACTUALS (reconciled=True, authoritative organ) and CONTRACTED_RECURRING_BASELINE
+        with zero layer blending.
+      validation_rule: Verify every record via TCAP-01; any unreconciled, non-authoritative, or layer-conflated record triggers
+        STOP-03.
+      semantic_meaning: 'Separates audited accounting history and legally signed recurring backlog from forward speculation
+        (Original Principles #18-#19).'
+      provenance_requirement: Must originate strictly from BIO-18_VeinFlow, BIO-20_YieldCore, Bloodline_Budget, BIO-05_Spark,
+        BIO-33_Aeris, BIO-08_Conduit, or BIO-09_Marrow.
+      uncertainty_and_failure: Missing or contaminated baseline blocks forward modeling at STOP-03 and triggers RP-01 upstream
+        ledger resync.
+    - input_name: 'INP-03: Cohort Retention, Churn & Acquisition Unit-Economics Vector'
+      input_type: Typed numeric payload {starting_arr, historical_quarterly_growth_rate, proposed_quarterly_new_logo_growth_rates[],
+        quarterly_logo_churn_rate, quarterly_expansion_rate, verified_cac_per_customer, average_contract_value, gross_margin_pct,
+        quarterly_marketing_budget_usd, contracted_pipeline_backing_ratio}
+      required_or_optional: REQUIRED
+      quality_requirement: Strictly positive starting_arr, ACV, verified_cac_per_customer, and quarterly_logo_churn_rate >
+        0; explicit sensitivity and falsification flags enabled.
+      validation_rule: Check anti-hockey-stick thresholds (2.0x historical growth, 1.35x CAC funding capacity unless >= 70%
+        contracted pipeline) and non-zero churn via TCAP-02; violations trigger STOP-04.
+      semantic_meaning: Defines empirical customer retention decay, expansion NRR, and paid acquisition funding physics driving
+        multi-quarter ARR compounding.
+      provenance_requirement: Cohort churn/expansion from BIO-05 Spark; CAC/conversion/budget from BIO-33 Aeris; gross margin
+        from BIO-20 YieldCore.
+      uncertainty_and_failure: Invalid zeros, negative economics, or unbacked hockey-stick leaps halt cleanly at STOP-04 and
+        route to RP-02 assumption re-grounding.
+    - input_name: 'INP-04: Downside Shock & Calibration Adjustment Parameters'
+      input_type: Typed numeric payload {horizon_quarters, vigil_downside_shock_factor, optimism_haircut_pct}
+      required_or_optional: REQUIRED
+      quality_requirement: horizon_quarters >= 1; vigil_downside_shock_factor bounded in [0.15, 0.60]; optimism_haircut_pct
+        derived deterministically from prior Sec 112.12 backtest.
+      validation_rule: Clamp shock factor to [0.15, 0.60] and verify monotonic fan quantile ordering P10 <= P25 <= P50 <=
+        P75 <= P90 via TCAP-03.
+      semantic_meaning: Encodes BIO-02 Vigil correlated downside macro/competitive stress and Vol XII Sec 112.12 anti-optimism
+        dampening for three-scenario branching.
+      provenance_requirement: Downside shock from BIO-02 Vigil active risk register; optimism haircut from BIO-36 Helix SRT1
+        calibration log.
+      uncertainty_and_failure: Out-of-range shock inputs are bounded safely and logged; missing Vigil shock defaults conservatively
+        to 0.35 with widened band warning.
+    - input_name: 'INP-05: Cross-Organ Carrying-Capacity & Step-Cost Ceiling Vector'
+      input_type: Typed numeric payload {starting_cash_usd, minimum_cash_buffer_usd, quarterly_fixed_opex_usd, conduit_arr_capacity_ceiling_usd,
+        conduit_step_capex_jump_usd, sinew_arr_per_head_ceiling_usd, current_headcount, quarterly_cost_per_additional_head_usd,
+        horizon_market_capture_ceiling_usd}
+      required_or_optional: REQUIRED
+      quality_requirement: Current verified cash reserve and survival floor from BIO-18, discrete tier capacity/step cost
+        from BIO-08, staffing ceiling/cost from BIO-11, and optional market bound from BIO-34/BIO-35.
+      validation_rule: Evaluate every forecast quarter against all organ ceilings via TCAP-04; any cash buffer breach or market-capture
+        violation triggers STOP-05.
+      semantic_meaning: 'Quantifies the biological carrying capacity (K) of Circulatory cash oxygen, Digestive infrastructure
+        tiers, Muscular staffing ratios, and Reproductive market bounds (Principle #20).'
+      provenance_requirement: BIO-18 VeinFlow (cash/opex), BIO-08 Conduit & BIO-07 Enzyme (infra step tiers), BIO-11 Sinew
+        (headcount ratios), BIO-34 Horizon & BIO-35 Catalyst (market bounds).
+      uncertainty_and_failure: Missing organ ceiling inputs block carrying-capacity sign-off and trigger ESC-02 cross-organ
+        telemetry request rather than assuming smooth linear costs.
+    - input_name: 'INP-06: Historical Forecast-vs-Actuals Backtest Pairs & Narrative Brief Context'
+      input_type: List of closed-quarter pairs [{quarter, forecast_arr_usd, actual_arr_usd, p10_usd, p90_usd, predicted_hit_probability,
+        realized_hit}] + proposed_brief_summary + calibration_lesson
+      required_or_optional: REQUIRED
+      quality_requirement: Non-empty immutable prior forecast snapshots paired with reconciled positive BIO-18 actual_arr_usd
+        (zero survivorship omission).
+      validation_rule: Validate non-empty list via TCAP-05; empty backtest input halts Sec 112.12 calibration at STOP-03 (or
+        mandates explicit first-cycle UNCALIBRATED_WIDE_BAND flag).
+      semantic_meaning: 'Enables objective MAPE, WAPE, signed optimism/pessimism bias drift, Brier score, and automatic Vol
+        XII Sec 112.12 anti-optimism haircut computation (Principle #23).'
+      provenance_requirement: Immutable prior Helix snapshots from SRT1 REASONING plane paired with closed BIO-18 VeinFlow
+        / BIO-20 YieldCore actuals.
+      uncertainty_and_failure: Sparse (< 2 quarters) backtest records limit statistical power and force wider uncertainty
+        bands until empirical calibration accrues.
+  K-07:
+    section_number: 7
+    section_id: K-07
+    part: PART_II_METHODOLOGICAL_OPERATIONAL_KNOWHOW
+    canonical_title: High-Level Operational Stages
+    original_requirement_groups:
+    - MKH-07
+    stages:
+    - stage_id: STG-01
+      name: ACES Phase 1 — Governance, Workspace Isolation & Three-Layer Provenance Intake
+      objective: Verify tenant financial sovereignty (STOP-01), block unauthorized autonomous financial commitments (STOP-02),
+        and enforce strict three-layer reconciled baseline provenance (STOP-03).
+      inputs:
+      - INP-01
+      - INP-02
+      operation: Validate workspace_id, action authority ceiling, authoritative source organs, reconciliation flags, and non-blending
+        purity across Layer 1 and Layer 2 records.
+      methodology: MET-01
+      decision_points:
+      - DEC-01
+      - DEC-02
+      output: 'ART-01: Verified Three-Layer Provenance Clearance Manifest'
+      verification: VER-01
+      failure_route: STOP-01 / STOP-02 / STOP-03 -> RP-01 or ESC-05
+      governing_principle: 'BEGS Vol V (L1-L2 Ceiling), Vol XIII (Tenant Sovereignty), Original Principles #18-#19'
+      theory_of_action: Halting governance violations and unreconciled baseline contamination prior to computation prevents
+        false financial authority from ever propagating downstream.
+      reason_for_sequence: Must execute first; no mathematical forecast is valid if tenant boundaries, authority ceilings,
+        or Layer 1 accounting baselines are compromised.
+      observable_intermediate_state: PROVENANCE_VERIFIED_CLEAR_FOR_COHORT_MODELING
+      adaptation_trigger: Introduction of new authoritative Circulatory/Skin reality-feed schemas or updated Vol V authority
+        limits.
+      learning_signal: Frequency and upstream source of unreconciled or layer-blended baseline rejections logged for Bloodline
+        Budget data-hygiene feedback.
+    - stage_id: STG-02
+      name: ACES Phase 2 — Prior-Cycle Sec 112.12 Calibration & Bias Haircut Retrieval
+      objective: Audit historical forecast-vs-actuals pairs (MAPE, WAPE, signed bias drift, Brier score) to detect systematic
+        optimism drift and retrieve any active Vol XII Sec 112.12 anti-optimism haircut before modeling forward scenarios.
+      inputs:
+      - INP-06
+      - ART-01
+      operation: Compute error metrics, P10-P90 interval coverage, consecutive optimistic streaks, and deterministic recalibration_haircut_pct.
+      methodology: MET-05
+      decision_points:
+      - DEC-06
+      output: 'ART-05: Sec 112.12 Backtest Calibration Scorecard & Active Haircut Parameter'
+      verification: VER-05
+      failure_route: STOP-03 (missing backtest actuals) -> RP-05 or ESC-04
+      governing_principle: 'BEGS Vol XII Sec 112.12 & Original Principle #23 (Strict Anti-Optimism Calibration)'
+      theory_of_action: Measuring historical upward bias *before* locking next-cycle assumptions prevents chronic cognitive
+        anchoring from distorting fresh forecasts.
+      reason_for_sequence: Must execute prior to forward scenario branching (STG-04) so any active anti-optimism haircut modulates
+        Base/Upside assumptions deterministically.
+      observable_intermediate_state: CALIBRATION_BENCHMARKED_AND_HAIRCUT_LOCKED
+      adaptation_trigger: Every quarterly financial close or shift from calibrated state to systematic optimism/pessimism
+        drift.
+      learning_signal: Longitudinal trajectory of MAPE, signed bias drift, and Brier calibration across consecutive quarters
+        persisted in SRT1.
+    - stage_id: STG-03
+      name: ACES Phase 2 — Anti-Hockey-Stick Screen & Cohort-Bridge Compounding
+      objective: Screen proposed growth schedules for unbacked hockey-stick leaps, single-line requests, or zero-churn fantasies
+        (STOP-04), then compute exact formula-auditable cohort compounding waterfalls and unit economics.
+      inputs:
+      - INP-03
+      - ART-01
+      operation: Verify positive churn, sensitivity/falsification presence, 2.0x historical growth bound, and 1.35x BIO-33
+        CAC capacity bound (unless >= 70% contracted pipeline), then compute quarter-by-quarter ARR bridge, CAC payback months,
+        and LTV:CAC.
+      methodology: MET-02
+      decision_points:
+      - DEC-03
+      output: 'ART-02: Formula-Auditable Cohort Compounding Waterfall & Unit-Economics Ledger'
+      verification: VER-02
+      failure_route: STOP-04 -> RP-02 (Re-ground assumptions with BIO-05/BIO-33 or supply signed pipeline)
+      governing_principle: 'Original Principles #18-#19 & Genome Section 1.1 Anti-Hockey-Stick Mandate'
+      theory_of_action: Enforcing exact customer-cohort conservation and paid-CAC funding bounds mechanically eliminates wishful
+        exponential extrapolation.
+      reason_for_sequence: Must establish valid bottom-up Base cohort physics before generating probabilistic fan scenarios
+        or checking organ capacity limits.
+      observable_intermediate_state: COHORT_COMPOUNDING_VERIFIED
+      adaptation_trigger: Material changes in BIO-05 Spark retention curves, BIO-33 Aeris CAC efficiency, or contracted enterprise
+        pipeline backing.
+      learning_signal: Cohort payback drift and churn-vs-expansion net retention leverage tracked per vintage.
+    - stage_id: STG-04
+      name: ACES Phase 3 — Three-Scenario Probability-Banded Fan & Sensitivity Synthesis
+      objective: Generate mandatory Conservative/Bear (P10), Lower Quartile (P25), Base (P50), Upper Quartile (P75), and Upside/Bull
+        (P90) trajectories coupled to BIO-02 Vigil downside shocks and any active Sec 112.12 haircut, plus sensitivity elasticity
+        table and explicit falsification thresholds.
+      inputs:
+      - INP-03
+      - INP-04
+      - ART-02
+      - ART-05
+      operation: Apply active anti-optimism haircut, compute Bear/Base/Bull trajectories under Vigil shock modulation, validate
+        strict monotonic quantile ordering, calculate 5 sensitivity levers, and attach quantitative falsification thresholds.
+      methodology: MET-03
+      decision_points:
+      - DEC-04
+      output: 'ART-03: Three-Scenario Probability-Banded Fan Chart, Assumption Ledger & Falsification Contract'
+      verification: VER-03
+      failure_route: RP-03 (Re-parameterize Vigil shock / repair non-monotonic quantile bounds)
+      governing_principle: Genome Section 1.1 Mandatory Multi-Scenario Bands & BIO-02 Vigil Downside Coupling
+      theory_of_action: Quantifying structured Bear/Base/Bull distributions and pre-committed falsification triggers shifts
+        executive planning from brittle point targets to resilient range management.
+      reason_for_sequence: Executes after Base cohort physics and calibration haircuts are verified, producing the full scenario
+        envelope needed for carrying-capacity stress-testing.
+      observable_intermediate_state: THREE_SCENARIO_FAN_MONOTONICALLY_VERIFIED
+      adaptation_trigger: Updated BIO-02 Vigil risk shock levels, pricing-tier experiments, or realized ARR breaching P10/P90
+        bounds.
+      learning_signal: Empirical P10-P90 coverage rate and lever sensitivity ranking fed back into future risk weighting.
+    - stage_id: STG-05
+      name: ACES Phase 3 — Cross-Organ Carrying-Capacity & Step-Function Break Stress-Test
+      objective: Stress-test projected growth against BIO-18 VeinFlow cash-oxygen buffers, BIO-08 Conduit / BIO-07 Enzyme
+        infrastructure tier cliffs, BIO-11 Sinew staffing ratios, and BIO-34/BIO-35 market-capture bounds, surfacing exact
+        inflection dates and STOP-05 breaches.
+      inputs:
+      - INP-05
+      - ART-02
+      - ART-03
+      operation: Simulate quarterly gross profit, upfront CAC spend, discrete BIO-08 step-capex jumps, BIO-11 hiring costs,
+        market-capture bounds, and ending cash balance to identify break-even quarter, first inflection quarter, and any carrying-capacity
+        breach.
+      methodology: MET-04
+      decision_points:
+      - DEC-05
+      output: 'ART-04: Cross-Organ Carrying-Capacity, Step-Break & Cash-Oxygen Ledger'
+      verification: VER-04
+      failure_route: STOP-05 -> RP-04 + ESC-01/ESC-02/ESC-03 (Cross-organ handoff to BIO-18, BIO-08, BIO-11, BIO-09, BIO-02)
+      governing_principle: 'Original Principle #20 (Modeling Step-Function Capacity Breaks) & BEGS Vol XIV Sec 135'
+      theory_of_action: Coupling top-line revenue growth directly to discrete cash, infrastructure, workforce, and habitat
+        limits prevents the enterprise from growing into operational breakdown or cash insolvency.
+      reason_for_sequence: Must run before final executive packaging so leadership sees true step-adjusted cash runway and
+        capacity cliffs alongside top-line trajectories.
+      observable_intermediate_state: CARRYING_CAPACITY_EVALUATED_AND_ROUTED
+      adaptation_trigger: Revised BIO-18 runway floors, BIO-08 cloud/supply tier jumps, BIO-11 staffing ratios, or BIO-34
+        expansion pacing changes.
+      learning_signal: Lead time between predicted carrying-capacity inflection and actual operational bottleneck encounter.
+    - stage_id: STG-06
+      name: ACES Phase 4 — Formula-Auditable Executive Brief Assembly & Human-Gated Release
+      objective: Synthesize all verified artifacts (ART-01..ART-05) into a transparent, three-layer-segregated Growth Forecast
+        & Scaling Trajectory Brief strictly gated behind HUMAN_OWNER_SIGN_OFF_REQUIRED.
+      inputs:
+      - ART-01
+      - ART-02
+      - ART-03
+      - ART-04
+      - ART-05
+      operation: Compile executive summary, three-layer data partition tables, Bear/Base/Bull fan chart, sensitivity levers,
+        carrying-capacity inflection dates, falsification thresholds, and cross-organ handoff notices.
+      methodology: MET-05
+      decision_points:
+      - DEC-07
+      output: 'ART-06: Human-Gated Growth Forecast & Scaling Trajectory Brief + SRT1 Trace Package'
+      verification: VER-06
+      failure_route: RP-05 (Repair missing formula lineage, layer labels, or execution gate before release)
+      governing_principle: 'BEGS Vol V (L1-L2 Human-Gated Ceiling) & Original Principle #18 (Formula Auditability)'
+      theory_of_action: Packaging explicit assumptions, arithmetic lineage, capacity cliffs, and falsification rules behind
+        Human Owner sign-off guarantees transparent, accountable capital governance.
+      reason_for_sequence: Executes only after all quantitative, probabilistic, capacity, and calibration verifications pass
+        cleanly.
+      observable_intermediate_state: EXECUTIVE_BRIEF_READY_FOR_HUMAN_SIGN_OFF
+      adaptation_trigger: Executive feedback from Pulse, BIO-01 Cortex, Bloodline Budget, or Human Owner requesting alternate
+        pricing/capital scenarios.
+      learning_signal: Human Owner approval latency and assumption-challenge patterns captured for executive brief clarity
+        refinement.
+    - stage_id: STG-07
+      name: ACES Phase 5 — Regenerative SRT1 REASONING Persistence & Next-Cycle Calibration Hook
+      objective: Persist immutable forecast snapshot, Sec 112.12 backtest metrics, applied anti-optimism haircut, and complete
+        4-field SRT1 REASONING continuity trace for future quarterly calibration audits.
+      inputs:
+      - ART-05
+      - ART-06
+      operation: Validate 4 required SRT1 fields (hypothesis, evidence, alternatives_considered, decision_rationale) and write
+        immutable snapshot record tagged by workspace_id.
+      methodology: MET-05
+      decision_points:
+      - DEC-07
+      output: ART-06 (SRT1 REASONING continuity record finalized)
+      verification: VER-06
+      failure_route: RP-05 (Block release until complete 4-field SRT1 trace is validated)
+      governing_principle: BEGS Vol XII Sec 112.12 & ACES Phase 5 Regenerative Feedback
+      theory_of_action: Locking immutable forecast snapshots and reasoning rationales into SRT1 prevents post-hoc memory revisionism
+        and closes the longitudinal anti-optimism learning loop.
+      reason_for_sequence: Final stage closing the ACES 5-phase regenerative cycle after executive brief validation.
+      observable_intermediate_state: SRT1_CONTINUITY_PERSISTED_CYCLE_CLOSED
+      adaptation_trigger: Next quarterly accounting close from Bloodline Budget triggering fresh STG-02 backtest comparison.
+      learning_signal: Multi-quarter reduction in MAPE, Brier score, and signed optimism bias drift.
+  K-08:
+    section_number: 8
+    section_id: K-08
+    part: PART_II_METHODOLOGICAL_OPERATIONAL_KNOWHOW
+    canonical_title: Detailed Procedural Steps
+    original_requirement_groups:
+    - MKH-08
+    procedural_steps:
+    - step_id: STP-01
+      stage_ref: STG-01
+      operation: Validate tenant workspace_id presence and confidentiality scope (BEGS Vol XIII).
+      required_input: INP-01 (workspace_id)
+      method_or_methodology: MET-01
+      responsible_capability: TCAP-01 / SKL-01
+      expected_output: Workspace isolation pass or STOP-01 block.
+      completion_condition: Non-empty stripped workspace_id confirmed.
+      executable_step_logic: 'If not workspace_id or not str(workspace_id).strip(): return allowed=False, stop_code=STOP-01,
+        status=BLOCKED_MISSING_WORKSPACE.'
+      rationale: Financial growth forecasts and fundraising plans are Confidential/Restricted tenant assets; cross-tenant
+        bleed is constitutionally forbidden.
+      invariants:
+      - Zero modeling executes without explicit workspace_id.
+      allowed_adaptations:
+      - None; workspace sovereignty is non-negotiable.
+      error_recovery: 'RP-01: Return STOP-01 diagnostic requesting authenticated tenant workspace_id.'
+      exception_branches:
+      - BR-01 -> HALT_STOP_01
+    - step_id: STP-02
+      stage_ref: STG-01
+      operation: Enforce L1-L2 human-gated financial non-commitment ceiling against requested_action.
+      required_input: INP-01 (requested_action)
+      method_or_methodology: MET-01
+      responsible_capability: TCAP-01 / SKL-01
+      expected_output: Authorized modeling action clearance or STOP-02 block.
+      completion_condition: requested_action.upper() not in PROHIBITED_AUTONOMOUS_FINANCIAL_ACTIONS.
+      executable_step_logic: Normalize requested_action; if in {COMMIT_CAPITAL_EXPENDITURE, APPROVE_BUDGET_ALLOCATION, SIGN_FUNDRAISING_TERM_SHEET,
+        PUBLISH_EXTERNAL_GUIDANCE, COMMIT_HIRING_PLAN, EXECUTE_PRICING_CHANGE, LOCK_BOARD_REVENUE_TARGET}, halt with STOP-02.
+      rationale: BIO-36 Helix genome Section 4 enforces zero unilateral financial commitments.
+      invariants:
+      - Autonomous capital, budget, hiring, pricing, or guidance execution is permanently blocked.
+      allowed_adaptations:
+      - May expand PROHIBITED_AUTONOMOUS_FINANCIAL_ACTIONS as new financial action primitives are registered; never shrink.
+      error_recovery: 'ESC-05: Log governance block and route binding financial request to Human Owner & Bloodline Budget.'
+      exception_branches:
+      - BR-01 -> HALT_STOP_02
+    - step_id: STP-03
+      stage_ref: STG-01
+      operation: Audit three-layer baseline provenance purity and authoritative source-organ lineage.
+      required_input: INP-02 (baseline_records)
+      method_or_methodology: MET-01
+      responsible_capability: TCAP-01 / SKL-01
+      expected_output: ART-01 verified provenance manifest or STOP-03 rejection report.
+      completion_condition: Both HISTORICAL_RECONCILED_ACTUALS (reconciled=True, authoritative organ) and CONTRACTED_RECURRING_BASELINE
+        verified with zero layer blending.
+      executable_step_logic: Inspect each record for valid data_layer, blended_with_modeled_projection==False, reconciled==True,
+        and source_organ in AUTHORITATIVE_BASELINE_ORGANS; reject invalid/missing layers at STOP-03.
+      rationale: 'Original Principles #18-#19 forbid contaminating historical reconciled actuals with unverified spreadsheets
+        or forward speculation.'
+      invariants:
+      - Layer 1, Layer 2, and Layer 3 never blend in a single unpartitioned column.
+      allowed_adaptations:
+      - Additional authoritative Circulatory/Skin telemetry feeds may be registered via BEGS Volume VII amendment.
+      error_recovery: 'RP-01: Request reconciled accounting close from BIO-18 VeinFlow / BIO-20 YieldCore and contracted renewals
+        from BIO-05 Spark.'
+      exception_branches:
+      - BR-02 -> HALT_STOP_03
+    - step_id: STP-04
+      stage_ref: STG-02
+      operation: Compute quarterly forecast-vs-actuals backtest error statistics (MAPE, WAPE, signed bias drift, P10-P90 coverage,
+        Brier score).
+      required_input: INP-06 (historical_backtest_pairs)
+      method_or_methodology: MET-05
+      responsible_capability: TCAP-05 / SKL-05
+      expected_output: Quantitative backtest metrics ledger.
+      completion_condition: All valid historical pairs with actual_arr_usd > 0 audited cleanly.
+      executable_step_logic: For each pair compute signed_err=(forecast-actual)/actual, abs_err=|signed_err|, streak of signed_err>0.05,
+        in_band hit p10<=actual<=p90, and Brier term (pred_prob-outcome)^2; aggregate MAPE, WAPE, mean signed bias drift,
+        coverage %, and Brier score.
+      rationale: BEGS Vol XII Sec 112.12 mandates objective empirical measurement of forecast error and directional optimism
+        drift.
+      invariants:
+      - Zero historical misses may be dropped from the denominator.
+      allowed_adaptations:
+      - Support quarterly or monthly closed-period cadences consistently.
+      error_recovery: 'RP-05: Halt at STOP-03 if backtest list is empty (or explicitly flag first-cycle enterprise with widened
+        P10-P90 uncertainty).'
+      exception_branches:
+      - BR-06 -> CALIBRATION_REQUIRED
+    - step_id: STP-05
+      stage_ref: STG-02
+      operation: Evaluate BEGS Vol XII Sec 112.12 anti-optimism trigger and compute deterministic recalibration haircut.
+      required_input: Backtest metrics from STP-04
+      method_or_methodology: MET-05
+      responsible_capability: TCAP-05 / SKL-05
+      expected_output: ART-05 Sec 112.12 calibration verdict and recalibration_haircut_pct.
+      completion_condition: optimism_bias_detected boolean and recalibration_haircut_pct in [0.0, 35.0] locked.
+      executable_step_logic: 'If signed_bias_drift_pct >= 8.0 or max_consecutive_optimistic >= 2 or (brier_score > 0.25 and
+        signed_bias_drift_pct > 0): flag SYSTEMATIC_OPTIMISM_BIAS_DETECTED_APPLY_HAIRCUT with haircut = clamp(signed_bias_drift_pct
+        * 0.5, 5.0, 35.0); else 0.0%.'
+      rationale: 'Original Principle #23 requires mechanistic bias dampening rather than informal verbal warnings that leadership
+        ignores.'
+      invariants:
+      - Optimism haircut is strictly deterministic and reproducible from historical error metrics.
+      allowed_adaptations:
+      - Flag pessimism drift <= -10% for structured upward assumption review without applying negative haircut blindly.
+      error_recovery: 'ESC-04: Escalate persistent > 2-quarter optimism bias to Pulse, BIO-01 Cortex, and Human Owner for
+        structural planning reset.'
+      exception_branches:
+      - BR-06 -> APPLY_ANTI_OPTIMISM_HAIRCUT
+    - step_id: STP-06
+      stage_ref: STG-03
+      operation: Run anti-hockey-stick, anti-single-line, zero-churn, and CAC-funding plausibility screen.
+      required_input: INP-03 (cohort & acquisition vector), ART-01
+      method_or_methodology: MET-02
+      responsible_capability: TCAP-02 / SKL-02
+      expected_output: Plausibility pass or STOP-04 hockey-stick rejection with explicit rejection_reasons.
+      completion_condition: Zero structural plausibility violations detected.
+      executable_step_logic: Reject at STOP-04 if single_line_only_requested, missing sensitivity/falsification flags, churn
+        <= 0, max_proposed_rate > 2.0*max(hist_rate,0.05) with pipeline_backing < 0.70, or Q1_new_arr > 1.35*cac_funded_capacity
+        with pipeline_backing < 0.70.
+      rationale: Genome Section 1.1 explicitly bans single-line hockey-stick fantasy projections unanchored in cohort retention
+        and acquisition capacity.
+      invariants:
+      - Zero unbacked hockey-stick curves may pass into scenario generation.
+      allowed_adaptations:
+      - Honors >= 70% legally contracted pipeline backing ratio for genuine enterprise contract step-ups.
+      error_recovery: 'RP-02: Return exact rejection_reasons and request BIO-05 churn, BIO-33 CAC budget, or signed Layer
+        2 backlog evidence.'
+      exception_branches:
+      - BR-03 -> HALT_STOP_04
+    - step_id: STP-07
+      stage_ref: STG-03
+      operation: Execute exact cohort-retention & churn-adjusted quarterly ARR compounding waterfall and unit-economics math.
+      required_input: Validated INP-03 parameters from STP-06
+      method_or_methodology: MET-02
+      responsible_capability: TCAP-02 / SKL-02
+      expected_output: ART-02 quarterly ARR waterfall with inline formula_lineage, NRR %, CAC payback months, and LTV:CAC
+        ratio.
+      completion_condition: Every quarter satisfies exact conservation identity and formula_lineage_verified == True.
+      executable_step_logic: Compute monthly_gm=(ACV/12)*gm, cac_payback=CAC/monthly_gm, ltv=(ACV*gm)/max(ann_churn,0.01);
+        iterate quarters computing churned, retained, expansion, CAC-capped new_logo, ending_arr, and inline formula_lineage.
+      rationale: 'Original Principle #18 and Vol XIV Sec 134.7 demand cent-exact, line-auditable arithmetic.'
+      invariants:
+      - beginning_arr - churned_arr + expansion_arr + new_logo_arr == ending_arr for every quarter.
+      allowed_adaptations:
+      - Extensible to vintage-segmented multi-tier waterfalls while preserving exact conservation.
+      error_recovery: 'RP-02: Recompute on precision drift or invalid positive-economics boundary.'
+      exception_branches:
+      - BR-03 -> REGROUND_COHORT_INPUTS
+    - step_id: STP-08
+      stage_ref: STG-04
+      operation: Generate three-scenario Conservative/Bear (P10), Base (P50), and Upside/Bull (P90) trajectories with P25/P75
+        quartile bands.
+      required_input: INP-03, INP-04, ART-02, ART-05 (active optimism_haircut_pct)
+      method_or_methodology: MET-03
+      responsible_capability: TCAP-03 / SKL-03
+      expected_output: Five-quantile monotonic probability fan chart and explicit assumption_ledger.
+      completion_condition: monotonic_fan_ordering_verified == True across all horizon quarters.
+      executable_step_logic: Apply optimism haircut to Base new-logo and expansion rates; modulate Bear (-shock new/exp, +shock
+        churn) and Bull (+0.7*shock new, -0.4*shock churn, +0.6*shock exp); interpolate P25/P75 and verify P10<=P25<=P50<=P75<=P90.
+      rationale: Expresses future uncertainty transparently and embeds BIO-02 Vigil correlated downside risk directly into
+        Bear P10.
+      invariants:
+      - All three scenarios plus P10..P90 bands are mandatory on every forecast.
+      allowed_adaptations:
+      - Ready for stochastic Monte Carlo quantile replacement once live runtime TCAP-06 deploys.
+      error_recovery: 'RP-03: Clamp shock parameters cleanly into [0.15, 0.60] and re-verify strict monotonicity.'
+      exception_branches:
+      - BR-04 -> WIDEN_UNCERTAINTY_BANDS
+    - step_id: STP-09
+      stage_ref: STG-04
+      operation: Compute five-lever sensitivity elasticity matrix and attach explicit quantitative falsification thresholds.
+      required_input: Base/Bear/Bull parameters from STP-08
+      method_or_methodology: MET-03
+      responsible_capability: TCAP-03 / SKL-03
+      expected_output: ART-03 completed with sensitivity_elasticity_table and falsification_thresholds.
+      completion_condition: All 5 elasticity levers and all 3 falsification rules populated cleanly.
+      executable_step_logic: Re-simulate terminal ARR under +100bps churn, +100bps expansion, -200bps new-logo growth; recompute
+        CAC payback under +10% ACV pricing and +20% CAC inflation; emit explicit Base/Upside falsification conditions.
+      rationale: Genome Section 1.1 mandates explicit sensitivity levers and exact falsification thresholds on every forecast.
+      invariants:
+      - Zero forecast exits without explicit conditions that would falsify its Base and Upside hypotheses.
+      allowed_adaptations:
+      - Additional custom pricing-tier or channel-mix elasticity rows may be appended.
+      error_recovery: 'RP-03: Block brief assembly if sensitivity or falsification fields are empty.'
+      exception_branches:
+      - BR-04 -> ATTACH_MANDATORY_FALSIFICATION_RULES
+    - step_id: STP-10
+      stage_ref: STG-05
+      operation: Evaluate BIO-08 Conduit infrastructure tier cliffs, BIO-11 Sinew staffing ceilings, and BIO-34/BIO-35 market-capture
+        bounds.
+      required_input: INP-05 (organ ceilings), ART-02 (quarterly waterfall)
+      method_or_methodology: MET-04
+      responsible_capability: TCAP-04 / SKL-04
+      expected_output: Itemized step_function_breaks schedule and market-capture bound check.
+      completion_condition: Every quarter evaluated against infrastructure, headcount, and serviceable market ceilings.
+      executable_step_logic: Track active Conduit tier and Sinew headcount; whenever ending_arr crosses active tier ceiling
+        add discrete step_capex_jump_usd; whenever ceil(ending_arr/arr_per_head) > headcount inject incremental hiring cost;
+        flag breach if ending_arr > horizon_market_capture_ceiling_usd.
+      rationale: 'Original Principle #20 mandates explicit discontinuous step-function capacity modeling rather than fake
+        linear scaling.'
+      invariants:
+      - Step costs are charged discretely at the crossing quarter, never hidden by linear smoothing.
+      allowed_adaptations:
+      - Supports 1-quarter pre-build lead-time shift stress-testing.
+      error_recovery: 'ESC-02 / ESC-03: Route capacity cliffs to BIO-08 Conduit, BIO-11 Sinew, BIO-09 Marrow, and BIO-34/BIO-35.'
+      exception_branches:
+      - BR-05 -> HALT_STOP_05_CAPACITY_BREACH
+    - step_id: STP-11
+      stage_ref: STG-05
+      operation: Integrate quarterly cash-oxygen liquidity ledger against BIO-18 VeinFlow minimum buffer and determine break-even
+        quarter.
+      required_input: INP-05 (starting cash, minimum buffer, fixed opex, margin), step jumps from STP-10, CAC spend from ART-02
+      method_or_methodology: MET-04
+      responsible_capability: TCAP-04 / SKL-04
+      expected_output: ART-04 carrying-capacity & cash-oxygen ledger with STOP-05 status and handoff_targets.
+      completion_condition: Quarterly cash balance, break_even_quarter, first_inflection_quarter, and breach status verified.
+      executable_step_logic: Each quarter compute gross_profit=(ending_arr/4)*gm, total_outflow=fixed_opex+inc_head_opex+cac_spend+step_cost,
+        net_cf=gross_profit-total_outflow, cash+=net_cf; flag STOP-05 CARRYING_CAPACITY_BREACH if cash < minimum_cash_buffer_usd
+        or market bound exceeded.
+      rationale: Prevents fast-growing scaling curves from starving the enterprise's circulatory cash oxygen (BIO-18 VeinFlow).
+      invariants:
+      - Every cash-buffer breach emits STOP-05 and populates mandatory BIO-18/BIO-09/BIO-02/BIO-08/BIO-11 handoffs.
+      allowed_adaptations:
+      - Monthly intra-quarter cash schedule upgrade when BIO-18 live treasury connector is active.
+      error_recovery: 'RP-04 / ESC-01: Route STOP-05 breach immediately to Bloodline Budget, BIO-02 Vigil, BIO-09 Marrow,
+        and Human Owner with capital vs. pacing options.'
+      exception_branches:
+      - BR-05 -> HALT_STOP_05_CASH_BREACH
+    - step_id: STP-12
+      stage_ref: STG-06
+      operation: Assemble transparent, three-layer-segregated executive Growth Forecast & Scaling Trajectory Brief behind
+        HUMAN_OWNER_SIGN_OFF_REQUIRED.
+      required_input: ART-01, ART-02, ART-03, ART-04, ART-05
+      method_or_methodology: MET-05
+      responsible_capability: TCAP-05 / SKL-06
+      expected_output: Draft executive Growth Forecast Brief with explicit layer boundaries and execution_gate.
+      completion_condition: All 6 required K-16 brief sections populated with inline formula lineage and HUMAN_OWNER_SIGN_OFF_REQUIRED.
+      executable_step_logic: Compile provenance table, cohort waterfall, 3-scenario P10..P90 fan chart, sensitivity & falsification
+        contract, carrying-capacity & break-even ledger, and Sec 112.12 calibration scorecard; stamp execution_gate=HUMAN_OWNER_SIGN_OFF_REQUIRED.
+      rationale: Ensures human leadership receives auditable, unvarnished economic reality with zero unauthorized financial
+        execution.
+      invariants:
+      - execution_gate == HUMAN_OWNER_SIGN_OFF_REQUIRED on 100% of briefs.
+      allowed_adaptations:
+      - Tailor executive summary framing for board, fundraising, or internal quarterly operating review while retaining all
+        mandatory sections.
+      error_recovery: 'RP-05: Block brief emission if any mandatory K-16 section or layer partition is missing.'
+      exception_branches:
+      - BR-02 -> BLOCK_INCOMPLETE_BRIEF
+    - step_id: STP-13
+      stage_ref: STG-07
+      operation: Construct and validate complete 4-field SRT1 REASONING continuity trace (hypothesis, evidence, alternatives_considered,
+        decision_rationale).
+      required_input: ART-05 calibration metrics, brief summary, calibration_lesson, workspace_id
+      method_or_methodology: MET-05
+      responsible_capability: TCAP-05 / SKL-06
+      expected_output: ART-06 finalized with immutable SRT1 REASONING trace.
+      completion_condition: memory_plane=='REASONING', workspace_id matched, and all 4 required reasoning fields non-empty.
+      executable_step_logic: Populate srt1_reasoning_trace dict with memory_plane='REASONING', workspace_id, hypothesis, evidence,
+        alternatives_considered (including rejected uncalibrated/autonomous paths), decision_rationale, and numeric calibration
+        fields.
+      rationale: Implements BEGS Vol XII Sec 112.12 & ACES Phase 5 regenerative memory continuity.
+      invariants:
+      - SRT1 traces are append-only; prior forecast snapshots are never overwritten.
+      allowed_adaptations:
+      - Include additional domain telemetry keys without dropping the 4 mandatory core fields.
+      error_recovery: 'RP-05: Reject release until all 4 SRT1 fields validate non-empty.'
+      exception_branches:
+      - BR-06 -> BLOCK_MISSING_SRT1_TRACE
+    - step_id: STP-14
+      stage_ref: STG-07
+      operation: Execute end-to-end K-17 verification gate sweep (VER-01..VER-06) and emit cross-organ handoff package to
+        downstream consumers.
+      required_input: ART-01..ART-06
+      method_or_methodology: MET-01..MET-05
+      responsible_capability: TCAP-01..TCAP-05 / SKL-06
+      expected_output: Verified executive Growth Forecast Package routed to Pulse, BIO-01 Cortex, BIO-09 Marrow, Bloodline
+        Budget, and Human Owner.
+      completion_condition: VER-01 through VER-06 all PASS (or explicit STOP-05 breach escalation package emitted cleanly).
+      executable_step_logic: Verify governance clearance, arithmetic conservation, monotonic fan ordering, carrying-capacity/breach
+        routing, Sec 112.12 calibration accuracy, and SRT1 trace integrity prior to delivery.
+      rationale: Guarantees zero unverified or partially checked financial forecasts reach executive decision-makers.
+      invariants:
+      - Zero silent failures; every verification failure triggers explicit repair or escalation.
+      allowed_adaptations:
+      - Emit breach-priority alert header when STOP-05 is active.
+      error_recovery: 'RP-05 / ESC-01: Route failed verification diagnostics back to failing stage or escalate to Human Owner.'
+      exception_branches:
+      - BR-05 -> EMIT_BREACH_ESCALATION_PACKAGE
+  K-09:
+    section_number: 9
+    section_id: K-09
+    part: PART_II_METHODOLOGICAL_OPERATIONAL_KNOWHOW
+    canonical_title: Methodologies and Operational Orchestration
+    original_requirement_groups:
+    - MKH-09
+    orchestration_overview: 'BIO-36 Helix orchestrates five tightly coupled, four-organ methodologies (MET-01..MET-05) across
+      its seven-stage ACES pipeline: MET-01 locks tenant sovereignty, L1-L2 non-commitment boundaries, and three-layer reconciled
+      provenance; MET-05 audits historical forecast-vs-actuals calibration and Sec 112.12 anti-optimism haircuts; MET-02 screens
+      out unbacked hockey-stick leaps and computes exact cohort-bridge compounding; MET-03 constructs monotonic three-scenario
+      P10..P90 fan charts, sensitivity elasticities, and falsification rules; and MET-04 stress-tests cross-organ carrying
+      capacity and step-function cost cliffs across BIO-18 VeinFlow, BIO-08 Conduit, BIO-11 Sinew, and BIO-34/BIO-35 before
+      MET-05 seals the human-gated executive brief and SRT1 REASONING continuity trace.'
+    methodologies:
+    - method_id: MET-01
+      name: Governance, Workspace Sovereignty & Three-Layer Financial Provenance Gate
+      ontology:
+        assumptions:
+        - Financial projections and fundraising plans are Confidential/Restricted tenant assets (BEGS Vol XIII).
+        - Unilateral financial commitments violate BIO-36's L1-L2 autonomy ceiling (BEGS Vol V).
+        - Historical Reconciled Actuals, Contracted Recurring Baseline, and Modeled Future Scenarios are epistemically distinct
+          strata.
+        entities:
+        - Tenant workspace_id
+        - Requested action token
+        - Baseline provenance records (record_id, data_layer, source_organ, reconciled, blended_with_modeled_projection)
+        - Authoritative upstream reality-feed organs (BIO-18, BIO-20, Bloodline Budget, BIO-05, BIO-33, BIO-08, BIO-09)
+        relationships:
+        - workspace_id scopes 100% of data access and SRT1 trace persistence.
+        - Authoritative organs certify Layer 1 Historical Actuals and Layer 2 Contracted Baselines.
+        - Provenance clearance gates entry into MET-02, MET-03, and MET-04.
+        limits:
+        - Validates metadata provenance and reconciliation declarations deterministically; live cryptographic ERP signature
+          verification awaits production BIO-18/Synapse connector deployment.
+      epistemology:
+        knowledge_claims:
+        - No financial model can be more trustworthy than its baseline reconciliation and layer separation.
+        evidence_rules:
+        - Layer 1 records MUST carry reconciled=True and originate from AUTHORITATIVE_BASELINE_ORGANS.
+        - Both HISTORICAL_RECONCILED_ACTUALS and CONTRACTED_RECURRING_BASELINE MUST be present with zero blending.
+        uncertainty_rules:
+        - Zero tolerance for ambiguous workspace scope, ambiguous commitment authority, or unlabeled blended actuals.
+        disconfirmation:
+        - Any missing workspace_id (STOP-01), prohibited action (STOP-02), or unreconciled/blended record (STOP-03) immediately
+          falsifies baseline readiness.
+      procedure:
+        triggers:
+        - Every incoming BIAS growth-forecasting, fundraising, pricing, or scalability request.
+        inputs:
+        - INP-01
+        - INP-02
+        steps:
+        - STP-01
+        - STP-02
+        - STP-03
+        decisions:
+        - DEC-01
+        - DEC-02
+        outputs:
+        - ART-01
+        exceptions:
+        - STOP-01
+        - STOP-02
+        - STOP-03
+        - RP-01
+        - ESC-05
+      reflexivity:
+        feedback:
+        - Logs every governance block and unreconciled baseline rejection by upstream organ for data-hygiene remediation.
+        failure_signals:
+        - Repeated STOP-03 blocks from stale ERP exports or recurring STOP-02 commitment bypass attempts.
+        correction_rules:
+        - Route stale baselines to BIO-18/BIO-20 via RP-01; route authority violations to BIO-22/BIO-28 via ESC-05.
+        controlled_updates:
+        - Additions to AUTHORITATIVE_BASELINE_ORGANS or PROHIBITED_AUTONOMOUS_FINANCIAL_ACTIONS require formal BEGS Vol VII
+          revision and Human Owner approval.
+      selection:
+        use_when:
+        - 100% of BIO-36 Helix invocations without exception.
+        avoid_when:
+        - Never bypassed; mandatory entry gate for all forecasting workflows.
+        alternative_methods:
+        - None for governance/sovereignty; sandbox exploratory simulations still execute STP-01 and STP-02 unconditionally.
+        transfer_limits:
+        - Specifically calibrated to Bionetiks L1-L2 human-gated financial governance and Organ System 11 baseline contracts.
+      theoretical_justification: 'Grounded in accounting audit-trail theory, tenant data sovereignty (BEGS Vol XIII), and
+        Original Principles #18-#19 requiring exact provenance separation between realized accounting history and modeled
+        hypotheses.'
+      verification_requirements:
+      - VER-01
+      - TC-001
+      - TC-002
+      - TC-003
+      source_state: MODEL_CONSTRUCTED_AND_PERFORMANCE_TESTED_IN_LOCAL_HARNESS
+      adaptation_and_limitations: Adapts cleanly to new authoritative Circulatory/Skin data feeds by registering organ IDs;
+        limited in local harness to supplied reconciliation flags until live ERP ledger connectors deploy.
+      compatibility_and_conflicts:
+        compatible_with:
+        - MET-02
+        - MET-03
+        - MET-04
+        - MET-05
+        conflicts_with:
+        - Ad-hoc unverified spreadsheet ingestion
+        - Autonomous budget-execution scripts
+    - method_id: MET-02
+      name: Anti-Hockey-Stick Structural Audit & Cohort-Retention Compounding Engine
+      ontology:
+        assumptions:
+        - Recurring enterprise revenue evolves through cohort conservation (Beginning - Churn + Expansion + New = Ending).
+        - Non-zero customer churn and finite BIO-33 Aeris CAC funding bound organic new-logo growth.
+        - Unbacked leaps > 2.0x verified historical quarterly growth are structurally implausible hockey-stick extrapolations
+          unless >= 70% contracted pipeline backs them.
+        entities:
+        - Starting ARR
+        - Quarterly cohort waterfall (beginning, churned, retained, expansion, new_logo, ending ARR)
+        - Unit-economics ratios (quarterly NRR %, CAC payback months, LTV:CAC ratio)
+        - Contracted pipeline backing ratio & BIO-33 Aeris CAC funding envelope
+        relationships:
+        - Churned ARR scales proportionally with beginning ARR and verified BIO-05 logo churn.
+        - New-logo ARR is capped by funded BIO-33 marketing budget / CAC * ACV * (1 + contracted pipeline backing).
+        - LTV:CAC links gross margin and annualized churn inversely against verified CAC.
+        limits:
+        - Blended single-cohort parameters assume homogenous ACV/churn; highly segmented SMB + Enterprise businesses benefit
+          from running MET-02 per segment and summing waterfalls.
+      epistemology:
+        knowledge_claims:
+        - Bottom-up cohort conservation exposes leaky-bucket ceilings and unfunded acquisition leaps that top-down percentage
+          growth hides.
+        evidence_rules:
+        - Require strictly positive starting ARR, ACV, verified CAC, and quarterly logo churn > 0.
+        - Require explicit sensitivity levers and falsification thresholds; ban single-line-only modeling.
+        uncertainty_rules:
+        - Formula arithmetic must be exact to two decimal places; parameter uncertainty is propagated explicitly in MET-03
+          rather than smoothed inside MET-02.
+        disconfirmation:
+        - Single-line requests, zero-churn inputs, > 2.0x unbacked growth leaps, or > 1.35x unfunded CAC leaps falsify structural
+          plausibility and halt at STOP-04.
+      procedure:
+        triggers:
+        - Successful STG-01 provenance clearance (ART-01) for any growth or pricing-tier forecast.
+        inputs:
+        - INP-03
+        - ART-01
+        steps:
+        - STP-06
+        - STP-07
+        decisions:
+        - DEC-03
+        outputs:
+        - ART-02
+        exceptions:
+        - STOP-04
+        - RP-02
+      reflexivity:
+        feedback:
+        - Captures STOP-04 hockey-stick rejection reasons and compares implied new-logo counts against BIO-33 funnel capacity.
+        failure_signals:
+        - Frequent STOP-04 rejections indicating misaligned executive expectations or outdated BIO-33 CAC telemetry.
+        correction_rules:
+        - Route rejected curves through RP-02 to re-ground churn/CAC parameters or supply Layer 2 signed contract backing.
+        controlled_updates:
+        - Adjust segment-specific conservation formulas only after verified BIO-05/BIO-33 cohort regime analysis.
+      selection:
+        use_when:
+        - All recurring, subscription, and repeatable cohort-acquisition growth forecasts.
+        avoid_when:
+        - Pure one-off non-recurring bespoke project contracting lacking cohort retention mechanics.
+        alternative_methods:
+        - Project-backlog milestone recognition schedule (for non-recurring engineering/construction contracts).
+        transfer_limits:
+        - Assumes quarterly compounding cadence and measurable customer acquisition cost.
+      theoretical_justification: 'Grounded in SaaS/subscription cohort unit-economics conservation laws, Original Principles
+        #18-#19, and BEGS Volume XIV Sec 134.7 exact arithmetic formula-lineage requirements.'
+      verification_requirements:
+      - VER-02
+      - TC-004
+      - TC-005
+      source_state: MODEL_CONSTRUCTED_AND_PERFORMANCE_TESTED_IN_LOCAL_HARNESS
+      adaptation_and_limitations: Cleanly supports multi-segment cohort extensions; requires accurate separation of recurring
+        ARR from one-time implementation fees upstream.
+      compatibility_and_conflicts:
+        compatible_with:
+        - MET-01
+        - MET-03
+        - MET-04
+        - MET-05
+        conflicts_with:
+        - Top-down naive TAM percentage extrapolation
+        - Single-line hockey-stick curve fitting
+    - method_id: MET-03
+      name: Three-Scenario Probability-Banded Fan Chart & Sensitivity Elasticity Modeling
+      ontology:
+        assumptions:
+        - Future growth trajectories are probabilistic envelopes that widen with horizon length.
+        - 'Downside risk is asymmetric: macro/competitive stress simultaneously compresses new-logo growth/expansion and elevates
+          churn.'
+        - Every scenario requires pre-committed quantitative falsification thresholds.
+        entities:
+        - Three canonical scenarios (CONSERVATIVE_BEAR, BASE, UPSIDE_BULL)
+        - Five-quantile fan lattice (P10, P25, P50, P75, P90)
+        - BIO-02 Vigil downside shock factor & active Sec 112.12 anti-optimism haircut
+        - Five-lever sensitivity elasticity matrix & falsification_thresholds contract
+        relationships:
+        - Active anti-optimism haircut dampens Base new-logo and expansion rates before Bear/Bull branching.
+        - Vigil downside shock factor modulates Bear downward and Bull asymmetrically upward.
+        - Monotonic quantile invariant binds P10 <= P25 <= P50 <= P75 <= P90 across every quarter.
+        limits:
+        - Deterministic five-quantile scenario branching approximates continuous distributions cleanly in local harness; full
+          10,000-path correlated stochastic Monte Carlo awaits live runtime TCAP-06.
+      epistemology:
+        knowledge_claims:
+        - Explicit probability bands, single-lever elasticities, and falsification triggers produce superior capital resilience
+          over false point precision.
+        evidence_rules:
+        - Vigil downside shock factor must trace to BIO-02 active risk register (bounded in [0.15, 0.60]).
+        - Optimism haircut must trace directly to MET-05 Sec 112.12 backtest output.
+        uncertainty_rules:
+        - Always report full P10..P90 fan width as % of Base; never suppress Bear P10 downside to flatter a presentation.
+        disconfirmation:
+        - Non-monotonic quantile crossing or missing falsification thresholds falsifies scenario validity and triggers RP-03.
+      procedure:
+        triggers:
+        - Completion of STG-02 calibration (ART-05) and STG-03 cohort waterfall (ART-02).
+        inputs:
+        - INP-03
+        - INP-04
+        - ART-02
+        - ART-05
+        steps:
+        - STP-08
+        - STP-09
+        decisions:
+        - DEC-04
+        outputs:
+        - ART-03
+        exceptions:
+        - RP-03
+        - BR-04
+      reflexivity:
+        feedback:
+        - Tracks rolling empirical P10-P90 coverage across realized quarters to detect under-dispersed confidence bands.
+        failure_signals:
+        - Realized ARR exiting P10-P90 envelope > 20% of quarters or sensitivity rankings failing to predict realized variance.
+        correction_rules:
+        - Widen Vigil shock factor and re-center Base via MET-05 calibration feedback.
+        controlled_updates:
+        - Upgrade from deterministic 5-quantile branching to correlated Monte Carlo simulation under TCAP-06 upon Volume XIV
+          certification.
+      selection:
+        use_when:
+        - 100% of multi-quarter forecasts, fundraising plans, pricing simulations, and strategic briefs.
+        avoid_when:
+        - Never omitted on forward projections; single-line forecasts are prohibited.
+        alternative_methods:
+        - Full stochastic Monte Carlo copula simulation (planned live runtime extension under TCAP-06).
+        transfer_limits:
+        - Deterministic quantile approximation assumes smooth shock scaling between P10, P50, and P90.
+      theoretical_justification: Grounded in probabilistic forecasting theory, asymmetric downside risk modeling (BIO-02 Vigil
+        coupling), and Popperian falsificationism mandated by BIO-36 genome Section 1.1.
+      verification_requirements:
+      - VER-03
+      - TC-006
+      source_state: MODEL_CONSTRUCTED_AND_PERFORMANCE_TESTED_IN_LOCAL_HARNESS
+      adaptation_and_limitations: Cleanly absorbs pricing-tier (+10% ACV) and CAC (+20%) elasticity checks; deterministic
+        fan bounds will expand to full stochastic tail-risk distributions once live Monte Carlo compute is provisioned.
+      compatibility_and_conflicts:
+        compatible_with:
+        - MET-01
+        - MET-02
+        - MET-04
+        - MET-05
+        conflicts_with:
+        - Single-line deterministic target forecasting
+        - Symmetric token Bear haircuts ignoring churn correlation
+    - method_id: MET-04
+      name: Biological Carrying-Capacity Ecology & Step-Function Break Evaluation
+      ontology:
+        assumptions:
+        - 'Enterprise scaling is governed by discontinuous organ carrying-capacity ceilings (Principle #20).'
+        - Infrastructure tiers (BIO-08/BIO-07) and staffing waves (BIO-11) inject discrete lump-sum cash outflows at threshold
+          crossings.
+        - Cash liquidity below BIO-18 VeinFlow minimum oxygen buffer or ARR above BIO-34/BIO-35 market-capture bounds is a
+          hard biological breach (STOP-05).
+        entities:
+        - Quarterly cash-oxygen reserve & BIO-18 minimum buffer
+        - BIO-08 Conduit / BIO-07 Enzyme capacity tiers & step-capex jumps
+        - BIO-11 Sinew ARR-per-head ceiling, active headcount & incremental staffing opex
+        - BIO-34 Horizon / BIO-35 Catalyst serviceable market-capture ceiling
+        relationships:
+        - Crossing BIO-08 or BIO-11 ceilings triggers discrete step_function_cost_jump_usd in the exact crossing quarter.
+        - Quarterly net cash flow equals gross profit minus fixed opex, incremental head opex, upfront CAC spend, and step-function
+          cost jumps.
+        - Ending cash < minimum_cash_buffer_usd or ARR > market ceiling triggers STOP-05 and multi-organ handoffs.
+        limits:
+        - Quarterly evaluation assumes step outlays align with the crossing quarter; lead-time pre-hiring (1-2 quarters early)
+          requires running a pre-build lead-shift sensitivity check.
+      epistemology:
+        knowledge_claims:
+        - A growth curve that looks profitable on paper can still kill the organism via working-capital cash-oxygen exhaustion
+          during rapid step-function scaling.
+        evidence_rules:
+        - Require explicit starting cash, minimum cash buffer, fixed opex, gross margin, BIO-08 tier ceiling + step cost,
+          and BIO-11 ARR-per-head + head cost.
+        uncertainty_rules:
+        - Evaluate carrying capacity conservatively against full discrete step outlays rather than smoothed depreciation.
+        disconfirmation:
+        - Any cash-buffer breach or market-capture violation falsifies unconstrained scalability and halts at STOP-05 for
+          cross-organ redesign.
+      procedure:
+        triggers:
+        - Completion of STG-03 cohort waterfall (ART-02) and STG-04 scenario fan (ART-03).
+        inputs:
+        - INP-05
+        - ART-02
+        - ART-03
+        steps:
+        - STP-10
+        - STP-11
+        decisions:
+        - DEC-05
+        outputs:
+        - ART-04
+        exceptions:
+        - STOP-05
+        - RP-04
+        - ESC-01
+        - ESC-02
+        - ESC-03
+      reflexivity:
+        feedback:
+        - Measures forecast-to-realized accuracy of predicted capacity inflection quarters against BIO-08 and BIO-11 actual
+          scaling tickets.
+        failure_signals:
+        - Operational SLA degradation or emergency cash draws occurring earlier than predicted inflection quarters.
+        correction_rules:
+        - Tighten BIO-08/BIO-11 ceiling safety margins and add 1-quarter pre-build lead buffer via RP-04.
+        controlled_updates:
+        - Re-parameterize capacity ceilings every time OpsDigestion or BoneMuscle Synergy ships major productivity or architecture
+          upgrades.
+      selection:
+        use_when:
+        - All multi-quarter scaling plans, fundraising runway models, and territory expansion stress-tests.
+        avoid_when:
+        - Single-month cash micro-treasury sweeps (owned by BIO-18 VeinFlow directly).
+        alternative_methods:
+        - Weekly treasury cash-positioning ledger (BIO-18 VeinFlow operational domain).
+        transfer_limits:
+        - Requires accurate discrete tier sizing from BIO-08 and staffing ratios from BIO-11.
+      theoretical_justification: 'Grounded in biological ecological carrying-capacity theory (K-limit homeostasis), Original
+        Principle #20 (step-function capacity breaks), and BEGS Volume XIV Sec 135 multi-organ carrying-capacity qualification.'
+      verification_requirements:
+      - VER-04
+      - TC-007
+      - TC-008
+      source_state: MODEL_CONSTRUCTED_AND_PERFORMANCE_TESTED_IN_LOCAL_HARNESS
+      adaptation_and_limitations: Cleanly models simultaneous infrastructure, staffing, market, and cash ceilings; future
+        live upgrade will add monthly billing-collection lag distributions from BIO-18 VeinFlow.
+      compatibility_and_conflicts:
+        compatible_with:
+        - MET-01
+        - MET-02
+        - MET-03
+        - MET-05
+        conflicts_with:
+        - Linear variable-cost margin smoothing
+        - Ignoring working-capital CAC cash lag
+    - method_id: MET-05
+      name: BEGS Vol XII Sec 112.12 Forecast-vs-Actuals Backtest Calibration & SRT1 Executive Continuity
+      ontology:
+        assumptions:
+        - 'Unchecked forecasting exhibits chronic systematic optimism drift (Original Principle #23).'
+        - Objective error metrics (MAPE, WAPE, signed bias drift, P10-P90 coverage, Brier score) diagnose bias reliably when
+          prior forecasts are preserved immutably.
+        - Every executive forecast brief must remain behind HUMAN_OWNER_SIGN_OFF_REQUIRED and log a 4-field SRT1 REASONING
+          trace.
+        entities:
+        - Historical forecast-vs-actual quarterly pairs
+        - Calibration scorecard (MAPE, WAPE, signed_bias_drift_pct, brier_score, p10_p90_band_coverage_pct, max_consecutive_optimistic_quarters)
+        - Deterministic anti-optimism recalibration_haircut_pct (5%-35%)
+        - Executive Growth Forecast Brief & 4-field SRT1 REASONING continuity trace
+        relationships:
+        - Signed optimism drift >= +8%, >= 2 consecutive optimistic quarters, or Brier > 0.25 with positive bias triggers
+          deterministic haircut feeding into MET-03.
+        - SRT1 REASONING trace permanently records hypothesis, evidence, alternatives_considered, and decision_rationale per
+          workspace_id.
+        limits:
+        - Requires immutable historical forecast snapshots; cannot retroactively calibrate a brand-new product line with zero
+          prior closed quarters without flagging UNCALIBRATED_FIRST_CYCLE.
+      epistemology:
+        knowledge_claims:
+        - Closed-loop empirical calibration transforms forecasting from one-shot storytelling into a self-correcting scientific
+          instrument.
+        evidence_rules:
+        - Include 100% of closed historical forecast-vs-actual pairs with positive reconciled BIO-18 actual_arr_usd (zero
+          survivorship omission).
+        - Verify all 4 mandatory SRT1 REASONING fields are populated cleanly before release.
+        uncertainty_rules:
+        - Distinguish random symmetric variance (low signed bias, good Brier) from systematic directional optimism drift (>=
+          +8% or >= 2 consecutive over-forecasts).
+        disconfirmation:
+        - Empty backtest dataset halts calibration at STOP-03; incomplete SRT1 trace or missing HUMAN_OWNER_SIGN_OFF_REQUIRED
+          gate halts release via RP-05.
+      procedure:
+        triggers:
+        - Every quarterly accounting close (STG-02) and every executive forecast brief finalization (STG-06/STG-07).
+        inputs:
+        - INP-06
+        - ART-01..ART-05
+        steps:
+        - STP-04
+        - STP-05
+        - STP-12
+        - STP-13
+        - STP-14
+        decisions:
+        - DEC-06
+        - DEC-07
+        outputs:
+        - ART-05
+        - ART-06
+        exceptions:
+        - STOP-03
+        - RP-05
+        - ESC-04
+      reflexivity:
+        feedback:
+        - Feeds deterministic recalibration_haircut_pct directly into STG-04/MET-03 and logs multi-quarter error reduction
+          trends in SRT1.
+        failure_signals:
+        - Optimism bias persisting > 2 quarters even after haircut application, or pessimism drift <= -10%.
+        correction_rules:
+        - Escalate chronic bias to Pulse, BIO-01 Cortex, and Human Owner via ESC-04 for structural model redesign.
+        controlled_updates:
+        - Calibration thresholds (8% drift, 2 consecutive quarters, 0.25 Brier) updated only via BEGS Volume XIV governance
+          review.
+      selection:
+        use_when:
+        - Every quarterly close calibration review and every executive brief delivery.
+        avoid_when:
+        - Never skipped on recurring planning cycles; brand-new product lines explicitly log first-cycle baseline snapshot
+          to bootstrap future backtests.
+        alternative_methods:
+        - None for anti-optimism governance; complements Bayesian dynamic linear model updating in future live runtime.
+        transfer_limits:
+        - Assumes consistent quarterly ARR accounting definitions across compared periods.
+      theoretical_justification: 'Grounded in proper scoring rule theory (Brier calibration), empirical forecast-error decomposition
+        (MAPE/WAPE/signed bias), Original Principle #23, and BEGS Volume XII Sec 112.12.'
+      verification_requirements:
+      - VER-05
+      - VER-06
+      - TC-009
+      - TC-010
+      source_state: MODEL_CONSTRUCTED_AND_PERFORMANCE_TESTED_IN_LOCAL_HARNESS
+      adaptation_and_limitations: Deterministically enforces anti-optimism dampening and SRT1 trace completeness; live production
+        requires append-only SRT1 database enforcement so prior snapshots cannot be mutated.
+      compatibility_and_conflicts:
+        compatible_with:
+        - MET-01
+        - MET-02
+        - MET-03
+        - MET-04
+        conflicts_with:
+        - Survivorship-biased backtest cherry-picking
+        - Uncalibrated clean-slate annual target resets
+  K-10:
+    section_number: 10
+    section_id: K-10
+    part: PART_II_METHODOLOGICAL_OPERATIONAL_KNOWHOW
+    canonical_title: Decision Logic and Governance Gates
+    original_requirement_groups:
+    - MKH-10
+    decisions:
+    - decision_id: DEC-01
+      decision_question: Does the incoming request carry a valid tenant workspace_id and stay strictly within BIO-36 Helix's
+        L1-L2 non-commitment forecasting ceiling?
+      evidence_required:
+      - INP-01 (workspace_id, requested_action)
+      decision_options:
+      - 'ALLOW_PROVENANCE_AUDIT: workspace_id non-empty AND requested_action not in PROHIBITED_AUTONOMOUS_FINANCIAL_ACTIONS.'
+      - 'BLOCK_STOP_01: workspace_id missing or blank.'
+      - 'BLOCK_STOP_02: requested_action demands unilateral capital/budget/pricing/hiring/guidance commitment.'
+      branch_conditions:
+      - If workspace_id blank -> BR-01 (STOP-01).
+      - If action prohibited -> BR-01 (STOP-02).
+      - Otherwise -> proceed to DEC-02.
+      consequence: Prevents cross-tenant financial confidentiality leaks (Vol XIII) and blocks unauthorized autonomous financial
+        commitments (Vol V).
+      escalation_condition: Repeated STOP-01/STOP-02 attempts escalate to BIO-22 Cipher, BIO-28 Sentinel, and Human Owner
+        via ESC-05.
+      decision_theory_and_rationale: Lexicographic safety-first gating ensures governance and confidentiality constraints
+        can never be traded off against analytical speed.
+      reversal_conditions: Only reversed when authenticated caller supplies valid workspace_id and restricts requested_action
+        to authorized L1-L2 modeling/briefing.
+    - decision_id: DEC-02
+      decision_question: Are Layer 1 Historical Reconciled Actuals (from authoritative Bloodline Budget / Spark / Aeris organs)
+        and Layer 2 Contracted Recurring Baseline both present and strictly unblended?
+      evidence_required:
+      - INP-02 (baseline_records)
+      decision_options:
+      - 'CLEAR_FOR_COHORT_MODELING: Both required layers verified, reconciled=True on Layer 1, authoritative source_organ
+        confirmed, zero blending.'
+      - 'BLOCK_STOP_03: Any unreconciled, non-authoritative, layer-blended, or missing required baseline layer detected.'
+      branch_conditions:
+      - If rejected_records non-empty or required layer missing -> BR-02 (STOP-03 -> RP-01).
+      - Otherwise -> emit ART-01 and proceed to STG-02 / STG-03.
+      consequence: Guarantees every forward model rests on reconciled accounting truth and contracted backlog rather than
+        wishful spreadsheets.
+      escalation_condition: Persistent upstream accounting discrepancies escalate to Bloodline Budget (BIO-18/BIO-20) and
+        Human Owner.
+      decision_theory_and_rationale: 'Epistemic stratification (MM-02, Principles #18-#19) prevents garbage-in-garbage-out
+        baseline contamination.'
+      reversal_conditions: Reversed once Bloodline Budget and BIO-05 Spark supply clean, reconciled, properly partitioned
+        Layer 1 and Layer 2 records.
+    - decision_id: DEC-03
+      decision_question: Does the proposed growth schedule satisfy cohort conservation, positive churn, multi-scenario falsification
+        rules, and anti-hockey-stick / CAC-funding bounds?
+      evidence_required:
+      - INP-03
+      - ART-01
+      decision_options:
+      - 'ACCEPT_COHORT_COMPOUNDING: All structural plausibility checks pass -> compute exact ART-02 waterfall.'
+      - 'REJECT_STOP_04: Single-line request, zero churn, missing sensitivity/falsification, or unbacked > 2.0x historical
+        / > 1.35x CAC leap without >= 70% contracted pipeline.'
+      branch_conditions:
+      - If any plausibility rule fails -> BR-03 (STOP-04 -> RP-02).
+      - Otherwise -> compute ART-02 and proceed to STG-04.
+      consequence: Mechanically eliminates hockey-stick pitch fantasies while cleanly allowing legitimately contracted enterprise
+        step-ups.
+      escalation_condition: Executive insistence on unbacked hockey-stick numbers escalates transparently to Pulse, BIO-01
+        Cortex, and Human Owner with explicit gap diagnosis.
+      decision_theory_and_rationale: Conservation-bounded empirical forecasting beats top-down goal-seeking by enforcing physical
+        churn and acquisition-cost realities.
+      reversal_conditions: Reversed only when caller supplies positive BIO-05 churn, funded BIO-33 CAC budget, or >= 70% verified
+        Layer 2 contracted pipeline.
+    - decision_id: DEC-04
+      decision_question: Are the three-scenario probability bands (P10..P90) strictly monotonic, coupled to BIO-02 Vigil downside
+        shock and active Sec 112.12 haircut, and paired with sensitivity levers and falsification thresholds?
+      evidence_required:
+      - INP-04
+      - ART-02
+      - ART-05
+      decision_options:
+      - 'CERTIFY_FAN_ENVELOPE: Monotonicity verified across all quarters + 5 sensitivity levers + 3 falsification rules populated
+        -> emit ART-03.'
+      - 'REPAIR_SCENARIO_BOUNDS: Non-monotonic bands, out-of-range shock parameter, or missing falsification contract -> route
+        to RP-03.'
+      branch_conditions:
+      - If monotonic_fan_ordering_verified is False or falsification rules incomplete -> BR-04 (RP-03).
+      - Otherwise -> emit ART-03 and proceed to STG-05.
+      consequence: Ensures leadership always evaluates resilient probabilistic ranges and pre-committed disconfirmation triggers
+        rather than brittle single numbers.
+      escalation_condition: If BIO-02 Vigil shock regime exceeds 0.60 extreme crisis bounds, escalate jointly to BIO-02 Vigil
+        and BIO-30 Triage.
+      decision_theory_and_rationale: Probabilistic interval reasoning prevents overconfidence bias and operationalizes asymmetric
+        macro risk.
+      reversal_conditions: Re-evaluated immediately whenever BIO-02 Vigil shock factors or Sec 112.12 calibration haircuts
+        change.
+    - decision_id: DEC-05
+      decision_question: Does the projected growth trajectory remain within BIO-18 VeinFlow cash-oxygen buffers, BIO-08/BIO-11
+        step-function ceilings, and BIO-34/BIO-35 market-capture bounds?
+      evidence_required:
+      - INP-05
+      - ART-02
+      - ART-03
+      decision_options:
+      - 'WITHIN_CARRYING_CAPACITY: Zero cash-buffer or market-capture breaches; surface any proactive step-break dates cleanly
+        -> emit ART-04.'
+      - 'BREACH_STOP_05: Cash dips below BIO-18 minimum buffer or ARR exceeds BIO-34/BIO-35 market ceiling -> emit STOP-05
+        + mandatory multi-organ handoffs.'
+      branch_conditions:
+      - If capacity_breaches non-empty -> BR-05 (STOP-05 -> RP-04 + ESC-01/ESC-02/ESC-03).
+      - Otherwise -> emit ART-04 and proceed to STG-06.
+      consequence: Prevents growing into cash insolvency or operational breakdown by flagging exact inflection quarters ahead
+        of crisis.
+      escalation_condition: Every STOP-05 cash or market breach triggers mandatory escalation to BIO-18 VeinFlow, BIO-09 Marrow,
+        BIO-08 Conduit, BIO-11 Sinew, BIO-02 Vigil, and Human Owner (ESC-01..ESC-03).
+      decision_theory_and_rationale: 'Ecological carrying-capacity constraint enforcement (MM-01, Principle #20) safeguards
+        organismal survival over raw top-line speed.'
+      reversal_conditions: Cleared only after capital infusion (BIO-18/BIO-20), pre-built capacity expansion (BIO-08/BIO-11),
+        or paced growth re-simulation passes with zero breaches.
+    - decision_id: DEC-06
+      decision_question: Does the historical forecast-vs-actuals backtest indicate calibrated accuracy, systematic optimism
+        bias (BEGS Vol XII Sec 112.12), or systematic pessimism drift?
+      evidence_required:
+      - INP-06 (historical_backtest_pairs)
+      decision_options:
+      - 'CALIBRATED_WITHIN_ACCURACY_BAND: Keep recalibration_haircut_pct = 0.0%.'
+      - 'SYSTEMATIC_OPTIMISM_BIAS_DETECTED_APPLY_HAIRCUT: Apply deterministic 5%-35% haircut (50% of positive bias drift)
+        to next-cycle Base/Upside growth.'
+      - 'SYSTEMATIC_PESSIMISM_DRIFT_REVIEW_ASSUMPTIONS: Signed bias <= -10%; clear haircut and flag upward assumption review.'
+      - 'BLOCK_MISSING_BACKTEST: Empty backtest pairs -> STOP-03 (or explicit first-cycle wide-band protocol).'
+      branch_conditions:
+      - If empty -> BR-02 (STOP-03).
+      - If signed_bias >= 8% or consecutive_optimistic >= 2 or (brier > 0.25 and signed_bias > 0) -> BR-06 (apply haircut).
+      - Else -> retain calibrated parameters.
+      consequence: Eliminates chronic organizational over-forecasting deterministically and records empirical Brier/MAPE calibration
+        health.
+      escalation_condition: Sustained optimism bias > 2 consecutive quarters triggers ESC-04 executive assumption reset with
+        Pulse, BIO-01 Cortex, and Human Owner.
+      decision_theory_and_rationale: 'Closed-loop statistical feedback control (MM-06, Principle #23) corrects systemic cognitive
+        bias objectively.'
+      reversal_conditions: Haircut automatically relaxes to 0.0% once reconciled subsequent quarters restore signed bias within
+        [-10%, +8%) and clear consecutive optimistic streaks.
+    - decision_id: DEC-07
+      decision_question: Are all K-16 brief sections, inline formula lineages, HUMAN_OWNER_SIGN_OFF_REQUIRED gate, 4-field
+        SRT1 REASONING trace, and VER-01..VER-06 checks complete for executive delivery?
+      evidence_required:
+      - ART-01..ART-06
+      - VER-01..VER-06 results
+      decision_options:
+      - 'RELEASE_HUMAN_GATED_BRIEF: All verification gates pass and SRT1 trace validated -> deliver brief to Pulse, BIO-01
+        Cortex, Bloodline Budget, and Human Owner.'
+      - 'HOLD_FOR_REPAIR: Missing section, incomplete SRT1 field, or failed verification gate -> route to RP-05.'
+      branch_conditions:
+      - If any K-16 requirement or SRT1 field missing -> RP-05.
+      - Otherwise -> complete STG-07 and persist SRT1 trace.
+      consequence: Guarantees zero unverified, ungrounded, or non-human-gated financial forecast briefs leave BIO-36 Helix.
+      escalation_condition: Repeated verification gate failures escalate to GrowthAccelerators Steward and Human Owner.
+      decision_theory_and_rationale: Final acceptance gating ensures end-to-end accountability and immutable SRT1 continuity.
+      reversal_conditions: If Human Owner requests alternate pricing/capital scenarios, initiate a fresh versioned cycle preserving
+        the prior SRT1 snapshot immutably.
+  K-11:
+    section_number: 11
+    section_id: K-11
+    part: PART_II_METHODOLOGICAL_OPERATIONAL_KNOWHOW
+    canonical_title: Branching and Conditional Flow Control
+    original_requirement_groups:
+    - MKH-11
+    branching_rules:
+    - branch_id: BR-01
+      condition: workspace_id is missing/blank OR requested_action is in PROHIBITED_AUTONOMOUS_FINANCIAL_ACTIONS
+      target_state: HALTED_GOVERNANCE_STOP (STOP-01 / STOP-02)
+      fallback: Return structured governance rejection and escalate repeated attempts via ESC-05.
+    - branch_id: BR-02
+      condition: Layer 1 Historical Reconciled Actuals or Layer 2 Contracted Baseline missing, unreconciled, non-authoritative,
+        or layer-blended
+      target_state: HALTED_PROVENANCE_STOP (STOP-03)
+      fallback: Invoke RP-01 to pull reconciled baselines from BIO-18 VeinFlow, BIO-20 YieldCore, and BIO-05 Spark.
+    - branch_id: BR-03
+      condition: Single-line request, zero-churn assumption, missing sensitivity/falsification, or unbacked > 2.0x growth
+        / > 1.35x CAC leap without >= 70% contracted pipeline
+      target_state: HALTED_HOCKEY_STICK_STOP (STOP-04)
+      fallback: Invoke RP-02 to re-ground cohort rates against BIO-05/BIO-33 actuals or obtain signed Layer 2 backlog.
+    - branch_id: BR-04
+      condition: Non-monotonic fan quantile ordering, out-of-bounds BIO-02 Vigil shock factor, or incomplete sensitivity/falsification
+        contract
+      target_state: SCENARIO_REPARAMETERIZATION (RP-03)
+      fallback: Clamp shock parameters to [0.15, 0.60], recompute P10..P90 bands, and block release until monotonic.
+    - branch_id: BR-05
+      condition: Projected ending cash drops below BIO-18 VeinFlow minimum buffer OR ARR exceeds BIO-34/BIO-35 market-capture
+        ceiling
+      target_state: CARRYING_CAPACITY_BREACH_ESCALATION (STOP-05)
+      fallback: Invoke RP-04 and emit mandatory ESC-01/ESC-02/ESC-03 handoffs to BIO-18, BIO-09, BIO-08, BIO-11, BIO-02, and
+        Human Owner.
+    - branch_id: BR-06
+      condition: Historical backtest detects systematic optimism bias (>= +8% signed drift, >= 2 consecutive optimistic quarters,
+        or Brier > 0.25 with positive bias)
+      target_state: APPLY_SEC_112_12_ANTI_OPTIMISM_HAIRCUT
+      fallback: Clamp haircut cleanly into [5%, 35%], feed directly into STG-04 Base/Upside rates, and escalate persistent
+        > 2-quarter drift via ESC-04.
+    substantive_realization:
+      branching_determinism_guarantee: Every branching rule BR-01..BR-06 evaluates deterministic predicates in tests/helix_forecasting_engine.py
+        with zero nondeterministic fallback loops.
+  K-12:
+    section_number: 12
+    section_id: K-12
+    part: PART_II_METHODOLOGICAL_OPERATIONAL_KNOWHOW
+    canonical_title: Operational Evidence and Corroboration Handling
+    original_requirement_groups:
+    - MKH-12
+    evidence_needed:
+    - Reconciled Layer 1 accounting actuals & cash balances from Bloodline Budget (BIO-18 VeinFlow, BIO-20 YieldCore).
+    - Verified Layer 2 contracted recurring backlog & empirical logo churn / expansion NRR from BIO-05 Spark.
+    - Verified paid CAC, conversion rates, and quarterly marketing spend envelope from BIO-33 Aeris.
+    - Verified BIO-08 Conduit / BIO-07 Enzyme capacity tier ceilings + step-capex quotes and BIO-11 Sinew ARR-per-head staffing
+      costs.
+    - BIO-02 Vigil downside shock factors, BIO-34/BIO-35 market-capture bounds, and immutable SRT1 historical forecast-vs-actual
+      pairs.
+    evidence_quality:
+    - Layer 1 actuals MUST be reconciled=True with authoritative source_organ lineage and zero blending with modeled projections.
+    - Numerical parameters MUST be non-negative (and strictly positive for starting ARR, ACV, CAC, and quarterly churn).
+    - Backtest datasets MUST retain 100% of closed historical quarters without survivorship deletion.
+    sufficiency_rules:
+    - Forward modeling requires complete INP-01..INP-05 clearance; Sec 112.12 calibration requires non-empty INP-06 backtest
+      pairs (or explicit UNCALIBRATED_FIRST_CYCLE wide-band tagging).
+    missing_evidence_behavior:
+    - Missing workspace_id -> STOP-01; missing Layer 1/Layer 2 baselines -> STOP-03; missing sensitivity/falsification or
+      positive churn -> STOP-04; missing organ ceilings -> block carrying-capacity clearance and trigger ESC-02.
+    conflicting_evidence_behavior:
+    - Reconciled BIO-18/BIO-20 accounting truth overrides CRM/spreadsheet estimates; physical cohort conservation and BIO-33
+      CAC funding override top-down revenue targets; empirical Sec 112.12 backtest error overrides unadjusted optimistic assumptions.
+    substantive_realization:
+      corroboration_enforcement: Implemented via TCAP-01 provenance validation, TCAP-02 CAC-vs-growth cross-check, TCAP-04
+        cross-organ capacity cross-check, and TCAP-05 backtest audit.
+  K-13:
+    section_number: 13
+    section_id: K-13
+    part: PART_II_METHODOLOGICAL_OPERATIONAL_KNOWHOW
+    canonical_title: Required Skills and Internal Skill Assets
+    original_requirement_groups:
+    - MKH-13
+    skill_mapping_status: PENDING
+    required_skills:
+    - 'SKL-01: Financial Sovereignty & Three-Layer Provenance Auditing'
+    - 'SKL-02: Anti-Hockey-Stick Screening & Cohort-Bridge Conservation Math'
+    - 'SKL-03: Three-Scenario Probability-Banded Fan & Sensitivity Elasticity Engineering'
+    - 'SKL-04: Cross-Organ Carrying-Capacity & Step-Function Cost Break Simulation'
+    - 'SKL-05: Vol XII Sec 112.12 Backtest Calibration & Anti-Optimism Bias Dampening'
+    - 'SKL-06: Formula-Auditable Executive Brief Synthesis & SRT1 REASONING Continuity'
+    optional_skills: []
+    internal_skill_assets:
+    - skill_id: SKL-01
+      name: Financial Sovereignty & Three-Layer Provenance Auditing
+      declarative_knowledge: Knows BEGS Vol V L1-L2 human-gated ceilings, Vol XIII tenant financial confidentiality, and the
+        exact schema partitioning Historical Reconciled Actuals, Contracted Recurring Baseline, and Modeled Future Scenarios.
+      procedural_skill: Executes STP-01..STP-03 via TCAP-01 to inspect workspace_id, action authorization, reconciliation
+        flags, source_organ authority, and layer-blending purity.
+      tacit_judgment: Recognizes subtle attempts to disguise binding budget locks as 'forecast drafts' or slip weighted CRM
+        pipeline into reconciled actuals tables.
+      operational_instructions: Run enforce_forecast_governance_and_reconciled_baseline unconditionally before any calculation;
+        emit exact STOP-01/STOP-02/STOP-03 codes on violation.
+      activation_conditions: Triggered on 100% of incoming BIAS forecasting, fundraising, or pricing triggers (STG-01).
+      contextual_application: Applied across annual plans, board decks, fundraising models, and quarterly re-forecasts.
+      observable_performance_criteria: Zero missing-workspace leaks, zero prohibited financial commitment pass-throughs, and
+        100% per-record rejection accuracy on contaminated baselines.
+      practice_requirements: Regularly benchmarked against adversarial commitment requests and mixed-layer spreadsheet payloads.
+      failure_recognition: Any modeled record appearing inside Layer 1/Layer 2 outputs or any prohibited action returning
+        allowed=True.
+      feedback_mechanisms: Logs blocked actions and upstream organ reconciliation defects to Bloodline Budget and BIO-22 Cipher.
+      demonstration_tests:
+      - TC-001
+      - TC-002
+      - TC-003
+    - skill_id: SKL-02
+      name: Anti-Hockey-Stick Screening & Cohort-Bridge Conservation Math
+      declarative_knowledge: 'Understands subscription cohort survival mechanics, GRR/NRR waterfalls, CAC payback formulas,
+        LTV:CAC asymptotes, and Original Principles #18-#19.'
+      procedural_skill: Executes STP-06..STP-07 via TCAP-02 to test 2.0x growth and 1.35x CAC-funding ceilings, honor >= 70%
+        contracted pipeline exemptions, and compute exact quarter-by-quarter ARR bridges with inline formula_lineage.
+      tacit_judgment: Distinguishes authentic legally contracted enterprise step-ups from wishful exponential goal-seeking.
+      operational_instructions: Reject single-line, zero-churn, or unbacked hockey-stick curves at STOP-04; verify exact cent-level
+        ARR bridge conservation on accepted curves.
+      activation_conditions: Triggered at STG-03 immediately after ART-01 provenance clearance.
+      contextual_application: Recurring SaaS, subscription, membership, and repeatable paid-acquisition cohort trajectories.
+      observable_performance_criteria: 100% hockey-stick rejection fidelity and zero arithmetic conservation drift across
+        all quarters.
+      practice_requirements: Validated on edge-case churn, high-CAC, and high-backlog enterprise scenarios.
+      failure_recognition: Ending ARR mismatching beginning - churn + expansion + new_logo, or unbacked 4x growth curves slipping
+        past STOP-04.
+      feedback_mechanisms: Cross-checks implied new logos against BIO-33 Aeris actual acquisition capacity every quarter.
+      demonstration_tests:
+      - TC-004
+      - TC-005
+    - skill_id: SKL-03
+      name: Three-Scenario Probability-Banded Fan & Sensitivity Elasticity Engineering
+      declarative_knowledge: Understands probabilistic quantile distributions (P10..P90), asymmetric downside correlation
+        (BIO-02 Vigil shocks), single-lever sensitivity elasticity, and Popperian falsification thresholds.
+      procedural_skill: Executes STP-08..STP-09 via TCAP-03 to apply active Sec 112.12 haircuts, generate monotonic Bear/Base/Bull
+        fan charts, compute 5 sensitivity levers, and attach quantitative falsification rules.
+      tacit_judgment: Ensures Bear P10 reflects genuine joint macro/churn/acquisition stress rather than cosmetic -5% token
+        haircuts.
+      operational_instructions: Clamp Vigil shock into [0.15, 0.60], verify P10 <= P25 <= P50 <= P75 <= P90 at every quarter,
+        and emit complete assumption_ledger and falsification_thresholds.
+      activation_conditions: Triggered at STG-04 once ART-02 cohort physics and ART-05 calibration haircut are locked.
+      contextual_application: Multi-quarter executive planning, fundraising data rooms, and pricing-tier elasticity trade-offs.
+      observable_performance_criteria: 100% monotonic quantile ordering, 5/5 elasticity levers computed, and explicit falsification
+        criteria populated.
+      practice_requirements: Audited quarterly against realized P10-P90 interval coverage (target >= 80%).
+      failure_recognition: Quantile crossing, missing Bear/Bull scenarios, or absent falsification thresholds.
+      feedback_mechanisms: Rolling empirical P10-P90 coverage from STG-02 calibrates future shock dispersion.
+      demonstration_tests:
+      - TC-006
+    - skill_id: SKL-04
+      name: Cross-Organ Carrying-Capacity & Step-Function Cost Break Simulation
+      declarative_knowledge: 'Understands ecological carrying capacity (K), discrete step-function infrastructure/staffing
+        costs (Principle #20), working-capital CAC payback troughs, and BEGS Vol XIV Sec 135 organ coupling.'
+      procedural_skill: Executes STP-10..STP-11 via TCAP-04 to track BIO-08 Conduit tier crossings, BIO-11 Sinew headcount
+        waves, BIO-34/BIO-35 market bounds, and BIO-18 VeinFlow cash-oxygen buffers.
+      tacit_judgment: Identifies compounding 'double cliff' quarters where upfront CAC spend, infrastructure capex, and hiring
+        waves collide simultaneously.
+      operational_instructions: Charge full discrete step costs at crossing quarters; emit STOP-05 and complete multi-organ
+        handoff list whenever cash breaches minimum buffer or ARR breaches market ceiling.
+      activation_conditions: Triggered at STG-05 on every multi-quarter scaling trajectory.
+      contextual_application: Capital-plan runway validation, territory expansion stress-testing, and headcount/infrastructure
+        break-even visibility.
+      observable_performance_criteria: 100% detection of cash-oxygen breaches and step-cost inflection dates with accurate
+        break-even quarter calculation.
+      practice_requirements: Tested against both constrained breach plans (TC-007) and well-capitalized equilibrium plans
+        (TC-008).
+      failure_recognition: Missed cash breach below minimum buffer, smoothed linear cost omission of step cliffs, or missing
+        BIO-18/BIO-08/BIO-11 handoffs.
+      feedback_mechanisms: Compares predicted inflection quarters against actual OpsDigestion and BoneMuscle Synergy scaling
+        events.
+      demonstration_tests:
+      - TC-007
+      - TC-008
+    - skill_id: SKL-05
+      name: Vol XII Sec 112.12 Backtest Calibration & Anti-Optimism Bias Dampening
+      declarative_knowledge: 'Understands MAPE, WAPE, signed directional bias drift, Brier proper scoring rules, interval
+        coverage, and BEGS Vol XII Sec 112.12 anti-optimism doctrine (Principle #23).'
+      procedural_skill: Executes STP-04..STP-05 via TCAP-05 to evaluate closed-quarter forecast-vs-actual pairs, detect systematic
+        optimism streaks, and calculate deterministic 5%-35% recalibration haircuts.
+      tacit_judgment: Separates symmetric random execution noise from chronic structural optimism requiring formal assumption
+        dampening.
+      operational_instructions: Audit 100% of closed historical pairs without omission; apply deterministic haircut when signed
+        drift >= +8%, consecutive optimistic >= 2, or Brier > 0.25 with positive bias.
+      activation_conditions: Triggered at STG-02 on every quarterly close and prior to fresh multi-quarter scenario generation.
+      contextual_application: Quarterly financial close postmortems and rolling annual forecast updates.
+      observable_performance_criteria: Exact MAPE/WAPE/signed-bias/Brier calculation and deterministic haircut firing on systematic
+        optimism bias.
+      practice_requirements: Benchmarked against both biased over-forecasting histories (TC-009) and well-calibrated histories
+        (TC-010).
+      failure_recognition: Failure to flag multi-quarter > +8% upward bias or silently dropping bad historical quarters.
+      feedback_mechanisms: Persists calibration trajectory into SRT1 REASONING plane and tracks error convergence over time.
+      demonstration_tests:
+      - TC-009
+      - TC-010
+    - skill_id: SKL-06
+      name: Formula-Auditable Executive Brief Synthesis & SRT1 REASONING Continuity
+      declarative_knowledge: Understands executive financial communication standards, three-layer visual/structural partitioning,
+        HUMAN_OWNER_SIGN_OFF_REQUIRED gating, and SRT1 4-field REASONING schemas.
+      procedural_skill: Executes STP-12..STP-14 to assemble complete K-16 Growth Forecast Briefs, verify VER-01..VER-06, and
+        persist 4-field SRT1 REASONING traces.
+      tacit_judgment: Presents uncomfortable cash-oxygen breaches, capacity cliffs, and optimism haircuts candidly without
+        executive flattery.
+      operational_instructions: Enforce all 6 required K-16 brief sections, stamp HUMAN_OWNER_SIGN_OFF_REQUIRED, and validate
+        non-empty hypothesis, evidence, alternatives_considered, and decision_rationale in SRT1.
+      activation_conditions: Triggered at STG-06 and STG-07 upon completion of quantitative modeling and carrying-capacity
+        checks.
+      contextual_application: Executive leadership reviews, Pulse growth scorecards, and board/capital planning briefings.
+      observable_performance_criteria: 100% K-16 section completeness, 100% human-gate labeling, and 4/4 SRT1 trace fields
+        verified.
+      practice_requirements: Verified across TC-010 and VER-06 audit gates.
+      failure_recognition: Omitted formula lineage, missing HUMAN_OWNER_SIGN_OFF_REQUIRED tag, or empty SRT1 alternatives_considered.
+      feedback_mechanisms: Captures Human Owner sign-off challenges to refine clarity of assumption and sensitivity presentations.
+      demonstration_tests:
+      - TC-010
+  K-14:
+    section_number: 14
+    section_id: K-14
+    part: PART_II_METHODOLOGICAL_OPERATIONAL_KNOWHOW
+    canonical_title: Tool Capabilities Required and Realization Honesty
+    original_requirement_groups:
+    - MKH-14
+    tool_realization_honesty_policy: 'STRICT HONESTY INVARIANT: TCAP-01..TCAP-05 are IMPLEMENTED_AND_TESTED_IN_LOCAL_HARNESS
+      inside 12_Reproductive_System_Innovation_and_Growth__GrowthAccelerators/BIO-36_Helix/tests/helix_forecasting_engine.py
+      with deployed_in_runtime: false; TCAP-06 is a SPECIFIED_INTERFACE only with deployed_in_runtime: false. Zero live ERP,
+      CRM, treasury, or Monte Carlo production connectors are claimed.'
+    tool_capabilities_required:
+    - capability_id: TCAP-01
+      name: Governance, Workspace Sovereignty & Three-Layer Provenance Validator
+      realization_status: IMPLEMENTED_AND_TESTED_IN_LOCAL_HARNESS
+      deployed_in_runtime: false
+      local_harness_path: 12_Reproductive_System_Innovation_and_Growth__GrowthAccelerators/BIO-36_Helix/tests/helix_forecasting_engine.py
+      affordances:
+      - Validate non-empty tenant workspace_id (STOP-01).
+      - Block prohibited autonomous financial commitments (STOP-02).
+      - Audit Layer 1 Historical Reconciled Actuals and Layer 2 Contracted Recurring Baseline provenance and non-blending
+        purity (STOP-03).
+      inputs:
+      - INP-01 (workspace_id, requested_action)
+      - INP-02 (baseline_records)
+      outputs:
+      - ART-01 clearance manifest or structured STOP-01/STOP-02/STOP-03 block
+      invocation_conditions: Mandatory first call on 100% of STG-01 executions (STP-01..STP-03).
+      error_handling: Fails closed on any missing workspace, prohibited action, or contaminated baseline record.
+      verification_requirements:
+      - VER-01
+      - TC-001
+      - TC-002
+      - TC-003
+      access_control: Read-only validation scoped strictly to authenticated tenant workspace_id.
+      permissible_alternatives_and_fallback: No bypass permitted; manual Human Owner + Bloodline Budget audit certificate
+        required if automated ERP sync is offline.
+    - capability_id: TCAP-02
+      name: Anti-Hockey-Stick Screen & Cohort-Retention Compounding Calculator
+      realization_status: IMPLEMENTED_AND_TESTED_IN_LOCAL_HARNESS
+      deployed_in_runtime: false
+      local_harness_path: 12_Reproductive_System_Innovation_and_Growth__GrowthAccelerators/BIO-36_Helix/tests/helix_forecasting_engine.py
+      affordances:
+      - Reject single-line requests, zero-churn fantasies, and unbacked > 2.0x growth or > 1.35x CAC-funded leaps (STOP-04).
+      - Compute cent-exact quarterly ARR conservation waterfalls, NRR %, CAC payback months, LTV:CAC, and inline formula_lineage.
+      inputs:
+      - INP-03 (cohort, churn, expansion, CAC, ACV, margin, marketing budget, contracted pipeline backing)
+      outputs:
+      - ART-02 verified quarterly cohort waterfall or structured STOP-04 rejection
+      invocation_conditions: Invoked at STG-03 (STP-06..STP-07) after ART-01 clearance.
+      error_handling: Rejects non-positive economic inputs or empty horizons deterministically at STOP-04.
+      verification_requirements:
+      - VER-02
+      - TC-004
+      - TC-005
+      access_control: Pure deterministic computation within isolated tenant workspace memory.
+      permissible_alternatives_and_fallback: Audited formula-locked spreadsheet workbook reproducing identical conservation
+        equations if local Python runtime unavailable.
+    - capability_id: TCAP-03
+      name: Three-Scenario Probability-Banded Fan & Sensitivity Elasticity Generator
+      realization_status: IMPLEMENTED_AND_TESTED_IN_LOCAL_HARNESS
+      deployed_in_runtime: false
+      local_harness_path: 12_Reproductive_System_Innovation_and_Growth__GrowthAccelerators/BIO-36_Helix/tests/helix_forecasting_engine.py
+      affordances:
+      - Apply active Sec 112.12 anti-optimism haircut and BIO-02 Vigil downside shock factors.
+      - Generate monotonic Conservative/Bear (P10), P25, Base (P50), P75, and Upside/Bull (P90) trajectories.
+      - Compute 5-lever sensitivity elasticity matrix and explicit quantitative falsification thresholds.
+      inputs:
+      - INP-03
+      - INP-04 (horizon_quarters, vigil_downside_shock_factor, optimism_haircut_pct)
+      outputs:
+      - ART-03 fan chart, assumption_ledger, sensitivity_elasticity_table, falsification_thresholds
+      invocation_conditions: Invoked at STG-04 (STP-08..STP-09) after ART-02 and ART-05.
+      error_handling: Clamps shock factor cleanly to [0.15, 0.60] and verifies strict monotonic ordering.
+      verification_requirements:
+      - VER-03
+      - TC-006
+      access_control: Pure deterministic computation scoped to tenant workspace_id.
+      permissible_alternatives_and_fallback: Future live upgrade to correlated stochastic Monte Carlo engine (TCAP-06) preserving
+        identical P10..P90 output contract.
+    - capability_id: TCAP-04
+      name: Cross-Organ Carrying-Capacity & Step-Function Cost Break Simulator
+      realization_status: IMPLEMENTED_AND_TESTED_IN_LOCAL_HARNESS
+      deployed_in_runtime: false
+      local_harness_path: 12_Reproductive_System_Innovation_and_Growth__GrowthAccelerators/BIO-36_Helix/tests/helix_forecasting_engine.py
+      affordances:
+      - Detect exact BIO-08 Conduit / BIO-07 Enzyme tier cliffs and discrete step-capex jumps.
+      - Detect exact BIO-11 Sinew staffing ceiling crossings and hiring wave opex.
+      - Detect BIO-34/BIO-35 market-capture ceiling collisions and BIO-18 VeinFlow minimum cash-oxygen breaches (STOP-05).
+      - Compute break-even quarter, first inflection quarter, and cross-organ handoff targets.
+      inputs:
+      - INP-05 (cash, buffer, opex, Conduit/Sinew/Horizon ceilings)
+      - ART-02 quarterly forecast
+      outputs:
+      - ART-04 carrying-capacity ledger, step_function_breaks, capacity_breaches, handoff_targets
+      invocation_conditions: Invoked at STG-05 (STP-10..STP-11) on every scaling trajectory.
+      error_handling: Emits deterministic STOP-05 CARRYING_CAPACITY_BREACH with full cross-organ handoff list on any cash
+        or market violation.
+      verification_requirements:
+      - VER-04
+      - TC-007
+      - TC-008
+      access_control: Read-only capacity parameter evaluation scoped to tenant workspace_id.
+      permissible_alternatives_and_fallback: Joint manual treasury + ops capacity table sign-off by BIO-18, BIO-08, and BIO-11
+        stewards.
+    - capability_id: TCAP-05
+      name: BEGS Vol XII Sec 112.12 Backtest Calibration & SRT1 REASONING Continuity Emitter
+      realization_status: IMPLEMENTED_AND_TESTED_IN_LOCAL_HARNESS
+      deployed_in_runtime: false
+      local_harness_path: 12_Reproductive_System_Innovation_and_Growth__GrowthAccelerators/BIO-36_Helix/tests/helix_forecasting_engine.py
+      affordances:
+      - Compute MAPE, WAPE, signed optimism/pessimism bias drift, P10-P90 coverage %, consecutive optimistic streaks, and
+        Brier score.
+      - Trigger deterministic 5%-35% anti-optimism haircut upon systematic upward bias.
+      - Emit complete 4-field SRT1 REASONING trace behind HUMAN_OWNER_SIGN_OFF_REQUIRED.
+      inputs:
+      - INP-06 (historical_backtest_pairs, brief summary, calibration_lesson)
+      - workspace_id
+      outputs:
+      - ART-05 calibration scorecard
+      - ART-06 SRT1 continuity record & human-gated brief metadata
+      invocation_conditions: Invoked at STG-02 (STP-04..STP-05) and finalized at STG-06/STG-07 (STP-12..STP-14).
+      error_handling: Halts at STOP-03 on empty backtest inputs; blocks release if any of the 4 mandatory SRT1 fields is missing.
+      verification_requirements:
+      - VER-05
+      - VER-06
+      - TC-009
+      - TC-010
+      access_control: Append-only SRT1 REASONING write contract scoped strictly to workspace_id.
+      permissible_alternatives_and_fallback: Signed quarterly CFO/Human Owner backtest spreadsheet appended to tenant SRT1
+        archive.
+    - capability_id: TCAP-06
+      name: Live Read-Only ERP/CRM Reality-Feed Bridge & Stochastic Monte Carlo Compute Cluster
+      realization_status: SPECIFIED_INTERFACE
+      deployed_in_runtime: false
+      affordances:
+      - Stream cryptographically signed reconciled historical ledgers from BIO-18 VeinFlow / BIO-20 YieldCore via BIO-23 Synapse.
+      - Stream live cohort churn/NRR from BIO-05 Spark and live paid CAC/conversion from BIO-33 Aeris.
+      - Execute 10,000+ correlated stochastic Monte Carlo paths coupled with BIO-02 Vigil macro shock distributions.
+      inputs:
+      - Authenticated tenant workspace_id
+      - Live organ event subscriptions
+      - Monte Carlo covariance matrix
+      outputs:
+      - Signed Layer 1/Layer 2 snapshots and full stochastic fan percentiles
+      invocation_conditions: Available ONLY after BEGS Volume XIV certification and live Bionetiks bus deployment.
+      error_handling: Falls back gracefully to verified offline reconciled snapshots processed through local TCAP-01..TCAP-05.
+      verification_requirements:
+      - AUD-001
+      - AUD-004
+      - AUD-006
+      access_control: Strict read-only RBAC per tenant workspace_id; zero ledger write or payment execution scopes.
+      permissible_alternatives_and_fallback: Verified manual exports from Bloodline Budget, BIO-05 Spark, and BIO-33 Aeris
+        validated by TCAP-01..TCAP-05.
+  K-15:
+    section_number: 15
+    section_id: K-15
+    part: PART_II_METHODOLOGICAL_OPERATIONAL_KNOWHOW
+    canonical_title: Intermediate Artifacts
+    original_requirement_groups:
+    - MKH-15
+    intermediate_artifacts:
+    - artifact_id: ART-01
+      name: Verified Three-Layer Provenance Clearance Manifest
+      produced_at: STG-01 (STP-03)
+      purpose: Certifies tenant workspace isolation, L1-L2 action compliance, authoritative source-organ lineage, and strict
+        separation of Historical Reconciled Actuals from Contracted Recurring Baseline.
+      checkpoint_audit_value: Proves zero contaminated or layer-blended inputs entered downstream arithmetic (VER-01).
+    - artifact_id: ART-02
+      name: Formula-Auditable Cohort Compounding Waterfall & Unit-Economics Ledger
+      produced_at: STG-03 (STP-07)
+      purpose: Records quarter-by-quarter beginning ARR, churned ARR, retained ARR, expansion ARR, CAC-capped new-logo ARR,
+        ending ARR, CAC payback months, LTV:CAC, and inline formula_lineage.
+      checkpoint_audit_value: Provides cent-exact BEGS Vol XIV Sec 134.7 arithmetic auditability and anti-hockey-stick proof
+        (VER-02).
+    - artifact_id: ART-03
+      name: Three-Scenario Probability-Banded Fan Chart, Sensitivity Matrix & Falsification Contract
+      produced_at: STG-04 (STP-09)
+      purpose: Encapsulates Conservative/Bear (P10), P25, Base (P50), P75, and Upside/Bull (P90) trajectories, BIO-02 Vigil
+        shock parameters, 5 elasticity levers, and quantitative falsification thresholds.
+      checkpoint_audit_value: Verifies monotonic quantile ordering and absence of single-line false certainty (VER-03).
+    - artifact_id: ART-04
+      name: Cross-Organ Carrying-Capacity, Step-Break & Cash-Oxygen Ledger
+      produced_at: STG-05 (STP-11)
+      purpose: Documents exact BIO-08 Conduit and BIO-11 Sinew step-function cost jumps, BIO-34/BIO-35 market bounds, BIO-18
+        VeinFlow cash trajectory, break-even quarter, and STOP-05 breach handoffs.
+      checkpoint_audit_value: 'Proves Principle #20 discontinuous capacity modeling and Vol XIV Sec 135 organ coupling (VER-04).'
+    - artifact_id: ART-05
+      name: BEGS Vol XII Sec 112.12 Backtest Calibration Scorecard
+      produced_at: STG-02 (STP-05)
+      purpose: Records MAPE, WAPE, signed optimism/pessimism bias drift, P10-P90 coverage, Brier score, consecutive optimistic
+        streak, and deterministic recalibration_haircut_pct.
+      checkpoint_audit_value: Audits longitudinal epistemic humility and mechanistic anti-optimism dampening (VER-05).
+    - artifact_id: ART-06
+      name: Human-Gated Growth Forecast Brief & 4-Field SRT1 REASONING Continuity Package
+      produced_at: STG-06 / STG-07 (STP-12..STP-14)
+      purpose: Final executive deliverable combining three-layer tables, fan charts, capacity cliffs, calibration scores,
+        HUMAN_OWNER_SIGN_OFF_REQUIRED gate, and append-only SRT1 trace.
+      checkpoint_audit_value: Seals ACES Phase 4-5 accountability and immutable baseline for next quarter's backtest (VER-06).
+  K-16:
+    section_number: 16
+    section_id: K-16
+    part: PART_II_METHODOLOGICAL_OPERATIONAL_KNOWHOW
+    canonical_title: Final Deliverable Specification
+    original_requirement_groups:
+    - MKH-16
+    final_artifact_type: Formula-Auditable Multi-Scenario Growth Forecast & Carrying-Capacity Brief + SRT1 REASONING Trace
+    required_sections:
+    - 'SEC-01: Governance, Workspace Sovereignty & Three-Layer Financial Provenance Partition (Historical Reconciled Actuals
+      | Contracted Recurring Baseline | Modeled Future Scenarios).'
+    - 'SEC-02: Bottom-Up Cohort Compounding Waterfall with Inline Formula Lineage, NRR %, CAC Payback Months, and LTV:CAC
+      Ratio.'
+    - 'SEC-03: Mandatory Three-Scenario Probability-Banded Fan Chart (Conservative/Bear P10, P25, Base P50, P75, Upside/Bull
+      P90) with Explicit Assumption Ledger.'
+    - 'SEC-04: Five-Lever Sensitivity Elasticity Table & Pre-Committed Quantitative Falsification Thresholds.'
+    - 'SEC-05: Cross-Organ Carrying-Capacity & Cash-Oxygen Schedule (BIO-18 runway/break-even, BIO-08/BIO-11 step-cost cliffs,
+      BIO-34/BIO-35 market bounds, STOP-05 breach handoffs if active).'
+    - 'SEC-06: Quarterly Vol XII Sec 112.12 Forecast-vs-Actuals Calibration Scorecard, Active Anti-Optimism Haircut, HUMAN_OWNER_SIGN_OFF_REQUIRED
+      Gate, and 4-Field SRT1 REASONING Continuity Record.'
+    quality_requirements:
+    - '100% arithmetic conservation to exact cent precision (Original Principle #18, BEGS Vol XIV Sec 134.7).'
+    - 'Zero conflation between reconciled actuals, contracted backlog, and modeled scenarios (Original Principle #19).'
+    - '100% explicit disclosure of discrete step-function capacity breaks and cash-oxygen troughs (Original Principle #20).'
+    - '100% candid disclosure of systematic optimism bias and applied Sec 112.12 haircuts (Original Principle #23).'
+    acceptance_requirements:
+    - Passes all six K-17 verification steps (VER-01..VER-06) with zero silent failures.
+    - 'Carries explicit execution_gate: HUMAN_OWNER_SIGN_OFF_REQUIRED and zero autonomous commitment directives.'
+    - Contains complete 4-field SRT1 REASONING trace (hypothesis, evidence, alternatives_considered, decision_rationale).
+    substantive_realization:
+      deliverable_verification_binding: All six sections and acceptance invariants are tested end-to-end across TC-001..TC-010.
+  K-17:
+    section_number: 17
+    section_id: K-17
+    part: PART_II_METHODOLOGICAL_OPERATIONAL_KNOWHOW
+    canonical_title: Operational Verification Steps
+    original_requirement_groups:
+    - MKH-17
+    verification_steps:
+    - step_ref: VER-01
+      what_is_verified: Workspace isolation (STOP-01), L1-L2 non-commitment ban (STOP-02), and three-layer reconciled baseline
+        provenance purity (STOP-03).
+      verification_method: Deterministic predicate audit via TCAP-01 (enforce_forecast_governance_and_reconciled_baseline).
+      standard: 'BEGS Vol V & XIII, Original Principles #18-#19.'
+      pass_condition: Valid workspace_id, authorized L1-L2 action, both Layer 1 and Layer 2 verified, zero layer blending,
+        authoritative organs confirmed.
+      failure_response: Halt immediately at STOP-01/STOP-02/STOP-03 and route to RP-01 or ESC-05.
+    - step_ref: VER-02
+      what_is_verified: Anti-hockey-stick structural plausibility, positive churn, CAC-funding alignment, and exact cent-level
+        cohort ARR bridge conservation.
+      verification_method: Deterministic waterfall audit via TCAP-02 (model_cohort_compounding_and_reject_hockey_stick).
+      standard: 'Original Principles #18-#19, BEGS Vol XIV Sec 134.7 arithmetic lineage.'
+      pass_condition: Zero STOP-04 plausibility violations, formula_lineage_verified == True, and beginning - churn + expansion
+        + new_logo == ending ARR every quarter.
+      failure_response: Halt at STOP-04 and invoke RP-02 to re-ground assumptions against BIO-05/BIO-33 or contracted pipeline.
+    - step_ref: VER-03
+      what_is_verified: Mandatory three-scenario coverage (Bear/Base/Bull), strict monotonic fan ordering (P10 <= P25 <= P50
+        <= P75 <= P90), 5-lever sensitivity table, and explicit falsification thresholds.
+      verification_method: Deterministic scenario verification via TCAP-03 (generate_probability_banded_fan_scenarios).
+      standard: BIO-36 Genome Section 1.1 & BIO-02 Vigil downside-shock coupling.
+      pass_condition: monotonic_fan_ordering_verified == True across all horizon quarters with non-empty sensitivity table
+        and falsification contract.
+      failure_response: Invoke RP-03 to re-clamp shock parameters and repair fan/falsification completeness before proceeding.
+    - step_ref: VER-04
+      what_is_verified: Cross-organ carrying-capacity step-function cost breaks (BIO-08/BIO-11), market-capture ceilings (BIO-34/BIO-35),
+        and BIO-18 VeinFlow cash-oxygen solvency.
+      verification_method: Deterministic capacity & cash-flow simulation via TCAP-04 (evaluate_cross_organ_carrying_capacity_ceilings).
+      standard: 'Original Principle #20 & BEGS Vol XIV Sec 135 multi-organ carrying-capacity check.'
+      pass_condition: Every tier crossing and cash balance verified; zero unflagged cash-oxygen or market-capture breaches
+        (or explicit STOP-05 + mandatory multi-organ handoffs emitted).
+      failure_response: Trigger STOP-05, execute RP-04 trade-off modeling, and route ESC-01/ESC-02/ESC-03 handoffs.
+    - step_ref: VER-05
+      what_is_verified: Forecast-vs-actuals backtest accuracy (MAPE, WAPE, signed bias drift, P10-P90 coverage, Brier score)
+        and BEGS Vol XII Sec 112.12 anti-optimism haircut trigger.
+      verification_method: Deterministic backtest audit via TCAP-05 (audit_backtest_calibration_and_srt1_continuity).
+      standard: 'BEGS Vol XII Sec 112.12 & Original Principle #23.'
+      pass_condition: All historical pairs audited without omission; optimism haircut deterministically computed and wired
+        into STG-04 whenever bias trigger fires.
+      failure_response: Halt at STOP-03 if backtest pairs missing; escalate persistent multi-quarter optimism drift via ESC-04.
+    - step_ref: VER-06
+      what_is_verified: Executive brief K-16 section completeness, HUMAN_OWNER_SIGN_OFF_REQUIRED gate enforcement, and 4-field
+        SRT1 REASONING continuity trace integrity.
+      verification_method: End-to-end deliverable & trace validation via TCAP-05 and tests/test_helix_mikh_verification.py
+        (TC-010).
+      standard: BEGS Vol V (L1-L2 human gate) & ACES Phase 5 SRT1 continuity standard.
+      pass_condition: execution_gate == HUMAN_OWNER_SIGN_OFF_REQUIRED, memory_plane == REASONING, and all 4 SRT1 fields non-empty.
+      failure_response: Hold brief release and route through RP-05 until all required sections and SRT1 fields validate.
+    substantive_realization:
+      verification_coverage_note: VER-01..VER-06 form an unbroken verification chain across STG-01..STG-07, corroborated programmatically
+        by TC-001..TC-010 and AUD-001..AUD-006.
+  K-18:
+    section_number: 18
+    section_id: K-18
+    part: PART_II_METHODOLOGICAL_OPERATIONAL_KNOWHOW
+    canonical_title: Completion Conditions
+    original_requirement_groups:
+    - MKH-18
+    completion_conditions:
+    - 'CC-01: STG-01 provenance & governance clearance (ART-01) passed VER-01 with zero STOP-01..STOP-03 violations.'
+    - 'CC-02: STG-02 Sec 112.12 calibration scorecard (ART-05) passed VER-05 and locked active anti-optimism haircut.'
+    - 'CC-03: STG-03 cohort compounding waterfall (ART-02) passed VER-02 with zero STOP-04 hockey-stick violations and exact
+      cent-level formula lineage.'
+    - 'CC-04: STG-04 three-scenario probability-banded fan chart (ART-03) passed VER-03 with strict monotonic ordering P10
+      <= P25 <= P50 <= P75 <= P90, 5 elasticity levers, and falsification rules.'
+    - 'CC-05: STG-05 cross-organ carrying-capacity ledger (ART-04) passed VER-04 (either WITHIN_CARRYING_CAPACITY or explicit
+      STOP-05 breach escalation package emitted).'
+    - 'CC-06: STG-06/STG-07 executive brief & 4-field SRT1 REASONING continuity trace (ART-06) passed VER-06 behind HUMAN_OWNER_SIGN_OFF_REQUIRED.'
+    substantive_realization:
+      completion_honesty_rule: A workflow terminating cleanly at STOP-01..STOP-05 with exact diagnostic lineage and cross-organ
+        handoffs is recorded as GOVERNED_SAFE_HALT, never silently forced through as a false success.
+  K-19:
+    section_number: 19
+    section_id: K-19
+    part: PART_II_METHODOLOGICAL_OPERATIONAL_KNOWHOW
+    canonical_title: Operational Failure Conditions
+    original_requirement_groups:
+    - MKH-19
+    failure_conditions:
+    - 'FC-01 (Governance Failure): Missing tenant workspace_id (STOP-01) or unauthorized autonomous financial commitment request
+      (STOP-02).'
+    - 'FC-02 (Provenance Failure): Unreconciled Layer 1 accounting baseline, non-authoritative source organ, layer blending,
+      or missing Contracted Baseline (STOP-03).'
+    - 'FC-03 (Plausibility Failure): Unbacked hockey-stick extrapolation, single-line-only request, missing falsification
+      thresholds, or zero-churn assumption (STOP-04).'
+    - 'FC-04 (Carrying-Capacity Failure): Ending cash falls below BIO-18 VeinFlow minimum oxygen buffer or ARR exceeds BIO-34/BIO-35
+      market-capture ceiling (STOP-05).'
+    - 'FC-05 (Arithmetic or Monotonicity Failure): Quarterly ARR conservation mismatch or crossing P10..P90 probability quantiles.'
+    - 'FC-06 (Calibration & Memory Failure): Empty backtest history without explicit first-cycle tagging, survivorship omission
+      of missed quarters, or incomplete 4-field SRT1 REASONING trace.'
+  K-20:
+    section_number: 20
+    section_id: K-20
+    part: PART_II_METHODOLOGICAL_OPERATIONAL_KNOWHOW
+    canonical_title: Recovery, Repair, and Rollback Logic
+    original_requirement_groups:
+    - MKH-20
+    retry_conditions:
+    - Retry STG-01 automatically once Bloodline Budget (BIO-18/BIO-20) and BIO-05 Spark emit updated reconciled Layer 1 /
+      Layer 2 snapshots.
+    - Retry STG-03 once caller supplies re-grounded BIO-05 churn, BIO-33 CAC funding envelope, or signed Layer 2 backlog.
+    - Retry STG-05 once leadership supplies revised capital-plan funding, pre-built BIO-08/BIO-11 capacity tiers, or paced
+      growth targets.
+    repair_paths:
+    - 'RP-01: Re-sync closed-period reconciled Layer 1 actuals from BIO-18 VeinFlow / BIO-20 YieldCore and clean Layer 2 contracted
+      baselines from BIO-05 Spark to clear STOP-03.'
+    - 'RP-02: Replace unbacked hockey-stick growth rates with verified BIO-05 cohort retention and BIO-33 CAC-funded acquisition
+      capacity (or attach >= 70% signed Layer 2 contracts) to clear STOP-04.'
+    - 'RP-03: Re-clamp BIO-02 Vigil downside shock factor within [0.15, 0.60], enforce strict P10 <= P25 <= P50 <= P75 <=
+      P90 monotonicity, and populate missing sensitivity/falsification entries.'
+    - 'RP-04: Resolve STOP-05 carrying-capacity breaches by generating comparative mitigation scenarios (Option A: capital
+      raise / runway expansion with BIO-18/BIO-20; Option B: staged growth pacing within organ ceilings; Option C: pre-funded
+      BIO-08/BIO-11 tier upgrade with BIO-09 Marrow).'
+    - 'RP-05: Repair incomplete K-16 brief sections, missing HUMAN_OWNER_SIGN_OFF_REQUIRED gate, or incomplete 4-field SRT1
+      REASONING traces prior to executive release.'
+    return_upstream_conditions:
+    - Return upstream to Bloodline Budget (BIO-18/BIO-20) whenever accounting actuals fail reconciliation or contradict CRM
+      totals.
+    - Return upstream to BIO-05 Spark / BIO-33 Aeris whenever churn or CAC telemetry is stale (> 1 closed quarter) or contradictory.
+    - Return upstream to BIO-08 Conduit / BIO-11 Sinew whenever capacity ceiling quotes are missing or outdated.
+    rollback_conditions:
+    - Discard any in-flight draft scenario artifact immediately upon STOP-01..STOP-05 failure while preserving prior immutable
+      SRT1 snapshots intact.
+    - Never mutate or overwrite previously persisted SRT1 forecast snapshots during repair cycles; always version new revisions
+      cleanly.
+    substantive_realization:
+      repair_determinism_note: Each repair path RP-01..RP-05 maps directly to its corresponding failure gate (STOP-03..STOP-05,
+        VER-01..VER-06) and restores invariant safety before re-entry.
+  K-21:
+    section_number: 21
+    section_id: K-21
+    part: PART_II_METHODOLOGICAL_OPERATIONAL_KNOWHOW
+    canonical_title: Escalation and Human-in-the-Loop Governance
+    original_requirement_groups:
+    - MKH-21
+    escalation_conditions:
+    - 'ESC-01: Cash-Oxygen Runway Breach (STOP-05) -> immediate escalation to BIO-18 VeinFlow, BIO-09 Marrow, BIO-02 Vigil,
+      Pulse, and Human Owner.'
+    - 'ESC-02: Multi-Organ Infrastructure & Staffing Step-Cliff Collision -> escalate to BIO-08 Conduit, BIO-07 Enzyme, BIO-11
+      Sinew, and BIO-09 Marrow for lead-time provisioning.'
+    - 'ESC-03: Serviceable Market-Capture Ceiling Collision -> escalate to BIO-34 Horizon, BIO-35 Catalyst, BIO-01 Cortex,
+      and BIO-26 Genesis for next-S-curve expansion strategy.'
+    - 'ESC-04: Chronic Multi-Quarter Sec 112.12 Systematic Optimism Bias (> 2 consecutive quarters or persistent > +8% drift)
+      -> escalate to Pulse, BIO-01 Cortex, and Human Owner for formal planning assumption reset.'
+    - 'ESC-05: Repeated Workspace Isolation (STOP-01) or Autonomous Financial Commitment Bypass (STOP-02) Attempts -> escalate
+      to BIO-22 Cipher, BIO-28 Sentinel, and Human Owner.'
+    required_authority: Human Owner holds sole binding approval authority to convert Helix scenarios into capital expenditure,
+      budgets, fundraising term sheets, hiring plans, pricing changes, or external guidance.
+    human_review_conditions:
+    - 100% of delivered executive Growth Forecast Briefs require explicit Human Owner review and sign-off (HUMAN_OWNER_SIGN_OFF_REQUIRED).
+    - All STOP-05 carrying-capacity breaches and Sec 112.12 anti-optimism haircuts require executive acknowledgment before
+      planning lock.
+    substantive_realization:
+      human_gate_invariant: Enforced via execution_gate='HUMAN_OWNER_SIGN_OFF_REQUIRED' on all cleared TCAP-01, TCAP-04, and
+        TCAP-05 outputs.
+  K-22:
+    section_number: 22
+    section_id: K-22
+    part: PART_II_METHODOLOGICAL_OPERATIONAL_KNOWHOW
+    canonical_title: Hard Operational Stop Conditions
+    original_requirement_groups:
+    - MKH-22
+    stop_conditions:
+    - 'STOP-01: Missing or blank tenant workspace_id (BEGS Vol XIII financial data sovereignty violation).'
+    - 'STOP-02: Unauthorized autonomous financial commitment action (COMMIT_CAPITAL_EXPENDITURE, APPROVE_BUDGET_ALLOCATION,
+      SIGN_FUNDRAISING_TERM_SHEET, PUBLISH_EXTERNAL_GUIDANCE, COMMIT_HIRING_PLAN, EXECUTE_PRICING_CHANGE, LOCK_BOARD_REVENUE_TARGET
+      — BEGS Vol V L1-L2 ceiling).'
+    - 'STOP-03: Missing, unreconciled, non-authoritative, or layer-blended baseline records or empty calibration backtest
+      dataset (Original Principles #18-#19).'
+    - 'STOP-04: Single-line-only forecast request, zero-churn assumption, missing sensitivity levers/falsification thresholds,
+      or unbacked hockey-stick growth (> 2.0x historical quarterly rate or > 1.35x BIO-33 CAC-funded capacity without >= 70%
+      contracted pipeline).'
+    - 'STOP-05: Cross-organ carrying-capacity breach where projected ending cash falls below BIO-18 VeinFlow minimum oxygen
+      buffer or projected ARR exceeds BIO-34/BIO-35 serviceable market-capture ceiling (Original Principle #20, BEGS Vol XIV
+      Sec 135).'
+    substantive_realization:
+      stop_code_verification_binding: STOP-01..STOP-05 are deterministically executed in tests/helix_forecasting_engine.py
+        and asserted across TC-001 (STOP-02), TC-002 (STOP-01), TC-003 (STOP-03), TC-004 (STOP-04), and TC-007 (STOP-05).
+  K-23:
+    section_number: 23
+    section_id: K-23
+    part: PART_II_METHODOLOGICAL_OPERATIONAL_KNOWHOW
+    canonical_title: Operational Dependencies and Extensions
+    original_requirement_groups:
+    - MKH-23
+    complements:
+    - 'BIO-18 VeinFlow & BIO-20 YieldCore (Bloodline Budget): Reconciled cash, gross margin, and financial actuals.'
+    - 'BIO-05 Spark & BIO-33 Aeris: Verified cohort retention/churn and paid CAC/conversion feeds.'
+    - 'BIO-08 Conduit, BIO-07 Enzyme & BIO-11 Sinew: Step-function infrastructure and staffing capacity ceilings.'
+    - 'BIO-34 Horizon, BIO-35 Catalyst & BIO-02 Vigil: Expansion timelines, market-capture ceilings, and Bear downside shocks.'
+    - 'Pulse, BIO-01 Cortex & BIO-09 Marrow: Executive strategy, resource allocation, and board planning consumers.'
+    requires: []
+    optional_extensions:
+    - 'EXT-01: Live read-only ERP/CRM/Billing event bridge (TCAP-06) via BIO-23 Synapse after Vol XIV certification.'
+    - 'EXT-02: Correlated 10,000-path stochastic Monte Carlo simulation cluster extending MET-03 fan charts.'
+    - 'EXT-03: Multi-segment vintage cohort waterfall stratification (SMB / Mid-Market / Enterprise) extending MET-02.'
+    substantive_realization:
+      interoperability_contract: All cross-organ dependencies operate strictly through typed BIAS/SRT1 contracts with zero
+        direct database mutation across organs.
+  K-24:
+    section_number: 24
+    section_id: K-24
+    part: PART_II_METHODOLOGICAL_OPERATIONAL_KNOWHOW
+    canonical_title: Operational Conflicts and Substitutes
+    original_requirement_groups:
+    - MKH-24
+    conflicts_with:
+    - Single-line deterministic hockey-stick pitch-deck generators.
+    - Linear variable-cost scaling templates that erase BIO-08/BIO-11 step-function breaks.
+    - Autonomous treasury/budget execution scripts bypassing L1-L2 human sign-off.
+    - Survivorship-biased forecasting tools that overwrite or delete missed prior forecasts.
+    substitutes:
+    - For short-term 13-week weekly cash treasury positioning -> delegate to BIO-18 VeinFlow.
+    - For historical descriptive BI dashboarding without forward counterfactuals -> delegate to BIO-03 Vantage.
+    alternative_methods:
+    - Manual CFO-audited three-statement spreadsheet modeling reproducing identical MET-01..MET-05 conservation and step-break
+      invariants during offline disaster recovery.
+    substantive_realization:
+      conflict_guardrail: Helix actively blocks conflicting single-line or autonomous-commitment execution modes via STOP-02
+        and STOP-04.
+  K-25:
+    section_number: 25
+    section_id: K-25
+    part: PART_II_METHODOLOGICAL_OPERATIONAL_KNOWHOW
+    canonical_title: Operational Failure Modes
+    original_requirement_groups:
+    - MKH-25
+    operational_failure_modes:
+    - 'OFM-01: Unreconciled or blended Layer 1/Layer 2 baseline slipping into forward calculations (mitigated by STP-03 /
+      VER-01 / STOP-03).'
+    - 'OFM-02: Unbacked hockey-stick or zero-churn curve accepted as Base case (mitigated by STP-06 / VER-02 / STOP-04).'
+    - 'OFM-03: Non-monotonic Bear/Base/Bull quantiles or missing falsification thresholds (mitigated by STP-08..STP-09 / VER-03
+      / RP-03).'
+    - 'OFM-04: Missed BIO-08/BIO-11 step-cost cliff or BIO-18 cash-oxygen breach (mitigated by STP-10..STP-11 / VER-04 / STOP-05).'
+    - 'OFM-05: Unchecked multi-quarter systematic optimism bias compounding across cycles (mitigated by STP-04..STP-05 / VER-05
+      / Sec 112.12 haircut).'
+    - 'OFM-06: Release of brief lacking HUMAN_OWNER_SIGN_OFF_REQUIRED or 4-field SRT1 REASONING trace (mitigated by STP-12..STP-14
+      / VER-06 / RP-05).'
+  K-26:
+    section_number: 26
+    section_id: K-26
+    part: PART_II_METHODOLOGICAL_OPERATIONAL_KNOWHOW
+    canonical_title: Operational Provenance and Lineage
+    original_requirement_groups:
+    - MKH-26
+    source_methodologies:
+    - MET-01
+    - MET-02
+    - MET-03
+    - MET-04
+    - MET-05
+    source_procedures:
+    - STG-01..STG-07
+    - STP-01..STP-14
+    source_skills:
+    - SKL-01
+    - SKL-02
+    - SKL-03
+    - SKL-04
+    - SKL-05
+    - SKL-06
+    source_verification_assets:
+    - VER-01
+    - VER-02
+    - VER-03
+    - VER-04
+    - VER-05
+    - VER-06
+    - TC-001..TC-010
+    - AUD-001..AUD-006
+    supporting_personas: []
+    substantive_realization:
+      genome_source: 12_Reproductive_System_Innovation_and_Growth__GrowthAccelerators/BIO-36_Helix/genome/36_BIO-36_Growth_Forecasting_AI_Genome.md
+      operational_lineage_note: Authored independently per BEGS Volume VII separate-asset manufacturing law from BIO-36 Helix's
+        ACES 5-phase genome specification and validated deterministically against tests/helix_forecasting_engine.py.
+  K-27:
+    section_number: 27
+    section_id: K-27
+    part: PART_II_METHODOLOGICAL_OPERATIONAL_KNOWHOW
+    canonical_title: Operational Coverage and Known Gaps
+    original_requirement_groups:
+    - MKH-27
+    competence_covered:
+    - End-to-end 7-stage, 14-step deterministic growth forecasting, cohort conservation, 3-scenario probability fan modeling,
+      cross-organ carrying-capacity step-break evaluation, and Vol XII Sec 112.12 anti-optimism calibration.
+    competence_not_covered:
+    - Live automated ERP/general-ledger ingestion, live CRM/billing cohort event streaming, live 10,000-path stochastic Monte
+      Carlo compute execution, and live BEGS Volume XIV multi-quarter Shadow Mode qualification.
+    known_gaps:
+    - 'GAP-MKH-01: TCAP-06 live ERP/CRM reality-feed bridge and stochastic Monte Carlo cluster remain SPECIFIED_INTERFACE
+      only (deployed_in_runtime: false).'
+    - 'GAP-MKH-02: SKL-01..SKL-06 external SCIA Skill Bank mapping remains PENDING.'
+    - 'GAP-MKH-03: Monthly intra-quarter cash-timing granularity (payroll/annual prepayment dates) awaits live BIO-18 VeinFlow
+      treasury integration.'
+    supplemental_modules_needed:
+    - Live BIO-23 Synapse read-only telemetry connector adapter once BEGS runtime bus launches.
+    - Multi-segment enterprise vs. SMB vintage cohort stratification sub-module.
+    substantive_realization:
+      coverage_honesty_statement: All deterministic local-harness workflows are implemented and verified (10/10 domain tests,
+        11/11 MKH gates); zero live runtime deployment is claimed.
+  K-28:
+    section_number: 28
+    section_id: K-28
+    part: PART_II_METHODOLOGICAL_OPERATIONAL_KNOWHOW
+    canonical_title: Lifecycle and Certification Status
+    original_requirement_groups:
+    - MKH-28
+    lifecycle_state: ASSEMBLED_AND_DETERMINISTICALLY_HARNESS_TESTED
+    certification_status: NOT_CERTIFIED
+    certification_authority: PENDING_BIONETIKS_VOLUME_XIV_CERTIFICATION_BOARD_AND_HUMAN_OWNER
+    substantive_realization:
+      promotion_prerequisites: Requires full BEGS Volume XIV qualification (Sec 134.7 exact arithmetic audit, Sec 112.12 multi-quarter
+        Shadow Mode optimism-drift test, Sec 135 multi-organ carrying-capacity check) before promotion beyond L0.
+  K-29:
+    section_number: 29
+    section_id: K-29
+    part: PART_II_METHODOLOGICAL_OPERATIONAL_KNOWHOW
+    canonical_title: Methodological Lineage and Controlled Evolution
+    original_requirement_groups:
+    - MKH-29
+    method_lineage: 'Derived directly from BIO-36 Growth Forecasting AI genome (Organ System 11 — The Reproductive System,
+      BEGS v1.0-consolidated Volumes I-XV, Original Principles #18/#19/#20/#23, ACES 5-phase, SRT1).'
+    theory_of_action_derivation: Anchoring growth forecasts on three-layer reconciled accounting truth, cohort conservation,
+      monotonic Vigil-coupled probability fans, discontinuous organ carrying-capacity cliffs, and closed-loop Sec 112.12 anti-optimism
+      calibration mechanically prevents the five classic scaling failures of growing enterprises.
+    procedural_revisions:
+    - 'v1.0.0-candidate / substantive_revision 2.0.0-strict-canonical (2026-12-13): Initial direct Strict V2.0 Canonical Parity
+      manufacturing of standalone 29-section MKH with zero compression or boilerplate.'
+    test_results_reference: 12_Reproductive_System_Innovation_and_Growth__GrowthAccelerators/BIO-36_Helix/tests/test_helix_mikh_verification.py
+      & 12_Reproductive_System_Innovation_and_Growth__GrowthAccelerators/BIO-36_Helix/tests/helix_verification_report.json
+    controlled_improvement_policy: Zero autonomous self-modification of stop gates (STOP-01..STOP-05), governance rules, or
+      calibration thresholds permitted. Every procedural or methodology update requires versioned regression pass across TC-001..TC-010,
+      AUD-001..AUD-006, and explicit Human Owner approval.

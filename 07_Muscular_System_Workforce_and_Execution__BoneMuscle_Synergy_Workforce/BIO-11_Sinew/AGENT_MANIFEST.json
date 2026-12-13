@@ -1,0 +1,49 @@
+{
+  "canonical_id": "BIO-11",
+  "agent_folder": "BIO-11_Sinew",
+  "category_folder": "07_Muscular_System_Workforce_and_Execution__BoneMuscle_Synergy_Workforce",
+  "category_label": "Muscular System \u2014 Workforce and Execution",
+  "governing_executive": "BoneMuscle Synergy \u2014 Workforce Division",
+  "begs_standard_version": "1.0-consolidated",
+  "mikh_framework_standard": "SCIA Canonical 79-Section Refined Standard (ID-01 + I-02..I-26 + K-02..K-29 + C-02..C-26)",
+  "autonomy_tier": "L0",
+  "components": {
+    "genome": {
+      "file": "genome/11_BIO-11_Workforce_Planning_AI_Genome.md",
+      "status": "ASSEMBLED"
+    },
+    "mi": {
+      "file": "mi/MI-BIO-11-SINEW-WORKFORCE-V1.0.yaml",
+      "module_id": "MI-BIO-11-SINEW-WORKFORCE-V1.0",
+      "sections": "ID-01 + I-02..I-26 (26 sections)",
+      "sha256": "42f9da1119466c4c256e2f3d3af651db5f192329e4557779b99918e881a1a754",
+      "status": "MANUFACTURED_AND_VERIFIED_8_OF_8_V2_STRICT"
+    },
+    "mkh": {
+      "file": "mkh/MKH-BIO-11-SINEW-WORKFORCE-V1.0.yaml",
+      "module_id": "MKH-BIO-11-SINEW-WORKFORCE-V1.0",
+      "sections": "ID-01 + K-02..K-29 (29 sections)",
+      "sha256": "f1e52d3b2be841b6d21980ba00f9315d232e3ca32be40d0710c32aaa550a02d5",
+      "status": "MANUFACTURED_AND_VERIFIED_11_OF_11_V2_STRICT"
+    },
+    "mikh": {
+      "file": "mikh/MIKH-BIO-11-SINEW-WORKFORCE-79-V1.0.yaml",
+      "module_id": "MIKH-BIO-11-SINEW-WORKFORCE-79-V1.0",
+      "sections": "79 canonical sections (ID-01, I-02..26, K-02..29, C-02..26) + manufacturing_records",
+      "sha256": "2b063e0ef4962e502ee101ecd5529cc3f4fbeb9baf7ad70dc09a9acbc6f60459",
+      "certification_status": "NOT_CERTIFIED",
+      "status": "COMPILED_AND_VERIFIED_17_OF_17_V2_STRICT_PENDING_VOL14_CERTIFICATION"
+    },
+    "tests": {
+      "dir": "tests/",
+      "engine": "tests/sinew_workforce_engine.py",
+      "suite": "tests/test_sinew_mikh_verification.py",
+      "report": "tests/sinew_verification_report.json",
+      "status": "VERIFIED_LOCAL_HARNESS_PASS"
+    }
+  },
+  "updated_at": "2026-12-13T15:20:20+00:00",
+  "agent_name": "Sinew",
+  "modern_title": "Workforce Planning & Capacity Modeling Agent",
+  "legacy_title": "Workforce Planning AI"
+}

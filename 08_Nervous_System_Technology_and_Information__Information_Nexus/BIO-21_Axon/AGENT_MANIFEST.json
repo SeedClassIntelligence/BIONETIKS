@@ -1,0 +1,49 @@
+{
+  "canonical_id": "BIO-21",
+  "agent_folder": "BIO-21_Axon",
+  "category_folder": "08_Nervous_System_Technology_and_Information__Information_Nexus",
+  "category_label": "Nervous System \u2014 Technology and Information",
+  "governing_executive": "Information Nexus",
+  "begs_standard_version": "1.0-consolidated",
+  "mikh_framework_standard": "SCIA Canonical 79-Section Refined Standard (ID-01 + I-02..I-26 + K-02..K-29 + C-02..C-26)",
+  "autonomy_tier": "L0",
+  "components": {
+    "genome": {
+      "file": "genome/21_BIO-21_IT_Infrastructure_AI_Genome.md",
+      "status": "ASSEMBLED"
+    },
+    "mi": {
+      "file": "mi/MI-BIO-21-AXON-INFRA-V1.0.yaml",
+      "module_id": "MI-BIO-21-AXON-INFRA-V1.0",
+      "sections": "ID-01 + I-02..I-26 (26 sections)",
+      "sha256": "e59e37615cded25bee2af31c41f382c00244daa5008225f2f69bf54f64d2e869",
+      "status": "MANUFACTURED_AND_VERIFIED_8_OF_8_V2_STRICT"
+    },
+    "mkh": {
+      "file": "mkh/MKH-BIO-21-AXON-INFRA-V1.0.yaml",
+      "module_id": "MKH-BIO-21-AXON-INFRA-V1.0",
+      "sections": "ID-01 + K-02..K-29 (29 sections)",
+      "sha256": "71dbfe13a6c80e0bdee152cb15ab4c000ff4236e7a6fb66316b4df4527b9506f",
+      "status": "MANUFACTURED_AND_VERIFIED_11_OF_11_V2_STRICT"
+    },
+    "mikh": {
+      "file": "mikh/MIKH-BIO-21-AXON-INFRA-79-V1.0.yaml",
+      "module_id": "MIKH-BIO-21-AXON-INFRA-79-V1.0",
+      "sections": "79 canonical sections (ID-01, I-02..26, K-02..29, C-02..26) + manufacturing_records",
+      "sha256": "58541c258ba30134e09e57213f9677dc4cece964459fa9c3dfb7184eb28f6131",
+      "certification_status": "NOT_CERTIFIED",
+      "status": "COMPILED_AND_VERIFIED_17_OF_17_V2_STRICT_PENDING_VOL14_CERTIFICATION"
+    },
+    "tests": {
+      "dir": "tests/",
+      "engine": "tests/axon_infra_engine.py",
+      "suite": "tests/test_axon_mikh_verification.py",
+      "report": "tests/axon_verification_report.json",
+      "status": "VERIFIED_LOCAL_HARNESS_PASS"
+    }
+  },
+  "updated_at": "2026-12-13T15:31:20+00:00",
+  "agent_name": "Axon",
+  "modern_title": "IT Infrastructure & Systems Architecture Agent",
+  "legacy_title": "IT Infrastructure AI"
+}

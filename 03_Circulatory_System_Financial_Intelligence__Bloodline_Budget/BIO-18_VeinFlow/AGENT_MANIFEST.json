@@ -1,0 +1,49 @@
+{
+  "canonical_id": "BIO-18",
+  "agent_folder": "BIO-18_VeinFlow",
+  "category_folder": "03_Circulatory_System_Financial_Intelligence__Bloodline_Budget",
+  "category_label": "Circulatory System \u2014 Financial Intelligence",
+  "governing_executive": "Bloodline Budget",
+  "begs_standard_version": "1.0-consolidated",
+  "mikh_framework_standard": "SCIA Canonical 79-Section Refined Standard (ID-01 + I-02..I-26 + K-02..K-29 + C-02..C-26)",
+  "autonomy_tier": "L0",
+  "components": {
+    "genome": {
+      "file": "genome/18_BIO-18_Cash_Flow_AI_Genome.md",
+      "status": "ASSEMBLED"
+    },
+    "mi": {
+      "file": "mi/MI-BIO-18-VEINFLOW-CASHFLOW-V1.0.yaml",
+      "module_id": "MI-BIO-18-VEINFLOW-CASHFLOW-V1.0",
+      "sections": "ID-01 + I-02..I-26 (26 sections)",
+      "sha256": "d274bab4b8c37817363af2af52d04ffead825bed5fd8e04fd66d10e0cc034f67",
+      "status": "MANUFACTURED_AND_VERIFIED_8_OF_8_V2_STRICT"
+    },
+    "mkh": {
+      "file": "mkh/MKH-BIO-18-VEINFLOW-CASHFLOW-V1.0.yaml",
+      "module_id": "MKH-BIO-18-VEINFLOW-CASHFLOW-V1.0",
+      "sections": "ID-01 + K-02..K-29 (29 sections)",
+      "sha256": "f9252415d6e06c0f2771237f372a90e14553c3f5f8da2f2a37187a6c9fad9dce",
+      "status": "MANUFACTURED_AND_VERIFIED_11_OF_11_V2_STRICT"
+    },
+    "mikh": {
+      "file": "mikh/MIKH-BIO-18-VEINFLOW-CASHFLOW-79-V1.0.yaml",
+      "module_id": "MIKH-BIO-18-VEINFLOW-CASHFLOW-79-V1.0",
+      "sections": "79 canonical sections (ID-01, I-02..26, K-02..29, C-02..26) + manufacturing_records",
+      "sha256": "080aff6c07cf99869ebb9fe0a9e97893fb6d0e4c9d4ba2fac93a6f2705417a72",
+      "certification_status": "NOT_CERTIFIED",
+      "status": "COMPILED_AND_VERIFIED_17_OF_17_V2_STRICT_PENDING_VOL14_CERTIFICATION"
+    },
+    "tests": {
+      "dir": "tests/",
+      "engine": "tests/veinflow_cashflow_engine.py",
+      "suite": "tests/test_veinflow_mikh_verification.py",
+      "report": "tests/veinflow_verification_report.json",
+      "status": "VERIFIED_LOCAL_HARNESS_PASS"
+    }
+  },
+  "updated_at": "2026-12-13T14:52:38+00:00",
+  "agent_name": "VeinFlow",
+  "modern_title": "Cash Flow & Liquidity Velocity Agent",
+  "legacy_title": "Cash Flow AI"
+}

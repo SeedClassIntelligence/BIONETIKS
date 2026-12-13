@@ -1,0 +1,49 @@
+{
+  "canonical_id": "BIO-06",
+  "agent_folder": "BIO-06_Vitalis",
+  "category_folder": "10_Endocrine_System_Organizational_Culture__VibeRegulators",
+  "category_label": "Endocrine System \u2014 Organizational Culture",
+  "governing_executive": "VibeRegulators",
+  "begs_standard_version": "1.0-consolidated",
+  "mikh_framework_standard": "SCIA Canonical 79-Section Refined Standard (ID-01 + I-02..I-26 + K-02..K-29 + C-02..C-26)",
+  "autonomy_tier": "L0",
+  "components": {
+    "genome": {
+      "file": "genome/06_BIO-06_Well_Being_AI_Genome.md",
+      "status": "ASSEMBLED"
+    },
+    "mi": {
+      "file": "mi/MI-BIO-06-VITALIS-WELLBEING-V1.0.yaml",
+      "module_id": "MI-BIO-06-VITALIS-WELLBEING-V1.0",
+      "sections": "ID-01 + I-02..I-26 (26 sections)",
+      "sha256": "0b885936515560020478ecad8d8e382f0fdedc8d70ddc54a01ec116614248bae",
+      "status": "MANUFACTURED_AND_VERIFIED_8_OF_8_V2_STRICT"
+    },
+    "mkh": {
+      "file": "mkh/MKH-BIO-06-VITALIS-WELLBEING-V1.0.yaml",
+      "module_id": "MKH-BIO-06-VITALIS-WELLBEING-V1.0",
+      "sections": "ID-01 + K-02..K-29 (29 sections)",
+      "sha256": "e4568daa2a288d0cc594a7e6dc870eabb28e463cf6ab51899a40e4fe1200d713",
+      "status": "MANUFACTURED_AND_VERIFIED_11_OF_11_V2_STRICT"
+    },
+    "mikh": {
+      "file": "mikh/MIKH-BIO-06-VITALIS-WELLBEING-79-V1.0.yaml",
+      "module_id": "MIKH-BIO-06-VITALIS-WELLBEING-79-V1.0",
+      "sections": "79 canonical sections (ID-01, I-02..26, K-02..29, C-02..26) + manufacturing_records",
+      "sha256": "23986280ce3e3724ae6d9eddb09543a1b794a8f9be891294218e35ff5936141c",
+      "certification_status": "NOT_CERTIFIED",
+      "status": "COMPILED_AND_VERIFIED_17_OF_17_V2_STRICT_PENDING_VOL14_CERTIFICATION"
+    },
+    "tests": {
+      "dir": "tests/",
+      "engine": "tests/vitalis_wellbeing_engine.py",
+      "suite": "tests/test_vitalis_mikh_verification.py",
+      "report": "tests/vitalis_verification_report.json",
+      "status": "VERIFIED_LOCAL_HARNESS_PASS"
+    }
+  },
+  "updated_at": "2026-12-13T15:56:33+00:00",
+  "agent_name": "Vitalis",
+  "modern_title": "Workforce Well-Being & Burnout Prevention Agent",
+  "legacy_title": "Well-Being AI"
+}

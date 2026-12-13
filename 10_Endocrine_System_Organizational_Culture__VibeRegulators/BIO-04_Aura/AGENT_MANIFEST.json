@@ -1,0 +1,49 @@
+{
+  "canonical_id": "BIO-04",
+  "agent_folder": "BIO-04_Aura",
+  "category_folder": "10_Endocrine_System_Organizational_Culture__VibeRegulators",
+  "category_label": "Endocrine System \u2014 Organizational Culture",
+  "governing_executive": "VibeRegulators",
+  "begs_standard_version": "1.0-consolidated",
+  "mikh_framework_standard": "SCIA Canonical 79-Section Refined Standard (ID-01 + I-02..I-26 + K-02..K-29 + C-02..C-26)",
+  "autonomy_tier": "L0",
+  "components": {
+    "genome": {
+      "file": "genome/04_BIO-04_Culture_Monitoring_AI_Genome.md",
+      "status": "ASSEMBLED"
+    },
+    "mi": {
+      "file": "mi/MI-BIO-04-AURA-CULTURE-V1.0.yaml",
+      "module_id": "MI-BIO-04-AURA-CULTURE-V1.0",
+      "sections": "ID-01 + I-02..I-26 (26 sections)",
+      "sha256": "9a7a2c8c200c76952172f205e29e5677047a3e113e1ba88eb2ad10e8dcb23b09",
+      "status": "MANUFACTURED_AND_VERIFIED_8_OF_8_V2_STRICT"
+    },
+    "mkh": {
+      "file": "mkh/MKH-BIO-04-AURA-CULTURE-V1.0.yaml",
+      "module_id": "MKH-BIO-04-AURA-CULTURE-V1.0",
+      "sections": "ID-01 + K-02..K-29 (29 sections)",
+      "sha256": "f2e00f2109b2cce3491f8a48b771afb8abc4be0004e0b44c97cc0d77fbcbd2b9",
+      "status": "MANUFACTURED_AND_VERIFIED_11_OF_11_V2_STRICT"
+    },
+    "mikh": {
+      "file": "mikh/MIKH-BIO-04-AURA-CULTURE-79-V1.0.yaml",
+      "module_id": "MIKH-BIO-04-AURA-CULTURE-79-V1.0",
+      "sections": "79 canonical sections (ID-01, I-02..26, K-02..29, C-02..26) + manufacturing_records",
+      "sha256": "ba74dc0884f4df22ecf4900dbaa6f888624e6e17d67b8f30bb79383160e44ad5",
+      "certification_status": "NOT_CERTIFIED",
+      "status": "COMPILED_AND_VERIFIED_17_OF_17_V2_STRICT_PENDING_VOL14_CERTIFICATION"
+    },
+    "tests": {
+      "dir": "tests/",
+      "engine": "tests/aura_culture_engine.py",
+      "suite": "tests/test_aura_mikh_verification.py",
+      "report": "tests/aura_verification_report.json",
+      "status": "VERIFIED_LOCAL_HARNESS_PASS"
+    }
+  },
+  "updated_at": "2026-12-13T15:56:06+00:00",
+  "agent_name": "Aura",
+  "modern_title": "Culture Monitoring & Organizational Climate Agent",
+  "legacy_title": "Culture Monitoring AI"
+}

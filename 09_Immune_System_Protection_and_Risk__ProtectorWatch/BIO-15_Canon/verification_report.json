@@ -1,0 +1,50 @@
+{
+  "overall_status": "FAIL",
+  "results": [
+    {
+      "mode": "MI",
+      "file": "C:\\Users\\SEEDN\\Documents\\Bionetiks-Master-Architecture\\09_Immune_System_Protection_and_Risk__ProtectorWatch\\BIO-15_Canon\\01_MI_Machine_Intelligence\\BIO-15_Canon_MI_v1.0.yaml",
+      "overall_status": "FAIL",
+      "passed_count": 0,
+      "total_checks": 1,
+      "checks": [
+        {
+          "check_id": "CHK-YAML-01",
+          "title": "MI YAML parses cleanly via UniqueKeyLoader",
+          "status": "FAIL",
+          "details": "[Errno 2] No such file or directory: 'C:\\\\Users\\\\SEEDN\\\\Documents\\\\Bionetiks-Master-Architecture\\\\09_Immune_System_Protection_and_Risk__ProtectorWatch\\\\BIO-15_Canon\\\\01_MI_Machine_Intelligence\\\\BIO-15_Canon_MI_v1.0.yaml'"
+        }
+      ]
+    },
+    {
+      "mode": "MKH",
+      "file": "C:\\Users\\SEEDN\\Documents\\Bionetiks-Master-Architecture\\09_Immune_System_Protection_and_Risk__ProtectorWatch\\BIO-15_Canon\\02_MKH_Machine_Know_How\\BIO-15_Canon_MKH_v1.0.yaml",
+      "overall_status": "FAIL",
+      "passed_count": 0,
+      "total_checks": 1,
+      "checks": [
+        {
+          "check_id": "CHK-YAML-01",
+          "title": "MKH YAML parses cleanly via UniqueKeyLoader",
+          "status": "FAIL",
+          "details": "[Errno 2] No such file or directory: 'C:\\\\Users\\\\SEEDN\\\\Documents\\\\Bionetiks-Master-Architecture\\\\09_Immune_System_Protection_and_Risk__ProtectorWatch\\\\BIO-15_Canon\\\\02_MKH_Machine_Know_How\\\\BIO-15_Canon_MKH_v1.0.yaml'"
+        }
+      ]
+    },
+    {
+      "mode": "MIKH",
+      "file": "C:\\Users\\SEEDN\\Documents\\Bionetiks-Master-Architecture\\09_Immune_System_Protection_and_Risk__ProtectorWatch\\BIO-15_Canon\\03_MIKH_Compiled\\BIO-15_Canon_MIKH_v1.0.yaml",
+      "overall_status": "FAIL",
+      "passed_count": 0,
+      "total_checks": 1,
+      "checks": [
+        {
+          "check_id": "CHK-YAML-01",
+          "title": "MIKH YAML parses cleanly via UniqueKeyLoader",
+          "status": "FAIL",
+          "details": "[Errno 2] No such file or directory: 'C:\\\\Users\\\\SEEDN\\\\Documents\\\\Bionetiks-Master-Architecture\\\\09_Immune_System_Protection_and_Risk__ProtectorWatch\\\\BIO-15_Canon\\\\03_MIKH_Compiled\\\\BIO-15_Canon_MIKH_v1.0.yaml'"
+        }
+      ]
+    }
+  ]
+}

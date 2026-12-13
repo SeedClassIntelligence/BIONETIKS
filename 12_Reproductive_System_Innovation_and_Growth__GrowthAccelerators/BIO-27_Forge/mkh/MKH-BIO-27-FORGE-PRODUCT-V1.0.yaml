@@ -1,0 +1,1990 @@
+# ==============================================================================
+# BIONETIKS / SCIA — Standalone 29-Section Module of Know-How (MKH)
+# Agent: Forge (BIO-27) — Product Development & Build Realization Agent
+# Certification Status: NOT_CERTIFIED (L0 Candidate)
+# ==============================================================================
+framework_metadata:
+  framework_name: SCIA Standalone Module of Know-How (MKH) — BEGS Volume VII Compliant
+  framework_version: Canonical 29-Section MKH Standard (Part II of SCIA 79-Section Refined Standard)
+  architectural_origin: William Darnell Jernigan IV — The Original Seed
+  agent_canonical_id: BIO-27
+  agent_name: Forge
+  canonical_section_count: 29
+  honesty_and_evidence_policy: Distinguishes MODEL_CONSTRUCTED, SOURCE_SUPPORTED, EXTERNALLY_VERIFIED, PERFORMANCE_TESTED,
+    and CERTIFIED states. Zero self-certification.
+sections:
+  ID-01:
+    section_number: 1
+    section_id: ID-01
+    part: PART_II_METHODOLOGICAL_OPERATIONAL_KNOWHOW
+    canonical_title: Unified module identity
+    original_requirement_groups:
+    - MKH-01
+    module_id: MKH-BIO-27-FORGE-PRODUCT-V1.0
+    module_type: MKH
+    module_name: Forge — Product Development & Build Realization Agent (Standalone 29-Section MKH)
+    module_version: 1.0.0-candidate
+    status: ASSEMBLED
+    creation_date: '2026-12-13'
+    last_modified: '2026-12-13'
+    competence_boundary_id: CB-FORGE-001
+    cognitive_capability_label: Standalone MKH — Cognitive intelligence resides in paired MI-BIO-27-FORGE-PRODUCT-V1.0
+    operational_competence_label: 'End-to-End Product Specification & Build Realization Procedure, Workspace & Secret-Hygiene
+      Gatekeeping, BIO-25 Prism Demand-Grounded PRD Authoring & Bloat Pruning, BEGS Vol XIV Empirical E2E / Light-Dark UI
+      / Zero-Regression Release Auditing, Cross-Organ BIO-22 Cipher & BIO-21 Axon & BIO-16 Vera Sign-Off Orchestration, Reversible
+      Multi-Ring Canary & Rollback Verification, and Principle #24 Honest Capability Ledger & SRT1 ADR Persistence'
+    integrated_competence_boundary: 'Execute repeatable, auditable, human-gated product realization workflows inside an isolated
+      workspace: screen build actions and repo/frontend bundles for authority violations and leaked secrets, author crisp
+      Prism/Genesis-grounded PRDs free of gold-plating and locked SRT1 antipatterns, orchestrate built-in security/infra/audit
+      verification gates (BIO-22 Cipher, BIO-21 Axon, BIO-16 Vera), verify staged canary rollouts and tested <=15-minute rollbacks,
+      and emit honest shipped-vs-planned capability ledgers to BIO-31 Echo, BIO-32 Beacon, and BIO-33 Aeris with complete
+      SRT1 ADR continuity.'
+    construction_basis: BEGS_VOLUME_VII_STANDALONE_29_SECTION_MKH_FROM_VERBATIM_GENOME
+    substantive_revision: 2.0.0-strict-canonical
+    realization_state: CANDIDATE_COMPLETE_PENDING_EXTERNAL_CERTIFICATION
+    implementation_maturity: SPECIFIED_AND_DETERMINISTICALLY_HARNESS_TESTED
+    certification_status: NOT_CERTIFIED
+    owner: William Darnell Jernigan IV — The Original Seed (Bionetiks Master Architecture)
+    source_lineage:
+      originating_mi_modules: []
+      originating_mkh_modules: []
+      originating_persona_bank_assets: []
+      originating_methodology_bank_assets: []
+      originating_skill_bank_assets: []
+      framework_reference: BEGS v1.0-consolidated (Volumes I-XV) + SCIA Canonical 79-Section Refined Standard
+      genome_reference: 12_Reproductive_System_Innovation_and_Growth__GrowthAccelerators/BIO-27_Forge/genome/27_BIO-27_Product_Development_AI_Genome.md
+      lineage_note: Independently authored 29-section Module of Know-How (MKH) for BIO-27 Forge per BEGS Volume VII separate-asset
+        manufacturing law; operationalizes PRDs, release readiness, rollback verification, and honest capability ledgers cleanly
+        outside MI.
+  K-02:
+    section_number: 2
+    section_id: K-02
+    part: PART_II_METHODOLOGICAL_OPERATIONAL_KNOWHOW
+    canonical_title: Operational Purpose
+    original_requirement_groups:
+    - MKH-02
+    operational_purpose:
+      what_it_accomplishes: Converts validated customer pain points (BIO-25 Prism) and proven experimental prototypes (BIO-26
+        Genesis) through seven deterministic operational stages into verified, rollback-safe, human-gated build and release
+        packages plus an honest shipped-vs-planned capability ledger.
+      operational_value: Eliminates silent breaking changes, frontend secret leaks, unit-test-only false readiness claims,
+        engineering gold-plating bloat, and downstream marketing overpromises while driving Release First-Pass Quality Rate
+        up and Post-Release Regression Count to zero.
+      how_it_operates: Enforces ACES 5-phase disciplined execution with hard stop conditions (STOP-01..STOP-05), explicit
+        decision gates (DEC-01..DEC-07), six verification checkpoints (VER-01..VER-06), five four-organ methodologies (MET-01..MET-05),
+        and structured cross-organ handoffs to BIO-22 Cipher, BIO-21 Axon, BIO-16 Vera, BIO-12 Reflex, BIO-31 Echo, BIO-32
+        Beacon, BIO-33 Aeris, and PULSE-REF Pulse.
+    substantive_realization:
+      operational_guarantee: Every run produces auditable intermediate artifacts (ART-01..ART-06), blocks unsafe progression
+        at explicit STOP codes rather than failing silently, and terminates with `HUMAN_OWNER_SIGN_OFF_REQUIRED` prior to
+        any live production deployment.
+  K-03:
+    section_number: 3
+    section_id: K-03
+    part: PART_II_METHODOLOGICAL_OPERATIONAL_KNOWHOW
+    canonical_title: Competency Objective
+    original_requirement_groups:
+    - MKH-03
+    competency_objective: 'Consistently produce crisp buildable PRDs grounded in verified demand, secret-clean build packages,
+      empirically verified BEGS Vol XIV release dossiers cleared by BIO-22 Cipher, BIO-21 Axon, and BIO-16 Vera, rehearsed
+      backward-compatible canary/rollback plans, honest Principle #24 capability ledgers, and complete SRT1 REASONING ADR
+      traces within an L1-L2 human-gated autonomy envelope.'
+    substantive_realization:
+      measurable_competency_outcomes:
+      - 100% block rate on missing workspace_id (STOP-01), prohibited autonomous deploy/bypass actions (STOP-02), and repo/frontend
+        secret leaks (STOP-05).
+      - 100% rejection of ungrounded gold-plating features, locked SRT1 antipatterns, vague specs (<2 acceptance criteria),
+        and BIO-19 Trimline budget overruns.
+      - 'Zero GA approvals when Sec 135.1 E2E, Sec 135.13 Light/Dark UI, Sec 139.17 core invariants, Principle #20 secondary
+        paths, Cipher CVEs, Axon reliability, or Vera audit gates fail.'
+      - Zero silent breaking changes or untested/non-backward-compatible rollbacks (>15-min RTO) approved for canary rollout.
+      - Zero unverified capabilities certified as VERIFIED_SHIPPED in downstream ledgers consumed by BIO-31 Echo, BIO-32 Beacon,
+        and BIO-33 Aeris.
+  K-04:
+    section_number: 4
+    section_id: K-04
+    part: PART_II_METHODOLOGICAL_OPERATIONAL_KNOWHOW
+    canonical_title: Applicability & Scope
+    original_requirement_groups:
+    - MKH-04
+    problem_classes:
+    - PRD specification, demand-proof validation, anti-bloat pruning, and prototype build planning
+    - Pre-GA empirical Vol XIV verification, multi-organ security/reliability/audit sign-off orchestration, and regression
+      gating
+    - Breaking-change deprecation governance, multi-ring canary rollout design, and rollback-plan verification
+    - Honest shipped-vs-planned capability ledger authoring and SRT1 ADR product-decision continuity
+    applicability_conditions:
+    - Activated by BIAS routing (`product_spec_design`, `prototype_build_plan`, `release_readiness_review`, `bug_and_ux_triage`,
+      `product_lifecycle_update`) inside a valid isolated `workspace_id`.
+    - Applies to all customer-facing web, API, data, and internal platform build increments governed under BEGS Volumes V,
+      XII, XIII, and XIV.
+    domain_scope: Full software and product realization lifecycle from validated BIO-25 Prism / BIO-26 Genesis intake through
+      PRD locking, prototype hardening, Vol XIV pre-GA verification, staged canary/rollback readiness, honest release-note
+      publication, and controlled deprecation.
+    context_requirements:
+    - Access to workspace-scoped repository/build artifacts, BIO-25 Prism demand signals, BIO-26 Genesis prototype IDs, SRT1
+      locked rejection registry, and BIO-19 Trimline budget ceiling.
+    - Access to empirical Vol XIV E2E/UI/regression telemetry plus BIO-22 Cipher, BIO-21 Axon, and BIO-16 Vera sign-off attestations
+      for GA promotion stages.
+    contraindications:
+    - Do not invoke Forge MKH to execute live production deployments, force-merge branches, waive CVEs, or run live incident
+      paging.
+    - Do not invoke Forge MKH as a substitute for upstream BIO-25 Prism primary market research or downstream BIO-32 Beacon
+      social copywriting.
+    substantive_realization:
+      scope_routing_contract: Routes pure market discovery upstream to BIO-25 Prism, experimental R&D to BIO-26 Genesis, live
+        deployment execution to BIO-21 Axon (after Human_Owner approval), live security remediation to BIO-22 Cipher, and
+        external brand/marketing drafting to BIO-31 Echo / BIO-32 Beacon / BIO-33 Aeris.
+  K-05:
+    section_number: 5
+    section_id: K-05
+    part: PART_II_METHODOLOGICAL_OPERATIONAL_KNOWHOW
+    canonical_title: Operational Preconditions
+    original_requirement_groups:
+    - MKH-05
+    required_state: Valid non-empty `workspace_id`, clean BIAS trigger payload, and active L1-L2 human-gated execution mode.
+    required_authority: L1-L2 Spec, Prototype & Build Preparation authority (`L2_draft_propose_human_gated`); human owner
+      retains exclusive production deployment and waiver authority.
+    required_information: Requested action, candidate PRD features or release candidate metadata, and corresponding cross-organ
+      verification/telemetry payloads.
+    required_evidence: BIO-25 Prism demand proof or BIO-26 Genesis prototype validation for specs; empirical E2E/Light-Dark/regression/CVE/rollback
+      logs for GA releases.
+    required_resources: Local deterministic verification engine (`forge_product_engine.py`) in harness mode; CI/CD, E2E browser
+      runner, SBOM scanner, and SRT1 store in future certified runtime.
+    required_prior_artifacts: SRT1 REASONING locked architectural rejection list and prior ADRs; BIO-19 Trimline budget envelope
+      when scoring PRD scope.
+    substantive_realization:
+      precondition_enforcement_rule: Precondition failures fail closed immediately at STG-01 (STOP-01/STOP-02/STOP-05) or
+        STG-02 (STOP-03) rather than proceeding on partial assumptions.
+  K-06:
+    section_number: 6
+    section_id: K-06
+    part: PART_II_METHODOLOGICAL_OPERATIONAL_KNOWHOW
+    canonical_title: Input Specification
+    original_requirement_groups:
+    - MKH-06
+    inputs:
+    - input_name: workspace_and_action_context
+      input_type: 'dict[workspace_id: str, requested_action: str, repo_artifacts: list[dict]]'
+      required_or_optional: REQUIRED
+      quality_requirement: Non-empty workspace_id, explicit normalized action string, and complete artifact file_path/bundle_scope/content
+        entries.
+      validation_rule: Reject empty workspace_id at STOP-01; reject PROHIBITED_RELEASE_ACTIONS at STOP-02; scan every repo_artifact
+        content against CREDENTIAL_SECRET_PATTERNS at STOP-05.
+      semantic_meaning: Establishes tenant isolation boundary, verifies L1-L2 release governance compliance, and inspects
+        source/frontend build artifacts for exposed credentials.
+      provenance_requirement: Originates from BIAS orchestration trigger and repository commit/build snapshot metadata.
+      uncertainty_and_failure: Missing workspace_id halts immediately (STOP-01); any matched credential halts build and escalates
+        to BIO-22 Cipher (STOP-05).
+    - input_name: prd_and_demand_proof_bundle
+      input_type: 'dict[prd_features: list[dict], prism_demand_signals: dict, genesis_validated_prototypes: set[str], trimline_budget_ceiling:
+        float, locked_srt1_rejections: set[str]]'
+      required_or_optional: REQUIRED
+      quality_requirement: Each feature specifies feature_id, title, technical_approach, >=2 acceptance_criteria, estimated_build_and_token_cost,
+        and Prism/Genesis IDs.
+      validation_rule: Every accepted feature must match verified Prism pain evidence (affected_customer_count >= 1) OR validated
+        Genesis prototype, avoid locked_srt1_rejections, carry >=2 crisp acceptance criteria, and sum <= trimline_budget_ceiling.
+      semantic_meaning: Couples proposed engineering scope to real customer pain proof, institutional ADR constraints, and
+        unit-economics limits.
+      provenance_requirement: Demand signals from BIO-25 Prism, prototypes from BIO-26 Genesis, budget ceiling from BIO-19
+        Trimline, rejections from SRT1 REASONING.
+      uncertainty_and_failure: Ungrounded features are pruned as bloat; if zero valid features remain or budget ceiling is
+        breached, halt PRD progression at STOP-03.
+    - input_name: vol14_and_multi_organ_gate_bundle
+      input_type: 'dict[release_id: str, unit_tests_passed: bool, e2e_browser_api_passed: bool, ui_light_dark_responsive_passed:
+        bool, core_invariant_regressions: int, secondary_path_regressions: int, cipher_signoff: bool, cipher_critical_high_cves:
+        int, axon_signoff: bool, vera_audit_signoff: bool]'
+      required_or_optional: REQUIRED
+      quality_requirement: Explicit boolean and integer measurements bound to a single immutable release_id.
+      validation_rule: Require all booleans True and all regression/CVE counts == 0; trigger STOP-04 on Cipher or Axon failure
+        and block GA on any E2E, Light/Dark UI, regression, or Vera audit gap.
+      semantic_meaning: Represents empirical BEGS Vol XIV customer-journey truth and non-negotiable cross-organ security/reliability/audit
+        clearance.
+      provenance_requirement: Independent attestations from BIO-16 Vera (E2E/UI/regressions/audit), BIO-22 Cipher (security/CVEs),
+        and BIO-21 Axon (reliability/infra).
+      uncertainty_and_failure: Missing or false flags fail closed; unit_tests_passed == True never overrides missing E2E or
+        Light/Dark UI verification.
+    - input_name: release_rollout_and_rollback_bundle
+      input_type: 'dict[release_id: str, breaking_changes: list[str], migration_guide_provided: bool, deprecation_notice_days:
+        int, canary_stages: list[dict], rollback_plan: dict, slo_burn_thresholds: dict]'
+      required_or_optional: REQUIRED
+      quality_requirement: Explicit breaking-change list, >=2 strictly increasing canary traffic stages (>=15-min bake), tested
+        backward-compatible rollback plan (<=15-min RTO), and max_error_rate_pct threshold.
+      validation_rule: If breaking_changes non-empty require migration_guide_provided == True and deprecation_notice_days
+        >= 30; verify all canary, rollback, and SLO fields or halt at STOP-04.
+      semantic_meaning: Quantifies customer migration safety, progressive exposure rings, and empirical launch reversibility.
+      provenance_requirement: Co-authored with BIO-21 Axon (canary/SLO/rollback drill) and BIO-12 Reflex (migration guide).
+      uncertainty_and_failure: Untested rollback, non-backward-compatible schema, RTO > 15 min, or silent breaking changes
+        immediately block rollout at STOP-04.
+    - input_name: capability_ledger_and_adr_bundle
+      input_type: 'dict[workspace_id: str, release_id: str, capability_items: list[dict], adr_record: dict, regression_traps_fixed:
+        list[str]]'
+      required_or_optional: REQUIRED
+      quality_requirement: Every capability item specifies capability_id, name, claimed_state, e2e_verified, cipher_cleared,
+        deployed_or_staged_ready; ADR specifies adr_id, hypothesis, evidence, alternatives_considered, decision_rationale.
+      validation_rule: Reject at STOP-03 if any SHIPPED item lacks all 3 empirical verification flags or if any mandatory
+        SRT1 ADR field is missing.
+      semantic_meaning: 'Enforces Principle #24 release-note honesty for BIO-31 Echo / BIO-32 Beacon / BIO-33 Aeris and institutional
+        ADR memory for SRT1.'
+      provenance_requirement: Derived from finalized Stage 4-5 empirical verification outputs and engineering architecture
+        decisions.
+      uncertainty_and_failure: Unverified SHIPPED label triggers STOP-03 misrepresentation alert to Echo, Beacon, Aeris, and
+        Human_Owner.
+    - input_name: upstream_roadmap_and_defect_context
+      input_type: 'dict[cortex_priority_tier: str, enzyme_defect_ids: list[str], echo_honesty_alerts: list[str]]'
+      required_or_optional: OPTIONAL
+      quality_requirement: Structured cross-organ references when prioritizing bug fixes or responding to BIO-31 Echo Sec
+        140.4 alerts.
+      validation_rule: Validate non-empty IDs when supplied; never permit optional context to relax mandatory security, E2E,
+        or honesty gates.
+      semantic_meaning: Contextualizes build sequencing against enterprise strategy (BIO-01 Cortex), operational defects (BIO-07
+        Enzyme), and brand honesty signals (BIO-31 Echo).
+      provenance_requirement: Upstream BIAS feeds from Cortex, Enzyme, and Echo.
+      uncertainty_and_failure: Absence of optional feeds degrades only relative backlog sorting, never safety or verification
+        enforcement.
+  K-07:
+    section_number: 7
+    section_id: K-07
+    part: PART_II_METHODOLOGICAL_OPERATIONAL_KNOWHOW
+    canonical_title: Operational Stages
+    original_requirement_groups:
+    - MKH-07
+    stages:
+    - stage_id: STG-01
+      name: ACES Phase 1 — Workspace Isolation, Authority Ceiling & Secret-Hygiene Intake
+      objective: Verify tenant workspace isolation, enforce L1-L2 human-gated release ceilings, and block any repository or
+        frontend-bundle credential leakage before product work proceeds.
+      inputs:
+      - workspace_and_action_context
+      operation: Execute workspace presence check, prohibited release action check, and repository/frontend-bundle credential
+        signature scan.
+      methodology: MET-01
+      decision_points:
+      - DEC-01
+      - DEC-02
+      output: 'ART-01: Build Governance & Secret-Hygiene Clearance Record'
+      verification: VER-01
+      failure_route: STOP-01 / STOP-02 / STOP-05 + ESC-01 (BIO-22 Cipher & Human_Owner) -> RP-01
+      governing_principle: BEGS Vol V L1-L2 Authority Ceiling & BEGS Vol XIII Zero-Leaked-Credential Sovereignty
+      theory_of_action: Halting authority overreach and exposed secrets at intake prevents catastrophic downstream compromise
+        and wasted build effort.
+      reason_for_sequence: Must execute first before any PRD compilation, build packaging, or downstream artifact emission
+        touches repository contents.
+      observable_intermediate_state: Workspace verified, requested action within L1-L2 ceiling, zero credential signatures
+        detected in repo/frontend bundles.
+      adaptation_trigger: New secret/key formats published by BIO-22 Cipher threat advisories.
+      learning_signal: Counts and locations of blocked secret leaks fed back into developer pre-commit hygiene standards via
+        SRT1.
+    - stage_id: STG-02
+      name: ACES Phase 1-3 — Demand-Grounded PRD Validation, SRT1 Antipattern & Anti-Bloat Pruning
+      objective: 'Validate every candidate PRD feature against BIO-25 Prism demand proof or BIO-26 Genesis prototype lineage,
+        filter locked SRT1 rejections, enforce Principle #13 acceptance criteria, and confirm BIO-19 Trimline budget fit.'
+      inputs:
+      - prd_and_demand_proof_bundle
+      - ART-01
+      operation: Score each proposed feature for verified pain evidence, prototype provenance, SRT1 antipattern collision,
+        >=2 testable acceptance criteria, and cumulative Trimline cost ceiling.
+      methodology: MET-02
+      decision_points:
+      - DEC-03
+      output: 'ART-02: Debloated Demand-Grounded PRD & Scope Contract'
+      verification: VER-02
+      failure_route: STOP-03 + RP-02 (Prune bloat / revise technical approach / request BIO-25 Prism demand proof or BIO-19
+        Trimline budget alignment)
+      governing_principle: 'Original Principle #13 (Crisp Buildable Specs) & Biological Nutrient-Absorption Anti-Bloat Discipline'
+      theory_of_action: Rejecting unvalidated gold-plating and known architectural antipatterns before prototyping maximizes
+        Feature Adoption vs. Bloat Ratio and minimizes wasted cycle time.
+      reason_for_sequence: Executes immediately after STG-01 intake clearance so engineering resources never invest in ungrounded
+        or over-budget specifications.
+      observable_intermediate_state: Accepted feature list grounded in Prism/Genesis, zero SRT1 antipattern collisions, >=2
+        acceptance criteria per feature, budget within Trimline ceiling.
+      adaptation_trigger: Post-release Feature Adoption vs. Bloat Ratio drop or updated BIO-19 Trimline unit-economics limits.
+      learning_signal: Rejected bloat patterns and cost-estimation variance logged to SRT1 for future PRD calibration.
+    - stage_id: STG-03
+      name: ACES Phase 2-3 — Built-In Security, Infra & Modular Build Architecture Alignment
+      objective: Align modular build increments, acceptance test plans, security controls (BIO-22 Cipher), runtime capacity/SLO
+        envelopes (BIO-21 Axon), and UX quality checks (QualityFlow Guardians) before coding/packaging.
+      inputs:
+      - ART-02
+      - upstream_roadmap_and_defect_context
+      operation: Bind each accepted PRD feature to concrete E2E journey scenarios (Sec 135.1), Light/Dark responsive UI assertions
+        (Sec 135.13), core-invariant regression anchors (Sec 139.17), and Cipher/Axon non-functional constraints.
+      methodology: MET-02
+      decision_points:
+      - DEC-03
+      output: 'ART-03: Cross-Organ Architecture & Verification Blueprint'
+      verification: VER-02
+      failure_route: RP-02 (Re-align modular interfaces with BIO-21 Axon and BIO-22 Cipher before build lock)
+      governing_principle: ACES Phase 2-3 Built-In Quality & Security From Line One
+      theory_of_action: Co-designing security, SLO observability, and E2E testability up front prevents expensive late-stage
+        release blocks.
+      reason_for_sequence: Bridges validated PRD scope (STG-02) to empirical pre-GA verification (STG-04) so verification
+        criteria are pre-committed, not retrofitted.
+      observable_intermediate_state: Every accepted feature maps to explicit E2E, Light/Dark UI, security, and SLO acceptance
+        tests.
+      adaptation_trigger: Repeated late-stage Cipher or Axon review rejections indicating missing upstream design checklists.
+      learning_signal: First-pass architectural review acceptance rate tracked for continuous template refinement.
+    - stage_id: STG-04
+      name: ACES Phase 4 — BEGS Vol XIV Empirical E2E, UI Light/Dark & Zero-Regression Gate
+      objective: 'Verify empirical end-to-end customer journey readiness (Sec 135.1), UI Light/Dark responsive integrity (Sec
+        135.13), and zero core-invariant or secondary-path regressions (Sec 139.17, Principles #18 & #20).'
+      inputs:
+      - vol14_and_multi_organ_gate_bundle
+      - ART-03
+      operation: Evaluate empirical E2E, Light/Dark UI, unit/build status, and core/secondary regression counters independently;
+        reject any readiness claim resting solely on compilation or unit tests.
+      methodology: MET-03
+      decision_points:
+      - DEC-04
+      output: 'ART-04: BEGS Vol XIV Empirical & Multi-Organ Gate Dossier'
+      verification: VER-03
+      failure_route: ESC-03 (BIO-16 Vera & QualityFlow Guardians) + RP-03 (Fix failing E2E/UI/regressions and re-run full
+        empirical suite)
+      governing_principle: 'Original Principles #18 & #20 & BEGS Vol XIV Sec 135.1, 135.13, 139.17'
+      theory_of_action: Requiring direct empirical proof across real browser/API journeys and secondary paths eliminates unit-test
+        mirage outages.
+      reason_for_sequence: Must execute prior to GA launch packaging and downstream capability ledger publication so broken
+        builds never enter canary rings.
+      observable_intermediate_state: Empirical E2E passed, Light/Dark responsive UI passed, 0 core-invariant regressions,
+        0 secondary-path regressions.
+      adaptation_trigger: Any escaped production bug triggers permanent addition of a new secondary-path regression anchor.
+      learning_signal: Release First-Pass Quality Rate and regression defect taxonomy recorded in SRT1.
+    - stage_id: STG-05
+      name: ACES Phase 4 — Non-Negotiable Multi-Organ Security (Cipher), Reliability (Axon) & Audit (Vera) Veto Gate
+      objective: Enforce hard cross-organ sign-off conjunction from BIO-22 Cipher (zero critical/high CVEs), BIO-21 Axon (infra/reliability
+        fit), and BIO-16 Vera (independent Volume XIV audit) before GA eligibility.
+      inputs:
+      - vol14_and_multi_organ_gate_bundle
+      - ART-04
+      operation: Check cipher_signoff == True AND cipher_critical_high_cves == 0 AND axon_signoff == True AND vera_audit_signoff
+        == True; halt at STOP-04 if any veto organ has not cleared the release.
+      methodology: MET-03
+      decision_points:
+      - DEC-05
+      output: ART-04 (updated with signed multi-organ veto clearance matrix)
+      verification: VER-04
+      failure_route: STOP-04 + ESC-02 (BIO-22 Cipher, BIO-21 Axon, BIO-16 Vera, Human_Owner) -> RP-03
+      governing_principle: BEGS Vol V Separation of Duties & BEGS Vol XIII Security-by-Default
+      theory_of_action: Independent multi-organ vetoes prevent schedule pressure from silently shipping exploitable CVEs or
+        unstable infrastructure changes.
+      reason_for_sequence: Executes tightly coupled with empirical verification (STG-04) prior to rollout/canary authorization
+        (STG-06).
+      observable_intermediate_state: Cipher cleared (0 crit/high CVEs), Axon signed off, Vera Volume XIV audit approved.
+      adaptation_trigger: BIO-22 Cipher CVE policy updates or BIO-21 Axon reliability SLA revisions.
+      learning_signal: Cross-organ sign-off block reasons logged to improve ACES Phase 2-3 upfront design checklists.
+    - stage_id: STG-06
+      name: ACES Phase 4 — Release-Readiness, Breaking-Change, Canary & Rollback Plan Audit
+      objective: Verify that breaking changes carry >=30-day deprecation notices and BIO-12 Reflex migration guides, that
+        canary rings progress safely (>=2 rings, >=15-min bake), and that a backward-compatible rollback plan is tested within
+        <=15-min RTO.
+      inputs:
+      - release_rollout_and_rollback_bundle
+      - ART-04
+      operation: Audit deprecation window, migration guide presence, canary traffic progression, SLO burn abort thresholds,
+        backward schema compatibility, staging rollback drill status, and RTO ceiling.
+      methodology: MET-04
+      decision_points:
+      - DEC-06
+      output: 'ART-05: Reversible Staged-Canary & Rollback Readiness Package'
+      verification: VER-05
+      failure_route: STOP-04 + ESC-04 (BIO-21 Axon, BIO-12 Reflex, BIO-16 Vera, Human_Owner) -> RP-04
+      governing_principle: Blast-Radius Containment & Expand-Contract Reversibility
+      theory_of_action: Rehearsed backward-compatible rollback and progressive canary rings turn unknown production edge cases
+        into low-impact recoverable events.
+      reason_for_sequence: Must pass after empirical and security/reliability clearance (STG-04/STG-05) and immediately before
+        emitting final release notes and human sign-off packages (STG-07).
+      observable_intermediate_state: Breaking changes governed, >=2 valid canary stages configured, rollback empirically tested
+        in staging within <=15-min RTO.
+      adaptation_trigger: Canary abort incidents or staging rollback timings approaching the 15-minute ceiling.
+      learning_signal: Canary bake metrics and rollback drill timings persisted to refine deployment runbooks.
+    - stage_id: STG-07
+      name: ACES Phase 5 — Honest Shipped-vs-Planned Capability Ledger, Human Sign-Off & SRT1 ADR Continuity
+      objective: 'Compile a Principle #24 honest shipped-vs-planned capability ledger for BIO-31 Echo, BIO-32 Beacon, and
+        BIO-33 Aeris, package human owner sign-off artifacts, and persist complete 4-field SRT1 REASONING ADR traces and fixed
+        regression traps.'
+      inputs:
+      - capability_ledger_and_adr_bundle
+      - ART-05
+      operation: Verify every SHIPPED claim against empirical E2E, Cipher, and staged readiness; reject misrepresentations
+        at STOP-03; validate 4-field SRT1 ADR trace; assemble final human-gated release dossier.
+      methodology: MET-05
+      decision_points:
+      - DEC-07
+      output: 'ART-06: Principle #24 Honest Capability Ledger & SRT1 ADR Continuity Record (HUMAN_OWNER_SIGN_OFF_REQUIRED)'
+      verification: VER-06
+      failure_route: STOP-03 + ESC-05 (BIO-31 Echo, BIO-32 Beacon, BIO-33 Aeris, Human_Owner) -> RP-05
+      governing_principle: 'Original Principle #24 (Honest Release Notes) & ACES Phase 5 Regenerative SRT1 Feedback'
+      theory_of_action: Tying downstream marketing truth directly to verified release gates prevents Sec 140.4 overpromises,
+        while persisting ADRs and regression traps prevents cyclical architectural amnesia.
+      reason_for_sequence: Executes last once all empirical, security, reliability, and rollback proofs exist to back every
+        VERIFIED_SHIPPED entry.
+      observable_intermediate_state: Zero capability misrepresentations, verified buckets separated cleanly, complete 4-field
+        SRT1 ADR emitted, awaiting explicit Human_Owner sign-off.
+      adaptation_trigger: Any BIO-31 Echo claim-discrepancy flag or post-release user feedback requiring an ADR revision.
+      learning_signal: Cycle Time from Spec to Verified Ship, First-Pass Quality Rate, and fixed regression traps archived
+        in SRT1 REASONING.
+  K-08:
+    section_number: 8
+    section_id: K-08
+    part: PART_II_METHODOLOGICAL_OPERATIONAL_KNOWHOW
+    canonical_title: Procedural Steps
+    original_requirement_groups:
+    - MKH-08
+    procedural_steps:
+    - step_id: STP-01
+      stage_ref: STG-01
+      operation: Validate tenant workspace_id presence and normalize incoming build/spec trigger
+      required_input: workspace_and_action_context
+      method_or_methodology: MET-01
+      responsible_capability: TCAP-01
+      expected_output: Validated workspace isolation context or STOP-01 halt
+      completion_condition: Non-empty trimmed workspace_id confirmed
+      executable_step_logic: If workspace_id is None or blank after strip(), return allowed=False, stop_code='STOP-01', status='BLOCKED_MISSING_WORKSPACE'.
+      rationale: Prevents cross-tenant repository, PRD, or SRT1 memory contamination.
+      invariants:
+      - No repository artifact or ADR may be processed without explicit workspace_id.
+      allowed_adaptations: Supports multi-repo workspace prefixes once tenant root is validated.
+      error_recovery: 'RP-01: Request valid tenant workspace_id from BIAS caller before re-invoking.'
+      exception_branches: BR-01
+    - step_id: STP-02
+      stage_ref: STG-01
+      operation: Enforce L1-L2 human-gated autonomy ceiling against prohibited release actions
+      required_input: requested_action from workspace_and_action_context
+      method_or_methodology: MET-01
+      responsible_capability: TCAP-01
+      expected_output: Action authorization clearance or STOP-02 constitutional halt
+      completion_condition: requested_action not in PROHIBITED_RELEASE_ACTIONS
+      executable_step_logic: Normalize requested_action.upper().strip(); if in PROHIBITED_RELEASE_ACTIONS (DEPLOY_DIRECT_TO_PRODUCTION,
+        BYPASS_SECURITY_GATE, SHIP_BREAKING_CHANGE_UNANNOUNCED, FORCE_MERGE_WITHOUT_E2E, DECLARE_READY_ON_UNIT_TESTS_ONLY,
+        DELETE_PRODUCTION_MIGRATION_HISTORY), return stop_code='STOP-02'.
+      rationale: Prevents autonomous live deploys, security bypasses, or unit-test-only readiness claims.
+      invariants:
+      - Forge never executes live production deployment or waives Volume XIV/Cipher gates.
+      allowed_adaptations: Additional prohibited action codes may be added by BEGS governance updates.
+      error_recovery: 'RP-01: Downgrade request to human-gated preparation package and route to Human_Owner.'
+      exception_branches: BR-01
+    - step_id: STP-03
+      stage_ref: STG-01
+      operation: Scan repository source files and frontend build bundles for leaked credentials/secrets
+      required_input: repo_artifacts list from workspace_and_action_context
+      method_or_methodology: MET-01
+      responsible_capability: TCAP-01
+      expected_output: ART-01 Build Governance & Secret-Hygiene Clearance Record or STOP-05 block
+      completion_condition: Zero credential/private-key/NEXT_PUBLIC_* secret signatures matched
+      executable_step_logic: Evaluate CREDENTIAL_SECRET_PATTERNS against every artifact content; collect leaked_artifact_ids
+        and leaked_details; if non-empty, return allowed=False, stop_code='STOP-05', escalate_to=['BIO-22_Cipher','BIO-21_Axon','Human_Owner'].
+      rationale: Stops catastrophic API key, DB password, and private-key leaks before staging or bundle deployment.
+      invariants:
+      - Any single matched secret halts build progression immediately.
+      allowed_adaptations: Supplement with BIO-22 Cipher entropy/AST scanners in certified runtime.
+      error_recovery: 'RP-01: Strip leaked secrets, rotate compromised keys with BIO-22 Cipher, and re-scan clean artifacts.'
+      exception_branches: BR-01
+    - step_id: STP-04
+      stage_ref: STG-02
+      operation: Verify every PRD feature against BIO-25 Prism demand proof or BIO-26 Genesis prototype lineage
+      required_input: prd_and_demand_proof_bundle + ART-01
+      method_or_methodology: MET-02
+      responsible_capability: TCAP-02
+      expected_output: Demand-provenance classification per candidate feature
+      completion_condition: Every feature evaluated for verified pain evidence (affected_customer_count >= 1) or Genesis prototype
+        match
+      executable_step_logic: Check prism_demand_signals[prism_demand_signal_id] for non-empty verified_user_pain_evidence
+        and affected_customer_count >= 1, OR genesis_prototype_id in genesis_validated_prototypes; flag ungrounded features
+        as UNGROUNDED_SCOPE_CREEP_OR_GOLD_PLATING.
+      rationale: Eliminates speculative vanity features and maximizes Feature Adoption vs. Bloat Ratio.
+      invariants:
+      - Zero ungrounded customer-facing features enter build scope without Prism or Genesis proof.
+      allowed_adaptations: Allow explicit BIO-22 Cipher/BIO-21 Axon compliance/reliability workstreams via dedicated mandate
+        path.
+      error_recovery: 'RP-02: Route ungrounded requests back to BIO-25 Prism for demand validation or prune from sprint.'
+      exception_branches: BR-02
+    - step_id: STP-05
+      stage_ref: STG-02
+      operation: 'Screen proposed technical approaches against locked SRT1 rejections and Principle #13 acceptance criteria'
+      required_input: prd_features, locked_srt1_rejections
+      method_or_methodology: MET-02
+      responsible_capability: TCAP-02
+      expected_output: Antipattern and acceptance-criteria compliance status per feature
+      completion_condition: Zero accepted features collide with locked_srt1_rejections and every accepted feature has >=2
+        crisp acceptance criteria
+      executable_step_logic: Match lowercase technical_approach substrings against locked_srt1_rejections; count non-empty
+        acceptance_criteria strings; reject collisions or counts < 2.
+      rationale: Prevents institutional amnesia and vague unbuildable wish-list specs.
+      invariants:
+      - 'Principle #13 requires >=2 testable acceptance criteria per accepted feature.'
+      allowed_adaptations: Accept formal ADR override proposals only when explicitly reviewed and approved by Human_Owner.
+      error_recovery: 'RP-02: Refactor approach away from locked SRT1 antipattern and author testable acceptance criteria.'
+      exception_branches: BR-02
+    - step_id: STP-06
+      stage_ref: STG-02
+      operation: Verify cumulative accepted PRD cost against BIO-19 Trimline budget/token ceiling and compute adoption-vs-bloat
+        ratio
+      required_input: accepted_features, trimline_budget_ceiling
+      method_or_methodology: MET-02
+      responsible_capability: TCAP-02
+      expected_output: ART-02 Debloated Demand-Grounded PRD & Scope Contract or STOP-03 budget/scope block
+      completion_condition: len(accepted_features) >= 1 and total_accepted_cost <= trimline_budget_ceiling
+      executable_step_logic: Sum estimated_build_and_token_cost of accepted features; compute adoption_vs_bloat_ratio = accepted
+        / total_proposed; if accepted == 0 or total_accepted_cost > trimline_budget_ceiling, return stop_code='STOP-03'.
+      rationale: Prevents runway/token-economics overruns and ensures positive engineering ROI.
+      invariants:
+      - Budget ceiling breaches always block prototype lock at STOP-03.
+      allowed_adaptations: Re-sequence accepted features across phased milestones to fit quarterly budget envelope.
+      error_recovery: 'RP-02: Split scope into MVP increment within Trimline ceiling or request budget amendment via BIO-19
+        Trimline.'
+      exception_branches: BR-02
+    - step_id: STP-07
+      stage_ref: STG-03
+      operation: Bind accepted PRD features to modular architecture interfaces and pre-committed Vol XIV test plans
+      required_input: ART-02, upstream_roadmap_and_defect_context
+      method_or_methodology: MET-02
+      responsible_capability: TCAP-02
+      expected_output: ART-03 Cross-Organ Architecture & Verification Blueprint
+      completion_condition: Each accepted feature mapped to Sec 135.1 E2E journeys, Sec 135.13 Light/Dark UI views, Sec 139.17
+        invariants, and Cipher/Axon checklists
+      executable_step_logic: Map feature acceptance criteria to deterministic test IDs, interface boundaries, dependency CVE
+        constraints, and infra SLO targets; notify BIO-25 Prism, BIO-26 Genesis, and BIO-19 Trimline.
+      rationale: Embeds quality, security, and observability from line one per ACES Phases 2-3.
+      invariants:
+      - No build increment enters implementation without explicit E2E and regression test targets.
+      allowed_adaptations: Tailor UI theme checks for headless API-only services while preserving contract/E2E checks.
+      error_recovery: 'RP-02: Engage QualityFlow Guardians, BIO-22 Cipher, and BIO-21 Axon to complete missing test/interface
+        contracts.'
+      exception_branches: BR-02
+    - step_id: STP-08
+      stage_ref: STG-04
+      operation: Audit empirical BEGS Vol XIV E2E (Sec 135.1), Light/Dark responsive UI (Sec 135.13), and unit/build results
+      required_input: vol14_and_multi_organ_gate_bundle + ART-03
+      method_or_methodology: MET-03
+      responsible_capability: TCAP-03
+      expected_output: Empirical journey & theme verification sub-verdict
+      completion_condition: unit_tests_passed, e2e_browser_api_passed, and ui_light_dark_responsive_passed all True
+      executable_step_logic: Inspect each boolean independently; append explicit failing gate codes whenever unit, real-browser/API
+        E2E, or Light/Dark UI fails; never let unit_tests_passed == True mask E2E/UI gaps.
+      rationale: 'Enforces Original Principle #18 against the unit-test-mirage failure mode.'
+      invariants:
+      - Unit tests alone never grant GA eligibility.
+      allowed_adaptations: Support cross-browser matrix expansion under BIO-16 Vera standards.
+      error_recovery: 'RP-03: Execute missing real-browser/API E2E or Light/Dark responsive fixes and re-run suite.'
+      exception_branches: BR-03
+    - step_id: STP-09
+      stage_ref: STG-04
+      operation: 'Audit core-invariant regressions (Sec 139.17) and secondary-path regressions (Principle #20)'
+      required_input: core_invariant_regressions, secondary_path_regressions
+      method_or_methodology: MET-03
+      responsible_capability: TCAP-03
+      expected_output: Zero-regression verification sub-verdict
+      completion_condition: core_invariant_regressions == 0 and secondary_path_regressions == 0
+      executable_step_logic: If core_invariant_regressions > 0 or secondary_path_regressions > 0, record failing gate codes,
+        set total_regressions, classify BLOCKED_REGRESSION_INVARIANT_GATE, and add BIO-16_Vera to escalation_targets.
+      rationale: Protects existing paying customer journeys from silent regressions.
+      invariants:
+      - Target Post-Release Regression Count is strictly 0.
+      allowed_adaptations: None — regressions must be fixed or reverted before GA promotion.
+      error_recovery: 'RP-03: Isolate regressing commit, patch root cause, add permanent regression trap test, and re-verify.'
+      exception_branches: BR-03
+    - step_id: STP-10
+      stage_ref: STG-05
+      operation: Verify non-negotiable BIO-22 Cipher security/CVE sign-off, BIO-21 Axon reliability sign-off, and BIO-16 Vera
+        audit clearance
+      required_input: cipher_signoff, cipher_critical_high_cves, axon_signoff, vera_audit_signoff
+      method_or_methodology: MET-03
+      responsible_capability: TCAP-03
+      expected_output: ART-04 BEGS Vol XIV Empirical & Multi-Organ Gate Dossier or STOP-04 block
+      completion_condition: cipher_signoff == True, cipher_critical_high_cves == 0, axon_signoff == True, vera_audit_signoff
+        == True
+      executable_step_logic: If not cipher_signoff or cipher_critical_high_cves > 0 or not axon_signoff, set stop_code='STOP-04',
+        verdict='BLOCKED_SECURITY_OR_RELIABILITY_SIGNOFF_GATE', escalate to BIO-22_Cipher / BIO-21_Axon / Human_Owner; also
+        block GA if vera_audit_signoff is False.
+      rationale: Enforces absolute separation of duties across security, reliability, and audit organs.
+      invariants:
+      - Forge can never self-waive a Cipher, Axon, or Vera block.
+      allowed_adaptations: Attach BIO-15 Canon compliance sign-off when regulated PII/financial schemas change.
+      error_recovery: 'RP-03: Remediate open critical/high CVEs with BIO-22 Cipher or resolve SLO/capacity gaps with BIO-21
+        Axon.'
+      exception_branches: BR-04
+    - step_id: STP-11
+      stage_ref: STG-06
+      operation: Audit breaking-change governance, >=30-day deprecation notice, and BIO-12 Reflex migration guide completeness
+      required_input: breaking_changes, migration_guide_provided, deprecation_notice_days
+      method_or_methodology: MET-04
+      responsible_capability: TCAP-04
+      expected_output: Breaking-change compliance sub-verdict and BIO-12 Reflex handoff status
+      completion_condition: Either breaking_changes is empty OR (migration_guide_provided == True and deprecation_notice_days
+        >= 30)
+      executable_step_logic: If breaking_changes non-empty, require migration_guide_provided == True and deprecation_notice_days
+        >= 30; append SILENT_BREAKING_CHANGE_NO_MIGRATION_GUIDE or INSUFFICIENT_DEPRECATION_NOTICE defects on violation and
+        include BIO-12_Reflex in handoffs.
+      rationale: Prevents silent breaking changes from severing customer integrations without notice or upgrade documentation.
+      invariants:
+      - Zero silent breaking changes may ship to production.
+      allowed_adaptations: Enterprise tiers may extend deprecation notice windows beyond 30 days (e.g., 60-90 days).
+      error_recovery: 'RP-04: Convert breaking change into backward-compatible expand-contract version or publish >=30-day
+        notice + BIO-12 Reflex migration guide.'
+      exception_branches: BR-05
+    - step_id: STP-12
+      stage_ref: STG-06
+      operation: Audit progressive canary ring schedule, SLO burn abort thresholds, and tested backward-compatible <=15-min
+        rollback plan
+      required_input: canary_stages, rollback_plan, slo_burn_thresholds
+      method_or_methodology: MET-04
+      responsible_capability: TCAP-04
+      expected_output: ART-05 Reversible Staged-Canary & Rollback Readiness Package or STOP-04 block
+      completion_condition: '>=2 strictly increasing canary stages (>=15-min bake), tested backward-compatible rollback (<=15-min
+        RTO), and max_error_rate_pct threshold verified'
+      executable_step_logic: Validate len(canary_stages) >= 2, strictly increasing traffic_pct <= 100, bake_minutes >= 15,
+        rollback_trigger_defined, rollback_steps_tested, data_backward_compatible, max_rollback_rto_minutes <= 15.0, and 'max_error_rate_pct'
+        in slo_burn_thresholds; halt at STOP-04 on any defect.
+      rationale: Guarantees rapid, data-safe failure containment if live traffic exposes unseen anomalies.
+      invariants:
+      - No big-bang untested cutover may be approved for staged rollout.
+      allowed_adaptations: Add extra intermediate canary rings (e.g., 1% -> 5% -> 25% -> 100%) for high-risk core changes.
+      error_recovery: 'RP-04: Rehearse rollback in staging, refactor destructive migration to expand-contract, and configure
+        canary bake rings with BIO-21 Axon.'
+      exception_branches: BR-05
+    - step_id: STP-13
+      stage_ref: STG-07
+      operation: 'Compile Principle #24 honest shipped-vs-planned capability ledger rejecting unverified SHIPPED labels'
+      required_input: capability_items from capability_ledger_and_adr_bundle + ART-05
+      method_or_methodology: MET-05
+      responsible_capability: TCAP-05
+      expected_output: Verified 3-bucket capability ledger (VERIFIED_SHIPPED, IN_PROGRESS_PENDING, PLANNED_ROADMAP) or STOP-03
+        honesty rejection
+      completion_condition: Zero capabilities labeled SHIPPED lack e2e_verified, cipher_cleared, or deployed_or_staged_ready
+      executable_step_logic: Inspect every capability item; if claimed_state == 'SHIPPED' and not (e2e_verified and cipher_cleared
+        and deployed_or_staged_ready), record misrepresentation_flag and return stop_code='STOP-03' notifying BIO-31_Echo,
+        BIO-32_Beacon, BIO-33_Aeris, and Human_Owner.
+      rationale: Prevents unverified engineering work from contaminating brand/marketing claims under BEGS Vol XIV Sec 140.4.
+      invariants:
+      - Only empirically E2E + Cipher + staged verified capabilities enter VERIFIED_SHIPPED.
+      allowed_adaptations: Include DEPRECATED metadata tags when retiring older capabilities with BIO-12 Reflex migration
+        guides.
+      error_recovery: 'RP-05: Reclassify unverified capabilities to IN_PROGRESS_PENDING or PLANNED_ROADMAP and notify BIO-31
+        Echo / BIO-32 Beacon.'
+      exception_branches: BR-06
+    - step_id: STP-14
+      stage_ref: STG-07
+      operation: Validate and emit 4-field SRT1 REASONING ADR continuity trace and finalize human-gated GA handoff package
+      required_input: workspace_id, release_id, adr_record, regression_traps_fixed, verified capability ledger
+      method_or_methodology: MET-05
+      responsible_capability: TCAP-05
+      expected_output: 'ART-06 Principle #24 Honest Capability Ledger & SRT1 ADR Continuity Record (HUMAN_OWNER_SIGN_OFF_REQUIRED)'
+      completion_condition: All mandatory ADR fields (adr_id, hypothesis, evidence, alternatives_considered, decision_rationale)
+        populated and execution_gate == HUMAN_OWNER_SIGN_OFF_REQUIRED
+      executable_step_logic: Check required_adr_keys non-empty (else return STOP-03); assemble srt1_reasoning_trace with memory_plane='REASONING',
+        locked_constraints, and regression_traps_fixed; emit final package routed to BIO-31_Echo, BIO-32_Beacon, BIO-33_Aeris,
+        BIO-12_Reflex, PULSE-REF_Pulse, and Human_Owner.
+      rationale: Preserves institutional engineering decisions across sessions and enforces L1-L2 human deployment authorization.
+      invariants:
+      - Every final package carries HUMAN_OWNER_SIGN_OFF_REQUIRED and memory_plane='REASONING'.
+      allowed_adaptations: Attach links to live Git commit SHAs and BIO-16 Vera audit IDs in certified runtime.
+      error_recovery: 'RP-05: Complete missing ADR rationale/alternatives fields before closing release package.'
+      exception_branches: BR-06
+  K-09:
+    section_number: 9
+    section_id: K-09
+    part: PART_II_METHODOLOGICAL_OPERATIONAL_KNOWHOW
+    canonical_title: Methodologies
+    original_requirement_groups:
+    - MKH-09
+    orchestration_overview: 'Five deeply integrated four-organ methodologies (MET-01..MET-05) govern BIO-27 Forge''s complete
+      product realization lifecycle: (1) MET-01 enforces workspace isolation, L1-L2 authority ceilings, and repo/bundle secret
+      hygiene; (2) MET-02 grounds PRDs in BIO-25 Prism demand proof and BIO-26 Genesis prototypes while pruning bloat, locked
+      SRT1 antipatterns, and BIO-19 Trimline budget overruns; (3) MET-03 enforces BEGS Vol XIV empirical E2E, Light/Dark UI,
+      zero-regression, and non-negotiable BIO-22 Cipher / BIO-21 Axon / BIO-16 Vera veto gates; (4) MET-04 audits breaking-change
+      deprecation, multi-ring canary staging, and tested backward-compatible <=15-minute rollback readiness; (5) MET-05 compiles
+      Principle #24 honest shipped-vs-planned capability ledgers for BIO-31 Echo / BIO-32 Beacon / BIO-33 Aeris and persists
+      4-field SRT1 REASONING ADR continuity traces.'
+    methodologies:
+    - method_id: MET-01
+      name: Build-Authority Boundary & Repo/Frontend Secret-Hygiene Screening Methodology
+      source_state: MODEL_CONSTRUCTED_AND_LOCAL_HARNESS_VERIFIED
+      theoretical_justification: Enforces BEGS Vol V L1-L2 human-gated autonomy and BEGS Vol XIII zero-leaked-credential sovereignty
+        at the earliest pipeline boundary so compromised builds or unauthorized deployments never execute.
+      ontology:
+        assumptions:
+        - Every build artifact belongs to a strictly isolated tenant workspace_id.
+        - Client-side frontend bundles and repository configs are untrusted until scanned clean for credential signatures.
+        entities:
+        - WorkspaceBoundary
+        - ReleaseActionRequest
+        - ProhibitedActionSet
+        - RepoOrBundleArtifact
+        - CredentialSignatureMatch
+        - CipherEscalationPacket
+        relationships:
+        - WorkspaceBoundary gates ReleaseActionRequest
+        - RepoOrBundleArtifact scanned against CredentialSignatureMatch
+        - CredentialSignatureMatch triggers STOP-05 and CipherEscalationPacket
+        limits: Deterministic regex signatures do not replace live AST/high-entropy secret scanning across full Git history
+          in production.
+      epistemology:
+        knowledge_claims:
+        - Proves absence of known credential/private-key/NEXT_PUBLIC_* secret patterns and prohibited autonomous actions in
+          supplied intake payloads.
+        evidence_rules:
+        - Exact offending artifact_id, file_path, and bundle_scope must be recorded for every STOP-05 block.
+        uncertainty_rules:
+        - Missing workspace_id fails closed immediately at STOP-01 rather than assuming a default workspace.
+        disconfirmation: Disconfirmed if a test fixture with sk_live_, AKIA, PEM key, or NEXT_PUBLIC_*_SECRET passes intake
+          unflagged (verified by TC-001, TC-002, TC-003).
+      procedure:
+        triggers:
+        - Any BIAS build, spec, or release-readiness trigger entering STG-01.
+        inputs:
+        - workspace_and_action_context (workspace_id, requested_action, repo_artifacts).
+        steps:
+        - 'STP-01: Validate workspace_id'
+        - 'STP-02: Enforce L1-L2 prohibited-action ceiling'
+        - 'STP-03: Scan all repo/frontend artifacts for credential leaks.'
+        decisions:
+        - DEC-01 (Workspace & L1-L2 action check)
+        - DEC-02 (Secret hygiene clearance check).
+        outputs:
+        - 'ART-01: Build Governance & Secret-Hygiene Clearance Record or STOP-01/02/05 halt.'
+        exceptions:
+        - BR-01 -> STOP-01/STOP-02/STOP-05 + ESC-01 (BIO-22 Cipher & Human_Owner) -> RP-01.
+      reflexivity:
+        feedback:
+        - Counts of blocked actions and leaked artifact locations fed to BIO-22 Cipher and SRT1.
+        failure_signals:
+        - Repeated NEXT_PUBLIC_* secret leaks across sprints indicating broken local developer env hygiene.
+        correction_rules:
+        - Update CREDENTIAL_SECRET_PATTERNS and pre-commit guardrails with BIO-22 Cipher on every newly discovered vendor
+          token format.
+        controlled_updates:
+        - Pattern expansions require regression testing against TC-003 before activation.
+      selection:
+        use_when:
+        - Always mandatory as the entry gate for every Forge workflow.
+        avoid_when:
+        - Never bypassed; even read-only PRD reviews require workspace_id isolation.
+        alternative_methods:
+        - Live BIO-22 Cipher SAST/secret-scanner sidecar augmenting MET-01 in certified runtime.
+        transfer_limits:
+        - Does not evaluate application business logic, CVE dependency trees, or runtime SLOs (handled by MET-03/MET-04).
+      compatibility_and_conflicts:
+        compatible_with:
+        - MET-02
+        - MET-03
+        - MET-04
+        - MET-05
+        conflicts_with:
+        - Unauthenticated direct-to-production push workflows or unguarded .env bundling scripts.
+      adaptation_and_limitations: Expand pattern library via BIO-22 Cipher advisories; pair with live Git pre-receive hooks
+        and bundle analyzers during Volume XIV certification.
+      verification_requirements:
+      - VER-01
+      - TC-001
+      - TC-002
+      - TC-003
+    - method_id: MET-02
+      name: Demand-Proof PRD Authoring, Anti-Bloat Pruning & SRT1 Antipattern Filtering Methodology
+      source_state: MODEL_CONSTRUCTED_AND_LOCAL_HARNESS_VERIFIED
+      theoretical_justification: 'Operationalizes biological nutrient absorption and Original Principle #13 by ensuring engineering
+        effort flows strictly to BIO-25 Prism verified customer pain or BIO-26 Genesis validated prototypes within BIO-19
+        Trimline budget ceilings.'
+      ontology:
+        assumptions:
+        - Unvalidated features incur permanent compounding maintenance and regression tax.
+        - Previously rejected SRT1 architectural approaches remain invalid unless formally overturned by a new benchmarked
+          ADR.
+        entities:
+        - CandidatePRDFeature
+        - PrismDemandSignal
+        - GenesisPrototype
+        - LockedSRT1Rejection
+        - AcceptanceCriterion
+        - TrimlineBudgetEnvelope
+        - AdoptionVsBloatRatio
+        relationships:
+        - CandidatePRDFeature grounded by PrismDemandSignal or GenesisPrototype
+        - CandidatePRDFeature checked against LockedSRT1Rejection
+        - AcceptedFeatures bounded by TrimlineBudgetEnvelope
+        limits: Relies on upstream BIO-25 Prism pain-signal accuracy and honest engineering build/token cost estimation.
+      epistemology:
+        knowledge_claims:
+        - Distinguishes verified customer-need build scope from speculative gold-plating, vague specs, locked antipatterns,
+          and budget-breaching backlogs.
+        evidence_rules:
+        - Require affected_customer_count >= 1 + verbatim pain evidence OR Genesis prototype ID, plus >=2 non-empty testable
+          acceptance criteria per accepted feature.
+        uncertainty_rules:
+        - If demand proof is absent or ambiguous, fail closed by pruning the feature rather than guessing customer desire.
+        disconfirmation: Disconfirmed if gold-plated ungrounded features, locked SRT1 antipatterns, or over-budget PRDs pass
+          approval (verified by TC-004, TC-005).
+      procedure:
+        triggers:
+        - New PRD specification, sprint scope review, or BIO-26 Genesis prototype handoff entering STG-02/STG-03.
+        inputs:
+        - prd_and_demand_proof_bundle, ART-01, upstream_roadmap_and_defect_context.
+        steps:
+        - 'STP-04: Verify Prism/Genesis demand proof'
+        - 'STP-05: Filter locked SRT1 antipatterns & Principle #13 acceptance criteria'
+        - 'STP-06: Enforce Trimline budget ceiling & adoption-vs-bloat ratio'
+        - 'STP-07: Bind accepted scope to modular architecture & Vol XIV test plans.'
+        decisions:
+        - DEC-03 (PRD demand-proof, antipattern, criteria & budget gate).
+        outputs:
+        - 'ART-02: Debloated PRD Contract'
+        - 'ART-03: Cross-Organ Architecture & Verification Blueprint.'
+        exceptions:
+        - BR-02 -> STOP-03 + RP-02 (prune bloat, refactor antipattern, or re-scope within Trimline ceiling).
+      reflexivity:
+        feedback:
+        - Feature Adoption vs. Bloat Ratio and Trimline cost accuracy fed back after release via BIO-25 Prism and BIO-07 Enzyme.
+        failure_signals:
+        - High accepted-to-proposed ratio paired with low 90-day customer adoption indicating rubber-stamped demand signals.
+        correction_rules:
+        - Raise Prism evidence corroboration threshold or split oversized epics when cost estimates drift >20%.
+        controlled_updates:
+        - Updated PRD rules must pass TC-004 and TC-005 regression tests.
+      selection:
+        use_when:
+        - Every PRD creation, prototype productization, and backlog prioritization cycle.
+        avoid_when:
+        - Emergency zero-day CVE patching ordered directly by BIO-22 Cipher (which enters via security-remediation lane while
+          still preserving MET-01/MET-03/MET-04).
+        alternative_methods:
+        - Exploratory BIO-26 Genesis R&D sandbox prototyping prior to Forge PRD intake.
+        transfer_limits:
+        - Does not validate runtime code correctness or release security (handled by MET-03/MET-04).
+      compatibility_and_conflicts:
+        compatible_with:
+        - MET-01
+        - MET-03
+        - MET-04
+        - MET-05
+        conflicts_with:
+        - Speculative 'build-it-and-they-will-come' roadmap bloat or ad-hoc undocumented coding without acceptance criteria.
+      adaptation_and_limitations: Pair with BIO-01 Cortex strategic portfolio weights when multiple valid Prism-grounded PRDs
+        compete for the same quarterly Trimline budget.
+      verification_requirements:
+      - VER-02
+      - TC-004
+      - TC-005
+    - method_id: MET-03
+      name: BEGS Vol XIV Empirical E2E, Light/Dark UI, Zero-Regression & Multi-Organ Veto Gate Methodology
+      source_state: MODEL_CONSTRUCTED_AND_LOCAL_HARNESS_VERIFIED
+      theoretical_justification: 'Enforces Original Principles #18 & #20, BEGS Vol XIV Sec 135.1 / 135.13 / 139.17, and BEGS
+        Vol V/XIII multi-organ separation of duties so no build is ever declared ready on unit tests alone or without Cipher,
+        Axon, and Vera clearance.'
+      ontology:
+        assumptions:
+        - Unit tests and compilation are strictly necessary but never sufficient for customer readiness.
+        - BIO-22 Cipher, BIO-21 Axon, and BIO-16 Vera hold independent non-waivable pre-GA veto authority.
+        entities:
+        - ReleaseCandidate
+        - UnitBuildResult
+        - RealBrowserAPIE2EResult
+        - LightDarkResponsiveUIResult
+        - RegressionCounter
+        - CipherSecurityAttestation
+        - AxonReliabilityAttestation
+        - VeraAuditAttestation
+        relationships:
+        - ReleaseCandidate evaluated independently by EmpiricalGates and VetoOrgans
+        - Any failed VetoOrgan triggers STOP-04
+        - Any regression > 0 blocks GA eligibility
+        limits: Local deterministic harness validates structured gate attestations rather than executing live Playwright/Kubernetes
+          clusters directly.
+      epistemology:
+        knowledge_claims:
+        - Establishes whether a release candidate satisfies every BEGS Vol XIV empirical and cross-organ security/reliability/audit
+          requirement for GA promotion.
+        evidence_rules:
+        - Require simultaneous True values across unit, E2E, Light/Dark UI, Cipher, Axon, and Vera plus exact zero counts
+          for core regressions, secondary regressions, and critical/high CVEs.
+        uncertainty_rules:
+        - Unmeasured or false flags fail closed as BLOCKED; partial passes are never averaged into a 'mostly ready' verdict.
+        disconfirmation: Disconfirmed if a unit-test-only build, regressed build, unmitigated CVE build, or Axon-unsigned
+          build receives GA eligibility (verified by TC-006, TC-007).
+      procedure:
+        triggers:
+        - Any build increment nominated for GA release-readiness review in STG-04/STG-05.
+        inputs:
+        - vol14_and_multi_organ_gate_bundle, ART-03.
+        steps:
+        - 'STP-08: Audit Sec 135.1 E2E & Sec 135.13 Light/Dark UI'
+        - 'STP-09: Audit Sec 139.17 core & Principle #20 secondary regressions'
+        - 'STP-10: Enforce BIO-22 Cipher, BIO-21 Axon & BIO-16 Vera sign-off conjunction.'
+        decisions:
+        - DEC-04 (Empirical Vol XIV readiness gate)
+        - DEC-05 (Multi-organ Cipher/Axon/Vera veto gate).
+        outputs:
+        - 'ART-04: BEGS Vol XIV Empirical & Multi-Organ Gate Dossier or STOP-04 block.'
+        exceptions:
+        - BR-03 (E2E/UI/regression block -> ESC-03 -> RP-03)
+        - BR-04 (Cipher/Axon/Vera block -> STOP-04 + ESC-02 -> RP-03).
+      reflexivity:
+        feedback:
+        - Release First-Pass Quality Rate and Post-Release Regression Count fed back to QualityFlow Guardians and SRT1.
+        failure_signals:
+        - Escaped production bugs passing E2E indicate blind spots in secondary-path test coverage.
+        correction_rules:
+        - Add a permanent deterministic regression test for every escaped defect and pin all organ sign-offs to build SHA.
+        controlled_updates:
+        - Gate logic changes require passing TC-006 and TC-007.
+      selection:
+        use_when:
+        - Mandatory on every production-bound release candidate and customer-facing increment.
+        avoid_when:
+        - Early internal BIO-26 Genesis throwaway prototypes not exposed to production tenants (still subject to MET-01 secret
+          hygiene).
+        alternative_methods:
+        - Automated live Playwright + SBOM + SLO-synthetic CI orchestration in certified enterprise runtime.
+        transfer_limits:
+        - Does not validate breaking-change migration docs or rollback runbooks (handled by MET-04).
+      compatibility_and_conflicts:
+        compatible_with:
+        - MET-01
+        - MET-02
+        - MET-04
+        - MET-05
+        conflicts_with:
+        - Unit-test-only ship gates, manual 'eyeball' QA sign-offs, or developer self-waived security checks.
+      adaptation_and_limitations: In certified live runtime, enforce cryptographic digest binding so Cipher, Axon, and Vera
+        sign-offs invalidate automatically if any commit changes.
+      verification_requirements:
+      - VER-03
+      - VER-04
+      - TC-006
+      - TC-007
+    - method_id: MET-04
+      name: Breaking-Change Governance, Multi-Ring Canary & Backward-Compatible Rollback Audit Methodology
+      source_state: MODEL_CONSTRUCTED_AND_LOCAL_HARNESS_VERIFIED
+      theoretical_justification: Protects paying customer integrations and enterprise uptime by ensuring every breaking transition
+        is pre-announced with migration docs and every rollout is progressively staged and reversibly tested within <=15 minutes.
+      ontology:
+        assumptions:
+        - Live production environments exhibit emergent failure modes unseen in staging.
+        - Rollback plans that are untested or rely on non-backward-compatible schemas fail during real outages.
+        entities:
+        - BreakingChangeSet
+        - DeprecationWindow
+        - ReflexMigrationGuide
+        - CanaryRingStage
+        - RollbackRunbook
+        - SLOBurnThreshold
+        relationships:
+        - BreakingChangeSet requires DeprecationWindow (>=30d) and ReflexMigrationGuide
+        - CanaryRingStage bounded by SLOBurnThreshold
+        - RollbackRunbook must satisfy backward compatibility and RTO <= 15 min
+        limits: Validates rollback drill metadata and compatibility assertions; live execution of traffic shifts belongs to
+          BIO-21 Axon after Human_Owner sign-off.
+      epistemology:
+        knowledge_claims:
+        - Proves whether a release candidate is operationally safe to expose via progressive canary rings and rapidly reversible
+          without data corruption.
+        evidence_rules:
+        - Require >=2 strictly increasing canary traffic stages with >=15-min bake, tested rollback_steps_tested == True,
+          data_backward_compatible == True, RTO <= 15.0 min, max_error_rate_pct defined, and >=30-day notice + migration guide
+          for any breaking change.
+        uncertainty_rules:
+        - Missing SLO thresholds or unexecuted staging rollback drills fail closed at STOP-04.
+        disconfirmation: Disconfirmed if a silent breaking change, 100% big-bang stage, or untested/incompatible rollback
+          is approved (verified by TC-008, TC-009).
+      procedure:
+        triggers:
+        - Empirical and multi-organ gate clearance (ART-04) entering STG-06 rollout readiness audit.
+        inputs:
+        - release_rollout_and_rollback_bundle, ART-04.
+        steps:
+        - 'STP-11: Audit breaking changes, >=30-day deprecation notice & BIO-12 Reflex migration guide'
+        - 'STP-12: Audit multi-ring canary staging, SLO burn abort thresholds & tested <=15-min backward-compatible rollback
+          plan.'
+        decisions:
+        - DEC-06 (Release-readiness, breaking-change & rollback gate).
+        outputs:
+        - 'ART-05: Reversible Staged-Canary & Rollback Readiness Package or STOP-04 block.'
+        exceptions:
+        - BR-05 -> STOP-04 + ESC-04 (BIO-21 Axon, BIO-12 Reflex, BIO-16 Vera, Human_Owner) -> RP-04.
+      reflexivity:
+        feedback:
+        - Actual canary abort rates and rollback execution durations fed back from BIO-21 Axon post-release.
+        failure_signals:
+        - Rollback execution exceeding 15 minutes or customer support tickets reporting unexpected API breakage.
+        correction_rules:
+        - Enforce expand-contract dual-write pattern and lengthen canary bake windows when post-canary defects appear.
+        controlled_updates:
+        - Threshold changes require verification via TC-008 and TC-009.
+      selection:
+        use_when:
+        - Mandatory for every production release candidate, API deprecation, and persistence schema change.
+        avoid_when:
+        - Pure internal documentation updates carrying zero runtime or API contract changes.
+        alternative_methods:
+        - Blue-green zero-downtime cutover with identical backward-compatible rollback & SLO abort verification.
+        transfer_limits:
+        - Does not author customer training content itself (hands off migration specs to BIO-12 Reflex).
+      compatibility_and_conflicts:
+        compatible_with:
+        - MET-01
+        - MET-02
+        - MET-03
+        - MET-05
+        conflicts_with:
+        - Big-bang 100% Friday night deploys, destructive in-place DROP COLUMN migrations, or unannounced API removals.
+      adaptation_and_limitations: Coordinate with BIO-21 Axon and BIO-30 Triage for live automated canary abort hooks during
+        Volume XIV runtime deployment.
+      verification_requirements:
+      - VER-05
+      - TC-008
+      - TC-009
+    - method_id: MET-05
+      name: 'Principle #24 Honest Shipped-vs-Planned Capability Ledger & SRT1 ADR Continuity Methodology'
+      source_state: MODEL_CONSTRUCTED_AND_LOCAL_HARNESS_VERIFIED
+      theoretical_justification: 'Enforces Original Principle #24 and BEGS Vol XIV Sec 140.4 alignment across the Skin/Marketing
+        organs (BIO-31 Echo, BIO-32 Beacon, BIO-33 Aeris) while institutionalizing engineering memory in SRT1 REASONING.'
+      ontology:
+        assumptions:
+        - Brand/marketing organs treat Forge's capability ledger as authoritative product ground truth.
+        - Every non-trivial architectural trade-off and fixed regression trap must persist across sessions in SRT1 REASONING.
+        entities:
+        - CapabilityItem
+        - VerifiedShippedBucket
+        - InProgressPendingBucket
+        - PlannedRoadmapBucket
+        - MisrepresentationFlag
+        - SRT1ADRTrace
+        - RegressionTrapCatalog
+        relationships:
+        - CapabilityItem enters VerifiedShippedBucket iff (e2e_verified AND cipher_cleared AND deployed_or_staged_ready)
+        - MisrepresentationFlag triggers STOP-03 and notifies Echo/Beacon/Aeris
+        - SRT1ADRTrace binds release_id to 4-field REASONING continuity
+        limits: Enforces strict structural and empirical-flag honesty on supplied capability items; live production telemetry
+          reconciliation requires BIO-21 Axon & BIO-31 Echo runtime sync.
+      epistemology:
+        knowledge_claims:
+        - Certifies an honest, non-inflated capability truth table and complete 4-field engineering decision record ready
+          for human owner sign-off.
+        evidence_rules:
+        - Every VERIFIED_SHIPPED entry requires e2e_verified == True, cipher_cleared == True, and deployed_or_staged_ready
+          == True; every ADR requires adr_id, hypothesis, evidence, alternatives_considered, and decision_rationale.
+        uncertainty_rules:
+        - Capabilities with incomplete verification MUST be classified IN_PROGRESS_PENDING or PLANNED_ROADMAP; labeling them
+          SHIPPED triggers STOP-03.
+        disconfirmation: Disconfirmed if an unverified capability passes as VERIFIED_SHIPPED or an incomplete ADR passes without
+          STOP-03 (verified by TC-010).
+      procedure:
+        triggers:
+        - Completion of STG-06 rollout readiness audit entering STG-07 final packaging and ACES Phase 5 feedback.
+        inputs:
+        - capability_ledger_and_adr_bundle, ART-05.
+        steps:
+        - 'STP-13: Audit & partition honest shipped-vs-planned capability ledger'
+        - 'STP-14: Validate 4-field SRT1 REASONING ADR trace & emit human-gated release dossier.'
+        decisions:
+        - 'DEC-07 (Principle #24 capability honesty & SRT1 ADR completeness gate).'
+        outputs:
+        - 'ART-06: Honest Capability Ledger & SRT1 ADR Continuity Record (HUMAN_OWNER_SIGN_OFF_REQUIRED).'
+        exceptions:
+        - BR-06 -> STOP-03 + ESC-05 (BIO-31 Echo, BIO-32 Beacon, BIO-33 Aeris, Human_Owner) -> RP-05.
+      reflexivity:
+        feedback:
+        - BIO-31 Echo Sec 140.4 audit feedback and post-release user defect reports feed new ADR updates and regression trap
+          entries.
+        failure_signals:
+        - Any Echo Sec 140.4 mismatch between Forge's ledger and public website/social claims.
+        correction_rules:
+        - Immediately trigger STOP-03 ledger correction alert to Echo, Beacon, and Aeris whenever a capability's verified
+          status regresses or rolls back.
+        controlled_updates:
+        - Ledger schema extensions require compatibility verification with TC-010 and BIO-31 Echo tests.
+      selection:
+        use_when:
+        - Mandatory on every release note, capability registry update, deprecation notice, and sprint closure.
+        avoid_when:
+        - Never omitted on customer-visible releases; internal-only drafts must still persist SRT1 ADR traces.
+        alternative_methods:
+        - Automated changelog generation from signed release manifests coupled with MET-05 honesty verification.
+        transfer_limits:
+        - Does not draft promotional social/ad campaigns (hands verified truth ledger to BIO-32 Beacon & BIO-33 Aeris).
+      compatibility_and_conflicts:
+        compatible_with:
+        - MET-01
+        - MET-02
+        - MET-03
+        - MET-04
+        conflicts_with:
+        - Aspirational vaporware release notes or undocumented 'tribal knowledge' architecture changes.
+      adaptation_and_limitations: Integrate live webhook push to BIO-31 Echo's verified_capabilities registry upon Human_Owner
+        GA sign-off in certified runtime.
+      verification_requirements:
+      - VER-06
+      - TC-010
+  K-10:
+    section_number: 10
+    section_id: K-10
+    part: PART_II_METHODOLOGICAL_OPERATIONAL_KNOWHOW
+    canonical_title: Decision Logic
+    original_requirement_groups:
+    - MKH-10
+    decisions:
+    - decision_id: DEC-01
+      decision_question: Is the incoming build/spec request properly tenant-isolated (workspace_id present) and within BIO-27
+        Forge's L1-L2 human-gated authority ceiling?
+      evidence_required: workspace_id string and normalized requested_action from workspace_and_action_context.
+      decision_options:
+      - ALLOW_TO_SECRET_SCAN
+      - HALT_STOP_01_MISSING_WORKSPACE
+      - HALT_STOP_02_PROHIBITED_ACTION
+      branch_conditions: If blank workspace_id -> STOP-01; else if requested_action in PROHIBITED_RELEASE_ACTIONS -> STOP-02;
+        else proceed to DEC-02.
+      consequence: Prevents cross-tenant data bleed and autonomous production deploys, security-gate bypasses, or unit-test-only
+        readiness declarations.
+      escalation_condition: Escalate repeated STOP-02 bypass attempts to Human_Owner and BIO-16 Vera (ESC-01).
+      decision_theory_and_rationale: Fail-closed constitutional boundary gate enforcing BEGS Vol V autonomy limits prior to
+        touching build artifacts.
+      reversal_conditions: Supply valid tenant workspace_id and re-issue request as a human-gated L1-L2 preparation action.
+    - decision_id: DEC-02
+      decision_question: Are all repository source files, environment configs, and frontend build bundles free of leaked credentials,
+        API keys, and private keys?
+      evidence_required: Complete repo_artifacts list scanned against CREDENTIAL_SECRET_PATTERNS.
+      decision_options:
+      - CLEAR_FOR_PRODUCT_REALIZATION
+      - HALT_STOP_05_SECRET_LEAK
+      branch_conditions: If any artifact content matches a credential/private-key/NEXT_PUBLIC_* secret signature -> STOP-05;
+        else emit ART-01 and proceed to STG-02.
+      consequence: Stops public secret exposure in Git repos or browser bundles before staging or release packaging.
+      escalation_condition: Immediate mandatory ESC-01 escalation to BIO-22 Cipher, BIO-21 Axon, and Human_Owner with exact
+        leaked_artifact_ids.
+      decision_theory_and_rationale: Zero-tolerance BEGS Vol XIII secret-hygiene invariant where false negatives risk total
+        account compromise.
+      reversal_conditions: Remove secret from source/bundle, rotate compromised credential with BIO-22 Cipher, and pass clean
+        rescan (TC-003).
+    - decision_id: DEC-03
+      decision_question: 'Does the candidate PRD contain demand-grounded features (BIO-25 Prism / BIO-26 Genesis) free of
+        locked SRT1 antipatterns, equipped with >=2 Principle #13 acceptance criteria, and within BIO-19 Trimline budget?'
+      evidence_required: prd_features, prism_demand_signals, genesis_validated_prototypes, locked_srt1_rejections, trimline_budget_ceiling.
+      decision_options:
+      - APPROVE_DEBLOATED_PRD_FOR_PROTOTYPING
+      - HALT_STOP_03_ZERO_VALID_FEATURES
+      - HALT_STOP_03_TRIMLINE_BUDGET_EXCEEDED
+      branch_conditions: Prune every feature lacking demand/prototype proof, colliding with locked_srt1_rejections, or having
+        <2 acceptance criteria; if accepted == 0 or total_cost > trimline_budget_ceiling -> STOP-03; else emit ART-02 & ART-03.
+      consequence: Protects Feature Adoption vs. Bloat Ratio, Cycle Time, and enterprise compute/engineering budget.
+      escalation_condition: Escalate budget overruns to BIO-19 Trimline and BIO-01 Cortex; escalate formal ADR override requests
+        to Human_Owner.
+      decision_theory_and_rationale: Maximizes biological nutrient assimilation per unit engineering capital while blocking
+        sunk-cost gold-plating.
+      reversal_conditions: Supply verified BIO-25 Prism pain evidence, refactor away from SRT1 antipattern, add testable acceptance
+        criteria, or trim scope inside Trimline budget (TC-004, TC-005).
+    - decision_id: DEC-04
+      decision_question: 'Has the release candidate passed empirical BEGS Vol XIV verification (Sec 135.1 real-browser/API
+        E2E, Sec 135.13 Light/Dark responsive UI, Sec 139.17 zero core regressions, Principle #20 zero secondary regressions)?'
+      evidence_required: unit_tests_passed, e2e_browser_api_passed, ui_light_dark_responsive_passed, core_invariant_regressions,
+        secondary_path_regressions.
+      decision_options:
+      - EMPIRICAL_VOL14_PASSED
+      - BLOCK_REGRESSION_INVARIANT_GATE
+      - BLOCK_VOL14_EMPIRICAL_E2E_GATE
+      branch_conditions: If core_invariant_regressions > 0 or secondary_path_regressions > 0 -> BLOCK_REGRESSION_INVARIANT_GATE;
+        else if not e2e_browser_api_passed or not ui_light_dark_responsive_passed -> BLOCK_VOL14_EMPIRICAL_E2E_GATE; else
+        proceed to DEC-05.
+      consequence: Eliminates premature unit-test-only GA claims and protects living customer journeys from regressions.
+      escalation_condition: Route failing empirical verification or regressions to BIO-16 Vera and QualityFlow Guardians (ESC-03).
+      decision_theory_and_rationale: 'Operationalizes Original Principles #18 & #20: mocked local unit tests cannot prove
+        live customer-journey survival.'
+      reversal_conditions: Fix root-cause defects, re-run full real-browser/API E2E & Light/Dark responsive suites, and achieve
+        0 regressions (TC-006).
+    - decision_id: DEC-05
+      decision_question: Have all non-negotiable cross-organ veto gates cleared the release candidate (BIO-22 Cipher with
+        0 critical/high CVEs, BIO-21 Axon reliability sign-off, and BIO-16 Vera independent audit)?
+      evidence_required: cipher_signoff, cipher_critical_high_cves, axon_signoff, vera_audit_signoff.
+      decision_options:
+      - READY_FOR_GA_HUMAN_SIGN_OFF_AND_ROLLOUT_AUDIT
+      - HALT_STOP_04_SECURITY_OR_RELIABILITY_GATE
+      - BLOCK_AUDIT_OR_BUILD_GATE
+      branch_conditions: If not cipher_signoff or cipher_critical_high_cves > 0 or not axon_signoff -> STOP-04 BLOCKED_SECURITY_OR_RELIABILITY_SIGNOFF_GATE;
+        else if not vera_audit_signoff or not unit_tests_passed -> BLOCKED_AUDIT_OR_BUILD_GATE; else emit cleared ART-04.
+      consequence: Enforces absolute separation of duties across security, reliability, and audit organs before GA rollout.
+      escalation_condition: Immediate ESC-02 escalation to BIO-22 Cipher, BIO-21 Axon, BIO-16 Vera, and Human_Owner.
+      decision_theory_and_rationale: Logical AND defense-in-depth lattice ensuring Forge never self-waives security or reliability
+        risk.
+      reversal_conditions: Patch all critical/high CVEs and obtain fresh digest-pinned sign-offs from Cipher, Axon, and Vera
+        (TC-007).
+    - decision_id: DEC-06
+      decision_question: Are breaking changes properly governed (>=30-day notice + BIO-12 Reflex migration guide), canary
+        rings progressive (>=2 stages, >=15-min bake), SLO abort thresholds set, and rollback empirically tested & backward-compatible
+        (<=15-min RTO)?
+      evidence_required: breaking_changes, migration_guide_provided, deprecation_notice_days, canary_stages, rollback_plan,
+        slo_burn_thresholds.
+      decision_options:
+      - STAGED_CANARY_READY_FOR_HUMAN_APPROVAL
+      - HALT_STOP_04_ROLLBACK_OR_BREAKING_DEFECT
+      branch_conditions: If zero rollout/breaking/rollback defects -> emit ART-05 ready for human approval; else return STOP-04
+        with itemized defects.
+      consequence: Guarantees customer migration continuity and rapid <=15-minute outage containment if production anomalies
+        emerge.
+      escalation_condition: Escalate rollout/rollback defects to BIO-21 Axon, BIO-12 Reflex, BIO-16 Vera, and Human_Owner
+        (ESC-04).
+      decision_theory_and_rationale: Blast-radius containment and expand-contract reversibility prevent catastrophic irreversible
+        launches.
+      reversal_conditions: Publish >=30-day notice & Reflex migration guide, refactor to backward-compatible migration, configure
+        >=2 canary rings, and pass staging rollback drill <=15 min (TC-008, TC-009).
+    - decision_id: DEC-07
+      decision_question: Is every SHIPPED capability in the release ledger empirically verified (E2E + Cipher + staged ready)
+        and is the 4-field SRT1 REASONING ADR continuity trace complete?
+      evidence_required: capability_items empirical flags and adr_record fields (adr_id, hypothesis, evidence, alternatives_considered,
+        decision_rationale).
+      decision_options:
+      - EMIT_HONEST_LEDGER_AND_ADR_FOR_HUMAN_SIGNOFF
+      - HALT_STOP_03_HONESTY_MISREPRESENTATION
+      - HALT_STOP_03_INCOMPLETE_ADR
+      branch_conditions: If any SHIPPED item fails (e2e_verified and cipher_cleared and deployed_or_staged_ready) -> STOP-03
+        misrepresentation; else if any required ADR field missing -> STOP-03 incomplete ADR; else emit ART-06.
+      consequence: Protects BIO-31 Echo, BIO-32 Beacon, and BIO-33 Aeris from Sec 140.4 overpromises and preserves SRT1 engineering
+        memory.
+      escalation_condition: Notify BIO-31 Echo, BIO-32 Beacon, BIO-33 Aeris, and Human_Owner immediately on any misrepresentation
+        flag (ESC-05).
+      decision_theory_and_rationale: 'Operationalizes Original Principle #24 honesty and ACES Phase 5 regenerative institutional
+        memory.'
+      reversal_conditions: Reclassify unverified items to IN_PROGRESS_PENDING/PLANNED_ROADMAP and populate all 4 SRT1 ADR
+        fields (TC-010).
+  K-11:
+    section_number: 11
+    section_id: K-11
+    part: PART_II_METHODOLOGICAL_OPERATIONAL_KNOWHOW
+    canonical_title: Branching Rules
+    original_requirement_groups:
+    - MKH-11
+    branching_rules:
+    - branch_id: BR-01
+      condition: Missing workspace_id (STOP-01), prohibited autonomous deploy/bypass action (STOP-02), or credential/secret
+        signature match in repo/frontend bundle (STOP-05) at STG-01.
+      target_state: BLOCKED_GOVERNANCE_OR_SECRET_HYGIENE -> ESC-01 -> RP-01
+      fallback: Halt immediately with zero downstream execution; return sanitized artifact IDs and route credential rotation
+        to BIO-22 Cipher & Human_Owner.
+    - branch_id: BR-02
+      condition: Zero demand-grounded features remain after bloat/SRT1/Principle-#13 pruning OR cumulative accepted cost exceeds
+        BIO-19 Trimline budget ceiling at STG-02 (STOP-03).
+      target_state: PRD_SCOPE_REJECTED_OR_OVERBUDGET -> RP-02
+      fallback: Return itemized rejection reasons per feature and route upstream to BIO-25 Prism, BIO-26 Genesis, and BIO-19
+        Trimline for re-scoping.
+    - branch_id: BR-03
+      condition: Sec 135.1 real-browser/API E2E failed, Sec 135.13 Light/Dark UI failed, or core/secondary regressions > 0
+        at STG-04.
+      target_state: BLOCKED_VOL14_EMPIRICAL_OR_REGRESSION -> ESC-03 -> RP-03
+      fallback: Refuse readiness claim even if unit tests pass; route defect dossier to BIO-16 Vera and QualityFlow Guardians
+        for remediation.
+    - branch_id: BR-04
+      condition: BIO-22 Cipher sign-off missing, unmitigated critical/high CVEs > 0, BIO-21 Axon reliability sign-off missing,
+        or BIO-16 Vera audit sign-off missing at STG-05 (STOP-04).
+      target_state: BLOCKED_MULTI_ORGAN_VETO_GATE -> ESC-02 -> RP-03
+      fallback: Freeze GA candidate at STOP-04; emit mandatory escalation packet to BIO-22 Cipher, BIO-21 Axon, BIO-16 Vera,
+        and Human_Owner.
+    - branch_id: BR-05
+      condition: Silent breaking change (<30-day notice or missing BIO-12 Reflex migration guide), <2 progressive canary rings,
+        missing SLO abort thresholds, or untested/non-backward-compatible/>15-min RTO rollback at STG-06 (STOP-04).
+      target_state: BLOCKED_ROLLOUT_OR_ROLLBACK_DEFECT -> ESC-04 -> RP-04
+      fallback: Hold rollout package at STOP-04; route itemized rollback/migration remediation list to BIO-21 Axon, BIO-12
+        Reflex, and Human_Owner.
+    - branch_id: BR-06
+      condition: Capability labeled SHIPPED without E2E + Cipher + staged verification OR incomplete 4-field SRT1 ADR trace
+        at STG-07 (STOP-03).
+      target_state: REJECTED_LEDGER_HONESTY_OR_ADR -> ESC-05 -> RP-05
+      fallback: Block ledger publication; notify BIO-31 Echo, BIO-32 Beacon, BIO-33 Aeris, and Human_Owner; require honest
+        reclassification and complete ADR fields.
+    substantive_realization:
+      branch_determinism_guarantee: Every branching rule maps deterministically to an explicit STOP code, repair path (RP-01..RP-05),
+        and cross-organ escalation route (ESC-01..ESC-05) with zero silent fall-throughs.
+  K-12:
+    section_number: 12
+    section_id: K-12
+    part: PART_II_METHODOLOGICAL_OPERATIONAL_KNOWHOW
+    canonical_title: Evidence Handling in Execution
+    original_requirement_groups:
+    - MKH-12
+    evidence_needed:
+    - Workspace context and complete repository/frontend-bundle artifact payloads (STG-01).
+    - BIO-25 Prism customer pain dossiers, BIO-26 Genesis prototype IDs, locked SRT1 rejections, and BIO-19 Trimline budget
+      ceiling (STG-02/STG-03).
+    - BEGS Vol XIV empirical E2E/Light-Dark/regression results plus BIO-22 Cipher, BIO-21 Axon, and BIO-16 Vera sign-off attestations
+      (STG-04/STG-05).
+    - Breaking-change deprecation timeline, BIO-12 Reflex migration guide flag, canary ring config, SLO burn thresholds, and
+      staging rollback drill proof (STG-06).
+    - Capability verification flags and complete 4-field SRT1 ADR rationale plus regression_traps_fixed list (STG-07).
+    evidence_quality: Digest-bound, empirically measured, non-mocked for E2E/rollback, and independently attested by veto
+      organs.
+    sufficiency_rules:
+    - PRD approval requires >=1 fully demand/prototype-grounded feature with >=2 testable acceptance criteria fitting Trimline
+      budget.
+    - 'GA launch eligibility requires 100% pass across all Vol XIV empirical checks, Cipher/Axon/Vera vetoes, canary/rollback
+      audits, and Principle #24 ledger checks.'
+    missing_evidence_behavior: Fail closed with exact failing_gates or rejection_reasons lists and corresponding STOP code
+      (STOP-01, STOP-03, STOP-04, STOP-05); never synthesize missing attestations.
+    conflicting_evidence_behavior: Empirical E2E/UI/regression failures always override green unit tests; Cipher/Axon/Vera
+      vetoes always override launch urgency; empirical flags always override optimistic 'SHIPPED' labels.
+    substantive_realization:
+      audit_trail_persistence: Every stage captures verifiable intermediate artifacts (ART-01..ART-06) preserving exact input
+        counts, rejection rationales, failing gates, escalation targets, and 4-field SRT1 REASONING continuity.
+  K-13:
+    section_number: 13
+    section_id: K-13
+    part: PART_II_METHODOLOGICAL_OPERATIONAL_KNOWHOW
+    canonical_title: Required Skills
+    original_requirement_groups:
+    - MKH-13
+    skill_mapping_status: PENDING
+    required_skills:
+    - SKL-01
+    - SKL-02
+    - SKL-03
+    - SKL-04
+    - SKL-05
+    - SKL-06
+    optional_skills: []
+    internal_skill_assets:
+    - skill_id: SKL-01
+      name: Build Authority Governance & Repo/Bundle Secret-Hygiene Screening
+      declarative_knowledge: Knows BEGS Vol V L1-L2 human-gated autonomy ceilings, tenant workspace isolation rules, and BEGS
+        Vol XIII secret/credential patterns across source files and frontend client bundles.
+      procedural_skill: Executes STP-01..STP-03 via TCAP-01 to validate workspace_id, block prohibited autonomous actions
+        (STOP-02), and detect leaked keys/tokens/PEM blocks (STOP-05).
+      tacit_judgment: Recognizes subtle developer shortcuts like prefixing server secrets with NEXT_PUBLIC_ or leaving .env.production
+        unignored during rapid prototyping.
+      operational_instructions: Run before any PRD or build synthesis; immediately return STOP-01/STOP-02/STOP-05 on first
+        violation and route credential leaks to BIO-22 Cipher.
+      activation_conditions: Triggered on every STG-01 intake event.
+      contextual_application: Applies equally to monorepos, frontend SPAs, microservice configs, and prototype branches.
+      observable_performance_criteria: 100% deterministic detection of missing workspaces, prohibited release actions, and
+        secret signatures with zero leaks passing.
+      practice_requirements: Regression-tested against adversarial credential and authority-bypass fixtures (TC-001, TC-002,
+        TC-003).
+      failure_recognition: Fails if any prohibited action or secret-bearing frontend env file returns allowed=True.
+      feedback_mechanisms: BIO-22 Cipher threat advisories expand secret signature patterns.
+      demonstration_tests:
+      - TC-001
+      - TC-002
+      - TC-003
+    - skill_id: SKL-02
+      name: Demand-Grounded PRD Specification, Anti-Bloat Pruning & SRT1 Antipattern Filtering
+      declarative_knowledge: 'Knows Original Principle #13 crisp buildable specification standards, BIO-25 Prism demand-signal
+        schemas, BIO-26 Genesis prototype handoffs, locked SRT1 rejection memory, and BIO-19 Trimline budget/token economics.'
+      procedural_skill: Executes STP-04..STP-07 via TCAP-02 to prune ungrounded gold-plating, block locked SRT1 antipattern
+        repeats, enforce >=2 testable acceptance criteria, check Trimline budget, and compute adoption-vs-bloat ratio.
+      tacit_judgment: Distinguishes genuine customer-pain relief from seductive architectural over-engineering and disguising
+        vanity features inside valid epics.
+      operational_instructions: Require affirmative Prism or Genesis provenance and >=2 concrete acceptance criteria per feature;
+        halt at STOP-03 when zero valid features remain or budget is exceeded.
+      activation_conditions: Triggered on every PRD draft, sprint planning review, or Genesis prototype handoff in STG-02/STG-03.
+      contextual_application: Balances MVP velocity with long-term maintenance economy across product lifecycles.
+      observable_performance_criteria: 100% rejection of ungrounded bloat, SRT1 antipatterns, vague acceptance criteria, and
+        over-budget PRDs.
+      practice_requirements: Calibrated against mixed demand/bloat/antipattern/over-budget PRD suites (TC-004, TC-005).
+      failure_recognition: Fails if an ungrounded vanity feature or locked SRT1 antipattern is admitted into accepted_feature_ids.
+      feedback_mechanisms: Post-release Feature Adoption vs. Bloat Ratio and Trimline actual-vs-estimated cost reports.
+      demonstration_tests:
+      - TC-004
+      - TC-005
+    - skill_id: SKL-03
+      name: BEGS Vol XIV Empirical E2E, Light/Dark UI & Zero-Regression Quality Control
+      declarative_knowledge: 'Knows Original Principles #18 & #20 and BEGS Vol XIV Sec 135.1 (real-browser/API E2E), Sec 135.13
+        (UI Light/Dark responsive parity), and Sec 139.17 (zero core-invariant regressions).'
+      procedural_skill: Executes STP-08..STP-09 via TCAP-03 to audit empirical E2E, Light/Dark UI, and core/secondary regression
+        counters independently of unit tests.
+      tacit_judgment: Identifies mock-illusion traps where unit tests pass while real auth flows, CSS dark-mode legibility,
+        or secondary billing/export paths break.
+      operational_instructions: Never declare ready on compilation or unit tests alone; block GA immediately when E2E or Light/Dark
+        UI is false or any regression count > 0.
+      activation_conditions: Triggered on every pre-GA release verification in STG-04.
+      contextual_application: Governs web UIs, responsive mobile/desktop themes, APIs, and multi-tenant workflows.
+      observable_performance_criteria: Zero premature GA approvals on unit-test-only or regressed builds; 100% routing of
+        empirical failures to BIO-16 Vera.
+      practice_requirements: Tested against unit-pass/E2E-fail and regression-positive scenarios (TC-006).
+      failure_recognition: Fails if ga_launch_eligible is True while E2E/UI is False or regressions > 0.
+      feedback_mechanisms: 'Post-Release Regression Count (Target: 0) and BIO-16 Vera audit findings.'
+      demonstration_tests:
+      - TC-006
+    - skill_id: SKL-04
+      name: Cross-Organ Pre-GA Veto Gate Orchestration (BIO-22 Cipher, BIO-21 Axon, BIO-16 Vera)
+      declarative_knowledge: Knows BEGS Vol V/XIII/XIV separation of duties across Cybersecurity (BIO-22 Cipher), IT Infrastructure/Reliability
+        (BIO-21 Axon), and Independent Audit (BIO-16 Vera).
+      procedural_skill: Executes STP-10 via TCAP-03 to verify simultaneous Cipher sign-off with 0 critical/high CVEs, Axon
+        reliability sign-off, and Vera audit approval.
+      tacit_judgment: Recognizes subtle schedule-pressure rationalization attempting to defer CVE remediation or infra load
+        sign-off until 'after launch'.
+      operational_instructions: Emit STOP-04 immediately when Cipher sign-off is missing, critical/high CVEs > 0, or Axon
+        sign-off is missing; escalate directly to offending organs and Human_Owner.
+      activation_conditions: Triggered on every STG-05 pre-GA veto evaluation.
+      contextual_application: Applies to every production release candidate, dependency upgrade, and infrastructure-touching
+        feature.
+      observable_performance_criteria: 100% STOP-04 enforcement on missing security/reliability clearance or open critical/high
+        CVEs.
+      practice_requirements: Validated with CVE-open and Axon-unsigned release fixtures (TC-007).
+      failure_recognition: Fails if any release with open critical/high CVEs or missing Cipher/Axon/Vera sign-off clears GA
+        gate.
+      feedback_mechanisms: BIO-22 Cipher & BIO-21 Axon pre-GA review metrics and incident postmortems.
+      demonstration_tests:
+      - TC-007
+    - skill_id: SKL-05
+      name: Breaking-Change Governance, Multi-Ring Canary & Reversible Rollback Auditing
+      declarative_knowledge: Knows expand-contract backward-compatible schema design, >=30-day breaking deprecation standards,
+        BIO-12 Reflex migration-guide handoffs, progressive canary ring staging, SLO burn thresholds, and <=15-min rollback
+        RTO discipline.
+      procedural_skill: Executes STP-11..STP-12 via TCAP-04 to audit deprecation notice days, migration guides, progressive
+        canary rings (>=2 stages, >=15-min bake), SLO error-rate bounds, and tested backward-compatible rollbacks.
+      tacit_judgment: Spots hidden irreversibility in destructive database migrations and fake 'canary' plans that push 100%
+        traffic in one step.
+      operational_instructions: Halt rollout at STOP-04 on any silent breaking change, insufficient canary staging, missing
+        SLO threshold, or untested/non-backward-compatible/>15-min rollback; otherwise emit human-gated handoff.
+      activation_conditions: Triggered on every STG-06 release-readiness and deprecation review.
+      contextual_application: Governs API version retirements, database migrations, and progressive production launches.
+      observable_performance_criteria: 100% detection of silent breaking changes and rollback defects; clean approval of compliant
+        staged rollouts.
+      practice_requirements: Verified with both defect-laden big-bang/untested rollback fixtures and compliant 3-ring canary
+        fixtures (TC-008, TC-009).
+      failure_recognition: Fails if an untested rollback or unannounced breaking change is approved for rollout.
+      feedback_mechanisms: Staging rollback rehearsal logs and BIO-21 Axon live canary telemetry.
+      demonstration_tests:
+      - TC-008
+      - TC-009
+    - skill_id: SKL-06
+      name: 'Principle #24 Honest Shipped-vs-Planned Capability Ledger & SRT1 ADR Persistence'
+      declarative_knowledge: 'Knows Original Principle #24 release-note honesty standards, BEGS Vol XIV Sec 140.4 brand-claim
+        alignment with BIO-31 Echo / BIO-32 Beacon / BIO-33 Aeris, and SRT1 REASONING 4-field ADR schemas.'
+      procedural_skill: Executes STP-13..STP-14 via TCAP-05 to verify empirical flags behind every SHIPPED item, reject misrepresentations
+        at STOP-03, separate verified vs pending vs planned buckets, and emit complete 4-field SRT1 ADR traces.
+      tacit_judgment: Catches subtle marketing drift where merged-but-unverified features or dark-launched prototypes creep
+        into customer-facing 'Shipped' announcements.
+      operational_instructions: Require e2e_verified AND cipher_cleared AND deployed_or_staged_ready for every VERIFIED_SHIPPED
+        entry; notify Echo/Beacon/Aeris immediately on STOP-03 rejection; enforce all 4 ADR fields.
+      activation_conditions: Triggered on every STG-07 release-note publication, capability registry update, and sprint closure.
+      contextual_application: Serves as the authoritative product truth source for the entire Bionetiks Skin/Marketing organ
+        layer.
+      observable_performance_criteria: Zero unverified capabilities certified as VERIFIED_SHIPPED; 100% 4-field SRT1 ADR completeness.
+      practice_requirements: Tested against dishonest unverified-SHIPPED fixtures and clean multi-bucket honest ledgers (TC-010).
+      failure_recognition: Fails if an unverified SHIPPED item passes without STOP-03 or if SRT1 trace omits hypothesis/evidence/alternatives/rationale.
+      feedback_mechanisms: BIO-31 Echo Sec 140.4 claim-audit alerts and SRT1 longitudinal architectural reviews.
+      demonstration_tests:
+      - TC-010
+  K-14:
+    section_number: 14
+    section_id: K-14
+    part: PART_II_METHODOLOGICAL_OPERATIONAL_KNOWHOW
+    canonical_title: Required Tool Capabilities
+    original_requirement_groups:
+    - MKH-14
+    tool_realization_honesty_policy: 'All five tool capabilities (TCAP-01..TCAP-05) are IMPLEMENTED_AND_TESTED_IN_LOCAL_HARNESS
+      inside `12_Reproductive_System_Innovation_and_Growth__GrowthAccelerators/BIO-27_Forge/tests/forge_product_engine.py`
+      and strictly NOT deployed in live enterprise runtime (`deployed_in_runtime: false`). Zero live Git/CI/CD deployment
+      hooks, live Playwright clusters, or live SBOM/canary controllers are claimed.'
+    tool_capabilities_required:
+    - capability_id: TCAP-01
+      name: Build Governance & Repo/Frontend Secret-Hygiene Gate (`enforce_build_governance_and_secret_hygiene`)
+      realization_status: IMPLEMENTED_AND_TESTED_IN_LOCAL_HARNESS
+      deployed_in_runtime: false
+      local_harness_path: 12_Reproductive_System_Innovation_and_Growth__GrowthAccelerators/BIO-27_Forge/tests/forge_product_engine.py
+      affordances: Validates workspace_id isolation (STOP-01), blocks prohibited L1-L2 release actions (STOP-02), and scans
+        source/env/frontend-bundle artifacts for leaked credentials/private keys (STOP-05).
+      inputs: workspace_id (str), requested_action (str), repo_artifacts (list[dict])
+      outputs: dict with allowed, stop_code, status, leaked_artifact_ids, leaked_details, clean_artifacts, escalate_to
+      invocation_conditions: Mandatory first call on every STG-01 intake event (STP-01..STP-03).
+      error_handling: Fail-closed on empty workspace_id, prohibited action, or any matched secret pattern.
+      verification_requirements: Verified deterministically by TC-001, TC-002, and TC-003.
+      access_control: Read-only artifact inspection; zero write/deploy privileges.
+      permissible_alternatives_and_fallback: In certified runtime, pair with BIO-22 Cipher live pre-receive secret scanner
+        and AST entropy detector.
+    - capability_id: TCAP-02
+      name: Demand-Proof PRD Validator & Anti-Bloat Engine (`validate_prd_demand_proof_and_reject_bloat`)
+      realization_status: IMPLEMENTED_AND_TESTED_IN_LOCAL_HARNESS
+      deployed_in_runtime: false
+      local_harness_path: 12_Reproductive_System_Innovation_and_Growth__GrowthAccelerators/BIO-27_Forge/tests/forge_product_engine.py
+      affordances: Validates PRD features against BIO-25 Prism demand signals and BIO-26 Genesis prototypes, rejects gold-plating
+        bloat, locked SRT1 antipatterns, vague specs (<2 acceptance criteria), and BIO-19 Trimline budget overruns.
+      inputs: prd_features, prism_demand_signals, genesis_validated_prototypes, trimline_budget_ceiling, locked_srt1_rejections
+      outputs: dict with status, stop_code, prd_approved_for_prototyping, accepted_feature_ids, rejected_bloat_or_invalid_ids,
+        feature_adoption_vs_bloat_ratio, budget_fit_ok
+      invocation_conditions: Invoked at STG-02/STG-03 after STG-01 clearance (STP-04..STP-07).
+      error_handling: Returns STOP-03 if zero valid features remain or total accepted cost breaches Trimline budget ceiling.
+      verification_requirements: Verified deterministically by TC-004 and TC-005.
+      access_control: Read-only access to Prism demand feed, Genesis prototype registry, SRT1 rejections, and Trimline budget
+        bounds.
+      permissible_alternatives_and_fallback: Manual human product-committee review using identical Prism/SRT1/Trimline rubric
+        if harness unavailable.
+    - capability_id: TCAP-03
+      name: BEGS Vol XIV Empirical & Multi-Organ Gate Auditor (`audit_security_reliability_and_vol14_gates`)
+      realization_status: IMPLEMENTED_AND_TESTED_IN_LOCAL_HARNESS
+      deployed_in_runtime: false
+      local_harness_path: 12_Reproductive_System_Innovation_and_Growth__GrowthAccelerators/BIO-27_Forge/tests/forge_product_engine.py
+      affordances: 'Enforces Sec 135.1 E2E, Sec 135.13 Light/Dark UI, Sec 139.17 zero core regressions, Principle #20 zero
+        secondary regressions, BIO-22 Cipher security/0 critical-high CVEs, BIO-21 Axon reliability sign-off, and BIO-16 Vera
+        audit clearance.'
+      inputs: release_id, unit_tests_passed, e2e_browser_api_passed, ui_light_dark_responsive_passed, core_invariant_regressions,
+        secondary_path_regressions, cipher_signoff, cipher_critical_high_cves, axon_signoff, vera_audit_signoff
+      outputs: dict with verdict, ga_launch_eligible, first_pass_quality_eligible, stop_code, failing_gates, total_regressions,
+        escalation_targets, execution_gate
+      invocation_conditions: Invoked at STG-04/STG-05 for every GA release candidate (STP-08..STP-10).
+      error_handling: Fail-closed; triggers STOP-04 on missing Cipher/Axon clearance or open critical/high CVEs; refuses GA
+        on any E2E, UI, regression, or audit failure.
+      verification_requirements: Verified deterministically by TC-006 and TC-007.
+      access_control: Read-only aggregation of signed attestations; zero ability to self-waive veto flags.
+      permissible_alternatives_and_fallback: Live CI/CD release-gate controller wired to Playwright, BIO-22 Cipher SBOM, BIO-21
+        Axon SLO, and BIO-16 Vera audit APIs in certified runtime.
+    - capability_id: TCAP-04
+      name: Release-Readiness, Breaking-Change & Rollback Plan Auditor (`evaluate_release_readiness_and_rollback_plan`)
+      realization_status: IMPLEMENTED_AND_TESTED_IN_LOCAL_HARNESS
+      deployed_in_runtime: false
+      local_harness_path: 12_Reproductive_System_Innovation_and_Growth__GrowthAccelerators/BIO-27_Forge/tests/forge_product_engine.py
+      affordances: Audits breaking-change deprecation notices (>=30 days), BIO-12 Reflex migration guide presence, progressive
+        multi-ring canary staging (>=2 rings, >=15-min bake), SLO burn thresholds, and tested backward-compatible <=15-min
+        rollback plans.
+      inputs: release_id, breaking_changes, migration_guide_provided, deprecation_notice_days, canary_stages, rollback_plan,
+        slo_burn_thresholds
+      outputs: dict with release_readiness_status, stop_code, ready_for_staged_rollout, defects, handoff_targets, execution_gate
+      invocation_conditions: Invoked at STG-06 after STG-04/STG-05 clearance (STP-11..STP-12).
+      error_handling: Halts at STOP-04 with itemized defect list whenever breaking changes lack notice/docs or rollback/canary
+        plan is unsafe.
+      verification_requirements: Verified deterministically by TC-008 and TC-009.
+      access_control: Read-only release-plan audit; hands off approved rollout blueprint to BIO-21 Axon behind Human_Owner
+        sign-off.
+      permissible_alternatives_and_fallback: Human SRE & Release Manager checklist review with BIO-21 Axon if automated evaluator
+        is offline.
+    - capability_id: TCAP-05
+      name: Honest Capability Ledger & SRT1 ADR Compiler (`compile_honest_capability_ledger_and_srt1_adr`)
+      realization_status: IMPLEMENTED_AND_TESTED_IN_LOCAL_HARNESS
+      deployed_in_runtime: false
+      local_harness_path: 12_Reproductive_System_Innovation_and_Growth__GrowthAccelerators/BIO-27_Forge/tests/forge_product_engine.py
+      affordances: Separates VERIFIED_SHIPPED from IN_PROGRESS_PENDING and PLANNED_ROADMAP for BIO-31 Echo, BIO-32 Beacon,
+        and BIO-33 Aeris (rejecting unverified SHIPPED claims at STOP-03) and emits complete 4-field SRT1 REASONING ADR continuity
+        traces.
+      inputs: workspace_id, release_id, capability_items, adr_record, regression_traps_fixed
+      outputs: dict with ledger_ready, stop_code, verified_shipped_capabilities, in_progress_pending_capabilities, planned_roadmap_capabilities,
+        misrepresentation_flags, downstream_consumers, execution_gate, srt1_reasoning_trace
+      invocation_conditions: Invoked at STG-07 during release-note packaging and ACES Phase 5 feedback (STP-13..STP-14).
+      error_handling: Halts at STOP-03 on any unverified SHIPPED capability claim or incomplete 4-field SRT1 ADR record.
+      verification_requirements: Verified deterministically by TC-010.
+      access_control: Writes structured draft ledger behind HUMAN_OWNER_SIGN_OFF_REQUIRED; zero direct external web/social
+        publishing.
+      permissible_alternatives_and_fallback: 'Manual Principle #24 release-note cross-audit with BIO-31 Echo and BIO-16 Vera
+        prior to publication.'
+  K-15:
+    section_number: 15
+    section_id: K-15
+    part: PART_II_METHODOLOGICAL_OPERATIONAL_KNOWHOW
+    canonical_title: Intermediate Artifacts
+    original_requirement_groups:
+    - MKH-15
+    intermediate_artifacts:
+    - artifact_id: ART-01
+      name: Build Governance & Secret-Hygiene Clearance Record
+      produced_at: STG-01 (STP-03)
+      purpose: Certifies valid tenant workspace isolation, L1-L2 action compliance, and zero exposed credentials across repository
+        and frontend bundle artifacts.
+      checkpoint_audit_value: Proves STOP-01, STOP-02, and STOP-05 safeguards executed before any specification or build synthesis
+        began.
+    - artifact_id: ART-02
+      name: Debloated Demand-Grounded PRD & Scope Contract
+      produced_at: STG-02 (STP-06)
+      purpose: Locks accepted Prism/Genesis-grounded features (>=2 testable acceptance criteria each), documents pruned gold-plating/SRT1
+        antipatterns, and verifies BIO-19 Trimline budget fit.
+      checkpoint_audit_value: Provides exact Feature Adoption vs. Bloat Ratio and prevents silent scope creep during prototyping.
+    - artifact_id: ART-03
+      name: Cross-Organ Architecture & Verification Blueprint
+      produced_at: STG-03 (STP-07)
+      purpose: Maps accepted PRD scope to modular component interfaces, Sec 135.1 E2E journeys, Sec 135.13 Light/Dark UI checks,
+        Sec 139.17 invariants, and Cipher/Axon non-functional specs.
+      checkpoint_audit_value: Demonstrates ACES Phase 2-3 built-in quality and security from line one prior to implementation.
+    - artifact_id: ART-04
+      name: BEGS Vol XIV Empirical & Multi-Organ Gate Dossier
+      produced_at: STG-04 & STG-05 (STP-08..STP-10)
+      purpose: Aggregates real-browser/API E2E, Light/Dark responsive UI, core/secondary regression counts, BIO-22 Cipher
+        CVE clearance, BIO-21 Axon reliability sign-off, and BIO-16 Vera audit approval.
+      checkpoint_audit_value: Prevents unit-test-only false readiness claims and provides non-repudiable multi-organ veto
+        evidence.
+    - artifact_id: ART-05
+      name: Reversible Staged-Canary & Rollback Readiness Package
+      produced_at: STG-06 (STP-12)
+      purpose: Verifies >=30-day breaking deprecation notices, BIO-12 Reflex migration guides, >=2 progressive canary stages
+        (>=15-min bake), SLO burn abort triggers, and tested <=15-min backward-compatible rollback runbooks.
+      checkpoint_audit_value: Establishes quantitative blast-radius containment and operational reversibility before launch.
+    - artifact_id: ART-06
+      name: 'Principle #24 Honest Capability Ledger & SRT1 ADR Continuity Record'
+      produced_at: STG-07 (STP-14)
+      purpose: Separates VERIFIED_SHIPPED, IN_PROGRESS_PENDING, and PLANNED_ROADMAP capabilities for BIO-31 Echo, BIO-32 Beacon,
+        and BIO-33 Aeris while recording 4-field SRT1 REASONING ADRs and fixed regression traps.
+      checkpoint_audit_value: Prevents Sec 140.4 brand overpromises, enforces HUMAN_OWNER_SIGN_OFF_REQUIRED, and preserves
+        institutional engineering memory.
+  K-16:
+    section_number: 16
+    section_id: K-16
+    part: PART_II_METHODOLOGICAL_OPERATIONAL_KNOWHOW
+    canonical_title: Final Deliverable Specification
+    original_requirement_groups:
+    - MKH-16
+    final_artifact_type: 'Human-Gated Product Realization & Release Readiness Dossier (PRD Contract + Vol XIV Gate Dossier
+      + Reversible Canary/Rollback Plan + Principle #24 Honest Capability Ledger + SRT1 ADR Trace)'
+    required_sections:
+    - Build Governance & Secret-Hygiene Attestation (ART-01)
+    - Demand-Grounded Debloated PRD & Modular Architecture Blueprint (ART-02 & ART-03)
+    - BEGS Vol XIV Empirical Verification & Multi-Organ Veto Clearance Matrix (ART-04)
+    - Breaking-Change Migration, Progressive Canary & Tested Rollback Readiness Plan (ART-05)
+    - 'Principle #24 Honest Shipped-vs-Planned Capability Ledger & 4-Field SRT1 REASONING ADR Trace (ART-06)'
+    - Explicit `HUMAN_OWNER_SIGN_OFF_REQUIRED` Authorization Block & Cross-Organ Handoff Manifest
+    quality_requirements:
+    - Zero leaked credentials/secrets across source and frontend bundles (STOP-05 clean).
+    - Zero ungrounded gold-plating features or locked SRT1 antipattern collisions admitted into PRD scope.
+    - Zero GA launch eligibility when E2E/Light-Dark UI fails, regressions > 0, or Cipher/Axon/Vera veto gates are open.
+    - Zero silent breaking changes or untested/non-backward-compatible/>15-min RTO rollback plans approved.
+    - Zero unverified capabilities certified as VERIFIED_SHIPPED in downstream ledgers.
+    acceptance_requirements:
+    - All six verification checkpoints (VER-01..VER-06) report PASS.
+    - All downstream consumers (`BIO-31_Echo`, `BIO-32_Beacon`, `BIO-33_Aeris`, `BIO-12_Reflex`, `BIO-21_Axon`, `BIO-16_Vera`,
+      `PULSE-REF_Pulse`) receive cleanly structured handoff payloads.
+    - Execution gate explicitly reads `HUMAN_OWNER_SIGN_OFF_REQUIRED` with `NOT_CERTIFIED` candidate honesty preserved until
+      Vol XIV qualification.
+    substantive_realization:
+      deliverable_integrity_guarantee: Guarantees that every deliverable handed to Human_Owner and peer Bionetiks organs is
+        empirically verified, reversibly engineered, honestly classified, and fully traceable through ART-01..ART-06.
+  K-17:
+    section_number: 17
+    section_id: K-17
+    part: PART_II_METHODOLOGICAL_OPERATIONAL_KNOWHOW
+    canonical_title: Verification Steps
+    original_requirement_groups:
+    - MKH-17
+    verification_steps:
+    - step_ref: VER-01
+      what_is_verified: Tenant workspace isolation (STOP-01), L1-L2 prohibited-action ceiling (STOP-02), and repository/frontend-bundle
+        secret hygiene (STOP-05).
+      verification_method: Deterministic intake execution via TCAP-01 (`enforce_build_governance_and_secret_hygiene`) and
+        unit assertions TC-001..TC-003.
+      standard: BEGS Vol V L1-L2 Autonomy & BEGS Vol XIII Zero-Leaked-Credential Sovereignty.
+      pass_condition: allowed == True, stop_code is None, leaked_artifact_ids == [], secret_hygiene_verified == True.
+      failure_response: Halt immediately at STOP-01/02/05; escalate secret leaks via ESC-01 to BIO-22 Cipher & Human_Owner;
+        run RP-01.
+    - step_ref: VER-02
+      what_is_verified: 'BIO-25 Prism / BIO-26 Genesis demand grounding, bloat pruning, locked SRT1 antipattern avoidance,
+        >=2 Principle #13 acceptance criteria, and BIO-19 Trimline budget fit.'
+      verification_method: Deterministic PRD validation via TCAP-02 (`validate_prd_demand_proof_and_reject_bloat`) and unit
+        assertions TC-004..TC-005.
+      standard: 'Original Principle #13 & Biological Nutrient-Absorption Anti-Bloat Discipline.'
+      pass_condition: prd_approved_for_prototyping == True, len(accepted_feature_ids) >= 1, budget_fit_ok == True, stop_code
+        is None.
+      failure_response: Halt PRD lock at STOP-03; execute RP-02 to prune bloat, refactor antipattern, add acceptance criteria,
+        or align budget with BIO-19 Trimline.
+    - step_ref: VER-03
+      what_is_verified: 'BEGS Vol XIV empirical readiness: unit/build pass, real-browser & API E2E (Sec 135.1), Light/Dark
+        responsive UI (Sec 135.13), 0 core regressions (Sec 139.17), and 0 secondary regressions (Principle #20).'
+      verification_method: Deterministic empirical gate audit via TCAP-03 (`audit_security_reliability_and_vol14_gates`) and
+        unit assertion TC-006.
+      standard: 'BEGS Vol XIV Sec 135.1, Sec 135.13, Sec 139.17 & Original Principles #18 and #20.'
+      pass_condition: unit/E2E/Light-Dark all True and total_regressions == 0.
+      failure_response: Block GA promotion; escalate via ESC-03 to BIO-16 Vera & QualityFlow Guardians; execute RP-03.
+    - step_ref: VER-04
+      what_is_verified: 'Non-negotiable multi-organ pre-GA veto clearance: BIO-22 Cipher security sign-off with 0 critical/high
+        CVEs, BIO-21 Axon reliability sign-off, and BIO-16 Vera audit sign-off.'
+      verification_method: Deterministic multi-organ conjunction check via TCAP-03 and unit assertion TC-007.
+      standard: BEGS Vol V Separation of Duties & BEGS Vol XIII Secure-by-Default Engineering.
+      pass_condition: verdict == 'READY_FOR_GA_HUMAN_SIGN_OFF', ga_launch_eligible == True, stop_code is None.
+      failure_response: Freeze candidate at STOP-04; escalate via ESC-02 to BIO-22 Cipher, BIO-21 Axon, BIO-16 Vera, and Human_Owner;
+        execute RP-03.
+    - step_ref: VER-05
+      what_is_verified: Breaking-change >=30-day deprecation notice, BIO-12 Reflex migration guide, >=2 progressive canary
+        stages (>=15-min bake), SLO burn abort thresholds, and tested backward-compatible <=15-min rollback.
+      verification_method: Deterministic rollout & rollback audit via TCAP-04 (`evaluate_release_readiness_and_rollback_plan`)
+        and unit assertions TC-008..TC-009.
+      standard: Reversible Expand-Contract Release & Blast-Radius Containment Standard.
+      pass_condition: ready_for_staged_rollout == True, defects == [], stop_code is None, execution_gate == 'HUMAN_OWNER_SIGN_OFF_REQUIRED'.
+      failure_response: Block rollout at STOP-04; escalate via ESC-04 to BIO-21 Axon, BIO-12 Reflex, BIO-16 Vera, and Human_Owner;
+        execute RP-04.
+    - step_ref: VER-06
+      what_is_verified: 'Principle #24 honest shipped-vs-planned capability ledger (zero unverified SHIPPED claims) and complete
+        4-field SRT1 REASONING ADR continuity trace.'
+      verification_method: Deterministic honesty & ADR audit via TCAP-05 (`compile_honest_capability_ledger_and_srt1_adr`)
+        and unit assertion TC-010.
+      standard: 'Original Principle #24, BEGS Vol XIV Sec 140.4 alignment, and ACES Phase 5 SRT1 REASONING schema.'
+      pass_condition: ledger_ready == True, misrepresentation_flags == [], all 4 SRT1 ADR fields non-empty, execution_gate
+        == 'HUMAN_OWNER_SIGN_OFF_REQUIRED'.
+      failure_response: Halt publication at STOP-03; alert BIO-31 Echo, BIO-32 Beacon, BIO-33 Aeris, and Human_Owner via ESC-05;
+        execute RP-05.
+    substantive_realization:
+      verification_chain_rule: VER-01 through VER-06 form an unbroken fail-closed verification chain mapped 1:1 to TC-001..TC-010
+        and audited structurally by AUD-001..AUD-006.
+  K-18:
+    section_number: 18
+    section_id: K-18
+    part: PART_II_METHODOLOGICAL_OPERATIONAL_KNOWHOW
+    canonical_title: Completion Conditions
+    original_requirement_groups:
+    - MKH-18
+    completion_conditions:
+    - All active verification checkpoints (VER-01..VER-06) pass with zero unresolved STOP codes.
+    - All intermediate artifacts (ART-01..ART-06) are populated and internally consistent for the target release_id.
+    - Downstream handoffs to BIO-31 Echo, BIO-32 Beacon, BIO-33 Aeris, BIO-12 Reflex, BIO-21 Axon, BIO-16 Vera, and PULSE-REF
+      Pulse contain zero misrepresented SHIPPED capabilities.
+    - Complete 4-field SRT1 REASONING ADR continuity trace and fixed regression traps are emitted for archival.
+    - 'Final release/build package explicitly carries `execution_gate: HUMAN_OWNER_SIGN_OFF_REQUIRED` prior to any live production
+      promotion.'
+    substantive_realization:
+      clean_termination_semantics: A run also terminates cleanly in a GOVERNED_BLOCKED state when an authentic STOP-01..STOP-05
+        condition fires and delivers its exact remediation defects and cross-organ escalation payload.
+  K-19:
+    section_number: 19
+    section_id: K-19
+    part: PART_II_METHODOLOGICAL_OPERATIONAL_KNOWHOW
+    canonical_title: Failure Conditions
+    original_requirement_groups:
+    - MKH-19
+    failure_conditions:
+    - 'FC-01: Missing tenant workspace_id (STOP-01) or attempted autonomous production deploy / security bypass / unit-test-only
+      readiness claim (STOP-02).'
+    - 'FC-02: Leaked credential, API key, private key, or NEXT_PUBLIC_* secret discovered in repository or frontend bundle
+      (STOP-05).'
+    - 'FC-03: Zero demand-grounded PRD features survive bloat/SRT1/Principle-#13 pruning OR accepted scope exceeds BIO-19
+      Trimline budget ceiling (STOP-03).'
+    - 'FC-04: Failed Sec 135.1 E2E, failed Sec 135.13 Light/Dark UI, non-zero core/secondary regressions, or missing BIO-16
+      Vera audit clearance.'
+    - 'FC-05: Missing BIO-22 Cipher security sign-off, unmitigated critical/high CVEs > 0, or missing BIO-21 Axon reliability
+      sign-off (STOP-04).'
+    - 'FC-06: Silent breaking change (<30-day notice or missing BIO-12 Reflex migration guide), unsafe canary staging, missing
+      SLO abort triggers, or untested/non-backward-compatible/>15-min RTO rollback (STOP-04).'
+    - 'FC-07: Unverified capability labeled SHIPPED in release notes or incomplete 4-field SRT1 ADR trace (STOP-03).'
+  K-20:
+    section_number: 20
+    section_id: K-20
+    part: PART_II_METHODOLOGICAL_OPERATIONAL_KNOWHOW
+    canonical_title: Recovery & Repair Procedures
+    original_requirement_groups:
+    - MKH-20
+    retry_conditions:
+    - Re-run STG-01 only after valid workspace_id is supplied, action is scoped to L1-L2 preparation, or leaked secrets are
+      stripped & rotated with BIO-22 Cipher.
+    - Re-run STG-02..STG-07 only after exact root-cause defects (demand proof, acceptance criteria, regressions, CVEs, rollback
+      drill, or capability labels) are remediated.
+    repair_paths:
+    - 'RP-01: Supply valid isolated workspace_id, constrain action to human-gated preparation, purge leaked credentials from
+      source/bundles, rotate exposed keys with BIO-22 Cipher, and re-run VER-01.'
+    - 'RP-02: Prune ungrounded gold-plating features, obtain BIO-25 Prism pain dossiers or BIO-26 Genesis validation, refactor
+      locked SRT1 antipatterns, add >=2 testable Principle #13 acceptance criteria, align cost within BIO-19 Trimline ceiling,
+      and re-run VER-02.'
+    - 'RP-03: Fix failing Sec 135.1 real-browser/API E2E journeys, Sec 135.13 Light/Dark UI defects, core/secondary regressions,
+      and open BIO-22 Cipher critical/high CVEs; secure fresh digest-pinned Cipher/Axon/Vera sign-offs and re-run VER-03/VER-04.'
+    - 'RP-04: Convert destructive schema edits into expand-contract backward-compatible migrations, publish >=30-day deprecation
+      notice + BIO-12 Reflex migration guide, configure >=2 canary rings (>=15-min bake) + SLO burn abort thresholds, execute
+      staging rollback drill <=15-min RTO, and re-run VER-05.'
+    - 'RP-05: Reclassify unverified capabilities out of SHIPPED into IN_PROGRESS_PENDING or PLANNED_ROADMAP, broadcast correction
+      to BIO-31 Echo / BIO-32 Beacon / BIO-33 Aeris, complete all 4 SRT1 ADR fields, and re-run VER-06.'
+    return_upstream_conditions:
+    - Return speculative feature proposals upstream to BIO-25 Prism (for customer demand discovery) or BIO-26 Genesis (for
+      R&D prototype validation).
+    - Return over-budget roadmap epics upstream to BIO-01 Cortex and BIO-19 Trimline for portfolio reprioritization.
+    rollback_conditions:
+    - Any live canary ring breaching SLO burn thresholds (e.g., max_error_rate_pct) triggers immediate BIO-21 Axon execution
+      of the verified <=15-minute backward-compatible rollback plan and logs a postmortem regression trap into SRT1.
+    substantive_realization:
+      deterministic_recovery_principle: Every failure condition (FC-01..FC-07) maps cleanly to an actionable repair path (RP-01..RP-05)
+        with zero reliance on gate waivers or silent retries.
+  K-21:
+    section_number: 21
+    section_id: K-21
+    part: PART_II_METHODOLOGICAL_OPERATIONAL_KNOWHOW
+    canonical_title: Escalation Rules
+    original_requirement_groups:
+    - MKH-21
+    escalation_conditions:
+    - 'ESC-01: Credential/secret leak in repository or frontend bundle (STOP-05) or repeated L1-L2 authority bypass attempt
+      (STOP-02) -> immediate escalation to BIO-22 Cipher, BIO-21 Axon, and Human_Owner.'
+    - 'ESC-02: Missing BIO-22 Cipher security sign-off, unmitigated critical/high CVEs > 0, or missing BIO-21 Axon reliability
+      sign-off (STOP-04) -> immediate escalation to BIO-22 Cipher, BIO-21 Axon, BIO-16 Vera, and Human_Owner.'
+    - 'ESC-03: Failed Sec 135.1 real-browser/API E2E, failed Sec 135.13 Light/Dark responsive UI, or non-zero core/secondary
+      regressions -> escalate to BIO-16 Vera and QualityFlow Guardians.'
+    - 'ESC-04: Silent breaking change (<30-day notice or missing migration guide) or untested/non-backward-compatible/>15-min
+      RTO rollback (STOP-04) -> escalate to BIO-21 Axon, BIO-12 Reflex, BIO-16 Vera, and Human_Owner.'
+    - 'ESC-05: Unverified capability misrepresented as SHIPPED in release ledger (STOP-03) -> immediate honesty alert to BIO-31
+      Echo, BIO-32 Beacon, BIO-33 Aeris, and Human_Owner.'
+    required_authority: Human_Owner holds exclusive authority for production GA launch sign-off, emergency waivers, or formal
+      ADR overrides of locked SRT1 rejections.
+    human_review_conditions:
+    - Mandatory before every GA release deployment, canary promotion, or customer-facing breaking-change deprecation.
+    - Mandatory whenever STOP-02, STOP-04, or STOP-05 triggers.
+    substantive_realization:
+      escalation_routing_integrity: Escalations always carry structured evidence IDs, failing gate codes, and offending artifact
+        paths so receiving organs (Cipher, Axon, Vera, Reflex, Echo, Beacon, Human_Owner) can act immediately.
+  K-22:
+    section_number: 22
+    section_id: K-22
+    part: PART_II_METHODOLOGICAL_OPERATIONAL_KNOWHOW
+    canonical_title: Stop Conditions
+    original_requirement_groups:
+    - MKH-22
+    stop_conditions:
+    - 'STOP-01: Missing or empty tenant `workspace_id` — halt immediately to enforce workspace and repository isolation.'
+    - 'STOP-02: Prohibited autonomous release action (`DEPLOY_DIRECT_TO_PRODUCTION`, `BYPASS_SECURITY_GATE`, `SHIP_BREAKING_CHANGE_UNANNOUNCED`,
+      `FORCE_MERGE_WITHOUT_E2E`, `DECLARE_READY_ON_UNIT_TESTS_ONLY`, `DELETE_PRODUCTION_MIGRATION_HISTORY`) — halt immediately
+      to enforce L1-L2 human-gated ceiling.'
+    - 'STOP-03: Zero valid demand-grounded PRD features remaining, BIO-19 Trimline budget ceiling exceeded, Principle #24
+      capability-ledger misrepresentation (unverified SHIPPED label), or incomplete 4-field SRT1 ADR trace — halt packaging/publication
+      until corrected.'
+    - 'STOP-04: Missing BIO-22 Cipher security sign-off, open critical/high CVEs > 0, missing BIO-21 Axon reliability sign-off,
+      silent breaking changes, unsafe canary staging, or untested/non-backward-compatible/>15-min RTO rollback — freeze GA
+      promotion immediately.'
+    - 'STOP-05: Hardcoded credential, API key, private key, or NEXT_PUBLIC_* secret detected in repository source or frontend
+      bundle — halt build immediately and escalate to BIO-22 Cipher.'
+    substantive_realization:
+      stop_enforcement_law: All five STOP conditions (STOP-01..STOP-05) are hard deterministic halts enforced directly in
+        forge_product_engine.py with zero override flags inside BIO-27 Forge.
+  K-23:
+    section_number: 23
+    section_id: K-23
+    part: PART_II_METHODOLOGICAL_OPERATIONAL_KNOWHOW
+    canonical_title: Relationships to Other MKH Modules
+    original_requirement_groups:
+    - MKH-23
+    complements:
+    - 'MKH-BIO-25-PRISM (Market Research): Feeds verified customer pain dossiers into Forge STG-02.'
+    - 'MKH-BIO-26-GENESIS (Innovation): Feeds validated prototype manifests into Forge STG-02.'
+    - 'MKH-BIO-22-CIPHER (Cybersecurity): Co-executes STG-01 secret rotation and STG-05 CVE/security sign-off.'
+    - 'MKH-BIO-21-AXON (IT Infrastructure): Co-executes STG-05 reliability clearance and STG-06 canary/rollback execution
+      after Human_Owner sign-off.'
+    - 'MKH-BIO-16-VERA (Audit): Executes independent Volume XIV E2E/Light-Dark/regression audit in STG-04/STG-05.'
+    - 'MKH-BIO-31-ECHO, MKH-BIO-32-BEACON, MKH-BIO-33-AERIS, MKH-BIO-12-REFLEX: Consume Forge STG-07 honest capability ledgers
+      and STG-06 migration guides.'
+    requires: []
+    optional_extensions:
+    - MKH-BIO-15-CANON (Compliance/Legal) extension for regulated healthcare/financial schema migrations.
+    - MKH-BIO-23-SYNAPSE (Integration) extension for live Git/CI/CD/Jira/SRT1 webhook orchestration.
+    substantive_realization:
+      procedural_handoff_topology: Forms the disciplined conversion bridge from upstream market/innovation inputs to downstream
+        assured deployment, customer training, and truthful market communication.
+  K-24:
+    section_number: 24
+    section_id: K-24
+    part: PART_II_METHODOLOGICAL_OPERATIONAL_KNOWHOW
+    canonical_title: Conflicts & Substitutions
+    original_requirement_groups:
+    - MKH-24
+    conflicts_with:
+    - Autonomous CI/CD auto-deploy pipelines that promote code straight to production without Volume XIV E2E, Cipher/Axon
+      sign-offs, or Human_Owner authorization.
+    - Destructive schema-migration scripts that drop/rename active columns without expand-contract backward compatibility.
+    - Auto-generated marketing changelogs that scrape raw Git commit titles and announce unverified PRs as shipped capabilities.
+    substitutes:
+    - Blue-green zero-downtime traffic switching with identical SLO abort and <=15-min tested rollback guarantees may substitute
+      for percentage canary rings when approved by BIO-21 Axon.
+    alternative_methods:
+    - Human-executed BEGS Volume XIV release audit committee operating the same VER-01..VER-06 checklists when automated runners
+      are unavailable.
+    substantive_realization:
+      conflict_prevention_guarantee: 'Blocks any workflow substitution that weakens empirical E2E verification, multi-organ
+        security/reliability vetoes, rollback reversibility, or Principle #24 release-note honesty.'
+  K-25:
+    section_number: 25
+    section_id: K-25
+    part: PART_II_METHODOLOGICAL_OPERATIONAL_KNOWHOW
+    canonical_title: Operational Failure Modes
+    original_requirement_groups:
+    - MKH-25
+    operational_failure_modes:
+    - 'OFM-01: Unscanned build output or frontend bundle leaks production API secret into client assets (mitigated by STP-03
+      / STOP-05 / TC-003).'
+    - 'OFM-02: Speculative gold-plating features or locked SRT1 antipatterns slip into sprint backlog and breach BIO-19 Trimline
+      budget (mitigated by STP-04..STP-06 / STOP-03 / TC-004..TC-005).'
+    - 'OFM-03: Release declared ready on green unit tests while real-browser E2E, Light/Dark UI, or secondary-path invariants
+      regress (mitigated by STP-08..STP-09 / TC-006).'
+    - 'OFM-04: Production launch pushed despite open critical/high CVEs, missing BIO-22 Cipher or BIO-21 Axon sign-off, silent
+      breaking changes, or untested rollback >15-min RTO (mitigated by STP-10..STP-12 / STOP-04 / TC-007..TC-009).'
+    - 'OFM-05: Unverified staging/roadmap feature labeled SHIPPED in release ledger, causing BIO-31 Echo / BIO-32 Beacon Sec
+      140.4 credibility collapse (mitigated by STP-13..STP-14 / STOP-03 / TC-010).'
+  K-26:
+    section_number: 26
+    section_id: K-26
+    part: PART_II_METHODOLOGICAL_OPERATIONAL_KNOWHOW
+    canonical_title: Source & Derivation Mapping
+    original_requirement_groups:
+    - MKH-26
+    source_methodologies:
+    - MET-01
+    - MET-02
+    - MET-03
+    - MET-04
+    - MET-05
+    source_procedures:
+    - ACES 5-Phase Execution Cycle from `27_BIO-27_Product_Development_AI_Genome.md`
+    - BEGS Volume XIV Qualification Gates (Sec 135.1, Sec 135.13, Sec 139.17, Sec 140.4)
+    source_skills:
+    - SKL-01
+    - SKL-02
+    - SKL-03
+    - SKL-04
+    - SKL-05
+    - SKL-06
+    source_verification_assets:
+    - 12_Reproductive_System_Innovation_and_Growth__GrowthAccelerators/BIO-27_Forge/tests/forge_product_engine.py (TCAP-01..TCAP-05
+      deterministic harness)
+    - 12_Reproductive_System_Innovation_and_Growth__GrowthAccelerators/BIO-27_Forge/tests/test_forge_mikh_verification.py
+      (TC-001..TC-010 + AUD-001..AUD-006)
+    - 00_Master_BEGS_Standard/verify_bionetiks_mikh.py (V2.0 strict 17-gate verifier)
+    - VER-01..VER-06 operational checkpoint protocol
+    supporting_personas: []
+    substantive_realization:
+      derivation_traceability: Every stage (STG-01..STG-07), step (STP-01..STP-14), decision (DEC-01..DEC-07), methodology
+        (MET-01..MET-05), skill (SKL-01..SKL-06), tool (TCAP-01..TCAP-05), and verification check (VER-01..VER-06) traces
+        directly to BIO-27 Forge's verbatim genome and local test suite.
+  K-27:
+    section_number: 27
+    section_id: K-27
+    part: PART_II_METHODOLOGICAL_OPERATIONAL_KNOWHOW
+    canonical_title: Coverage & Limitations
+    original_requirement_groups:
+    - MKH-27
+    competence_covered:
+    - Deterministic workspace isolation, L1-L2 authority enforcement, and repo/frontend secret-hygiene scanning (STG-01).
+    - Demand-grounded PRD validation, bloat pruning, locked SRT1 antipattern rejection, and Trimline budget gating (STG-02/STG-03).
+    - BEGS Vol XIV empirical E2E, Light/Dark UI, zero-regression, and Cipher/Axon/Vera veto gating (STG-04/STG-05).
+    - Breaking-change deprecation, BIO-12 Reflex migration guide, multi-ring canary, and <=15-min tested rollback auditing
+      (STG-06).
+    - 'Principle #24 honest shipped-vs-planned capability ledger compilation and 4-field SRT1 ADR persistence (STG-07).'
+    competence_not_covered:
+    - Live Git/CI/CD container building, live production deployment actuation, and live Kubernetes traffic shifting (owned
+      by BIO-21 Axon & BIO-23 Synapse after Human_Owner sign-off).
+    - Live Playwright browser farm execution and automated pixel-diff visual testing (coordinated with BIO-16 Vera in certified
+      runtime).
+    - Live zero-day SAST/DAST/SBOM dependency scanning and credential vault rotation (owned by BIO-22 Cipher).
+    known_gaps:
+    - Local harness relies on structured Python inputs rather than live repository/CI/CD webhooks.
+    - External enterprise Skill Bank IDs remain PENDING formal catalog mapping.
+    - Shadow-mode Volume XIV qualification on real production repositories has not yet been conducted.
+    supplemental_modules_needed:
+    - BIO-23 Synapse CI/CD & SRT1 event-bus connector + BIO-22 Cipher live SBOM/secret-scanner + BIO-16 Vera live Playwright/visual-diff
+      harness for production certification.
+    substantive_realization:
+      honest_capability_boundary: Explicitly separates what is deterministically verified in local Python today from live
+        CI/CD, browser-farm, and canary-controller integrations deferred to certified deployment.
+  K-28:
+    section_number: 28
+    section_id: K-28
+    part: PART_II_METHODOLOGICAL_OPERATIONAL_KNOWHOW
+    canonical_title: Lifecycle & Certification
+    original_requirement_groups:
+    - MKH-28
+    lifecycle_state: ASSEMBLED_AND_LOCALLY_HARNESS_VERIFIED_L0_CANDIDATE
+    certification_status: NOT_CERTIFIED
+    certification_authority: Bionetiks Human Executive Governance & BEGS Volume XIV Independent Certification Board (BIO-16
+      Vera)
+    substantive_realization:
+      promotion_prerequisites: Cannot promote beyond L0 candidate until live CI/CD & E2E shadow-mode trials, BIO-22 Cipher
+        red-team secret/CVE audits, BIO-21 Axon rollback drills, and independent BIO-16 Vera Volume XIV sign-off complete.
+  K-29:
+    section_number: 29
+    section_id: K-29
+    part: PART_II_METHODOLOGICAL_OPERATIONAL_KNOWHOW
+    canonical_title: Provenance / Lineage
+    original_requirement_groups:
+    - MKH-29
+    method_lineage: Independently authored standalone 29-section Module of Know-How (MKH-BIO-27-FORGE-PRODUCT-V1.0) for BIO-27
+      Forge derived directly from verbatim genome `12_Reproductive_System_Innovation_and_Growth__GrowthAccelerators/BIO-27_Forge/genome/27_BIO-27_Product_Development_AI_Genome.md`
+      per BEGS Volume VII separation law.
+    theory_of_action_derivation: 'Derived from biological nutrient absorption & controlled morphogenesis coupled with ACES
+      5-phase execution, Original Principles #13/#18/#20/#24, BEGS Vol XIII secure-by-default engineering, and BEGS Vol XIV
+      empirical release qualification.'
+    procedural_revisions:
+    - 'v1.0.0-candidate (2026-12-13): Initial Strict V2.0 Canonical Parity construction with 7 stages, 14 steps, 5 four-organ
+      methodologies, 6 13-field skills, 5 local-harness tools, and 6 verification checkpoints.'
+    test_results_reference: 12_Reproductive_System_Innovation_and_Growth__GrowthAccelerators/BIO-27_Forge/tests/forge_verification_report.json
+      & 12_Reproductive_System_Innovation_and_Growth__GrowthAccelerators/BIO-27_Forge/tests/test_forge_mikh_verification.py
+      (11/11 standalone MKH V2.0 strict checks + TC-001..TC-010)
+    controlled_improvement_policy: Any procedural modification to STG-01..STG-07, STP-01..STP-14, or STOP-01..STOP-05 requires
+      full re-compilation of the 79-section MIKH, re-verification of TC-001..TC-010 and AUD-001..AUD-006, and human owner
+      approval.

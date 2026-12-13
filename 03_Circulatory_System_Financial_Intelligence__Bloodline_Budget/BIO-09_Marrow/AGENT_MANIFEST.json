@@ -1,0 +1,49 @@
+{
+  "canonical_id": "BIO-09",
+  "agent_folder": "BIO-09_Marrow",
+  "category_folder": "03_Circulatory_System_Financial_Intelligence__Bloodline_Budget",
+  "category_label": "Circulatory System \u2014 Financial Intelligence",
+  "governing_executive": "Bloodline Budget",
+  "begs_standard_version": "1.0-consolidated",
+  "mikh_framework_standard": "SCIA Canonical 79-Section Refined Standard (ID-01 + I-02..I-26 + K-02..K-29 + C-02..C-26)",
+  "autonomy_tier": "L0",
+  "components": {
+    "genome": {
+      "file": "genome/09_BIO-09_Resource_Allocation_AI_Genome.md",
+      "status": "ASSEMBLED"
+    },
+    "mi": {
+      "file": "mi/MI-BIO-09-MARROW-ALLOCATION-V1.0.yaml",
+      "module_id": "MI-BIO-09-MARROW-ALLOCATION-V1.0",
+      "sections": "ID-01 + I-02..I-26 (26 sections)",
+      "sha256": "516b070215e8e4ab7c1e2a7901f5ef642f2868c9f58ab2e6e74de2c10b0b9858",
+      "status": "MANUFACTURED_AND_VERIFIED_8_OF_8_V2_STRICT"
+    },
+    "mkh": {
+      "file": "mkh/MKH-BIO-09-MARROW-ALLOCATION-V1.0.yaml",
+      "module_id": "MKH-BIO-09-MARROW-ALLOCATION-V1.0",
+      "sections": "ID-01 + K-02..K-29 (29 sections)",
+      "sha256": "3edf8ebedc7698498038ffa5d07c332e29a4a3c82e1211750c3c71486d03bc0a",
+      "status": "MANUFACTURED_AND_VERIFIED_11_OF_11_V2_STRICT"
+    },
+    "mikh": {
+      "file": "mikh/MIKH-BIO-09-MARROW-ALLOCATION-79-V1.0.yaml",
+      "module_id": "MIKH-BIO-09-MARROW-ALLOCATION-79-V1.0",
+      "sections": "79 canonical sections (ID-01, I-02..26, K-02..29, C-02..26) + manufacturing_records",
+      "sha256": "c195b4b62f21fc1b532e55676eeba933d0d18f48d59e5a48dbfb87cba7217c3a",
+      "certification_status": "NOT_CERTIFIED",
+      "status": "COMPILED_AND_VERIFIED_17_OF_17_V2_STRICT_PENDING_VOL14_CERTIFICATION"
+    },
+    "tests": {
+      "dir": "tests/",
+      "engine": "tests/marrow_allocation_engine.py",
+      "suite": "tests/test_marrow_mikh_verification.py",
+      "report": "tests/marrow_verification_report.json",
+      "status": "VERIFIED_LOCAL_HARNESS_PASS"
+    }
+  },
+  "updated_at": "2026-12-13T14:51:43+00:00",
+  "agent_name": "Marrow",
+  "modern_title": "Capital & Resource Allocation Agent",
+  "legacy_title": "Resource Allocation AI"
+}

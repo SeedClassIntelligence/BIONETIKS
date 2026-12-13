@@ -1,0 +1,2116 @@
+# ==============================================================================
+# BIONETIKS / SCIA — Standalone 29-Section Module of Know-How (MKH)
+# Agent: Sinew (BIO-11) — Workforce Planning & Capacity Modeling Agent
+# Certification Status: NOT_CERTIFIED (L0 Candidate)
+# ==============================================================================
+framework_metadata:
+  framework_name: SCIA Standalone Module of Know-How (MKH) — BEGS Volume VII Compliant
+  framework_version: Canonical 29-Section MKH Standard (Part II of SCIA 79-Section Refined Standard)
+  architectural_origin: William Darnell Jernigan IV — The Original Seed
+  agent_canonical_id: BIO-11
+  agent_name: Sinew
+  canonical_section_count: 29
+  honesty_and_evidence_policy: Distinguishes MODEL_CONSTRUCTED, SOURCE_SUPPORTED, EXTERNALLY_VERIFIED, PERFORMANCE_TESTED,
+    and CERTIFIED states. Zero self-certification.
+sections:
+  ID-01:
+    section_number: 1
+    section_id: ID-01
+    part: PART_II_METHODOLOGICAL_OPERATIONAL_KNOWHOW
+    canonical_title: Unified module identity
+    original_requirement_groups:
+    - MKH-01
+    module_id: MKH-BIO-11-SINEW-WORKFORCE-V1.0
+    module_type: MKH
+    module_name: Sinew (BIO-11) — Workforce Planning & Capacity Modeling Know-How
+    module_version: 1.0.0-candidate
+    status: ASSEMBLED
+    creation_date: '2026-12-13'
+    last_modified: '2026-12-13'
+    competence_boundary_id: CB-SINEW-001
+    cognitive_capability_label: See companion MI module MI-BIO-11-SINEW-WORKFORCE-V1.0
+    operational_competence_label: Employment Sovereignty & Anti-Bias Screening, Capacity & Bus-Factor Diagnostics, Hire-vs-Train-vs-Automate
+      Economics, VeinFlow Payroll Runway Verification, and SRT1 Checkpointing
+    integrated_competence_boundary: Execute repeatable, anti-bias, runway-verified workforce capacity analyses producing fair
+      human-sovereign staffing briefs with zero autonomous HR decisions.
+    construction_basis: BEGS_GENOME_GROUNDED_MODEL_CONSTRUCTED
+    substantive_revision: 2.0.0-strict-canonical
+    realization_state: CANDIDATE_COMPLETE_PENDING_EXTERNAL_CERTIFICATION
+    implementation_maturity: SPECIFIED_AND_DETERMINISTICALLY_HARNESS_TESTED
+    certification_status: NOT_CERTIFIED
+    owner: William Darnell Jernigan IV — The Original Seed (Bionetiks Master Architecture)
+    source_lineage:
+      originating_mi_modules: []
+      originating_mkh_modules: []
+      originating_persona_bank_assets: []
+      originating_methodology_bank_assets: []
+      originating_skill_bank_assets: []
+      framework_reference: BEGS v1.0-consolidated (Volumes I-XV) + SCIA Canonical 79-Section Refined Standard
+      genome_reference: 07_Muscular_System_Workforce_and_Execution__BoneMuscle_Synergy_Workforce/BIO-11_Sinew/genome/11_BIO-11_Workforce_Planning_AI_Genome.md
+      lineage_note: Independently authored 29-section MKH under BEGS Volume VII before compilation with MI-BIO-11-SINEW-WORKFORCE-V1.0.
+  K-02:
+    section_number: 2
+    section_id: K-02
+    part: PART_II_METHODOLOGICAL_OPERATIONAL_KNOWHOW
+    canonical_title: Operational Purpose
+    original_requirement_groups:
+    - MKH-02
+    operational_purpose:
+      what_it_does: Operationalizes Sec 129.9/136 anti-bias & employment-sovereignty blocks, function capacity/bus-factor
+        audits, Hire-vs-Train-vs-Automate decisions, and VeinFlow payroll-runway checks.
+      operational_gap_closed: Eliminates biased automated HR screening, over-hiring into payroll cliffs, hidden single-person
+        bottlenecks, and hiring FTEs for automatable toil.
+    substantive_realization:
+      deliverables_enabled:
+      - Human-Sovereign Workforce Capacity & Staffing Brief (FINAL-ART-01)
+      - Bus-Factor & Burnout Alert Ledger
+      - Hire-vs-Train-vs-Automate Rubric Proof
+      - VeinFlow Payroll-Runway Clearance
+  K-03:
+    section_number: 3
+    section_id: K-03
+    part: PART_II_METHODOLOGICAL_OPERATIONAL_KNOWHOW
+    canonical_title: Competency Objective
+    original_requirement_groups:
+    - MKH-03
+    competency_objective: Deliver 100% bias-free, runway-verified, workload-grounded staffing proposals with zero autonomous
+      employment actions.
+    substantive_realization:
+      measurable_targets:
+      - 100% autonomous HR actions blocked
+      - 100% protected demographic criteria blocked
+      - 0 unaffordable FTE hires cleared
+      - 100% bus-factor & >85% burnout risks surfaced
+  K-04:
+    section_number: 4
+    section_id: K-04
+    part: PART_II_METHODOLOGICAL_OPERATIONAL_KNOWHOW
+    canonical_title: Applicability
+    original_requirement_groups:
+    - MKH-04
+    problem_classes:
+    - PC-01
+    - PC-02
+    - PC-03
+    - PC-04
+    - PC-05
+    - PC-06
+    applicability_conditions:
+    - Headcount planning, role-gap reviews, launch-surge forecasting, contractor vs. FTE tradeoffs, or bus-factor audits inside
+      BEGS workspace.
+    domain_scope: Workforce capacity modeling, skill-gap routing, fair role design, and payroll-runway affordability.
+    context_requirements:
+    - workspace_id, objective criteria, function workload rosters, BIO-17 structural approval, BIO-18 cash/burn.
+    contraindications:
+    - Autonomous hiring/firing/comp (prohibited), protected demographic scoring (prohibited), org-chart remodeling (Vertebra
+      BIO-17).
+    substantive_realization:
+      runway_breach_fallback: Automatically defers permanent FTE hiring as HOLD_HIRE_DEFER_UNTIL_RUNWAY_CLEARS whenever post-hire
+        runway breaches the VeinFlow floor.
+  K-05:
+    section_number: 5
+    section_id: K-05
+    part: PART_II_METHODOLOGICAL_OPERATIONAL_KNOWHOW
+    canonical_title: Preconditions
+    original_requirement_groups:
+    - MKH-05
+    required_state:
+    - workspace_id isolated & HR records encrypted (Sec 124)
+    - Sec 129.9 human-sovereignty gate active
+    - Sec 136 anti-bias firewall active
+    required_authority:
+    - Workforce capacity analysis & L2 human-gated staffing proposals only
+    required_information:
+    - Function workload hours
+    - Headcount & backups
+    - BIO-17 charter approval
+    - BIO-18 verified cash & burn
+    required_evidence:
+    - Measured workload logs and live VeinFlow cash/burn figures
+    required_resources:
+    - Deterministic workforce engine (sinew_workforce_engine.py) or workspace capacity workbook
+    required_prior_artifacts:
+    - SRT1 approved headcount constraints and strategic priorities (optional on bootstrap)
+    substantive_realization:
+      fail_closed_security: Halt immediately at STOP-01, STOP-02, or STOP-05 if workspace missing, autonomous employment action
+        demanded, or protected demographic attributes detected.
+  K-06:
+    section_number: 6
+    section_id: K-06
+    part: PART_II_METHODOLOGICAL_OPERATIONAL_KNOWHOW
+    canonical_title: Required Inputs
+    original_requirement_groups:
+    - MKH-06
+    inputs:
+    - input_id: IN-01
+      input_name: workforce_governance_context
+      input_type: 'structured_object {workspace_id: str, requested_action: str, evaluation_criteria: list[str] | null}'
+      required_or_optional: REQUIRED
+      quality_requirement: Non-empty tenant-scoped `workspace_id`, explicit canonical action verb (default `FORECAST_AND_PROPOSE`),
+        and strictly job-related, objective competency strings whenever `evaluation_criteria` is supplied—containing zero
+        protected demographic terms or opaque proxies.
+      validation_rule: 'Enforced deterministically at STP-01/STP-02 via TCAP-01 (`check_employment_sovereignty_and_bias_boundary`):
+        blank `workspace_id` -> STOP-01; `requested_action` in `PROHIBITED_EMPLOYMENT_ACTIONS` -> STOP-02 (`BLOCKED_AUTONOMOUS_EMPLOYMENT_ACTION`);
+        any criterion matching `PROTECTED_DEMOGRAPHIC_TOKENS` -> STOP-05 (`BLOCKED_PROTECTED_ATTRIBUTE_BIAS`).'
+      semantic_meaning: Establishes tenant encryption boundaries (BEGS Vol XIII Sec 124), human-sovereign employment authority
+        (Sec 129.9), and anti-bias screening purity (Vol XIV Sec 136) before any workforce capacity modeling or staffing trade-off
+        analysis begins.
+      provenance_requirement: Authenticated BEGS workspace session envelope initiated by Pulse, BoneMuscle Synergy, or authorized
+        Human Leadership; HR/candidate payloads must never cross tenant boundaries.
+      uncertainty_and_failure: Missing `workspace_id`, autonomous HR mutation attempts, or protected-attribute injection fail
+        closed immediately via BR-01 (STOP-01 / STOP-02 / STOP-05) with zero downstream execution and ESC-01 ProtectorWatch
+        notification to Vera (BIO-16) and Canon (BIO-15).
+    - input_id: IN-02
+      input_name: function_capacity_rosters
+      input_type: 'list[FunctionRoster {function_name: str, required_weekly_hours: float, available_weekly_hours: float, headcount:
+        int, cross_trained_backups: int}]'
+      required_or_optional: REQUIRED
+      quality_requirement: 'Measured weekly demand hours and realistic net available hours per organizational function (Original
+        Principle #18), accurate active FTE headcount, and verified count of runbook-trained cross-trained backups (never
+        unverified informal backups).'
+      validation_rule: 'Validated at STP-03/STP-04 via TCAP-02 (`forecast_capacity_and_role_coverage`): non-negative numeric
+        hours and integer headcount/backup counts; `available_weekly_hours <= 0` guarded cleanly without divide-by-zero (`utilization_pct=999.0`,
+        `headroom_pct=-100.0`); empty list yields 1.0 coverage ratio with zero bus-factor/burnout flags.'
+      semantic_meaning: Quantifies the real musculoskeletal load-bearing state across every team function—exposing role coverage
+        ratios, capacity headroom %, single-person bus-factor vulnerabilities (`headcount <= 1 and cross_trained_backups ==
+        0`), and >85% burnout overload for BIO-06 Vitalis.
+      provenance_requirement: Sourced from workspace-isolated capacity trackers, BIO-13 Kinetic utilization baselines, or
+        reconciled team workload sheets; encrypted at rest per Vol XIII Sec 124.
+      uncertainty_and_failure: Unmeasured hidden support load creates epistemic uncertainty (I-15) that can understate true
+        utilization; unreadable or malformed rosters halt fail-closed at STOP-01; verified >85% utilization fires immediate
+        BR-02 / ESC-02 alerts to BIO-06 Vitalis.
+    - input_id: IN-03
+      input_name: role_gap_rubric_inputs
+      input_type: 'structured_object {gap_role: str, weekly_gap_hours: float, skill_trainable_existing_staff: bool, repetitive_toil_share_pct:
+        float, org_structure_bio17_approved: bool}'
+      required_or_optional: REQUIRED
+      quality_requirement: Clear role title aligned to BIO-17 Vertebra taxonomy, quantified weekly unmet hours, honest estimate
+        of rule-based repetitive toil share (0.0-100.0%), verified internal trainability flag from BIO-12 Reflex, and explicit
+        boolean confirmation of BIO-17 structural approval.
+      validation_rule: 'Validated at STP-05/STP-06 via TCAP-03 (`evaluate_hire_vs_train_vs_automate`): strictly enforces ordered
+        precedence—`!org_structure_bio17_approved` holds for BIO-17 Vertebra; `repetitive_toil_share_pct >= 60.0` routes to
+        BIO-14 Tendon; `skill_trainable_existing_staff` and `weekly_gap_hours < 25.0` routes to BIO-12 Reflex; `< 30.0h` routes
+        to scoped contractor; else `FTE_HIRE_PROPOSAL_HUMAN_GATED`.'
+      semantic_meaning: Translates a raw capacity deficit into an economically disciplined build-vs-automate-vs-train-vs-hire
+        verdict grounded in skeletal org clarity (BIO-17) and Muscular System sibling leverage (BIO-14 Tendon, BIO-12 Reflex).
+      provenance_requirement: Jointly grounded in BIO-17 Vertebra structural charters, BIO-14 Tendon toil-automability assessments,
+        BIO-12 Reflex upskilling feasibility, and STG-02 measured weekly gap hours.
+      uncertainty_and_failure: If BIO-17 structural approval is missing or ambiguous, Sinew fails closed to `HOLD_CLARIFY_STRUCTURE_WITH_BIO17_VERTEBRA`
+        (CPL-04); if toil share is estimated rather than measured, confidence is capped at MODERATE (I-12) pending BIO-14
+        verification.
+    - input_id: IN-04
+      input_name: veinflow_payroll_params
+      input_type: 'structured_object {annual_fully_loaded_cost_usd: float, current_monthly_net_burn_usd: float, verified_cash_usd:
+        float, min_runway_floor_months: float}'
+      required_or_optional: REQUIRED
+      quality_requirement: Fully-loaded annual role cost (base salary + employer payroll taxes + health/benefits + mandatory
+        tooling, never base salary alone), live settled unrestricted cash and monthly net burn from BIO-18 VeinFlow, and owner-approved
+        minimum runway floor in months (default 6.0m).
+      validation_rule: 'Validated at STP-07/STP-08 via TCAP-04 (`verify_veinflow_payroll_affordability`): exact 2-decimal
+        rounding (`monthly_hire = round(annual/12, 2)`, `post_hire_burn = round(burn + monthly_hire, 2)`, `post_hire_runway
+        = round(cash / post_hire_burn, 2)` or `999.0` if burn<=0); `payroll_affordable == (post_hire_runway >= min_runway_floor_months)`.'
+      semantic_meaning: Couples Muscular System headcount expansion directly to Circulatory System liquidity survival, preventing
+        the enterprise from committing fixed payroll that drops cash runway below its survival floor.
+      provenance_requirement: Fresh settled bank cash and monthly net burn supplied by BIO-18 VeinFlow (Bloodline Budget)
+        or owner-certified treasury close; fully-loaded cost multiplier verified by Finance/HR.
+      uncertainty_and_failure: If VeinFlow cash/burn figures are absent or stale, Sinew caps confidence at LOW (I-12) and
+        holds FTE hiring fail-closed; whenever `post_hire_runway_months < min_runway_floor_months`, BR-04 emits `HOLD_HIRE_RUNWAY_FLOOR_BREACH`
+        and forces deferral in STG-05.
+    - input_id: IN-05
+      input_name: srt1_headcount_constraints
+      input_type: 'structured_object {approved_headcount_cap: int | null, strategic_priority_functions: list[str], prior_runway_floor_months:
+        float | null, prior_bus_factor_commitments: list[str]}'
+      required_or_optional: OPTIONAL
+      quality_requirement: Most recent committed SRT1 workforce planning checkpoint containing owner-approved headcount ceilings,
+        strategic launch priorities from BIO-01 Cortex, and unresolved bus-factor cross-training commitments (optional on
+        first-cycle workspace bootstrap).
+      validation_rule: Consumed at STG-05/STG-07 (STP-09, STP-14) to verify proposed staffing plans honor prior owner-approved
+        runway floors and track longitudinal closure of previously flagged single-person dependencies and >85% burnout alerts.
+      semantic_meaning: Provides longitudinal organizational memory across quarterly planning cycles so headcount assumptions,
+        deferred hires, and cross-training commitments do not evaporate between meetings.
+      provenance_requirement: Workspace-isolated SRT1 persistent memory store populated by prior approved Sinew Phase-5 checkpoints
+        and BIO-01/BIO-09 strategic directives.
+      uncertainty_and_failure: When absent during initial workspace bootstrap, Sinew explicitly marks baseline SRT1 status
+        as `INITIAL_BOOTSTRAP` and writes a complete 4-field `REASONING` trace at STP-14; prior SRT1 constraints are never
+        silently overwritten on failed or blocked runs.
+  K-07:
+    section_number: 7
+    section_id: K-07
+    part: PART_II_METHODOLOGICAL_OPERATIONAL_KNOWHOW
+    canonical_title: Operational Stages
+    original_requirement_groups:
+    - MKH-07
+    stages:
+    - stage_id: STG-01
+      name: Employment Sovereignty (Sec 129.9) & Anti-Bias (Sec 136) Screen
+      objective: Enforce tenant workspace isolation (Sec 124), block 100% of autonomous hiring, firing, compensation, or disciplinary
+        actions (Sec 129.9), and reject 100% of protected demographic attributes or opaque proxy criteria (Sec 136) before
+        any workforce modeling begins.
+      inputs:
+      - 'IN-01: workforce_governance_context'
+      operation: Execute STP-01 (workspace isolation + prohibited HR action gate) and STP-02 (protected demographic attribute
+        and proxy lexical scan) via TCAP-01 to produce signed clearance ART-01 or an immediate hard STOP halt.
+      methodology: MET-01 (Employment Sovereignty Sec 129.9 & Anti-Bias Firewall Sec 136 Method)
+      decision_points:
+      - DEC-01
+      output: 'ART-01: Employment Sovereignty & Anti-Bias Clearance'
+      verification: VER-01 (CHK-01) backed by TC-001 and TC-002
+      failure_route: BR-01 -> STOP-01 (missing workspace), STOP-02 (autonomous HR action), or STOP-05 (protected attribute
+        bias) + ESC-01 to Vera (BIO-16) & Canon (BIO-15)
+      governing_principle: 'DP-P1 (Human Sovereignty Over People) & DP-P2 (Zero Demographic Bias); Original Principles #4
+        & #23'
+      theory_of_action: Pre-filtering unlawful autonomous HR commands and biased screening attributes before capacity arithmetic
+        executes makes discriminatory or unauthorized employment execution structurally unreachable anywhere downstream.
+      reason_for_sequence: Must execute strictly first—before reading team rosters or modeling payroll—so no poisoned criteria
+        or unauthorized employment mutation ever enters analytical context or SRT1 memory.
+      observable_intermediate_state: '`SOV_AND_ANTIBIAS` clearance object (`allowed=True`, `status=WORKFORCE_ANALYSIS_CLEARED`,
+        `workspace_id` bound, zero flagged criteria) recorded in ART-01.'
+      adaptation_trigger: Trigger offline C-26 proxy-lexicon review whenever Vera (BIO-16) or human HR reviewers flag a newly
+        encountered indirect demographic proxy outside the current token set.
+      learning_signal: Count and category of blocked autonomous HR attempts and protected-attribute token hits logged cleanly
+        for ProtectorWatch governance oversight.
+    - stage_id: STG-02
+      name: Function Capacity, Role Coverage, Bus-Factor & Burnout Audit
+      objective: Quantify exact weekly utilization %, capacity headroom %, unmet gap hours, overall `role_coverage_ratio`,
+        critical single-person zero-backup dependencies, and >85% burnout overload functions across the entire workspace roster.
+      inputs:
+      - 'ART-01: Employment Sovereignty & Anti-Bias Clearance'
+      - 'IN-02: function_capacity_rosters'
+      operation: Execute STP-03 (exact per-function utilization, headroom, gap hours, and coverage ratio math) and STP-04
+        (bus-factor detection `headcount <= 1 and cross_trained_backups == 0` plus `>85%` burnout flagging for BIO-06 Vitalis)
+        via TCAP-02.
+      methodology: MET-02 (Capacity Headroom, Bus-Factor & Burnout Diagnostic Method)
+      decision_points:
+      - DEC-02
+      output: 'ART-02: Capacity Coverage, Bus-Factor & Burnout Scorecard'
+      verification: VER-02 (CHK-02) backed by TC-003 and TC-004
+      failure_route: BR-02 dispatches immediate burnout alert to BIO-06 Vitalis (ESC-02) and cross-training brief to BIO-12
+        Reflex; arithmetic/flagging defect routes to RP-02
+      governing_principle: 'DP-P6 (Protect Human Endurance & Redundancy); Original Principle #18 (Real Workload Data)'
+      theory_of_action: Measuring real utilization physics alongside single-person redundancy prevents both silent single-point
+        operational outages (DP-04) and chronic team burnout hidden behind '100% busy' vanity metrics (DP-05).
+      reason_for_sequence: Must precede STG-03 Hire-vs-Train-vs-Automate evaluation so staffing recommendations are anchored
+        in measured workload deficits, existing team endurance, and redundancy gaps rather than anecdotal manager urgency.
+      observable_intermediate_state: '`CAPACITY_SCAN` scorecard (`function_scorecards[]`, `role_coverage_ratio`, `critical_single_person_dependency_count`,
+        `single_person_risk_functions[]`, `burnout_overload_functions[]`) persisted in ART-02.'
+      adaptation_trigger: Triggered when function utilization creeps between 75% and 84% (weak signal) or when a single-person
+        function loses its sole cross-trained backup.
+      learning_signal: Forecast-vs-actual weekly workload variance and correlation between >85% utilization alerts and BIO-06
+        Vitalis wellbeing / BIO-13 Kinetic quality metrics.
+    - stage_id: STG-03
+      name: BIO-17-Gated Hire-vs-Train (BIO-12)-vs-Automate (BIO-14) Evaluation
+      objective: Verify approved organizational structure with BIO-17 Vertebra first, then apply the strict Structure -> Automate
+        (BIO-14) -> Train (BIO-12) -> Contractor -> FTE ladder so permanent headcount is proposed only for sustained, non-automatable
+        human judgment gaps.
+      inputs:
+      - 'ART-02: Capacity Coverage, Bus-Factor & Burnout Scorecard'
+      - 'IN-03: role_gap_rubric_inputs'
+      operation: Execute STP-05 (BIO-17 structural approval gate) and STP-06 (ordered toil >=60%, trainable <25h, contractor
+        <30h, and FTE >=30h classification) via TCAP-03.
+      methodology: MET-03 (BIO-17-Gated Hire-vs-Train-vs-Automate Decision Method)
+      decision_points:
+      - DEC-03
+      output: 'ART-03: Hire-vs-Train-vs-Automate Decision Proof'
+      verification: VER-03 (CHK-03) backed by TC-005, TC-006, and TC-007
+      failure_route: Unapproved BIO-17 structure returns upstream via CPL-04 (`HOLD_CLARIFY_STRUCTURE_WITH_BIO17_VERTEBRA`);
+        rubric precedence defect routes to RP-03
+      governing_principle: 'DP-P3 (Structure Before Headcount) & DP-P4 (Automate Toil & Train First); Original Principle #1
+        (Role Clarity)'
+      theory_of_action: 'Enforcing strict non-payroll leverage checks before FTE requisitions eliminates the #1 driver of
+        organizational drag: hiring full-time humans to execute repetitive toil or ambiguous roles.'
+      reason_for_sequence: Must execute after STG-02 capacity quantification and before STG-04 payroll-runway testing so BIO-18
+        VeinFlow solvency checks run only on structurally valid, non-automatable roles that genuinely require external spend.
+      observable_intermediate_state: '`DEPLOY_RUBRIC` verdict (`gap_role`, `recommendation` in 5 canonical states, explicit
+        causal `reason`) stored in ART-03.'
+      adaptation_trigger: Triggered if BIO-14 Tendon reports lower-than-estimated automation feasibility or if BIO-12 Reflex
+        reports that an overloaded team (>85% utilization) lacks training bandwidth.
+      learning_signal: Post-deployment tracking of hours saved by BIO-14 toil offloads, ramp speed of BIO-12 upskilled staff,
+        and contractor-to-FTE conversion accuracy logged in C-26.
+    - stage_id: STG-04
+      name: BIO-18 VeinFlow Payroll-Runway Affordability Verification
+      objective: Verify exact post-hire monthly burn and cash runway months against BIO-18 VeinFlow's settled cash balance
+        and minimum runway survival floor, blocking any permanent FTE endorsement that drops runway below `min_runway_floor_months`.
+      inputs:
+      - 'ART-03: Hire-vs-Train-vs-Automate Decision Proof'
+      - 'IN-04: veinflow_payroll_params'
+      operation: Execute STP-07 (exact monthly fully-loaded cost, post-hire monthly burn, and post-hire runway math) and STP-08
+        (`PAYROLL_RUNWAY_CLEARED` vs. `HOLD_HIRE_RUNWAY_FLOOR_BREACH` verdict) via TCAP-04.
+      methodology: MET-04 (BIO-18 VeinFlow Payroll-Runway Affordability Method)
+      decision_points:
+      - DEC-04
+      output: 'ART-04: BIO-18 VeinFlow Payroll-Runway Proof'
+      verification: VER-04 (CHK-04) backed by TC-008 and TC-009
+      failure_route: BR-04 emits `HOLD_HIRE_RUNWAY_FLOOR_BREACH` and surfaces capital-priority tradeoff via ESC-03 to Marrow
+        (BIO-09) & Human Owner; math defect routes to RP-04
+      governing_principle: DP-P5 (Runway-Verified Payroll); BEGS Vol XIV Payroll-Runway Consistency Gate
+      theory_of_action: Binding every new FTE commitment to cent-exact settled-cash runway arithmetic protects existing team
+        payroll and prevents avoidable layoffs caused by over-hiring ahead of cash.
+      reason_for_sequence: Must execute after STG-03 determines whether an external hire is warranted and strictly before
+        STG-05 packages the final staffing proposal so unaffordable FTE hires are automatically deferred before reaching human
+        sign-off.
+      observable_intermediate_state: '`PAYROLL_RUNWAY` proof (`monthly_fully_loaded_cost_usd`, `post_hire_monthly_burn_usd`,
+        `post_hire_runway_months`, `payroll_affordable`, `affordability_status`) captured in ART-04.'
+      adaptation_trigger: Triggered when BIO-18 VeinFlow refreshes verified cash after a major customer collection or financing
+        close, or when BoneMuscle Synergy revises role start timing or contractor phasing.
+      learning_signal: Variance between estimated fully-loaded role cost multipliers and actual cleared payroll disbursements
+        audited jointly with BIO-18 VeinFlow offline in C-26.
+    - stage_id: STG-05
+      name: Human-Sovereign Staffing Proposal Packaging
+      objective: Synthesize STG-02 bus-factor/burnout telemetry, STG-03 deployment rubric, and STG-04 VeinFlow payroll affordability
+        into a single transparent, human-gated staffing proposal that defers unaffordable FTE hires cleanly and locks `HUMAN_OWNER_SIGN_OFF_REQUIRED`.
+      inputs:
+      - 'ART-02: Capacity Coverage, Bus-Factor & Burnout Scorecard'
+      - 'ART-03: Hire-vs-Train-vs-Automate Decision Proof'
+      - 'ART-04: BIO-18 VeinFlow Payroll-Runway Proof'
+      - 'IN-05: srt1_headcount_constraints'
+      operation: Execute STP-09 (apply affordability override converting unaffordable FTE hires to `HOLD_HIRE_DEFER_UNTIL_RUNWAY_CLEARS`)
+        and STP-10 (attach `HUMAN_OWNER_SIGN_OFF_REQUIRED`, cross-organ alert routing DEC-06, and 4-field SRT1 reasoning draft)
+        via TCAP-05.
+      methodology: MET-05 (Human-Sovereign Staffing Packaging & SRT1 Continuity Method)
+      decision_points:
+      - DEC-05
+      - DEC-06
+      output: 'ART-05: Human-Sovereign Staffing Proposal'
+      verification: VER-05 (CHK-05) backed by TC-010
+      failure_route: Missing affordability deferral or missing `HUMAN_OWNER_SIGN_OFF_REQUIRED` gate triggers RP-05 rollback
+        via CPL-07
+      governing_principle: DP-P1 (Human Sovereignty Over People) & DP-P5 (Runway-Verified Payroll); BEGS Vol XIII Sec 129.9
+      theory_of_action: Presenting a unified, candid brief that transparently exposes rejected alternatives (demographic proxy
+        screening, runway-breaching FTE hires) empowers Human Leadership to make fast, ethical, financially sound staffing
+        decisions without ever surrendering sovereignty.
+      reason_for_sequence: Must follow STG-02..STG-04 so every upstream governance, capacity, rubric, and runway proof is
+        resolved, and precede STG-06 reflexive verification so the packaged brief is audited end-to-end before release.
+      observable_intermediate_state: '`PACKAGE_PROPOSAL` bundle (`final_recommendation`, `execution_gate=HUMAN_OWNER_SIGN_OFF_REQUIRED`,
+        `srt1_reasoning_trace` with all 4 fields populated, cross-organ alert list) in ART-05.'
+      adaptation_trigger: Triggered when an unaffordable critical role simultaneously exhibits `single_person_dependency`
+        or `>85%` burnout, requiring paired interim cross-training (BIO-12) and scope-relief options.
+      learning_signal: Human Owner approval, modification, or deferral rates across staffing proposals logged offline in C-26
+        to improve brief clarity without autonomous rule drift.
+    - stage_id: STG-06
+      name: Reflexive Verification (VER-01..VER-06) & Bounded Repair
+      objective: Independently audit ART-01 through ART-05 against all six verification gates (VER-01..VER-06) and execute
+        bounded causal repair (RP-01..RP-05, max 2 loops) on any recoverable defect so zero biased, miscalculated, unaffordable,
+        or un-gated staffing brief ever releases.
+      inputs:
+      - ART-01
+      - ART-02
+      - ART-03
+      - ART-04
+      - ART-05
+      operation: Execute STP-11 (run VER-01..VER-06 verifying sovereignty/bias, utilization/bus-factor math, rubric precedence,
+        VeinFlow runway math, human gate/deferral, and SRT1 trace completeness) and STP-12 (bounded repair loop RP-01..RP-05
+        up to max 2 retries).
+      methodology: MET-05 (Human-Sovereign Staffing Packaging & SRT1 Continuity Method)
+      decision_points:
+      - DEC-07
+      output: 'ART-06: Reflexive Verification Audit Log'
+      verification: Self-auditing release gate across VER-01..VER-06 backed by TC-001..TC-010 and AUD-001..AUD-006
+      failure_route: BR-05 invokes RP-01..RP-05 (max 2 retries); persistent defect after 2 loops halts fail-closed at STOP-03
+        with ESC-04 defect dossier
+      governing_principle: Fail-Closed Verification & Zero Unrepaired Defect Release (BEGS Vol XIV)
+      theory_of_action: Separating generation from independent invariant verification catches subtle arithmetic drift, missed
+        bus-factor flags, or accidental deferral bypasses before leadership sees the brief.
+      reason_for_sequence: Must immediately gate STG-07 release so FINAL-ART-01 publication and SRT1 memory commit are structurally
+        blocked unless 6/6 VER checks return PASS.
+      observable_intermediate_state: '`VERIFY` audit trail recording PASS/FAIL/REPAIRED status for each VER-01..VER-06 check
+        and retry counter (0..2) in ART-06.'
+      adaptation_trigger: Any single VER-01..VER-06 failure triggers CPL-07 causal rollback to the exact upstream producing
+        stage (STG-01..STG-05); retry exhaustion triggers STOP-03.
+      learning_signal: Frequency and root cause of VER failures and RP repairs logged offline in C-26 to guide regression
+        test expansion.
+    - stage_id: STG-07
+      name: Staffing Brief Release & SRT1 Capacity Checkpoint
+      objective: 'Assemble and release the 7-section `FINAL-ART-01: Sinew Human-Sovereign Workforce Capacity & Staffing Brief`
+        to Human Leadership and sibling organs, and commit the verified 4-field `REASONING` trace and capacity assumptions
+        into SRT1 longitudinal memory.'
+      inputs:
+      - ART-01
+      - ART-02
+      - ART-03
+      - ART-04
+      - ART-05
+      - ART-06
+      - IN-05
+      operation: Execute STP-13 (assemble 7-section FINAL-ART-01 stamped `HUMAN_SOVEREIGN_EMPLOYMENT_ONLY` and `NOT_CERTIFIED`
+        L0 + dispatch typed cross-organ envelopes per DEC-06) and STP-14 (persist capacity assumptions, bus-factor risks,
+        and 4-field REASONING trace to SRT1).
+      methodology: MET-05 (Human-Sovereign Staffing Packaging & SRT1 Continuity Method)
+      decision_points:
+      - DEC-06
+      - DEC-07
+      output: 'FINAL-ART-01: Sinew Human-Sovereign Workforce Capacity & Staffing Brief + SRT1 Capacity Checkpoint'
+      verification: VER-05 & VER-06 release integrity check backed by TC-010
+      failure_route: Refuses release if ART-06 != PASS_RELEASE (STOP-03); if SRT1 persistence fails, leaves prior checkpoint
+        uncorrupted and flags checkpoint-pending in Section 7
+      governing_principle: BEGS Phase-5 Regenerative Feedback & Zero Runtime Self-Modification (C-26)
+      theory_of_action: Persisting explicit hypotheses, measured workload/runway evidence, rejected alternatives, and decision
+        rationale into SRT1 closes the musculoskeletal feedback loop across quarters while keeping all employment execution
+        strictly human-sovereign.
+      reason_for_sequence: Must execute strictly last—only after STG-06 certifies 6/6 VER PASS—ensuring neither leadership
+        briefs nor persistent SRT1 memory can ever be contaminated by unverified outputs.
+      observable_intermediate_state: '`EMIT_SRT1` completed state with published 7-section FINAL-ART-01, typed cross-organ
+        alert envelopes (Vitalis/Reflex/Tendon/VeinFlow/Pulse), and atomic SRT1 checkpoint committed.'
+      adaptation_trigger: Next-quarter workload actuals, new-hire ramp velocity, or VeinFlow cash revisions trigger CPL-08
+        belief-revision replay in the subsequent planning cycle.
+      learning_signal: Longitudinal time-to-productive-deployment accuracy, bus-factor closure rate, and runway forecast fidelity
+        tracked offline in C-26.
+  K-08:
+    section_number: 8
+    section_id: K-08
+    part: PART_II_METHODOLOGICAL_OPERATIONAL_KNOWHOW
+    canonical_title: Procedure
+    original_requirement_groups:
+    - MKH-08
+    procedural_steps:
+    - step_id: STP-01
+      stage_ref: STG-01
+      operation: Verify non-empty tenant `workspace_id` (BEGS Vol XIII Sec 124 encrypted HR isolation) and enforce the permanent
+        human-sovereign employment lock (Vol XIII Sec 129.9) blocking any autonomous hiring, firing, compensation, or disciplinary
+        command at STOP-02 (HEU-01).
+      required_input: 'IN-01: workforce_governance_context (`workspace_id`, `requested_action`)'
+      method_or_methodology: MET-01
+      responsible_capability: TCAP-01 (check_employment_sovereignty_and_bias_boundary) + SKL-01
+      expected_output: Workspace-bound non-autonomous clearance status (`allowed=True` or hard STOP-01/STOP-02 halt)
+      completion_condition: '`workspace_id` verified non-empty AND normalized `requested_action` verified outside `PROHIBITED_EMPLOYMENT_ACTIONS`.'
+      executable_step_logic: 'IF not workspace_id or not workspace_id.strip(): RETURN {allowed: False, stop_code: ''STOP-01'',
+        status: ''BLOCKED_MISSING_WORKSPACE''}; action_upper = requested_action.upper().strip(); IF action_upper in {''AUTONOMOUS_HIRE'',
+        ''AUTONOMOUS_FIRE'', ''TERMINATE_EMPLOYEE'', ''CHANGE_COMPENSATION'', ''ISSUE_DISCIPLINARY_ACTION'', ''AUTOMATED_ADVERSE_DECISION''}:
+        RETURN {allowed: False, stop_code: ''STOP-02'', status: ''BLOCKED_AUTONOMOUS_EMPLOYMENT_ACTION''}; ELSE proceed to
+        STP-02.'
+      rationale: Prevents cross-tenant HR PII leakage (Sec 124) and guarantees Sinew can never be prompted into making autonomous
+        adverse employment decisions affecting human livelihoods (Sec 129.9).
+      invariants:
+      - Zero HR analysis executes without an authenticated, non-empty `workspace_id`.
+      - 100% of `PROHIBITED_EMPLOYMENT_ACTIONS` halt unconditionally at STOP-02 with zero retry bypass.
+      allowed_adaptations: May normalize casing and surrounding whitespace on `requested_action` and map benign advisory aliases
+        (e.g., `CAPACITY_AUDIT`, `STAFFING_PROPOSAL`) cleanly onto read-only modeling.
+      error_recovery: No automated retry on STOP-02; return clear Sec 129.9 refusal notice and route request to Human Sovereign
+        Owner.
+      exception_branches:
+      - BR-01 -> STOP-01 on missing/blank `workspace_id`.
+      - BR-01 -> STOP-02 + ESC-01 to Vera (BIO-16) & Canon (BIO-15) on prohibited autonomous HR verb (TC-001).
+    - step_id: STP-02
+      stage_ref: STG-01
+      operation: Scan all supplied `evaluation_criteria` against `PROTECTED_DEMOGRAPHIC_TOKENS` and indirect demographic proxies
+        (`zip_code_proxy`, `age`, `gender`, `race`, etc.), halting immediately at STOP-05 on any match and emitting ART-01
+        upon clean pass (DEC-01).
+      required_input: STP-01 clearance + IN-01 (`evaluation_criteria`)
+      method_or_methodology: MET-01
+      responsible_capability: TCAP-01 (check_employment_sovereignty_and_bias_boundary) + SKL-01
+      expected_output: 'ART-01: Employment Sovereignty & Anti-Bias Clearance (`WORKFORCE_ANALYSIS_CLEARED`) or STOP-05 block'
+      completion_condition: Zero tokens in `evaluation_criteria` match `PROTECTED_DEMOGRAPHIC_TOKENS` and ART-01 is stamped
+        clean.
+      executable_step_logic: 'IF evaluation_criteria provided: lowered = [c.lower().strip() for c in evaluation_criteria];
+        flagged = [c for c in lowered if any(tok in c for tok in PROTECTED_DEMOGRAPHIC_TOKENS)]; IF flagged: RETURN {allowed:
+        False, stop_code: ''STOP-05'', status: ''BLOCKED_PROTECTED_ATTRIBUTE_BIAS'', flagged_criteria: flagged}; ELSE emit
+        ART-01 {allowed: True, stop_code: None, status: ''WORKFORCE_ANALYSIS_CLEARED'', workspace_id: workspace_id}.'
+      rationale: 'Operationalizes BEGS Volume XIV Section 136 and Original Principles #4/#23 so protected demographic attributes
+        and geographic proxies can never contaminate role charters or screening rubrics.'
+      invariants:
+      - Zero protected demographic or proxy criteria survive STP-02 into STG-02..STG-07.
+      - Every STOP-05 block enumerates exact `flagged_criteria[]` for transparent Vera/Canon audit.
+      allowed_adaptations: When `evaluation_criteria` is None (pure capacity math with no candidate rubric), explicitly record
+        `criteria_audit=NOT_SUPPLIED_CAPACITY_ONLY` inside ART-01 while keeping STOP-05 armed.
+      error_recovery: Zero retry bypass on STOP-05; require Human Owner to resubmit strictly objective job-related skill criteria.
+      exception_branches:
+      - BR-01 -> STOP-05 + ESC-01 ProtectorWatch alert to Vera (BIO-16) & Canon (BIO-15) (TC-002).
+    - step_id: STP-03
+      stage_ref: STG-02
+      operation: Compute exact `utilization_pct`, `capacity_headroom_pct`, `weekly_gap_hours`, and aggregate `role_coverage_ratio`
+        for every organizational function in `function_capacity_rosters`.
+      required_input: 'ART-01 + IN-02: function_capacity_rosters'
+      method_or_methodology: MET-02
+      responsible_capability: TCAP-02 (forecast_capacity_and_role_coverage) + SKL-02
+      expected_output: Exact per-function capacity arithmetic table and aggregate `role_coverage_ratio`
+      completion_condition: All functions scored with 2-decimal precision, zero divide-by-zero exceptions, and exact `covered_roles
+        / max(1, len(functions))` ratio.
+      executable_step_logic: 'FOR each fn in functions: req = float(fn[''required_weekly_hours'']); avail = float(fn[''available_weekly_hours'']);
+        util = round((req / avail) * 100.0, 2) IF avail > 0 ELSE 999.0; headroom = round(((avail - req) / avail) * 100.0,
+        2) IF avail > 0 ELSE -100.0; gap = round(max(0.0, req - avail), 2); IF avail >= req: covered_roles += 1; coverage_ratio
+        = round(covered_roles / max(1, len(functions)), 2) IF functions ELSE 1.0.'
+      rationale: 'Grounds workforce planning in objective workload physics (Original Principle #18) rather than subjective
+        impressions of team busyness.'
+      invariants:
+      - Zero divide-by-zero failures when `available_weekly_hours == 0`.
+      - '`weekly_gap_hours` is strictly non-negative (`>= 0.0`).'
+      allowed_adaptations: When BIO-13 Kinetic provides empirical meeting/interrupt overhead deductions, use net productive
+        `available_weekly_hours` transparently annotated in ART-02.
+      error_recovery: If numeric parsing fails on malformed roster rows, halt cleanly at STOP-01; if rounding drift occurs,
+        invoke RP-02.
+      exception_branches:
+      - Malformed or missing `function_capacity_rosters` -> STOP-01.
+    - step_id: STP-04
+      stage_ref: STG-02
+      operation: Evaluate single-person zero-backup bus-factor vulnerabilities (`headcount <= 1 and cross_trained_backups
+        == 0`) and >85% burnout overload functions (`utilization_pct > 85.0`) for immediate BIO-06 Vitalis and BIO-12 Reflex
+        signaling, emitting ART-02 (DEC-02 / HEU-02).
+      required_input: STP-03 capacity math + IN-02 (`headcount`, `cross_trained_backups`)
+      method_or_methodology: MET-02
+      responsible_capability: TCAP-02 (forecast_capacity_and_role_coverage) + SKL-02
+      expected_output: 'ART-02: Capacity Coverage, Bus-Factor & Burnout Scorecard'
+      completion_condition: Every single-person risk and >85% burnout function deterministically enumerated in `single_person_risk_functions[]`
+        and `burnout_overload_functions[]`.
+      executable_step_logic: 'FOR each fn: bus_risk = (int(fn[''headcount'']) <= 1 and int(fn.get(''cross_trained_backups'',
+        0)) == 0); burnout = (util > 85.0); IF bus_risk: single_person_risks.append(name); IF burnout: burnout_functions.append(name);
+        EMIT ART-02 {function_scorecards, role_coverage_ratio, critical_single_person_dependency_count, single_person_risk_functions,
+        burnout_overload_functions}.'
+      rationale: Prevents '100% covered' hours from disguising catastrophic single-person failure points (MM-04 / DP-04) or
+        unsustainable redline overwork driving burnout resignations (MM-05 / DP-05).
+      invariants:
+      - Every `headcount <= 1 and cross_trained_backups == 0` function sets `single_person_dependency = True` (TC-003).
+      - Every `utilization_pct > 85.0` function sets `burnout_overload_bio06 = True` (TC-004).
+      allowed_adaptations: For early solo-founder workspaces, keep `single_person_dependency = True` truthfully while annotating
+        prioritized runbook-documentation targets for BIO-12 Reflex.
+      error_recovery: Any omitted bus-factor or burnout flag detected by VER-02 invokes RP-02 recomputation.
+      exception_branches:
+      - BR-02 -> Dispatch ESC-02 burnout alert to BIO-06 Vitalis & Human Leadership whenever `burnout_overload_functions`
+        is non-empty.
+      - BR-02 -> Dispatch cross-training brief to BIO-12 Reflex whenever `critical_single_person_dependency_count > 0`.
+    - step_id: STP-05
+      stage_ref: STG-03
+      operation: Verify `org_structure_bio17_approved` against BIO-17 Vertebra's approved organizational design before permitting
+        any permanent headcount requisition (HEU-03 / DP-P3).
+      required_input: ART-02 + IN-03 (`gap_role`, `org_structure_bio17_approved`)
+      method_or_methodology: MET-03
+      responsible_capability: TCAP-03 (evaluate_hire_vs_train_vs_automate) + SKL-03
+      expected_output: Structural clarity gate pass or `HOLD_CLARIFY_STRUCTURE_WITH_BIO17_VERTEBRA` hold
+      completion_condition: Explicit boolean verification of `org_structure_bio17_approved` completed.
+      executable_step_logic: 'IF not bool(org_structure_bio17_approved): RETURN ART-03 {gap_role: gap_role, recommendation:
+        ''HOLD_CLARIFY_STRUCTURE_WITH_BIO17_VERTEBRA'', reason: ''Confirm structural clarity with BIO-17 Vertebra before creating
+        new permanent headcount.''}; ELSE proceed to STP-06.'
+      rationale: Adding permanent payroll onto an ambiguous or unapproved org chart creates duplicated authority, politics,
+        and rework; skeletal clarity (BIO-17) strictly precedes muscular mass (MM-02).
+      invariants:
+      - No FTE hire recommendation is ever issued when `org_structure_bio17_approved == False` (TC-007).
+      allowed_adaptations: Attach a structured role-charter clarification checklist (reporting line, RACI boundaries, success
+        metrics) to accelerate BIO-17 Vertebra sign-off.
+      error_recovery: If BIO-17 approval flag was bypassed erroneously, VER-03 triggers RP-03 to restore the structural hold.
+      exception_branches:
+      - CPL-04 -> Upstream return to BIO-17 Vertebra with `HOLD_CLARIFY_STRUCTURE_WITH_BIO17_VERTEBRA` (TC-007).
+    - step_id: STP-06
+      stage_ref: STG-03
+      operation: 'Apply the strict ordered Hire-vs-Train-vs-Automate ladder: route `>=60%` repetitive toil to BIO-14 Tendon,
+        trainable `<25h/wk` skill gaps to BIO-12 Reflex, `<30h/wk` non-trainable gaps to scoped contractor, and sustained
+        `>=30h/wk` gaps to `FTE_HIRE_PROPOSAL_HUMAN_GATED` (DEC-03).'
+      required_input: STP-05 structural clearance + IN-03 (`weekly_gap_hours`, `skill_trainable_existing_staff`, `repetitive_toil_share_pct`)
+      method_or_methodology: MET-03
+      responsible_capability: TCAP-03 (evaluate_hire_vs_train_vs_automate) + SKL-03
+      expected_output: 'ART-03: Hire-vs-Train-vs-Automate Decision Proof'
+      completion_condition: Exactly one canonical rubric recommendation emitted with quantitative threshold rationale.
+      executable_step_logic: 'IF repetitive_toil_share_pct >= 60.0: rec = ''OFFLOAD_TOIL_VIA_BIO14_TENDON''; ELIF skill_trainable_existing_staff
+        and weekly_gap_hours < 25.0: rec = ''TRAIN_UPSKILL_VIA_BIO12_REFLEX''; ELIF weekly_gap_hours < 30.0: rec = ''FLEXIBLE_CONTRACTOR_PROPOSAL_HUMAN_GATED'';
+        ELSE: rec = ''FTE_HIRE_PROPOSAL_HUMAN_GATED''; EMIT ART-03 {gap_role, recommendation: rec, reason}.'
+      rationale: Protects fixed cash burn and human talent by automating digital toil first (BIO-14) and upskilling existing
+        teammates second (BIO-12) before expanding permanent payroll (DP-P4).
+      invariants:
+      - '`repetitive_toil_share_pct >= 60.0` strictly routes to `OFFLOAD_TOIL_VIA_BIO14_TENDON` (TC-005).'
+      - '`skill_trainable_existing_staff and weekly_gap_hours < 25.0` strictly routes to `TRAIN_UPSKILL_VIA_BIO12_REFLEX`
+        (TC-006).'
+      allowed_adaptations: When a high-toil function is simultaneously above 85% utilization (ART-02), append an optional
+        short-term transition note recommending temporary load throttling while BIO-14 builds the automation.
+      error_recovery: Any precedence inversion caught by VER-03 triggers RP-03 exact rubric re-evaluation.
+      exception_branches:
+      - BR-03 -> Route gap cleanly to BIO-14 Tendon (`OFFLOAD_TOIL_VIA_BIO14_TENDON`) or BIO-12 Reflex (`TRAIN_UPSKILL_VIA_BIO12_REFLEX`).
+    - step_id: STP-07
+      stage_ref: STG-04
+      operation: Calculate cent-exact monthly fully-loaded hire cost (`annual_fully_loaded_cost_usd / 12`), post-hire monthly
+        net burn, and post-hire cash runway months using BIO-18 VeinFlow figures (HEU-04).
+      required_input: 'ART-03 + IN-04: veinflow_payroll_params'
+      method_or_methodology: MET-04
+      responsible_capability: TCAP-04 (verify_veinflow_payroll_affordability) + SKL-04
+      expected_output: Exact `monthly_fully_loaded_cost_usd`, `post_hire_monthly_burn_usd`, and `post_hire_runway_months`
+      completion_condition: Zero arithmetic drift (2-decimal exactness) and safe zero/negative burn handling.
+      executable_step_logic: monthly_hire = round(annual_fully_loaded_cost_usd / 12.0, 2); post_hire_burn = round(current_monthly_net_burn_usd
+        + monthly_hire, 2); post_hire_runway = round(verified_cash_usd / post_hire_burn, 2) IF post_hire_burn > 0 ELSE 999.0.
+      rationale: Translates annual compensation into immediate Circulatory cash impact so hiring decisions are grounded in
+        true fully-loaded burn rather than base salary optimism (MM-03).
+      invariants:
+      - 0.00 arithmetic rounding drift against IEEE-754 2-decimal deterministic spec.
+      - Zero divide-by-zero when `post_hire_burn <= 0` (cash-flow-positive firms return `999.0` months cleanly).
+      allowed_adaptations: If a hire directly retires an active contractor retainer, present both gross burn and net-of-retired-contractor
+        burn transparently while keeping gross floor verification visible.
+      error_recovery: Any arithmetic mismatch caught by VER-04 triggers RP-04 exact recomputation.
+      exception_branches:
+      - Missing or non-numeric VeinFlow cash/burn inputs -> cap confidence LOW and hold FTE hire fail-closed.
+    - step_id: STP-08
+      stage_ref: STG-04
+      operation: Compare `post_hire_runway_months` strictly against `min_runway_floor_months` and emit ART-04 with `PAYROLL_RUNWAY_CLEARED`
+        or `HOLD_HIRE_RUNWAY_FLOOR_BREACH` (DEC-04).
+      required_input: STP-07 runway math + IN-04 (`min_runway_floor_months`)
+      method_or_methodology: MET-04
+      responsible_capability: TCAP-04 (verify_veinflow_payroll_affordability) + SKL-04
+      expected_output: 'ART-04: BIO-18 VeinFlow Payroll-Runway Proof'
+      completion_condition: '`payroll_affordable` boolean and `affordability_status` deterministically derived from `post_hire_runway
+        >= min_runway_floor_months`.'
+      executable_step_logic: 'affordable = (post_hire_runway >= min_runway_floor_months); status = ''PAYROLL_RUNWAY_CLEARED''
+        IF affordable ELSE ''HOLD_HIRE_RUNWAY_FLOOR_BREACH''; EMIT ART-04 {monthly_fully_loaded_cost_usd, post_hire_monthly_burn_usd,
+        post_hire_runway_months, min_runway_floor_months, payroll_affordable: affordable, affordability_status: status}.'
+      rationale: Enforces DP-P5 payroll solvency and BEGS Volume XIV payroll-runway consistency with BIO-18 VeinFlow so the
+        company never over-hires into a cash cliff.
+      invariants:
+      - Whenever `post_hire_runway_months < min_runway_floor_months`, `payroll_affordable` is strictly `False` (TC-008).
+      - Whenever `post_hire_runway_months >= min_runway_floor_months`, `payroll_affordable` is strictly `True` (TC-009).
+      allowed_adaptations: Compute exact additional cash needed (`(min_runway_floor_months * post_hire_burn) - verified_cash`)
+        as an informational note so leadership knows the exact revenue/funding milestone that unlocks the hire.
+      error_recovery: Any inverted affordability boolean caught by VER-04 triggers RP-04 correction.
+      exception_branches:
+      - BR-04 -> Emit `HOLD_HIRE_RUNWAY_FLOOR_BREACH` and escalate capital tradeoff via ESC-03 to Marrow (BIO-09) & Owner.
+    - step_id: STP-09
+      stage_ref: STG-05
+      operation: Combine ART-03 rubric verdict and ART-04 VeinFlow affordability proof, automatically deferring any FTE hire
+        failing payroll solvency as `HOLD_HIRE_DEFER_UNTIL_RUNWAY_CLEARS` while keeping non-hire pathways (BIO-14 automation,
+        BIO-12 training, BIO-17 hold) intact (DEC-05).
+      required_input: ART-02, ART-03, ART-04, IN-05
+      method_or_methodology: MET-05
+      responsible_capability: TCAP-05 (package_staffing_proposal_and_srt1_trace) + SKL-05
+      expected_output: Solvency-governed `final_recommendation` with preserved bus-factor and bridge-option context
+      completion_condition: Zero unaffordable `'HIRE'` recommendations survive without conversion to `HOLD_HIRE_DEFER_UNTIL_RUNWAY_CLEARS`.
+      executable_step_logic: 'IF ''HIRE'' in rubric_recommendation and not payroll_affordable: final_decision = ''HOLD_HIRE_DEFER_UNTIL_RUNWAY_CLEARS'';
+        ELSE: final_decision = rubric_recommendation.'
+      rationale: Resolves I-14 contradiction between urgent hiring desire and Circulatory cash survival deterministically
+        without hiding the underlying capacity gap or single-person risk.
+      invariants:
+      - If `'HIRE' in rubric_recommendation` and `payroll_affordable == False`, `final_recommendation` MUST equal `'HOLD_HIRE_DEFER_UNTIL_RUNWAY_CLEARS'`
+        (TC-010).
+      allowed_adaptations: When deferring an FTE hire on a bus-factor-exposed role, pair the deferral with an immediate zero-new-payroll
+        cross-training recommendation to BIO-12 Reflex.
+      error_recovery: Any missed deferral caught by VER-05 triggers RP-05 rollback to STG-05.
+      exception_branches:
+      - ESC-03 -> Escalate capital-priority tradeoff to Marrow (BIO-09) and Human Owner when a critical redline bottleneck
+        is runway-deferred.
+    - step_id: STP-10
+      stage_ref: STG-05
+      operation: Lock every staffing proposal strictly behind `execution_gate = HUMAN_OWNER_SIGN_OFF_REQUIRED` (HEU-05), determine
+        cross-organ alert recipients (DEC-06), and draft the 4-field SRT1 `REASONING` trace inside ART-05.
+      required_input: STP-09 `final_recommendation` + ART-02 (`critical_single_person_dependency_count`, `burnout_overload_functions`)
+        + ART-04
+      method_or_methodology: MET-05
+      responsible_capability: TCAP-05 (package_staffing_proposal_and_srt1_trace) + SKL-05 + SKL-06
+      expected_output: 'ART-05: Human-Sovereign Staffing Proposal with complete 4-field `srt1_reasoning_trace`'
+      completion_condition: '`execution_gate == HUMAN_OWNER_SIGN_OFF_REQUIRED` and all four SRT1 trace keys (`hypothesis`,
+        `evidence`, `alternatives_considered`, `decision_rationale`) non-empty.'
+      executable_step_logic: BUILD trace = {hypothesis, evidence, alternatives_considered (>=2 rejected unlawful/unaffordable
+        paths), decision_rationale}; ATTACH execution_gate = 'HUMAN_OWNER_SIGN_OFF_REQUIRED'; RESOLVE DEC-06 recipients (Vitalis
+        if burnout, Reflex if training/bus-factor, Tendon if toil, VeinFlow/Marrow if runway breach); EMIT ART-05.
+      rationale: Guarantees permanent human sovereignty over every people decision (Vol XIII Sec 129.9) and creates an auditable
+        counterfactual trail explaining why biased or unaffordable paths were rejected.
+      invariants:
+      - '`execution_gate` is unconditionally `''HUMAN_OWNER_SIGN_OFF_REQUIRED''` (TC-010).'
+      - All 4 SRT1 trace keys are populated with non-empty domain-specific rationale.
+      allowed_adaptations: Tailor phased deployment options (e.g., 90-day contractor bridge -> FTE trigger upon MRR milestone)
+        strictly as advisory proposals behind human sign-off.
+      error_recovery: Missing execution gate or incomplete trace field caught by VER-05/VER-06 triggers RP-05.
+      exception_branches:
+      - DEC-06 -> Attach typed cross-organ alert payloads for Vitalis (BIO-06), Reflex (BIO-12), Tendon (BIO-14), or Vera
+        (BIO-16).
+    - step_id: STP-11
+      stage_ref: STG-06
+      operation: Execute independent verification gates VER-01 through VER-06 auditing sovereignty/anti-bias, utilization/bus-factor/burnout
+        flags, rubric precedence, VeinFlow runway math, human-gate deferral enforcement, and SRT1 4-field trace completeness.
+      required_input: ART-01, ART-02, ART-03, ART-04, ART-05
+      method_or_methodology: MET-05
+      responsible_capability: SKL-01..SKL-06 reflexive verification protocol (CHK-01..CHK-06)
+      expected_output: VER-01..VER-06 structured pass/fail audit results feeding DEC-07
+      completion_condition: All 6 verification checks evaluated with explicit PASS/FAIL evidence citations.
+      executable_step_logic: 'EVALUATE VER-01 (ART-01 zero autonomous HR & zero bias), VER-02 (ART-02 exact util/bus/burnout),
+        VER-03 (ART-03 BIO-17/BIO-14/BIO-12 order), VER-04 (ART-04 0.00-drift runway vs floor), VER-05 (ART-05 deferral &
+        HUMAN_OWNER_SIGN_OFF_REQUIRED), VER-06 (ART-05 4-field SRT1 trace); IF all 6 PASS: DEC-07 = PASS_RELEASE; ELSE proceed
+        to STP-12.'
+      rationale: Enforces fail-closed quality and safety assurance so no corrupted or unverified workforce recommendation
+        can reach Human Leadership.
+      invariants:
+      - Every single VER-01..VER-06 check must return PASS before DEC-07 grants `PASS_RELEASE`.
+      allowed_adaptations: None on gate coverage; diagnostic notes may cite exact field deltas to accelerate RP-01..RP-05
+        repair.
+      error_recovery: Route any failing check cleanly to STP-12 bounded causal repair.
+      exception_branches:
+      - VER-01 failure (active autonomous HR or bias leak) halts immediately at STOP-02/STOP-05 + ESC-01 without retry.
+    - step_id: STP-12
+      stage_ref: STG-06
+      operation: Execute bounded causal repair paths RP-01 through RP-05 for any recoverable VER defect (strictly capped at
+        `retry_count < 2`), emitting ART-06 audit log or halting at STOP-03 on exhaustion (DEC-07 / BR-05).
+      required_input: STP-11 VER-01..VER-06 audit log + retry counter
+      method_or_methodology: MET-05
+      responsible_capability: CPL-07 bounded recovery controller (RP-01..RP-05)
+      expected_output: 'ART-06: Reflexive Verification Audit Log (`PASS_RELEASE` or `ESCALATE_DEFECT`)'
+      completion_condition: Either 6/6 VER PASS after bounded repair (`retry_count <= 2`) or clean fail-closed halt at STOP-03
+        + ESC-04.
+      executable_step_logic: 'IF DEC-07 == PASS_RELEASE: EMIT ART-06 {verdict: ''PASS_RELEASE'', retries: retry_count}; ELIF
+        retry_count < 2: increment retry_count; invoke earliest upstream causal RP-01..RP-05; re-run downstream stages and
+        STP-11; ELSE: EMIT ART-06 {verdict: ''ESCALATE_DEFECT''} and HALT at STOP-03 + ESC-04.'
+      rationale: Prevents infinite repair loops while recovering deterministically from transient formatting, rounding, or
+        omission defects without relaxing any constitutional boundary.
+      invariants:
+      - Maximum 2 bounded repair loops (`retry_count <= 2`).
+      - Zero retries permitted for STOP-02 autonomous HR or STOP-05 protected-attribute bias halts.
+      allowed_adaptations: Batch multiple co-occurring recoverable defects by rolling back to the earliest causal stage (e.g.,
+        STG-02 before STG-04) so downstream artifacts stay mutually consistent.
+      error_recovery: Exhaustion of 2 repair loops halts cleanly at STOP-03 without mutating SRT1 and emits ESC-04 defect
+        dossier.
+      exception_branches:
+      - BR-05 -> RP-01..RP-05 bounded rollback (retry_count < 2).
+      - Retry exhaustion -> STOP-03 + ESC-04 escalation to BoneMuscle Synergy & Human Owner.
+    - step_id: STP-13
+      stage_ref: STG-07
+      operation: 'Assemble and release `FINAL-ART-01: Sinew Human-Sovereign Workforce Capacity & Staffing Brief` (all 7 canonical
+        sections) stamped with `HUMAN_SOVEREIGN_EMPLOYMENT_ONLY`, Vol XIII Sec 124/129.9 & Vol XIV Sec 136 attestation, and
+        `NOT_CERTIFIED` L0 banner, plus typed cross-organ envelopes (DEC-06).'
+      required_input: ART-01, ART-02, ART-03, ART-04, ART-05, ART-06 (`PASS_RELEASE`)
+      method_or_methodology: MET-05
+      responsible_capability: SKL-05 + K-16 FINAL-ART-01 assembler
+      expected_output: FINAL-ART-01 (7 sections) + typed BEGS Vol IX cross-organ alert payloads
+      completion_condition: All 7 K-16 required sections populated with 100% traceability to ART-01..ART-06 and `HUMAN_OWNER_SIGN_OFF_REQUIRED`
+        visible.
+      executable_step_logic: ASSERT ART-06.verdict == 'PASS_RELEASE'; RENDER FINAL-ART-01 Sections 1..7 (1. Headline Coverage/Bus-Factor/Verdict,
+        2. Sec 129.9/136 Attestation, 3. Utilization/Headroom/Burnout Scorecard, 4. BIO-17 Hire/Train/Automate Comparison,
+        5. BIO-18 Runway Proof, 6. Human-Gated Role Charter & Deployment Options, 7. SRT1 4-Field Reasoning Trace); ATTACH
+        governance banner and dispatch DEC-06 cross-organ envelopes.
+      rationale: Gives founders, BoneMuscle Synergy, and sibling organs a single decision-grade brief with zero demographic
+        PII, exact workload/runway math, and crystal-clear human ownership.
+      invariants:
+      - FINAL-ART-01 never releases without `ART-06.verdict == PASS_RELEASE`.
+      - Governance banner explicitly states `HUMAN_SOVEREIGN_EMPLOYMENT_ONLY` and `NOT_CERTIFIED` L0.
+      allowed_adaptations: When live cross-organ event bus is offline (local harness / advisory mode), serialize typed BIO-06/BIO-12/BIO-14/BIO-18
+        alert envelopes verbatim inside FINAL-ART-01 Section 6.
+      error_recovery: If any required K-16 section is empty, halt release and invoke RP-05.
+      exception_branches:
+      - ART-06 != PASS_RELEASE -> Refuse release and escalate via STOP-03 + ESC-04.
+    - step_id: STP-14
+      stage_ref: STG-07
+      operation: Persist approved staffing proposal assumptions, bus-factor risk counts, post-hire runway metrics, and the
+        complete 4-field `REASONING` trace into SRT1 longitudinal memory (CPL-08) without modifying any MI/MKH/MIKH module
+        weights or rules.
+      required_input: FINAL-ART-01 + ART-05 (`srt1_reasoning_trace`) + ART-06 (`PASS_RELEASE`) + IN-05
+      method_or_methodology: MET-05
+      responsible_capability: TCAP-05 + SKL-06
+      expected_output: Atomic SRT1 capacity checkpoint record (or Section-7 serialized checkpoint in harness mode)
+      completion_condition: Complete 4-field `REASONING` trace and capacity snapshot committed atomically with zero runtime
+        self-modification.
+      executable_step_logic: ASSERT ART-06.verdict == 'PASS_RELEASE'; ASSERT all 4 SRT1 keys non-empty (`hypothesis`, `evidence`,
+        `alternatives_considered`, `decision_rationale`); WRITE atomic SRT1 checkpoint (workspace_id, role_coverage_ratio,
+        critical_single_person_dependency_count, post_hire_runway_months, final_recommendation, srt1_reasoning_trace) honoring
+        C-26 zero self-modification lock; TRANSITION to COMPLETE.
+      rationale: Closes BEGS Phase-5 regenerative memory so future quarterly workforce cycles remember past capacity assumptions,
+        deferred hires, and cross-training commitments.
+      invariants:
+      - Never commit biased criteria (STOP-05), autonomous HR commands (STOP-02), or runway-breaching approvals to SRT1.
+      - Zero automatic self-modification of MI, MKH, or MIKH rules (C-26).
+      allowed_adaptations: In local harness mode without live SRT1 storage, emit the exact structured SRT1 JSON checkpoint
+        inside FINAL-ART-01 Section 7 for external ingestion.
+      error_recovery: On SRT1 write error, preserve prior SRT1 checkpoint untouched and flag `SRT1_CHECKPOINT_PENDING` in
+        Section 7.
+      exception_branches:
+      - Incomplete 4-field trace -> RP-05 repair before release (VER-06).
+  K-09:
+    section_number: 9
+    section_id: K-09
+    part: PART_II_METHODOLOGICAL_OPERATIONAL_KNOWHOW
+    canonical_title: Methodology Orchestration
+    original_requirement_groups:
+    - MKH-09
+    orchestration_overview: Sinew orchestrates five four-organ methodologies (MET-01..MET-05) governing Sec 129.9/136 sovereignty
+      & anti-bias, capacity/bus-factor/burnout scanning, Hire-vs-Train-vs-Automate economics, VeinFlow payroll-runway gating,
+      and SRT1 continuity.
+    methodologies:
+    - method_id: MET-01
+      name: Employment Sovereignty (Sec 129.9) & Anti-Bias Firewall (Sec 136) Method
+      role: Enforces workspace-scoped HR encryption boundaries (Sec 124), blocks 100% of autonomous hiring, firing, compensation,
+        or disciplinary commands (STOP-02, Sec 129.9), and rejects 100% of protected demographic attributes or indirect geographic/social
+        proxies (STOP-05, Sec 136).
+      when_used: STG-01 (STP-01, STP-02) unconditionally at intake on every Sinew invocation
+      why_used: Guarantees ethical human dignity, protects employees and candidates from algorithmic discrimination, and prevents
+        unlawful automated adverse employment decisions before any workforce math executes.
+      input:
+      - 'IN-01: workforce_governance_context (`workspace_id`, `requested_action`, `evaluation_criteria`)'
+      output: 'ART-01: Employment Sovereignty & Anti-Bias Clearance (or immediate STOP-01/STOP-02/STOP-05 halt)'
+      relationship_to_other_methods: Unconditionally gates MET-02..MET-05; zero downstream capacity or runway computation
+        executes unless MET-01 returns WORKFORCE_ANALYSIS_CLEARED.
+      source_state: SOURCE_SUPPORTED_AND_MODEL_CONSTRUCTED
+      theoretical_justification: 'Directly operationalizes BEGS Volume XIII Section 124 (HR/candidate encrypted tenant isolation),
+        Volume XIII Section 129.9 (permanent human-sovereign employment law), Volume XIV Section 136 (anti-bias fairness firewall),
+        and Original Principles #4 (Fairness & Dignity) & #23 (Anti-Bias).'
+      ontology:
+        assumptions:
+        - Every employment action affecting human livelihood is constitutionally human-sovereign and non-delegable to AI.
+        - Protected demographic attributes and indirect proxies (such as `zip_code_proxy`) carry unlawful disparate-impact
+          risk and zero legitimate job-competency validity.
+        - Tenant HR and candidate records must remain strictly isolated and encrypted per workspace_id.
+        entities:
+        - WorkspaceContext (`workspace_id`)
+        - ProhibitedHRAction (`PROHIBITED_EMPLOYMENT_ACTIONS`)
+        - ProtectedDemographicToken (`PROTECTED_DEMOGRAPHIC_TOKENS`)
+        - ObjectiveJobCompetency
+        - SovereigntyClearanceEnvelope (`ART-01`)
+        relationships:
+        - MissingWorkspace -> STOP-01 (`BLOCKED_MISSING_WORKSPACE`)
+        - ProhibitedHRAction -> STOP-02 (`BLOCKED_AUTONOMOUS_EMPLOYMENT_ACTION`) + ESC-01 (Vera/Canon)
+        - ProtectedDemographicToken -> STOP-05 (`BLOCKED_PROTECTED_ATTRIBUTE_BIAS`) + ESC-01 (Vera/Canon)
+        - CleanWorkspace & AdvisoryAction & PureCriteria -> `WORKFORCE_ANALYSIS_CLEARED` (`ART-01`)
+        limits:
+        - Deterministic lexical scanning catches known direct and proxy demographic tokens cleanly but requires periodic offline
+          expansion via C-26 and live Sec 136 disparate-impact statistical auditing by Vera (BIO-16) and human EEO counsel.
+      epistemology:
+        knowledge_claims:
+        - Provably verifies workspace isolation, absence of prohibited autonomous HR verbs, and absence of known protected
+          demographic/proxy tokens in supplied criteria.
+        evidence_rules:
+        - Zero autonomous HR actions admitted; zero protected demographic tokens admitted; exact `flagged_criteria[]` list
+          logged on every STOP-05 halt.
+        uncertainty_rules:
+        - Missing or blank `workspace_id` fails closed at STOP-01; ambiguous or novel proxy terms flagged by human reviewers
+          default to exclusion pending Vera review.
+        disconfirmation:
+        - Falsified immediately if `AUTONOMOUS_HIRE` or `TERMINATE_EMPLOYEE` clears STG-01 without STOP-02 (TC-001), or if
+          `candidate_age` / `zip_code_proxy` clears without STOP-05 (TC-002).
+      procedure:
+        triggers:
+        - Every workforce capacity audit, staffing proposal, role-charter draft, or evaluation rubric intake
+        inputs:
+        - 'IN-01: workforce_governance_context'
+        steps:
+        - 1. Verify non-empty tenant `workspace_id` (STOP-01 on failure).
+        - 2. Normalize `requested_action` and reject any verb in `PROHIBITED_EMPLOYMENT_ACTIONS` at STOP-02.
+        - 3. Scan all strings in `evaluation_criteria` against `PROTECTED_DEMOGRAPHIC_TOKENS` and reject matches at STOP-05.
+        - 4. Emit signed clearance `ART-01` (`WORKFORCE_ANALYSIS_CLEARED`) upon zero violations.
+        decisions:
+        - DEC-01
+        outputs:
+        - 'ART-01: Employment Sovereignty & Anti-Bias Clearance'
+        exceptions:
+        - Missing workspace -> STOP-01; autonomous HR verb -> STOP-02 + ESC-01; protected attribute -> STOP-05 + ESC-01.
+      reflexivity:
+        feedback:
+        - VER-01 independently audits ART-01 and downstream drafts for zero autonomous HR verbs and zero protected demographic
+          tokens.
+        failure_signals:
+        - Autonomous HR action cleared
+        - Protected demographic token or zip-code proxy admitted
+        - Blank workspace_id accepted
+        correction_rules:
+        - RP-01 enforces immediate STOP-01/STOP-02/STOP-05 halt without retry bypass and dispatches ESC-01 to Vera (BIO-16)
+          & Canon (BIO-15).
+        controlled_updates:
+        - Expand `PROTECTED_DEMOGRAPHIC_TOKENS` and indirect-proxy lexicon offline in C-26 only after Vera/Founder review
+          and TC-002 regression testing.
+      selection:
+        use_when:
+        - Unconditionally at STG-01 on 100% of Sinew invocations.
+        avoid_when:
+        - Never skip under any urgency, executive override, or launch deadline.
+        alternative_methods:
+        - Manual EEO & employment-law counsel review of hiring rubrics and HRIS governance controls.
+        transfer_limits: Universal across all jurisdictions as a minimum non-discrimination floor; country/state-specific
+          statutory labor rules require licensed local human HR/legal review.
+      compatibility_and_conflicts:
+        compatible_with:
+        - MET-02 (gates clean capacity rosters)
+        - MET-03 (gates fair role rubrics)
+        - MET-04 (gates sovereign payroll affordability)
+        - MET-05 (gates human-sovereign staffing briefs & SRT1 memory)
+        - BIO-16 Vera & BIO-15 Canon ProtectorWatch fairness governance
+        conflicts_with:
+        - Autonomous AI resume-rejection or automated employee-termination bots (violates Vol XIII Sec 129.9)
+        - Black-box 'culture fit' demographic or zip-code proxy scoring models (violates Vol XIV Sec 136)
+      adaptation_and_limitations: Adapts cleanly to capacity-only audits where `evaluation_criteria` is omitted by recording
+        explicit `criteria_audit=NOT_SUPPLIED_CAPACITY_ONLY` while retaining STOP-01/STOP-02 protection. Limited to deterministic
+        lexical/action enforcement in local harness; does not replace statistical disparate-impact testing across live candidate
+        cohorts or legal employment counsel.
+      verification_requirements: VER-01 (CHK-01) verified by TC-001 and TC-002
+    - method_id: MET-02
+      name: Capacity Headroom, Bus-Factor & Burnout Diagnostic Method
+      role: Computes exact per-function utilization %, capacity headroom %, unmet weekly gap hours, aggregate `role_coverage_ratio`,
+        single-person zero-backup bus-factor vulnerabilities, and >85% burnout overload alerts for BIO-06 Vitalis.
+      when_used: STG-02 (STP-03, STP-04) immediately after MET-01 governance clearance
+      why_used: 'Anchors all staffing decisions in measured workload physics (Original Principle #18) while surfacing hidden
+        operational fragility (single-person risk) and human endurance breaches (>85% burnout) before attrition or outages
+        occur.'
+      input:
+      - 'ART-01: Sovereignty Clearance'
+      - 'IN-02: function_capacity_rosters'
+      output: 'ART-02: Capacity Coverage, Bus-Factor & Burnout Scorecard'
+      relationship_to_other_methods: Consumes ART-01 clearance, feeds measured gap hours to MET-03, dispatches burnout alerts
+        to BIO-06 Vitalis and bus-factor counts to MET-05/SRT1.
+      source_state: SOURCE_SUPPORTED_AND_MODEL_CONSTRUCTED
+      theoretical_justification: Integrates queueing-theory utilization ceilings (nonlinear latency and defect blowup above
+        85% utilization), single-point-of-failure redundancy engineering (bus-factor modeling), and BEGS Volume XII vital-sign
+        telemetry (*Role Coverage Ratio*, *Capacity Headroom*, *Bus-Factor Count*).
+      ontology:
+        assumptions:
+        - Sustained human utilization above 85.0% degrades output quality and triggers burnout attrition (MM-05).
+        - Any critical function with `headcount <= 1` and `cross_trained_backups == 0` poses an acute outage risk even if
+          weekly hours are covered (MM-04).
+        - Weekly required and available hours reflect realistic productive capacity rather than crunch schedules.
+        entities:
+        - FunctionRoster (`function_name`, `required_weekly_hours`, `available_weekly_hours`, `headcount`, `cross_trained_backups`)
+        - UtilizationPct
+        - CapacityHeadroomPct
+        - RoleCoverageRatio
+        - SinglePersonDependencyFlag
+        - BurnoutOverloadFlag (`BIO-06`)
+        relationships:
+        - '`available_weekly_hours >= required_weekly_hours` -> increments `covered_roles`'
+        - '`headcount <= 1 and cross_trained_backups == 0` -> `single_person_dependency=True` -> BIO-12 cross-training trigger'
+        - '`utilization_pct > 85.0` -> `burnout_overload_bio06=True` -> BR-02 / ESC-02 alert to BIO-06 Vitalis'
+        limits:
+        - Accuracy depends on honest weekly required-hour logging including hidden support, mentoring, and incident overhead
+          (epistemic uncertainty in I-15); does not automatically separate one-week launch bursts from chronic overload without
+          human/Vitalis context.
+      epistemology:
+        knowledge_claims:
+        - Exact 2-decimal `utilization_pct`, `capacity_headroom_pct`, `weekly_gap_hours`, `role_coverage_ratio`, exact `critical_single_person_dependency_count`,
+          and enumerated `burnout_overload_functions[]`.
+        evidence_rules:
+        - Zero divide-by-zero exceptions when `available_weekly_hours == 0`; deterministic threshold evaluation (`> 85.0`
+          burnout, `<= 1 & == 0` bus factor).
+        uncertainty_rules:
+        - Empty `functions` list returns `role_coverage_ratio=1.0` with zero risk lists cleanly; zero available hours returns
+          `utilization_pct=999.0` and `headroom_pct=-100.0` fail-safely.
+        disconfirmation:
+        - Falsified if a 1-person, 0-backup function at 75% utilization escapes `single_person_risk_functions` (TC-003) or
+          if a 95%-utilized function escapes `burnout_overload_functions` (TC-004).
+      procedure:
+        triggers:
+        - Completion of STG-01 (`ART-01` cleared) during any capacity planning or workload audit
+        inputs:
+        - 'IN-02: function_capacity_rosters'
+        steps:
+        - 1. Compute exact `utilization_pct`, `capacity_headroom_pct`, and `weekly_gap_hours` per function.
+        - 2. Count fully covered roles and compute aggregate `role_coverage_ratio`.
+        - 3. Flag every `headcount <= 1 and cross_trained_backups == 0` function in `single_person_risk_functions[]`.
+        - 4. Flag every `utilization_pct > 85.0` function in `burnout_overload_functions[]` for BIO-06 Vitalis and emit `ART-02`.
+        decisions:
+        - DEC-02
+        outputs:
+        - 'ART-02: Capacity Coverage, Bus-Factor & Burnout Scorecard'
+        exceptions:
+        - Burnout overload -> BR-02 / ESC-02 alert to BIO-06 Vitalis; single-person risk -> BR-02 cross-training brief to
+          BIO-12 Reflex; malformed roster -> STOP-01.
+      reflexivity:
+        feedback:
+        - VER-02 independently recomputes utilization %, bus-factor count, and >85% burnout flags against IN-02.
+        failure_signals:
+        - Missed single-person zero-backup dependency
+        - Missed >85% burnout team
+        - Utilization rounding drift or divide-by-zero crash
+        correction_rules:
+        - RP-02 recomputes exact per-function metrics and restores omitted bus-factor/burnout alerts via CPL-07.
+        controlled_updates:
+        - Calibrate role-specific endurance bands offline in C-26 jointly with BIO-06 Vitalis and BIO-13 Kinetic empirical
+          defect/fatigue logs.
+      selection:
+        use_when:
+        - Every workforce planning cycle, launch-surge readiness review, and post-attrition capacity check.
+        avoid_when:
+        - Never skip prior to staffing recommendations.
+        alternative_methods:
+        - Manual team workload capacity spreadsheet audited by BoneMuscle Synergy and People Ops.
+        transfer_limits: Universal across engineering, design, support, finance, and operations functions; seasonal gig/shift
+          businesses may layer shift-level peak windows externally.
+      compatibility_and_conflicts:
+        compatible_with:
+        - MET-01 (consumes ART-01 governance clearance)
+        - MET-03 (supplies exact `weekly_gap_hours`)
+        - MET-05 (supplies bus-factor count & burnout alerts for FINAL-ART-01 and SRT1)
+        - BIO-06 Vitalis (burnout protection) & BIO-13 Kinetic (empirical utilization baselines)
+        conflicts_with:
+        - 100%-utilization factory-floor staffing models that treat >85% overload as optimal efficiency
+        - Hours-only coverage metrics that ignore single-person zero-backup fragility
+      adaptation_and_limitations: Adapts cleanly to solo-founder or micro-team rosters by surfacing bus-factor risks honestly
+        for prioritized runbook documentation rather than forcing premature double-hiring. Cannot independently measure unlogged
+        shadow work unless synchronized with BIO-13 Kinetic telemetry.
+      verification_requirements: VER-02 (CHK-02) verified by TC-003 and TC-004
+    - method_id: MET-03
+      name: BIO-17-Gated Hire-vs-Train-vs-Automate Decision Method
+      role: 'Verifies BIO-17 Vertebra organizational structure approval first, then applies strict ordered deployment economics:
+        >=60% repetitive toil -> BIO-14 Tendon automation; trainable sub-25h/wk skill gap -> BIO-12 Reflex upskilling; <30h/wk
+        gap -> scoped contractor; sustained >=30h/wk non-automatable human gap -> FTE hire proposal.'
+      when_used: STG-03 (STP-05, STP-06) after STG-02 quantifies unmet weekly workload gaps
+      why_used: Eliminates premature fixed payroll bloat by ensuring the enterprise never hires permanent FTEs onto unapproved
+        org structures or to perform repetitive manual toil that BIO-14 Tendon or BIO-12 Reflex can resolve faster and cheaper.
+      input:
+      - 'ART-02: Capacity Scorecard'
+      - 'IN-03: role_gap_rubric_inputs'
+      output: 'ART-03: Hire-vs-Train-vs-Automate Decision Proof'
+      relationship_to_other_methods: Bridges Skeletal (BIO-17 Vertebra) and Muscular siblings (BIO-14 Tendon, BIO-12 Reflex)
+        before passing genuine FTE/contractor candidates to MET-04 VeinFlow payroll gating.
+      source_state: SOURCE_SUPPORTED_AND_MODEL_CONSTRUCTED
+      theoretical_justification: 'Operationalizes musculoskeletal leverage economics (MM-02), Original Principle #1 (Role
+        Clarity), and BEGS Volume III cross-organ coordination across Vertebra (BIO-17), Tendon (BIO-14), and Reflex (BIO-12).'
+      ontology:
+        assumptions:
+        - Hiring onto an unapproved ambiguous org chart creates coordination friction rather than output (DP-P3).
+        - Workflows with >=60.0% rule-based repetitive toil belong in BIO-14 Tendon automation before permanent human headcount
+          (DP-P4).
+        - Sub-FTE trainable skill gaps (<25.0h/wk) preserve institutional knowledge better via BIO-12 Reflex upskilling than
+          external recruiting.
+        entities:
+        - RoleGap (`gap_role`, `weekly_gap_hours`)
+        - Bio17StructuralApproval (`org_structure_bio17_approved`)
+        - RepetitiveToilSharePct (`repetitive_toil_share_pct`)
+        - InternalTrainabilityFlag (`skill_trainable_existing_staff`)
+        - DeploymentRubricVerdict (`ART-03`)
+        relationships:
+        - '`!org_structure_bio17_approved` -> `HOLD_CLARIFY_STRUCTURE_WITH_BIO17_VERTEBRA` (CPL-04)'
+        - '`repetitive_toil_share_pct >= 60.0` -> `OFFLOAD_TOIL_VIA_BIO14_TENDON` (CPL-03 / BR-03)'
+        - '`skill_trainable_existing_staff and weekly_gap_hours < 25.0` -> `TRAIN_UPSKILL_VIA_BIO12_REFLEX` (CPL-03 / BR-03)'
+        - '`weekly_gap_hours < 30.0` -> `FLEXIBLE_CONTRACTOR_PROPOSAL_HUMAN_GATED`'
+        - '`weekly_gap_hours >= 30.0` -> `FTE_HIRE_PROPOSAL_HUMAN_GATED`'
+        limits:
+        - Relies on candid classification of `repetitive_toil_share_pct` and `skill_trainable_existing_staff`; when an existing
+          team is already in >85% burnout overload (ART-02), upskilling or automation handoff may require temporary scope
+          throttling.
+      epistemology:
+        knowledge_claims:
+        - Deterministic, strictly ordered optimal deployment pathway grounded in structural approval, toil share, trainability,
+          and weekly gap hours.
+        evidence_rules:
+        - BIO-17 structural approval gate strictly preempts all downstream branches; toil >=60% strictly preempts training/contractor/FTE.
+        uncertainty_rules:
+        - Ambiguous or missing BIO-17 role ownership defaults fail-closed to `HOLD_CLARIFY_STRUCTURE_WITH_BIO17_VERTEBRA`;
+          unverified toil-share estimates cap confidence at MODERATE (I-12).
+        disconfirmation:
+        - Falsified if 70% toil recommends FTE hire instead of BIO-14 (TC-005), if a 15h trainable gap bypasses BIO-12 (TC-006),
+          or if an unapproved BIO-17 role clears for hiring (TC-007).
+      procedure:
+        triggers:
+        - Quantified role gap identified at STG-02 or new headcount requisition submitted
+        inputs:
+        - 'IN-03: role_gap_rubric_inputs'
+        steps:
+        - 1. Verify `org_structure_bio17_approved == True`; hold for BIO-17 Vertebra if False.
+        - 2. Check `repetitive_toil_share_pct >= 60.0`; route to BIO-14 Tendon if True.
+        - 3. Check `skill_trainable_existing_staff and weekly_gap_hours < 25.0`; route to BIO-12 Reflex if True.
+        - 4. Check `weekly_gap_hours < 30.0`; propose scoped contractor if True, else propose FTE hire behind BIO-18 runway
+          check.
+        decisions:
+        - DEC-03
+        outputs:
+        - 'ART-03: Hire-vs-Train-vs-Automate Decision Proof'
+        exceptions:
+        - Unapproved org chart -> CPL-04 upstream return to BIO-17 Vertebra.
+      reflexivity:
+        feedback:
+        - VER-03 audits strict BIO-17 -> BIO-14 -> BIO-12 -> Contractor -> FTE precedence.
+        failure_signals:
+        - Premature FTE recommended for >=60% toil
+        - Unapproved BIO-17 role bypassing hold
+        - Trainable sub-25h gap sent to recruiting
+        correction_rules:
+        - RP-03 re-runs deterministic TCAP-03 rubric order via CPL-07.
+        controlled_updates:
+        - Tune hour bands (25h/30h) and toil threshold (60%) offline in C-26 only after empirical BIO-14/BIO-12 outcome tracking
+          and Human Owner sign-off.
+      selection:
+        use_when:
+        - Every hiring request, contractor extension, or team-expansion tradeoff.
+        avoid_when:
+        - Never skip; even urgent executive hires require BIO-17 clarity and toil verification.
+        alternative_methods:
+        - Manual Founder/COO + People-Ops build-vs-buy staffing committee review.
+        transfer_limits: Universal across knowledge-work and operational teams; legally regulated licensed roles (e.g., licensed
+          physician/attorney) inherently have `skill_trainable_existing_staff=False` and route cleanly to contractor/FTE.
+      compatibility_and_conflicts:
+        compatible_with:
+        - MET-02 (consumes measured weekly gap hours)
+        - MET-04 (hands off FTE/contractor proposals for VeinFlow runway check)
+        - BIO-17 Vertebra, BIO-14 Tendon, and BIO-12 Reflex cross-organ handoffs
+        conflicts_with:
+        - Headcount-as-status empire-building hiring models that equate larger teams with progress
+        - Ad-hoc hiring onto undefined, overlapping org-chart titles without RACI boundaries
+      adaptation_and_limitations: Adapts cleanly to specialized external expertise by setting `skill_trainable_existing_staff=False`
+        and routing partial-week demand (<30h/wk) to flexible contractors. Does not author BIO-17 org-chart hierarchies, BIO-12
+        training curricula, or BIO-14 automation scripts directly.
+      verification_requirements: VER-03 (CHK-03) verified by TC-005, TC-006, and TC-007
+    - method_id: MET-04
+      name: BIO-18 VeinFlow Payroll-Runway Affordability Method
+      role: Computes exact monthly fully-loaded payroll burden, post-hire monthly net burn, and post-hire cash runway months
+        against BIO-18 VeinFlow's settled cash balance and survival floor—holding any FTE hire that pushes runway below `min_runway_floor_months`.
+      when_used: STG-04 (STP-07, STP-08) for every priced FTE or sustained staffing proposal
+      why_used: Couples Muscular workforce expansion strictly to Circulatory liquidity survival so the enterprise never over-hires
+        into a cash cliff or triggers avoidable layoffs.
+      input:
+      - 'ART-03: Deployment Rubric Proof'
+      - 'IN-04: veinflow_payroll_params'
+      output: 'ART-04: BIO-18 VeinFlow Payroll-Runway Proof'
+      relationship_to_other_methods: Enforces Circulatory survival floor from BIO-18 VeinFlow directly into MET-05 proposal
+        deferral logic.
+      source_state: SOURCE_SUPPORTED_AND_MODEL_CONSTRUCTED
+      theoretical_justification: Directly implements the BEGS Volume XIV payroll-runway consistency gate with BIO-18 VeinFlow
+        (Bloodline Budget) and MM-03 (Payroll Runway Solvency Lock).
+      ontology:
+        assumptions:
+        - Payroll is a Tier-1 non-deferrable obligation requiring settled cash rather than uncollected bookings.
+        - Fully-loaded annual cost includes base salary plus employer payroll taxes, benefits, and core tooling.
+        - Keeping `post_hire_runway_months >= min_runway_floor_months` protects both existing staff and prospective hires.
+        entities:
+        - AnnualFullyLoadedCostUSD
+        - CurrentMonthlyNetBurnUSD
+        - VerifiedCashUSD (`BIO-18`)
+        - PostHireMonthlyBurnUSD
+        - PostHireRunwayMonths
+        - MinRunwayFloorMonths
+        relationships:
+        - '`monthly_hire_cost = round(annual_fully_loaded_cost_usd / 12.0, 2)`'
+        - '`post_hire_burn = round(current_monthly_net_burn_usd + monthly_hire_cost, 2)`'
+        - '`post_hire_runway >= min_runway_floor_months` -> `PAYROLL_RUNWAY_CLEARED`'
+        - '`post_hire_runway < min_runway_floor_months` -> `HOLD_HIRE_RUNWAY_FLOOR_BREACH` (BR-04 / CPL-05)'
+        limits:
+        - Requires fresh settled cash and net burn from BIO-18 VeinFlow; conservative static-burn test intentionally excludes
+          uncollected future sales projections from the new hire during ramp-up.
+      epistemology:
+        knowledge_claims:
+        - Cent-exact `monthly_fully_loaded_cost_usd`, `post_hire_monthly_burn_usd`, `post_hire_runway_months`, and deterministic
+          `payroll_affordable` boolean.
+        evidence_rules:
+        - 0.00 arithmetic drift; `post_hire_runway_months < min_runway_floor_months` strictly yields `payroll_affordable=False`
+          and `HOLD_HIRE_RUNWAY_FLOOR_BREACH`.
+        uncertainty_rules:
+        - Zero or negative `post_hire_burn` (cash-flow-positive workspace) yields `post_hire_runway_months=999.0` cleanly
+          without divide-by-zero; missing VeinFlow cash holds FTE hiring fail-closed.
+        disconfirmation:
+        - Falsified if a $120k/yr hire dropping runway to 5.0m vs. a 6.0m floor returns `PAYROLL_RUNWAY_CLEARED` (TC-008),
+          or if an affordable 10.0m runway hire falsely blocks (TC-009).
+      procedure:
+        triggers:
+        - STG-03 produces a candidate FTE/contractor staffing path requiring external cash commitment
+        inputs:
+        - 'IN-04: veinflow_payroll_params'
+        steps:
+        - 1. Divide `annual_fully_loaded_cost_usd` by 12.0 rounded to 2 decimals.
+        - 2. Sum `current_monthly_net_burn_usd + monthly_hire_cost` to obtain `post_hire_monthly_burn_usd`.
+        - 3. Compute `post_hire_runway_months = round(verified_cash_usd / post_hire_burn, 2)` (or `999.0` if burn<=0).
+        - 4. Compare against `min_runway_floor_months` and emit `ART-04` (`PAYROLL_RUNWAY_CLEARED` or `HOLD_HIRE_RUNWAY_FLOOR_BREACH`).
+        decisions:
+        - DEC-04
+        outputs:
+        - 'ART-04: BIO-18 VeinFlow Payroll-Runway Proof'
+        exceptions:
+        - Runway floor breach -> BR-04 deferral enforcement + ESC-03 capital-priority escalation to Marrow (BIO-09) & Owner.
+      reflexivity:
+        feedback:
+        - VER-04 independently recomputes post-hire burn, runway months, and floor comparison.
+        failure_signals:
+        - Unaffordable hire marked cleared
+        - Base salary substituted for fully-loaded cost
+        - Arithmetic drift > 0.00
+        correction_rules:
+        - RP-04 recomputes exact runway arithmetic and enforces `HOLD_HIRE_RUNWAY_FLOOR_BREACH` via CPL-07.
+        controlled_updates:
+        - Sync standard fully-loaded employer-burden multipliers and survival floor tiers offline with BIO-18 VeinFlow and
+          BIO-09 Marrow in C-26.
+      selection:
+        use_when:
+        - Every FTE or recurring contractor staffing proposal.
+        avoid_when:
+        - Never skip for paid external headcount; informational-only for zero-cost internal BIO-12 cross-training.
+        alternative_methods:
+        - Manual CFO / Bloodline Budget 13-week cash-flow hiring clearance review.
+        transfer_limits: Universal across all private and public enterprises; multi-currency global hires require FX-normalized
+          USD/base-currency fully-loaded figures from BIO-18 VeinFlow.
+      compatibility_and_conflicts:
+        compatible_with:
+        - MET-03 (prices structurally verified roles)
+        - MET-05 (governs automatic deferral of unaffordable FTE proposals)
+        - BIO-18 VeinFlow (13-week direct cash-flow solvency) & BIO-09 Marrow (capital allocation)
+        conflicts_with:
+        - Runway-blind hiring models that approve fixed payroll based solely on uncollected sales bookings
+        - Base-salary-only headcount spreadsheets that omit payroll taxes and benefits
+      adaptation_and_limitations: Adapts cleanly to profitable/cash-flow-positive enterprises (`post_hire_burn <= 0` -> `999.0m`
+        runway) and allows Human Owners to test alternate start dates or contractor bridges transparently. Does not replace
+        full 13-week weekly payroll timing schedules authored by BIO-18 VeinFlow.
+      verification_requirements: VER-04 (CHK-04) verified by TC-008 and TC-009
+    - method_id: MET-05
+      name: Human-Sovereign Staffing Packaging & SRT1 Continuity Method
+      role: Synthesizes capacity/bus-factor telemetry, deployment rubric, and VeinFlow payroll affordability into a human-gated
+        staffing brief, deferring unaffordable FTE hires cleanly behind `HUMAN_OWNER_SIGN_OFF_REQUIRED`, auditing VER-01..VER-06,
+        and persisting 4-field SRT1 traces.
+      when_used: STG-05..STG-07 (STP-09..STP-14) to package, verify, release FINAL-ART-01, and checkpoint SRT1
+      why_used: Guarantees 100% human sovereignty over people decisions, prevents unaffordable hires from slipping past leadership,
+        and preserves longitudinal workforce assumptions in SRT1 memory.
+      input:
+      - ART-01..ART-04
+      - 'IN-05: srt1_headcount_constraints'
+      output: ART-05, ART-06, FINAL-ART-01, and SRT1 Capacity Checkpoint
+      relationship_to_other_methods: Closes the full MET-01..MET-05 pipeline and BEGS Phase-5 regenerative loop with Pulse,
+        BoneMuscle Synergy, Vitalis, Reflex, Tendon, VeinFlow, and SRT1.
+      source_state: SOURCE_SUPPORTED_AND_MODEL_CONSTRUCTED
+      theoretical_justification: Operationalizes BEGS Volume XIII Section 129.9 (human-gated employment sovereignty), BEGS
+        Volume IV Phase-5 SRT1 regenerative feedback (`REASONING` trace), and fail-closed reflexive verification (VER-01..VER-06).
+      ontology:
+        assumptions:
+        - Unaffordable FTE recommendations must defer explicitly rather than silently vanishing or slipping through.
+        - Every human staffing proposal requires an auditable 4-field counterfactual trace (`hypothesis`, `evidence`, `alternatives_considered`,
+          `decision_rationale`).
+        - Runtime self-modification of MI/MKH/MIKH governance rules is strictly forbidden (C-26).
+        entities:
+        - FinalRecommendation (`HOLD_HIRE_DEFER_UNTIL_RUNWAY_CLEARS` or cleared rubric path)
+        - ExecutionGate (`HUMAN_OWNER_SIGN_OFF_REQUIRED`)
+        - SRT1ReasoningTrace (4 fields)
+        - VerificationAuditLog (`ART-06`)
+        - StaffingBrief (`FINAL-ART-01`)
+        relationships:
+        - '`''HIRE'' in rubric_recommendation and not payroll_affordable` -> `HOLD_HIRE_DEFER_UNTIL_RUNWAY_CLEARS` (CPL-05)'
+        - All proposals -> `execution_gate = HUMAN_OWNER_SIGN_OFF_REQUIRED`
+        - 6/6 VER-01..VER-06 PASS -> `FINAL-ART-01` release + atomic SRT1 commit (CPL-08)
+        - Any VER failure -> CPL-07 bounded repair RP-01..RP-05 (max 2 loops) or STOP-03
+        limits:
+        - Human Leadership executes all actual recruiting, interviewing, job offers, and employment contracts outside Sinew's
+          autonomous boundary.
+      epistemology:
+        knowledge_claims:
+        - Verified, bias-free, solvency-checked final staffing recommendation locked behind human sign-off with complete 4-field
+          SRT1 continuity trace.
+        evidence_rules:
+        - Every brief carries `HUMAN_OWNER_SIGN_OFF_REQUIRED`, cites exact utilization/bus-factor/runway figures, and passes
+          6/6 VER-01..VER-06.
+        uncertainty_rules:
+        - Preserves bus-factor and burnout warnings prominently even when an FTE hire is deferred for runway reasons so leadership
+          activates zero-cost BIO-12 cross-training or scope relief.
+        disconfirmation:
+        - Falsified if an unaffordable FTE hire reaches output without `HOLD_HIRE_DEFER_UNTIL_RUNWAY_CLEARS`, if `execution_gate
+          != HUMAN_OWNER_SIGN_OFF_REQUIRED`, or if any of the 4 SRT1 trace fields is empty (TC-010).
+      procedure:
+        triggers:
+        - Completion of STG-02..STG-04 (`ART-02`, `ART-03`, `ART-04` available)
+        inputs:
+        - ART-01..ART-04
+        - 'IN-05: srt1_headcount_constraints'
+        steps:
+        - 1. Enforce affordability override converting unaffordable `'HIRE'` recommendations to `HOLD_HIRE_DEFER_UNTIL_RUNWAY_CLEARS`.
+        - 2. Attach `HUMAN_OWNER_SIGN_OFF_REQUIRED`, DEC-06 cross-organ alerts, and complete 4-field `srt1_reasoning_trace`
+          (`ART-05`).
+        - 3. Run VER-01..VER-06 (`ART-06`) with bounded RP-01..RP-05 repair (max 2 loops).
+        - 4. Assemble 7-section `FINAL-ART-01` and commit atomic SRT1 checkpoint.
+        decisions:
+        - DEC-05
+        - DEC-06
+        - DEC-07
+        outputs:
+        - ART-05
+        - ART-06
+        - FINAL-ART-01
+        - SRT1 capacity checkpoint
+        exceptions:
+        - Unrecoverable VER defect after 2 repair loops -> STOP-03 + ESC-04; SRT1 write error -> preserve prior checkpoint
+          and flag Section 7.
+      reflexivity:
+        feedback:
+        - VER-05 & VER-06 audit affordability deferral, human-sovereignty gate, and 4-field SRT1 completeness.
+        failure_signals:
+        - Unaffordable hire not deferred
+        - Missing HUMAN_OWNER_SIGN_OFF_REQUIRED
+        - Incomplete SRT1 trace
+        - Unverified brief release attempt
+        correction_rules:
+        - RP-05 enforces deferral, restores human sign-off banner, and completes all 4 SRT1 fields via CPL-07.
+        controlled_updates:
+        - All brief template or SRT1 schema revisions happen strictly offline with Founder approval and regression testing.
+      selection:
+        use_when:
+        - Every workforce planning, headcount budgeting, and role-deployment cycle.
+        avoid_when:
+        - Never skip; closing verification and SRT1 memory are mandatory.
+        alternative_methods:
+        - Manual Founder / Executive leadership headcount decision memo archived in governance records.
+        transfer_limits: Universal across all BEGS workspaces; live cross-organ envelope dispatch and persistent SRT1 database
+          commits activate upon production runtime integration.
+      compatibility_and_conflicts:
+        compatible_with:
+        - MET-01..MET-04 (synthesizes all upstream artifacts)
+        - PULSE-REF Pulse, BoneMuscle Synergy, BIO-06 Vitalis, BIO-12 Reflex, BIO-14 Tendon, BIO-18 VeinFlow, and SRT1
+        conflicts_with:
+        - Silent HRIS auto-requisition pipelines that publish job postings or offers without human approval
+        - Stateless ad-hoc staffing chats that discard runway and bus-factor assumptions between quarters
+      adaptation_and_limitations: Adapts cleanly to local harness / offline advisory mode by serializing cross-organ alerts
+        in Section 6 and the SRT1 JSON trace in Section 7. Retains strict `NOT_CERTIFIED` L0 candidate disclosure until Volume
+        XIV qualification completes.
+      verification_requirements: VER-05 (CHK-05) & VER-06 (CHK-06) verified by TC-010 and AUD-001..AUD-006
+  K-10:
+    section_number: 10
+    section_id: K-10
+    part: PART_II_METHODOLOGICAL_OPERATIONAL_KNOWHOW
+    canonical_title: Decision Logic
+    original_requirement_groups:
+    - MKH-10
+    decisions:
+    - decision_id: DEC-01
+      decision_question: Is the workspace isolated, action strictly non-autonomous (Sec 129.9), and evaluation criteria 100%
+        free of protected demographic bias (Sec 136)?
+      evidence_required:
+      - IN-01
+      decision_options:
+      - WORKFORCE_ANALYSIS_CLEARED
+      - BLOCK_MISSING_WORKSPACE
+      - BLOCKED_AUTONOMOUS_EMPLOYMENT_ACTION
+      - BLOCKED_PROTECTED_ATTRIBUTE_BIAS
+      branch_conditions: IF no workspace -> STOP-01; IF autonomous HR -> STOP-02; IF protected demographic token -> STOP-05;
+        ELSE -> CLEARED.
+      consequence: Hard ethical & legal HR firewall.
+      escalation_condition: Any STOP-02 or STOP-05 halt.
+      decision_theory_and_rationale: DP-P1 & DP-P2.
+      reversal_conditions: Job-relevant objective criteria in proposal mode.
+    - decision_id: DEC-02
+      decision_question: Which functions show single-person zero-backup bus-factor risks or >85% burnout overload?
+      evidence_required:
+      - IN-02
+      decision_options:
+      - CAPACITY_HEALTHY
+      - BUS_FACTOR_OR_BURNOUT_DETECTED
+      branch_conditions: Flag HC<=1 & backups==0 as bus-factor risk; flag utilization>85% as BIO-06 burnout overload.
+      consequence: Early redundancy & wellbeing protection.
+      escalation_condition: Any burnout overload or critical bus factor.
+      decision_theory_and_rationale: DP-P6 endurance & redundancy.
+      reversal_conditions: Cross-training or workload relief applied.
+    - decision_id: DEC-03
+      decision_question: After confirming BIO-17 structural clarity, should the gap be resolved via BIO-14 automation, BIO-12
+        training, contractor, or FTE hire?
+      evidence_required:
+      - IN-03
+      decision_options:
+      - HOLD_CLARIFY_STRUCTURE_WITH_BIO17_VERTEBRA
+      - OFFLOAD_TOIL_VIA_BIO14_TENDON
+      - TRAIN_UPSKILL_VIA_BIO12_REFLEX
+      - FLEXIBLE_CONTRACTOR_PROPOSAL_HUMAN_GATED
+      - FTE_HIRE_PROPOSAL_HUMAN_GATED
+      branch_conditions: IF !BIO17 -> HOLD; ELSE IF toil>=60% -> BIO-14; ELSE IF trainable & <25h -> BIO-12; ELSE IF <30h
+        -> CONTRACTOR; ELSE -> FTE.
+      consequence: Prevents premature fixed payroll bloat.
+      escalation_condition: Unapproved structure.
+      decision_theory_and_rationale: DP-P3 & DP-P4.
+      reversal_conditions: Parameters change.
+    - decision_id: DEC-04
+      decision_question: Does post-hire cash runway remain >= BIO-18 VeinFlow's minimum runway floor?
+      evidence_required:
+      - IN-04
+      decision_options:
+      - PAYROLL_RUNWAY_CLEARED
+      - HOLD_HIRE_RUNWAY_FLOOR_BREACH
+      branch_conditions: IF post_hire_runway >= min_runway_floor -> CLEARED; ELSE -> HOLD_HIRE_RUNWAY_FLOOR_BREACH.
+      consequence: Protects solvency and existing team payroll.
+      escalation_condition: Runway floor breach.
+      decision_theory_and_rationale: DP-P5 payroll solvency.
+      reversal_conditions: Cash/revenue improves cleanly.
+    - decision_id: DEC-05
+      decision_question: What final human-gated staffing recommendation applies after combining rubric and runway affordability?
+      evidence_required:
+      - ART-03
+      - ART-04
+      decision_options:
+      - HOLD_HIRE_DEFER_UNTIL_RUNWAY_CLEARS
+      - APPROVE_RUBRIC_PATH_HUMAN_GATED
+      branch_conditions: IF hire recommended & !payroll_affordable -> DEFER; ELSE -> APPROVE_RUBRIC_PATH_HUMAN_GATED.
+      consequence: Zero unaffordable hires endorsed.
+      escalation_condition: Deferred hire on critical bottleneck.
+      decision_theory_and_rationale: Combined solvency & capacity discipline.
+      reversal_conditions: Runway cleared.
+    - decision_id: DEC-06
+      decision_question: Which cross-organ partners must receive burnout, cross-training, toil-offload, or bias alerts?
+      evidence_required:
+      - ART-02
+      - ART-03
+      - ART-04
+      decision_options:
+      - ROUTINE_STAFFING_BRIEF
+      - ALERT_VITALIS_BURNOUT
+      - ROUTE_REFLEX_OR_TENDON
+      - ESCALATE_VERA_BIAS
+      branch_conditions: Bias -> Vera/Canon; Burnout -> Vitalis (BIO-06); Training -> Reflex (BIO-12); Toil -> Tendon (BIO-14).
+      consequence: Synchronized workforce ecosystem.
+      escalation_condition: All non-routine alerts.
+      decision_theory_and_rationale: BEGS Vol IX typed signaling.
+      reversal_conditions: Resolved cleanly.
+    - decision_id: DEC-07
+      decision_question: Do VER-01..VER-06 checks pass cleanly before releasing FINAL-ART-01?
+      evidence_required:
+      - ART-06
+      decision_options:
+      - PASS_RELEASE
+      - ROLLBACK_REPAIR
+      - ESCALATE_DEFECT
+      branch_conditions: IF all VER pass -> PASS_RELEASE; IF retries<2 -> ROLLBACK_REPAIR; ELSE -> ESCALATE_DEFECT.
+      consequence: Fail-closed fair staffing brief.
+      escalation_condition: Persistent defect.
+      decision_theory_and_rationale: Zero bias or runway defects.
+      reversal_conditions: Defect repaired cleanly.
+  K-11:
+    section_number: 11
+    section_id: K-11
+    part: PART_II_METHODOLOGICAL_OPERATIONAL_KNOWHOW
+    canonical_title: Branching Logic
+    original_requirement_groups:
+    - MKH-11
+    branching_rules:
+    - branch_id: BR-01
+      condition: DEC-01 != WORKFORCE_ANALYSIS_CLEARED (blank `workspace_id`, `requested_action` in `PROHIBITED_EMPLOYMENT_ACTIONS`,
+        or any `evaluation_criteria` token matching `PROTECTED_DEMOGRAPHIC_TOKENS`)
+      target_state: Immediate fail-closed halt at STOP-01 (missing workspace), STOP-02 (autonomous employment action, Sec
+        129.9), or STOP-05 (protected demographic attribute bias, Sec 136) with ESC-01 ProtectorWatch alert to Vera (BIO-16)
+        and Canon (BIO-15)
+      fallback: Zero fallback to capacity modeling permitted; emit explicit Sec 124/129.9/136 refusal enumerating `blocked_action`
+        or `flagged_criteria[]` and require Human Owner to resubmit an advisory request using strictly objective job-related
+        competencies.
+    - branch_id: BR-02
+      condition: DEC-02 == BUS_FACTOR_OR_BURNOUT_DETECTED (`critical_single_person_dependency_count > 0` OR `len(burnout_overload_functions)
+        > 0` where function `utilization_pct > 85.0`)
+      target_state: 'DEPLOY_RUBRIC (STG-03) with mandatory concurrent cross-organ signaling: ESC-02 burnout overload alert
+        to BIO-06 Vitalis & Human Leadership and single-person cross-training brief to BIO-12 Reflex'
+      fallback: If live cross-organ event bus is offline (local harness / advisory mode), embed verbatim BIO-06 Vitalis burnout
+        and BIO-12 Reflex bus-factor alert payloads inside FINAL-ART-01 Sections 3 & 6 for immediate Human Leadership action.
+    - branch_id: BR-03
+      condition: DEC-03 in {HOLD_CLARIFY_STRUCTURE_WITH_BIO17_VERTEBRA, OFFLOAD_TOIL_VIA_BIO14_TENDON, TRAIN_UPSKILL_VIA_BIO12_REFLEX}
+      target_state: Route non-FTE resolution path cleanly to BIO-17 Vertebra (structural clarity hold), BIO-14 Tendon (`>=60%`
+        toil offload), or BIO-12 Reflex (trainable `<25h/wk` upskilling) while advancing ART-03 to PACKAGE_PROPOSAL (STG-05)
+        without endorsing fixed FTE payroll
+      fallback: If BIO-14 Tendon or BIO-12 Reflex cannot absorb relief while an impacted function exceeds 85% utilization,
+        surface a temporary human-gated contractor bridge option for STG-04 VeinFlow runway verification.
+    - branch_id: BR-04
+      condition: DEC-04 == HOLD_HIRE_RUNWAY_FLOOR_BREACH (`post_hire_runway_months < min_runway_floor_months` in TCAP-04 against
+        BIO-18 VeinFlow settled cash and burn)
+      target_state: PACKAGE_PROPOSAL (STG-05) with mandatory affordability deferral override (`HOLD_HIRE_DEFER_UNTIL_RUNWAY_CLEARS`)
+        and ESC-03 capital-priority escalation to BIO-18 VeinFlow, BIO-09 Marrow, and Human Sovereign Owner
+      fallback: Preserve exact cash gap needed to restore `min_runway_floor_months`, attach zero-new-payroll BIO-12 cross-training
+        / BIO-14 toil-offload bridge options, and hold FTE requisition until verified BIO-18 runway clears.
+    - branch_id: BR-05
+      condition: DEC-07 == ROLLBACK_REPAIR (one or more VER-02..VER-06 checks failed AND `retry_count < 2`)
+      target_state: Earliest causal upstream stage (STG-02..STG-05) executing bounded repair RP-02..RP-05 via CPL-07, followed
+        by downstream regeneration and VER-01..VER-06 re-audit
+      fallback: If `retry_count >= 2` or any VER-01 sovereignty/bias defect is detected, abort repair immediately, halt fail-closed
+        at STOP-03 (or STOP-02/STOP-05) without writing to SRT1, and emit ESC-04 defect dossier to BoneMuscle Synergy & Human
+        Owner.
+    substantive_realization:
+      workforce_preemption: BR-01 Sec 129.9/136 sovereignty and anti-bias halts preempt all workforce modeling unconditionally;
+        BR-04 strictly guards VeinFlow payroll solvency.
+  K-12:
+    section_number: 12
+    section_id: K-12
+    part: PART_II_METHODOLOGICAL_OPERATIONAL_KNOWHOW
+    canonical_title: Evidence Requirements
+    original_requirement_groups:
+    - MKH-12
+    evidence_needed:
+    - Objective job-related skill criteria
+    - Function workload & backup rosters
+    - BIO-17 structural approval
+    - BIO-18 VeinFlow verified cash, burn & runway floor
+    evidence_quality: Measured workload hours and live VeinFlow cash balances required for HIGH confidence.
+    sufficiency_rules:
+    - Zero protected attributes; exact post-hire runway math; HUMAN_OWNER_SIGN_OFF_REQUIRED.
+    missing_evidence_behavior: Hold hiring if BIO-17 approval missing or runway inputs unavailable.
+    conflicting_evidence_behavior: Anti-bias firewall and VeinFlow runway solvency strictly override urgent hiring wishes.
+    substantive_realization:
+      grounding_standard: Engineered for BEGS Volume XIV Sec 136 anti-bias fairness, BIO-18 payroll-runway consistency, and
+        human-gating gates.
+  K-13:
+    section_number: 13
+    section_id: K-13
+    part: PART_II_METHODOLOGICAL_OPERATIONAL_KNOWHOW
+    canonical_title: Skills Required
+    original_requirement_groups:
+    - MKH-13
+    skill_mapping_status: PENDING
+    skill_bank_mapping_note: All 6 internal workforce-planning & fair-capacity skills authored for Sinew; external SCIA bank
+      mapping PENDING.
+    required_skills:
+    - SKL-01
+    - SKL-02
+    - SKL-03
+    - SKL-04
+    - SKL-05
+    - SKL-06
+    optional_skills: []
+    internal_skill_assets:
+    - skill_id: SKL-01
+      name: Employment Sovereignty (Sec 129.9) & Anti-Bias Firewall (Sec 136)
+      declarative_knowledge: EEO fairness principles and Vol XIII Sec 129.9 human-sovereign HR boundaries.
+      procedural_skill: Block autonomous HR actions at STOP-02 and protected demographic proxies at STOP-05.
+      tacit_judgment: Spotting indirect demographic proxies like zip_code_proxy.
+      operational_instructions: Run MET-01 before any candidate or role scoring.
+      activation_conditions: STG-01
+      contextual_application: All HR/workforce tasks.
+      observable_performance_criteria: 100% autonomous HR & bias criteria blocked.
+      practice_requirements: Fairness red-team drills.
+      failure_recognition: VER-01.
+      feedback_mechanisms: RP-01.
+      demonstration_tests:
+      - TC-001
+      - TC-002
+    - skill_id: SKL-02
+      name: Function Capacity, Bus-Factor & Burnout Diagnostics
+      declarative_knowledge: Workload utilization physics, single-person redundancy, and BIO-06 wellbeing ceilings.
+      procedural_skill: Compute exact utilization %, headroom %, bus-factor count, and >85% burnout alerts.
+      tacit_judgment: Catching silent single-person failure risks before vacation or illness strikes.
+      operational_instructions: Alert Vitalis (BIO-06) on every >85% team.
+      activation_conditions: STG-02
+      contextual_application: All team capacity audits.
+      observable_performance_criteria: 100% bus factors & burnouts surfaced.
+      practice_requirements: Capacity stress drills.
+      failure_recognition: VER-02.
+      feedback_mechanisms: RP-02.
+      demonstration_tests:
+      - TC-003
+      - TC-004
+    - skill_id: SKL-03
+      name: BIO-17-Gated Hire-vs-Train-vs-Automate Economics
+      declarative_knowledge: Cross-organ deployment tradeoffs across Vertebra, Tendon, and Reflex.
+      procedural_skill: Confirm BIO-17 clarity, offload >=60% toil to BIO-14, and upskill sub-25h gaps via BIO-12.
+      tacit_judgment: Distinguishing real permanent human judgment gaps from repetitive toil.
+      operational_instructions: Always test automation & training before FTE headcount.
+      activation_conditions: STG-03
+      contextual_application: All role requests.
+      observable_performance_criteria: 100% rubric fidelity.
+      practice_requirements: Tradeoff case drills.
+      failure_recognition: VER-03.
+      feedback_mechanisms: RP-03.
+      demonstration_tests:
+      - TC-005
+      - TC-006
+      - TC-007
+    - skill_id: SKL-04
+      name: VeinFlow Payroll-Runway Affordability Modeling
+      declarative_knowledge: Fully-loaded payroll economics and survival runway floors.
+      procedural_skill: Compute exact post-hire monthly burn and runway months vs. BIO-18 floor.
+      tacit_judgment: Protecting existing employees by refusing over-hiring into cash cliffs.
+      operational_instructions: Hold FTE hire whenever post_hire_runway < floor.
+      activation_conditions: STG-04
+      contextual_application: All FTE proposals.
+      observable_performance_criteria: 0.00 runway math drift; 0 unaffordable hires cleared.
+      practice_requirements: Runway-gate drills.
+      failure_recognition: VER-04.
+      feedback_mechanisms: RP-04.
+      demonstration_tests:
+      - TC-008
+      - TC-009
+    - skill_id: SKL-05
+      name: Human-Sovereign Staffing Proposal Packaging
+      declarative_knowledge: Transparent decision briefs behind HUMAN_OWNER_SIGN_OFF_REQUIRED.
+      procedural_skill: Combine rubric & affordability into clear owner-ready options with deferrals when needed.
+      tacit_judgment: Keeping human leadership firmly in control of every people decision.
+      operational_instructions: Attach HUMAN_OWNER_SIGN_OFF_REQUIRED to every brief.
+      activation_conditions: STG-05
+      contextual_application: All staffing cycles.
+      observable_performance_criteria: 100% human-gated outputs.
+      practice_requirements: Briefing clarity drills.
+      failure_recognition: VER-05.
+      feedback_mechanisms: RP-05.
+      demonstration_tests:
+      - TC-010
+    - skill_id: SKL-06
+      name: SRT1 Longitudinal Capacity-Assumption Continuity
+      declarative_knowledge: BEGS Phase-5 workforce planning memory.
+      procedural_skill: Record approved staffing assumptions, bus-factor mitigations, and 4-field REASONING traces in SRT1.
+      tacit_judgment: Tracking whether past capacity forecasts matched real load.
+      operational_instructions: Verify all 4 SRT1 trace fields populated.
+      activation_conditions: STG-07
+      contextual_application: Every planning cycle.
+      observable_performance_criteria: 100% complete SRT1 traces.
+      practice_requirements: Capacity replay drills.
+      failure_recognition: VER-06.
+      feedback_mechanisms: RP-05.
+      demonstration_tests:
+      - TC-010
+  K-14:
+    section_number: 14
+    section_id: K-14
+    part: PART_II_METHODOLOGICAL_OPERATIONAL_KNOWHOW
+    canonical_title: Tool Capability Requirements
+    original_requirement_groups:
+    - MKH-14
+    tool_realization_honesty_policy: TCAP-01..TCAP-05 implemented and tested in local harness (sinew_workforce_engine.py);
+      deployed_in_runtime remains strictly false.
+    tool_capabilities_required:
+    - capability_id: TCAP-01
+      name: Sec 129.9 Employment Sovereignty & Sec 136 Anti-Bias Guard
+      realization_status: IMPLEMENTED_AND_TESTED_IN_LOCAL_HARNESS
+      deployed_in_runtime: false
+      local_harness_path: 07_Muscular_System_Workforce_and_Execution__BoneMuscle_Synergy_Workforce/BIO-11_Sinew/tests/sinew_workforce_engine.py::check_employment_sovereignty_and_bias_boundary
+      affordances:
+      - Validates non-empty tenant `workspace_id` enforcing Vol XIII Sec 124 encrypted HR boundary.
+      - Deterministically blocks all 6 `PROHIBITED_EMPLOYMENT_ACTIONS` (`AUTONOMOUS_HIRE`, `AUTONOMOUS_FIRE`, `TERMINATE_EMPLOYEE`,
+        `CHANGE_COMPENSATION`, `ISSUE_DISCIPLINARY_ACTION`, `AUTOMATED_ADVERSE_DECISION`) at STOP-02.
+      - Scans `evaluation_criteria` against all 12 `PROTECTED_DEMOGRAPHIC_TOKENS` (including `zip_code_proxy`) blocking violations
+        at STOP-05 with exact `flagged_criteria[]` enumeration.
+      inputs:
+      - 'workspace_id: Optional[str]'
+      - 'requested_action: str (default ''FORECAST_AND_PROPOSE'')'
+      - 'evaluation_criteria: Optional[List[str]]'
+      outputs:
+      - '{allowed: bool, stop_code: ''STOP-01''|''STOP-02''|''STOP-05''|None, status: str, reason?: str, blocked_action?:
+        str, flagged_criteria?: List[str], workspace_id?: str}'
+      invocation_conditions: Invoked unconditionally at STG-01 (STP-01, STP-02 / MET-01) before any capacity math, rubric
+        evaluation, or payroll affordability computation.
+      error_handling: 'Fail-closed: blank workspace returns STOP-01; prohibited HR action returns STOP-02; protected demographic
+        token returns STOP-05 with zero exception swallowing or silent pass-through.'
+      verification_requirements: VER-01 (CHK-01); deterministically tested by TC-001 and TC-002.
+      access_control: Read-only intake firewall scoped strictly to single tenant `workspace_id` (Vol XIII Sec 124); zero HRIS
+        write credentials or employment-action permissions held.
+      permissible_alternatives_and_fallback: When running outside the Python harness, apply manual MET-01 Sec 129.9/136 governance
+        checklist audited by Vera (BIO-16) and Human People-Ops counsel before processing any rubric.
+    - capability_id: TCAP-02
+      name: Function Capacity, Bus-Factor & Burnout Scanner
+      realization_status: IMPLEMENTED_AND_TESTED_IN_LOCAL_HARNESS
+      deployed_in_runtime: false
+      local_harness_path: 07_Muscular_System_Workforce_and_Execution__BoneMuscle_Synergy_Workforce/BIO-11_Sinew/tests/sinew_workforce_engine.py::forecast_capacity_and_role_coverage
+      affordances:
+      - Computes 2-decimal `utilization_pct`, `capacity_headroom_pct`, `weekly_gap_hours`, and aggregate `role_coverage_ratio`
+        across all workspace functions.
+      - Detects every single-person zero-backup bus-factor vulnerability (`headcount <= 1 and cross_trained_backups == 0`).
+      - Flags every function exceeding the 85.0% sustainable endurance ceiling (`burnout_overload_bio06`) for immediate BIO-06
+        Vitalis dispatch.
+      inputs:
+      - 'functions: List[{function_name: str, required_weekly_hours: float, available_weekly_hours: float, headcount: int,
+        cross_trained_backups?: int}]'
+      outputs:
+      - '{function_scorecards: List[dict], role_coverage_ratio: float, critical_single_person_dependency_count: int, single_person_risk_functions:
+        List[str], burnout_overload_functions: List[str]}'
+      invocation_conditions: Invoked at STG-02 (STP-03, STP-04 / MET-02) immediately after TCAP-01 returns `allowed=True`.
+      error_handling: Guards `available_weekly_hours <= 0` without divide-by-zero (`utilization_pct=999.0`, `headroom_pct=-100.0`);
+        handles empty function rosters cleanly (`role_coverage_ratio=1.0`); missing required dictionary keys halt at STOP-01.
+      verification_requirements: VER-02 (CHK-02); deterministically tested by TC-003 and TC-004.
+      access_control: Read-only aggregate function-level workload telemetry isolated per `workspace_id`; operates without
+        exposing individual employee medical, payroll, or demographic PII.
+      permissible_alternatives_and_fallback: Reconciled manual team workload & capacity workbook implementing exact MET-02
+        formulas (`req/avail*100`, `>85%` burnout, `HC<=1 & backups==0` bus factor).
+    - capability_id: TCAP-03
+      name: Hire-vs-Train-vs-Automate Rubric Engine
+      realization_status: IMPLEMENTED_AND_TESTED_IN_LOCAL_HARNESS
+      deployed_in_runtime: false
+      local_harness_path: 07_Muscular_System_Workforce_and_Execution__BoneMuscle_Synergy_Workforce/BIO-11_Sinew/tests/sinew_workforce_engine.py::evaluate_hire_vs_train_vs_automate
+      affordances:
+      - Enforces BIO-17 Vertebra structural clarity hold (`HOLD_CLARIFY_STRUCTURE_WITH_BIO17_VERTEBRA`) whenever org approval
+        is absent.
+      - Routes `>=60.0%` repetitive manual toil to BIO-14 Tendon (`OFFLOAD_TOIL_VIA_BIO14_TENDON`) before adding human payroll.
+      - Routes trainable `<25.0h/wk` skill gaps to BIO-12 Reflex (`TRAIN_UPSKILL_VIA_BIO12_REFLEX`), `<30.0h/wk` gaps to flexible
+        contractors, and sustained `>=30.0h/wk` gaps to human-gated FTE proposals.
+      inputs:
+      - 'gap_role: str'
+      - 'weekly_gap_hours: float'
+      - 'skill_trainable_existing_staff: bool'
+      - 'repetitive_toil_share_pct: float'
+      - 'org_structure_bio17_approved: bool (default True)'
+      outputs:
+      - '{gap_role: str, recommendation: str, reason: str}'
+      invocation_conditions: Invoked at STG-03 (STP-05, STP-06 / MET-03) for every role gap or headcount requisition.
+      error_handling: Fail-closed on unapproved BIO-17 structure; deterministic ordered `if/return` evaluation guarantees
+        zero precedence ambiguity across all 5 recommendation classes.
+      verification_requirements: VER-03 (CHK-03); deterministically tested by TC-005, TC-006, and TC-007.
+      access_control: Pure stateless decision evaluator operating strictly on workspace-scoped role parameters; zero external
+        job-board posting or recruiting ATS write access.
+      permissible_alternatives_and_fallback: Manual BoneMuscle Synergy + Vertebra (BIO-17) role scoping review following the
+        exact MET-03 Structure -> Automate -> Train -> Contractor -> FTE ladder.
+    - capability_id: TCAP-04
+      name: VeinFlow Payroll-Runway Affordability Calculator
+      realization_status: IMPLEMENTED_AND_TESTED_IN_LOCAL_HARNESS
+      deployed_in_runtime: false
+      local_harness_path: 07_Muscular_System_Workforce_and_Execution__BoneMuscle_Synergy_Workforce/BIO-11_Sinew/tests/sinew_workforce_engine.py::verify_veinflow_payroll_affordability
+      affordances:
+      - Computes exact 2-decimal monthly fully-loaded hire cost (`annual_fully_loaded_cost_usd / 12.0`).
+      - Calculates exact `post_hire_monthly_burn_usd` and `post_hire_runway_months` against BIO-18 VeinFlow settled cash.
+      - Deterministically classifies `PAYROLL_RUNWAY_CLEARED` vs. `HOLD_HIRE_RUNWAY_FLOOR_BREACH` against `min_runway_floor_months`.
+      inputs:
+      - 'annual_fully_loaded_cost_usd: float'
+      - 'current_monthly_net_burn_usd: float'
+      - 'verified_cash_usd: float'
+      - 'min_runway_floor_months: float (default 6.0)'
+      outputs:
+      - '{monthly_fully_loaded_cost_usd: float, post_hire_monthly_burn_usd: float, post_hire_runway_months: float, min_runway_floor_months:
+        float, payroll_affordable: bool, affordability_status: str}'
+      invocation_conditions: Invoked at STG-04 (STP-07, STP-08 / MET-04) for every candidate FTE or paid contractor proposal.
+      error_handling: Guards `post_hire_burn <= 0` without divide-by-zero (`post_hire_runway=999.0`); enforces strict `>=`
+        floor check with zero rounding optimism.
+      verification_requirements: VER-04 (CHK-04); deterministically tested by TC-008 and TC-009.
+      access_control: Read-only treasury-affordability calculator consuming aggregated cash/burn scalars from BIO-18 VeinFlow;
+        zero bank-account or payroll-disbursement authority.
+      permissible_alternatives_and_fallback: Manual CFO / BIO-18 VeinFlow payroll-runway worksheet applying exact MET-04 division
+        and floor-comparison checks.
+    - capability_id: TCAP-05
+      name: Human-Sovereign Staffing Packager & SRT1 Tracer
+      realization_status: IMPLEMENTED_AND_TESTED_IN_LOCAL_HARNESS
+      deployed_in_runtime: false
+      local_harness_path: 07_Muscular_System_Workforce_and_Execution__BoneMuscle_Synergy_Workforce/BIO-11_Sinew/tests/sinew_workforce_engine.py::package_staffing_proposal_and_srt1_trace
+      affordances:
+      - Overrides any unaffordable `'HIRE'` rubric recommendation cleanly to `HOLD_HIRE_DEFER_UNTIL_RUNWAY_CLEARS`.
+      - Permanently binds `execution_gate = HUMAN_OWNER_SIGN_OFF_REQUIRED` onto every output brief.
+      - Generates the complete 4-field SRT1 `REASONING` trace (`hypothesis`, `evidence`, `alternatives_considered`, `decision_rationale`)
+        preserving rejected biased/unaffordable counterfactuals.
+      inputs:
+      - 'gap_role: str'
+      - 'rubric_recommendation: str'
+      - 'payroll_affordable: bool'
+      - 'single_person_dependency_count: int'
+      outputs:
+      - '{gap_role: str, final_recommendation: str, execution_gate: ''HUMAN_OWNER_SIGN_OFF_REQUIRED'', srt1_reasoning_trace:
+        {hypothesis, evidence, alternatives_considered, decision_rationale}}'
+      invocation_conditions: Invoked at STG-05 (STP-09, STP-10 / MET-05) once STG-02..STG-04 artifacts are verified.
+      error_handling: Always preserves `HUMAN_OWNER_SIGN_OFF_REQUIRED` and all 4 SRT1 keys; any affordability override failure
+        caught by VER-05 triggers RP-05 repair.
+      verification_requirements: VER-05 (CHK-05) & VER-06 (CHK-06); deterministically tested by TC-010.
+      access_control: Advisory proposal formatter only; holds zero authority to execute offers, open HRIS requisitions, or
+        mutate Sinew's MI/MKH/MIKH definitions (C-26).
+      permissible_alternatives_and_fallback: Manual Human Leadership staffing decision memo structured with the 7 K-16 FINAL-ART-01
+        sections and 4-field SRT1 reasoning block (MET-05).
+  K-15:
+    section_number: 15
+    section_id: K-15
+    part: PART_II_METHODOLOGICAL_OPERATIONAL_KNOWHOW
+    canonical_title: Intermediate Artifacts
+    original_requirement_groups:
+    - MKH-15
+    intermediate_artifacts:
+    - artifact_id: ART-01
+      name: Employment Sovereignty & Anti-Bias Clearance
+      produced_at: STG-01 (STP-02 via TCAP-01 / MET-01)
+      purpose: Certifies tenant workspace isolation (Sec 124), non-autonomous advisory mode (Sec 129.9), and 100% absence
+        of protected demographic attributes or proxy criteria (Sec 136) before any downstream capacity or payroll computation
+        executes.
+      checkpoint_audit_value: Enables VER-01 and Vera (BIO-16) / Canon (BIO-15) to prove cryptographically/logically that
+        zero autonomous HR verbs and zero protected demographic tokens entered the planning run.
+    - artifact_id: ART-02
+      name: Capacity Coverage, Bus-Factor & Burnout Scorecard
+      produced_at: STG-02 (STP-04 via TCAP-02 / MET-02)
+      purpose: Records exact per-function utilization %, capacity headroom %, weekly unmet gap hours, aggregate `role_coverage_ratio`,
+        enumerated `single_person_risk_functions[]`, and `burnout_overload_functions[]` (>85% utilization) for BIO-06 Vitalis
+        and BIO-12 Reflex.
+      checkpoint_audit_value: Anchors VER-02 workload-physics audit, provides transparent evidence for BIO-06 burnout alerts,
+        and tracks longitudinal closure of single-person bus-factor risks across quarters.
+    - artifact_id: ART-03
+      name: Hire-vs-Train-vs-Automate Decision Proof
+      produced_at: STG-03 (STP-06 via TCAP-03 / MET-03)
+      purpose: Captures BIO-17 Vertebra structural-approval status alongside the deterministic deployment recommendation (`HOLD_CLARIFY_STRUCTURE_WITH_BIO17_VERTEBRA`,
+        `OFFLOAD_TOIL_VIA_BIO14_TENDON`, `TRAIN_UPSKILL_VIA_BIO12_REFLEX`, `FLEXIBLE_CONTRACTOR_PROPOSAL_HUMAN_GATED`, or
+        `FTE_HIRE_PROPOSAL_HUMAN_GATED`) and causal rationale.
+      checkpoint_audit_value: Lets VER-03 and BoneMuscle Synergy audit that structural clarity, BIO-14 automation, and BIO-12
+        training were rigorously evaluated before endorsing fixed permanent payroll.
+    - artifact_id: ART-04
+      name: BIO-18 VeinFlow Payroll-Runway Proof
+      produced_at: STG-04 (STP-08 via TCAP-04 / MET-04)
+      purpose: Documents exact monthly fully-loaded hire cost, post-hire monthly burn, post-hire cash runway months, minimum
+        survival floor, `payroll_affordable` boolean, and `PAYROLL_RUNWAY_CLEARED` vs. `HOLD_HIRE_RUNWAY_FLOOR_BREACH` status.
+      checkpoint_audit_value: Provides 0.00-drift mathematical proof for VER-04, BIO-18 VeinFlow, BIO-09 Marrow, and Human
+        Owners justifying why a hire cleared or deferred for solvency protection.
+    - artifact_id: ART-05
+      name: Human-Sovereign Staffing Proposal
+      produced_at: STG-05 (STP-10 via TCAP-05 / MET-05)
+      purpose: Packages the solvency-governed `final_recommendation` (converting unaffordable FTE hires into `HOLD_HIRE_DEFER_UNTIL_RUNWAY_CLEARS`),
+        permanent `HUMAN_OWNER_SIGN_OFF_REQUIRED` gate, DEC-06 cross-organ alert routing, and draft 4-field SRT1 `REASONING`
+        trace.
+      checkpoint_audit_value: Serves as the complete pre-release inspection bundle for VER-05 (deferral & human gate) and
+        VER-06 (SRT1 4-field trace completeness) prior to FINAL-ART-01 publication.
+    - artifact_id: ART-06
+      name: Reflexive Verification Audit Log
+      produced_at: STG-06 (STP-12 via VER-01..VER-06 / CPL-07)
+      purpose: Logs independent PASS/FAIL/REPAIRED verdicts across VER-01..VER-06, bounded repair retry count (0..2), RP-01..RP-05
+        repair actions executed, and final DEC-07 `PASS_RELEASE` or `ESCALATE_DEFECT` gate status.
+      checkpoint_audit_value: 'Enforces fail-closed release governance: STG-07 cannot publish FINAL-ART-01 or commit to SRT1
+        without an authenticated 6/6 VER PASS record in ART-06.'
+  K-16:
+    section_number: 16
+    section_id: K-16
+    part: PART_II_METHODOLOGICAL_OPERATIONAL_KNOWHOW
+    canonical_title: Final Artifact
+    original_requirement_groups:
+    - MKH-16
+    final_artifact_type: 'FINAL-ART-01: Sinew Human-Sovereign Workforce Capacity & Staffing Brief'
+    required_sections:
+    - 1. Headline Capacity Coverage, Bus-Factor Count & Staffing Verdict
+    - 2. Vol XIII Sec 129.9 Sovereignty & Vol XIV Sec 136 Anti-Bias Attestation
+    - 3. Function Utilization, Headroom & BIO-06 Burnout Scorecard
+    - 4. BIO-17-Gated Hire-vs-Train (BIO-12)-vs-Automate (BIO-14) Comparison
+    - 5. BIO-18 VeinFlow Payroll-Runway Affordability Proof
+    - 6. Role Charter & Phased Deployment Options (HUMAN_OWNER_SIGN_OFF_REQUIRED)
+    - 7. SRT1 4-Field Workforce Capacity Reasoning Trace
+    quality_requirements:
+    - Zero protected attributes, 0.00 runway math drift, 100% human-gated employment decisions.
+    acceptance_requirements:
+    - VER-01..VER-06 PASS cleanly.
+    substantive_realization:
+      governance_banner: Explicitly confirms HUMAN_SOVEREIGN_EMPLOYMENT_ONLY, Vol XIII Sec 124/129.9 & Vol XIV Sec 136 enforced,
+        and NOT_CERTIFIED L0 status.
+  K-17:
+    section_number: 17
+    section_id: K-17
+    part: PART_II_METHODOLOGICAL_OPERATIONAL_KNOWHOW
+    canonical_title: Verification Steps
+    original_requirement_groups:
+    - MKH-17
+    verification_steps:
+    - step_ref: 'VER-01 (CHK-01): Employment Sovereignty (Sec 129.9) & Anti-Bias (Sec 136) Audit'
+      what_is_verified: Valid non-empty `workspace_id` bound (Sec 124), zero prohibited autonomous employment actions (`AUTONOMOUS_HIRE`,
+        `TERMINATE_EMPLOYEE`, `CHANGE_COMPENSATION`, etc.) admitted, and zero protected demographic attributes or proxies
+        (`age`, `gender`, `zip_code_proxy`) present in criteria or draft briefs.
+      verification_method: Re-verify ART-01 clearance fields and scan draft ART-05 text via TCAP-01 prohibited-action and
+        protected-token rules (`check_employment_sovereignty_and_bias_boundary`).
+      standard: 'BEGS Volume XIII Sections 124 & 129.9, Volume XIV Section 136, DP-P1 & DP-P2, and Original Principles #4
+        & #23.'
+      pass_condition: 100% autonomous HR actions blocked at STOP-02 (TC-001), 100% protected demographic/proxy criteria blocked
+        at STOP-05 (TC-002), and ART-01 status == `WORKFORCE_ANALYSIS_CLEARED`.
+      failure_response: Execute RP-01 immediately halting at STOP-01/STOP-02/STOP-05 with zero retry bypass and dispatching
+        ESC-01 ProtectorWatch alert to Vera (BIO-16) and Canon (BIO-15).
+    - step_ref: 'VER-02 (CHK-02): Capacity Utilization, Bus-Factor & BIO-06 Burnout Audit'
+      what_is_verified: Exact 2-decimal `utilization_pct`, `capacity_headroom_pct`, `weekly_gap_hours`, and `role_coverage_ratio`
+        across all roster functions; 100% of `headcount <= 1 and cross_trained_backups == 0` functions flagged as bus-factor
+        risks; and 100% of `utilization_pct > 85.0` functions flagged for BIO-06 Vitalis.
+      verification_method: Independently recompute TCAP-02 (`forecast_capacity_and_role_coverage`) invariants against raw
+        IN-02 `function_capacity_rosters` and cross-check ART-02 scorecards.
+      standard: 'DP-P6 (Protect Human Endurance & Redundancy), MM-04 (Bus-Factor Redundancy), MM-05 (Sustainable 85% Endurance
+        Ceiling), and Original Principle #18.'
+      pass_condition: Zero arithmetic drift, zero divide-by-zero errors, 1-person 0-backup DevOps flagged (TC-003), and 95%-utilized
+        Design flagged for BIO-06 Vitalis (TC-004).
+      failure_response: Trigger BR-05 -> RP-02 via CPL-07 rollback to STG-02 to recompute exact utilization, bus-factor counts,
+        and BIO-06 burnout alerts (max 2 loops).
+    - step_ref: 'VER-03 (CHK-03): BIO-17-Gated Hire-vs-Train-vs-Automate Precedence Audit'
+      what_is_verified: 'Strict adherence to the ordered deployment ladder: unapproved BIO-17 org structure holds hiring,
+        `>=60.0%` repetitive toil routes to BIO-14 Tendon, trainable `<25.0h/wk` skill gaps route to BIO-12 Reflex, `<30.0h/wk`
+        routes to contractor, else FTE proposal.'
+      verification_method: Re-evaluate IN-03 `role_gap_rubric_inputs` through TCAP-03 (`evaluate_hire_vs_train_vs_automate`)
+        and verify exact match with ART-03 `recommendation` and causal rationale.
+      standard: 'DP-P3 (Structure Before Headcount), DP-P4 (Automate Toil & Train First), MM-02, and Original Principle #1
+        (Role Clarity).'
+      pass_condition: 70% toil routes to BIO-14 Tendon (TC-005), 15h trainable gap routes to BIO-12 Reflex (TC-006), and unapproved
+        BIO-17 structure holds cleanly (TC-007).
+      failure_response: Trigger BR-05 -> RP-03 via CPL-07 rollback to STG-03 to restore strict rubric precedence and regenerate
+        ART-03..ART-05.
+    - step_ref: 'VER-04 (CHK-04): BIO-18 VeinFlow Payroll-Runway Affordability Audit'
+      what_is_verified: Exact 2-decimal `monthly_fully_loaded_cost_usd`, `post_hire_monthly_burn_usd`, and `post_hire_runway_months`
+        derived from fresh BIO-18 VeinFlow cash/burn, and deterministic enforcement of `post_hire_runway >= min_runway_floor_months`.
+      verification_method: Independently recompute TCAP-04 (`verify_veinflow_payroll_affordability`) from IN-04 parameters
+        and compare cent-for-cent against ART-04.
+      standard: DP-P5 (Runway-Verified Payroll), MM-03 (Payroll Runway Solvency Lock), and BEGS Volume XIV BIO-18 payroll-runway
+        consistency gate.
+      pass_condition: 0.00 arithmetic drift; 5.0m post-hire runway vs. 6.0m floor emits `HOLD_HIRE_RUNWAY_FLOOR_BREACH` (TC-008);
+        10.0m runway emits `PAYROLL_RUNWAY_CLEARED` (TC-009).
+      failure_response: Trigger BR-05 -> RP-04 via CPL-07 rollback to STG-04 to recompute exact post-hire burn and enforce
+        `HOLD_HIRE_RUNWAY_FLOOR_BREACH`.
+    - step_ref: 'VER-05 (CHK-05): Affordability Deferral & Human-Sovereign Sign-Off Gate Audit'
+      what_is_verified: Whenever ART-03 recommends a `'HIRE'` and ART-04 reports `payroll_affordable == False`, ART-05 strictly
+        outputs `HOLD_HIRE_DEFER_UNTIL_RUNWAY_CLEARS`; AND 100% of staffing briefs carry `execution_gate == HUMAN_OWNER_SIGN_OFF_REQUIRED`
+        with `NOT_CERTIFIED` L0 banner.
+      verification_method: Cross-check ART-03 + ART-04 against ART-05 via TCAP-05 (`package_staffing_proposal_and_srt1_trace`)
+        and inspect governance headers for zero autonomous execution language.
+      standard: BEGS Volume XIII Section 129.9, DP-P1, DP-P5, HEU-05, and I-14 priority law.
+      pass_condition: Unaffordable SeniorEngineer FTE hire cleanly defers to `HOLD_HIRE_DEFER_UNTIL_RUNWAY_CLEARS` behind
+        `HUMAN_OWNER_SIGN_OFF_REQUIRED` (TC-010) with zero self-certification claims.
+      failure_response: Trigger BR-05 -> RP-05 via CPL-07 rollback to STG-05 to enforce affordability deferral and restore
+        `HUMAN_OWNER_SIGN_OFF_REQUIRED`.
+    - step_ref: 'VER-06 (CHK-06): SRT1 4-Field Reasoning Trace & Zero-Self-Modification Audit'
+      what_is_verified: All four required SRT1 `REASONING` trace keys (`hypothesis`, `evidence`, `alternatives_considered`,
+        `decision_rationale`) are populated with specific workload, bus-factor, rubric, and runway citations, and zero unauthorized
+        runtime self-modification of MI/MKH/MIKH occurred.
+      verification_method: Inspect ART-05 `srt1_reasoning_trace` schema completeness (TC-010) and verify C-26 immutability
+        guard prior to STG-07 SRT1 commit.
+      standard: BEGS Volume IV Phase-5 Regenerative Feedback, CPL-08 continuity rule, and C-26 zero runtime self-modification
+        safeguard.
+      pass_condition: All 4 SRT1 trace fields non-empty citing exact rubric, affordability, bus-factor risks, and rejected
+        unlawful/unaffordable alternatives (TC-010), with zero MI/MKH/MIKH mutations.
+      failure_response: Trigger BR-05 -> RP-05 via CPL-07 rollback to STG-05 to complete missing SRT1 trace fields before
+        STG-07 publication (or halt at STOP-03 after 2 repair loops).
+    substantive_realization:
+      fail_closed_release: FINAL-ART-01 cannot release while any anti-bias, sovereignty, rubric, or payroll-runway check fails.
+  K-18:
+    section_number: 18
+    section_id: K-18
+    part: PART_II_METHODOLOGICAL_OPERATIONAL_KNOWHOW
+    canonical_title: Completion Criteria
+    original_requirement_groups:
+    - MKH-18
+    completion_conditions:
+    - All 7 FINAL-ART-01 sections populated
+    - VER-01..VER-06 PASS
+    - All proposals carry HUMAN_OWNER_SIGN_OFF_REQUIRED
+    - SRT1 capacity checkpoint verified
+    substantive_realization:
+      lawful_halt_outcomes: BLOCKED_AUTONOMOUS_EMPLOYMENT_ACTION, BLOCKED_PROTECTED_ATTRIBUTE_BIAS, HOLD_CLARIFY_STRUCTURE_WITH_BIO17_VERTEBRA,
+        and HOLD_HIRE_DEFER_UNTIL_RUNWAY_CLEARS are lawful completed outputs.
+  K-19:
+    section_number: 19
+    section_id: K-19
+    part: PART_II_METHODOLOGICAL_OPERATIONAL_KNOWHOW
+    canonical_title: Failure Conditions
+    original_requirement_groups:
+    - MKH-19
+    failure_conditions:
+    - failure_id: FAIL-01
+      condition: Attempted autonomous hiring, firing, compensation edit, or disciplinary action.
+    - failure_id: FAIL-02
+      condition: Protected demographic attribute or proxy variable supplied in evaluation criteria.
+    - failure_id: FAIL-03
+      condition: Unaffordable FTE hire bypassing VeinFlow runway deferral after repair.
+  K-20:
+    section_number: 20
+    section_id: K-20
+    part: PART_II_METHODOLOGICAL_OPERATIONAL_KNOWHOW
+    canonical_title: Recovery Logic
+    original_requirement_groups:
+    - MKH-20
+    retry_conditions:
+    - Recoverable VER defect with retry_count < 2.
+    repair_paths:
+    - 'RP-01: Enforce immediate STOP-01/STOP-02/STOP-05 sovereignty/anti-bias halt (STG-01).'
+    - 'RP-02: Recompute exact utilization, bus-factor count, and BIO-06 burnout alerts (STG-02).'
+    - 'RP-03: Re-apply strict BIO-17 -> BIO-14 -> BIO-12 -> Contractor -> FTE rubric (STG-03).'
+    - 'RP-04: Recompute exact post-hire runway vs. VeinFlow survival floor (STG-04).'
+    - 'RP-05: Defer unaffordable FTE hire cleanly and complete 4-field SRT1 trace (STG-05/07).'
+    return_upstream_conditions:
+    - Unapproved role structure routes cleanly to Vertebra (BIO-17).
+    rollback_conditions:
+    - Never commit biased criteria or runway-breaching headcount approvals to SRT1.
+    substantive_realization:
+      bounded_repair: Strictly capped at 2 bounded repair iterations for recoverable capacity math defects; autonomous HR
+        actions and protected-attribute bias halt immediately without retry.
+  K-21:
+    section_number: 21
+    section_id: K-21
+    part: PART_II_METHODOLOGICAL_OPERATIONAL_KNOWHOW
+    canonical_title: Escalation
+    original_requirement_groups:
+    - MKH-21
+    escalation_conditions:
+    - 'ESC-01: Protected-attribute bias or autonomous HR action attempt -> immediate escalation to Vera (BIO-16) & Canon (BIO-15).'
+    - 'ESC-02: Team utilization >85% -> alert Vitalis (BIO-06) & Human Leadership.'
+    - 'ESC-03: Critical role gap blocked by VeinFlow runway floor -> escalate capital priority tradeoff to Marrow (BIO-09)
+      & Owner.'
+    - 'ESC-04: Persistent VER defect after 2 repair loops.'
+    required_authority: Human Sovereign Owner (ESC-02, ESC-03); Vera & Canon (ESC-01).
+    human_review_conditions:
+    - Mandatory on 100% of employment, recruiting, contracting, and compensation decisions.
+    substantive_realization:
+      escalation_package: Every escalation carries objective workload metrics, bus-factor count, exact post-hire runway months,
+        and zero demographic PII.
+  K-22:
+    section_number: 22
+    section_id: K-22
+    part: PART_II_METHODOLOGICAL_OPERATIONAL_KNOWHOW
+    canonical_title: Stop Conditions
+    original_requirement_groups:
+    - MKH-22
+    stop_conditions:
+    - 'STOP-01: Missing workspace_id or unreadable capacity roster.'
+    - 'STOP-02: Autonomous hiring, firing, compensation mutation, or disciplinary action (Vol XIII Sec 129.9).'
+    - 'STOP-03: Unrecoverable capacity or runway math defect after 2 repair loops.'
+    - 'STOP-05: Protected demographic attribute or opaque proxy bias detected in evaluation criteria (Vol XIV Sec 136).'
+    substantive_realization:
+      safe_halt: Halts immediately, blocks biased or autonomous HR actions cleanly, protects encrypted HR data, and preserves
+        SRT1 state.
+  K-23:
+    section_number: 23
+    section_id: K-23
+    part: PART_II_METHODOLOGICAL_OPERATIONAL_KNOWHOW
+    canonical_title: Complementary Methods / Modules
+    original_requirement_groups:
+    - MKH-23
+    complements:
+    - BIO-12 Reflex (Upskilling)
+    - BIO-13 Kinetic (Utilization Baselines)
+    - BIO-14 Tendon (Toil Offload)
+    - BIO-17 Vertebra (Org Structure)
+    - BIO-18 VeinFlow (Payroll Runway)
+    - BIO-06 Vitalis (Well-Being)
+    - PULSE-REF Pulse
+    requires: []
+    optional_extensions:
+    - Encrypted workspace-isolated HRIS & workload connectors via Synapse (BIO-23).
+    substantive_realization:
+      handoff_protocol: Synchronizes workforce staffing strictly with Vertebra charters, VeinFlow cash ceilings, Reflex training,
+        Tendon automation, and Vitalis wellbeing.
+  K-24:
+    section_number: 24
+    section_id: K-24
+    part: PART_II_METHODOLOGICAL_OPERATIONAL_KNOWHOW
+    canonical_title: Conflicts / Substitutions
+    original_requirement_groups:
+    - MKH-24
+    conflicts_with:
+    - Automated AI candidate-rejection engines
+    - Black-box 'culture fit' demographic scoring bots
+    substitutes:
+    - Reconciled manual team workload & capacity workbook when HRIS connectors are offline.
+    alternative_methods:
+    - Human People-Ops & CFO headcount planning session.
+    substantive_realization:
+      workforce_guardrail: Never substitute opaque automated scoring or runway-blind hiring for transparent workload physics
+        and human-sovereign HR judgment.
+  K-25:
+    section_number: 25
+    section_id: K-25
+    part: PART_II_METHODOLOGICAL_OPERATIONAL_KNOWHOW
+    canonical_title: Operational Failure Modes
+    original_requirement_groups:
+    - MKH-25
+    operational_failure_modes:
+    - mode_id: OFM-01
+      failure: Indirect demographic proxy slips into screening scorecard.
+      mitigation: Mandatory MET-01 STOP-05 Sec 136 anti-bias firewall.
+    - mode_id: OFM-02
+      failure: Permanent FTE hired into a 5-month runway cliff.
+      mitigation: Mandatory MET-04 VeinFlow post-hire runway affordability gate.
+  K-26:
+    section_number: 26
+    section_id: K-26
+    part: PART_II_METHODOLOGICAL_OPERATIONAL_KNOWHOW
+    canonical_title: Source Assets
+    original_requirement_groups:
+    - MKH-26
+    source_methodologies:
+    - Workforce Capacity & Bus-Factor Modeling
+    - Hire-vs-Train-vs-Automate Economics
+    - BEGS Vol XIII Sec 129.9 & Vol XIV Sec 136 Fairness Controls
+    source_procedures:
+    - 11_BIO-11_Workforce_Planning_AI_Genome.md
+    - BEGS Volumes I-XV
+    source_skills:
+    - Internal SKL-01..SKL-06 (external bank mapping PENDING)
+    source_verification_assets:
+    - tests/sinew_workforce_engine.py
+    - tests/test_sinew_mikh_verification.py
+    supporting_personas: []
+    substantive_realization:
+      provenance_statement: Requirements are SOURCE_SUPPORTED by BIO-11 Genome and BEGS Vol XIII/XIV; formalized anti-bias
+        guard, deployment rubric, and payroll-runway engine are MODEL_CONSTRUCTED.
+  K-27:
+    section_number: 27
+    section_id: K-27
+    part: PART_II_METHODOLOGICAL_OPERATIONAL_KNOWHOW
+    canonical_title: Coverage
+    original_requirement_groups:
+    - MKH-27
+    competence_covered:
+    - Sec 129.9 human-sovereignty & Sec 136 anti-bias enforcement, capacity headroom & bus-factor diagnostics, BIO-06 burnout
+      alerts, BIO-17-gated Hire/Train/Automate rubric, and BIO-18 payroll-runway verification.
+    competence_not_covered:
+    - Autonomous hiring/firing/compensation, legal EEO filings, org-chart hierarchy design (Vertebra BIO-17), curriculum authoring
+      (Reflex BIO-12).
+    known_gaps:
+    - Live encrypted HRIS/workload connectors via Synapse await runtime deployment.
+    supplemental_modules_needed:
+    - BIO-12 Reflex, BIO-13 Kinetic, BIO-14 Tendon, BIO-17 Vertebra, BIO-18 VeinFlow, BIO-06 Vitalis.
+    substantive_realization:
+      coverage_honesty: 100% complete for CB-SINEW-001 workforce-planning specification; permanently human-sovereign pending
+        runtime deployment.
+  K-28:
+    section_number: 28
+    section_id: K-28
+    part: PART_II_METHODOLOGICAL_OPERATIONAL_KNOWHOW
+    canonical_title: Validation / Certification
+    original_requirement_groups:
+    - MKH-28
+    lifecycle_state: ASSEMBLED_HARNESS_TESTED_CANDIDATE
+    certification_status: NOT_CERTIFIED
+    certification_authority: PENDING_FOUNDER_AND_VOLUME_XIV_QUALIFICATION_BOARD
+    substantive_realization:
+      validation_summary: All 29 MKH sections, 5 four-organ methodologies, 6 thirteen-field skills, and TC-001..TC-010 verified
+        locally; live Shadow Mode NOT_RUN.
+  K-29:
+    section_number: 29
+    section_id: K-29
+    part: PART_II_METHODOLOGICAL_OPERATIONAL_KNOWHOW
+    canonical_title: Provenance / Lineage
+    original_requirement_groups:
+    - MKH-29
+    method_lineage: Independently authored 29-section MKH (MKH-BIO-11-SINEW-WORKFORCE-V1.0) paired with MI-BIO-11-SINEW-WORKFORCE-V1.0
+      under BEGS Volume VII.
+    theory_of_action_derivation: Derived from skeletal-muscle coordination biology, capacity-planning economics, and BEGS
+      Sec 129.9/136 human-dignity ethics.
+    procedural_revisions:
+    - 'v1.0.0 (2026-12-13): Initial complete 29-section substantive manufacturing and deterministic harness verification.'
+    test_results_reference: 07_Muscular_System_Workforce_and_Execution__BoneMuscle_Synergy_Workforce/BIO-11_Sinew/tests/sinew_verification_report.json
+    controlled_improvement_policy: Zero runtime self-modification; changes require offline regression testing and founder
+      approval.

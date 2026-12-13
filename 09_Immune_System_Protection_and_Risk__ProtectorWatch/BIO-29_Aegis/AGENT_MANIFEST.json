@@ -1,0 +1,49 @@
+{
+  "canonical_id": "BIO-29",
+  "agent_folder": "BIO-29_Aegis",
+  "category_folder": "09_Immune_System_Protection_and_Risk__ProtectorWatch",
+  "category_label": "Immune System \u2014 Protection and Risk",
+  "governing_executive": "ProtectorWatch (with Vera & CrisisControllers)",
+  "begs_standard_version": "1.0-consolidated",
+  "mikh_framework_standard": "SCIA Canonical 79-Section Refined Standard (ID-01 + I-02..I-26 + K-02..K-29 + C-02..C-26)",
+  "autonomy_tier": "L0",
+  "components": {
+    "genome": {
+      "file": "genome/29_BIO-29_Cybersecurity_AI_Immune_Genome.md",
+      "status": "ASSEMBLED"
+    },
+    "mi": {
+      "file": "mi/MI-BIO-29-AEGIS-DEFENSE-V1.0.yaml",
+      "module_id": "MI-BIO-29-AEGIS-DEFENSE-V1.0",
+      "sections": "ID-01 + I-02..I-26 (26 sections)",
+      "sha256": "17bd708e0eef8d974ada522dba59c7c24e209c7143af1e4c730c36301d8630d4",
+      "status": "MANUFACTURED_AND_VERIFIED_8_OF_8_V2_STRICT"
+    },
+    "mkh": {
+      "file": "mkh/MKH-BIO-29-AEGIS-DEFENSE-V1.0.yaml",
+      "module_id": "MKH-BIO-29-AEGIS-DEFENSE-V1.0",
+      "sections": "ID-01 + K-02..K-29 (29 sections)",
+      "sha256": "2e9cce2b6d30c9dc8499ec1d185bd2a544a4d70592a7d0e7b2bd9bfd50b7ff14",
+      "status": "MANUFACTURED_AND_VERIFIED_11_OF_11_V2_STRICT"
+    },
+    "mikh": {
+      "file": "mikh/MIKH-BIO-29-AEGIS-DEFENSE-79-V1.0.yaml",
+      "module_id": "MIKH-BIO-29-AEGIS-DEFENSE-79-V1.0",
+      "sections": "79 canonical sections (ID-01, I-02..26, K-02..29, C-02..26) + manufacturing_records",
+      "sha256": "dc6e65a5402105e1e921bf7021ca2da70ab2bba1e6544b3de2360c200e25b196",
+      "certification_status": "NOT_CERTIFIED",
+      "status": "COMPILED_AND_VERIFIED_17_OF_17_V2_STRICT_PENDING_VOL14_CERTIFICATION"
+    },
+    "tests": {
+      "dir": "tests/",
+      "engine": "tests/aegis_defense_engine.py",
+      "suite": "tests/test_aegis_mikh_verification.py",
+      "report": "tests/aegis_verification_report.json",
+      "status": "VERIFIED_LOCAL_HARNESS_PASS"
+    }
+  },
+  "updated_at": "2026-12-13T15:55:16+00:00",
+  "agent_name": "Aegis",
+  "modern_title": "Deep Defense & Immune Cybersecurity Agent",
+  "legacy_title": "Cybersecurity AI (Immune)"
+}

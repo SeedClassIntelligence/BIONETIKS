@@ -1,0 +1,49 @@
+{
+  "canonical_id": "BIO-07",
+  "agent_folder": "BIO-07_Enzyme",
+  "category_folder": "05_Digestive_System_Operational_Intelligence__OpsDigestion",
+  "category_label": "Digestive System \u2014 Operational Intelligence",
+  "governing_executive": "OpsDigestion",
+  "begs_standard_version": "1.0-consolidated",
+  "mikh_framework_standard": "SCIA Canonical 79-Section Refined Standard (ID-01 + I-02..I-26 + K-02..K-29 + C-02..C-26)",
+  "autonomy_tier": "L0",
+  "components": {
+    "genome": {
+      "file": "genome/07_BIO-07_Process_Optimization_AI_Genome.md",
+      "status": "ASSEMBLED"
+    },
+    "mi": {
+      "file": "mi/MI-BIO-07-ENZYME-PROCESS-V1.0.yaml",
+      "module_id": "MI-BIO-07-ENZYME-PROCESS-V1.0",
+      "sections": "ID-01 + I-02..I-26 (26 sections)",
+      "sha256": "e394a8483a736f363ddec9546327153a70bd154f8422bca6092fdcacc3514ab6",
+      "status": "MANUFACTURED_AND_VERIFIED_8_OF_8_V2_STRICT"
+    },
+    "mkh": {
+      "file": "mkh/MKH-BIO-07-ENZYME-PROCESS-V1.0.yaml",
+      "module_id": "MKH-BIO-07-ENZYME-PROCESS-V1.0",
+      "sections": "ID-01 + K-02..K-29 (29 sections)",
+      "sha256": "ee6c83fcb6e2fac9b66415b57d9b45fce7eb58a422d29491aeea636c9aea401d",
+      "status": "MANUFACTURED_AND_VERIFIED_11_OF_11_V2_STRICT"
+    },
+    "mikh": {
+      "file": "mikh/MIKH-BIO-07-ENZYME-PROCESS-79-V1.0.yaml",
+      "module_id": "MIKH-BIO-07-ENZYME-PROCESS-79-V1.0",
+      "sections": "79 canonical sections (ID-01, I-02..26, K-02..29, C-02..26) + manufacturing_records",
+      "sha256": "abab28c044f830ebefa4dc5ca1c6caecea019f68bde284a9f0fbb4d3062578a3",
+      "certification_status": "NOT_CERTIFIED",
+      "status": "COMPILED_AND_VERIFIED_17_OF_17_V2_STRICT_PENDING_VOL14_CERTIFICATION"
+    },
+    "tests": {
+      "dir": "tests/",
+      "engine": "tests/enzyme_process_engine.py",
+      "suite": "tests/test_enzyme_mikh_verification.py",
+      "report": "tests/enzyme_verification_report.json",
+      "status": "VERIFIED_LOCAL_HARNESS_PASS"
+    }
+  },
+  "updated_at": "2026-12-13T15:01:53+00:00",
+  "agent_name": "Enzyme",
+  "modern_title": "Process Optimization & Throughput Refinement Agent",
+  "legacy_title": "Process Optimization AI"
+}

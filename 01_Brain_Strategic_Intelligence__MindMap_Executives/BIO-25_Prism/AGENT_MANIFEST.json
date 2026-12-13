@@ -1,0 +1,49 @@
+{
+  "canonical_id": "BIO-25",
+  "agent_folder": "BIO-25_Prism",
+  "category_folder": "01_Brain_Strategic_Intelligence__MindMap_Executives",
+  "category_label": "Brain \u2014 Strategic Intelligence",
+  "governing_executive": "MindMap Executives",
+  "begs_standard_version": "1.0-consolidated",
+  "mikh_framework_standard": "SCIA Canonical 79-Section Refined Standard (ID-01 + I-02..I-26 + K-02..K-29 + C-02..C-26)",
+  "autonomy_tier": "L0",
+  "components": {
+    "genome": {
+      "file": "genome/25_BIO-25_Market_Research_AI_Genome.md",
+      "status": "ASSEMBLED"
+    },
+    "mi": {
+      "file": "mi/MI-BIO-25-PRISM-RESEARCH-V1.0.yaml",
+      "module_id": "MI-BIO-25-PRISM-RESEARCH-V1.0",
+      "sections": "ID-01 + I-02..I-26 (26 sections)",
+      "sha256": "20bde6195f4b97be03a134e2944144ac4b96f3e525554b7041518cf14663133f",
+      "status": "MANUFACTURED_AND_VERIFIED_8_OF_8_V2_STRICT"
+    },
+    "mkh": {
+      "file": "mkh/MKH-BIO-25-PRISM-RESEARCH-V1.0.yaml",
+      "module_id": "MKH-BIO-25-PRISM-RESEARCH-V1.0",
+      "sections": "ID-01 + K-02..K-29 (29 sections)",
+      "sha256": "3a8a4b6c0fdde851de9188fff1c800b70bdfa9e74e52ca26e8cd1c2ea4445593",
+      "status": "MANUFACTURED_AND_VERIFIED_11_OF_11_V2_STRICT"
+    },
+    "mikh": {
+      "file": "mikh/MIKH-BIO-25-PRISM-RESEARCH-79-V1.0.yaml",
+      "module_id": "MIKH-BIO-25-PRISM-RESEARCH-79-V1.0",
+      "sections": "79 canonical sections (ID-01, I-02..26, K-02..29, C-02..26) + manufacturing_records",
+      "sha256": "b7766ba5236856920631f1a86a34f3d0afceab8d6c11c24020b128f77f925888",
+      "certification_status": "NOT_CERTIFIED",
+      "status": "COMPILED_AND_VERIFIED_17_OF_17_V2_STRICT_PENDING_VOL14_CERTIFICATION"
+    },
+    "tests": {
+      "dir": "tests/",
+      "engine": "tests/prism_research_engine.py",
+      "suite": "tests/test_prism_mikh_verification.py",
+      "report": "tests/prism_verification_report.json",
+      "status": "VERIFIED_LOCAL_HARNESS_PASS"
+    }
+  },
+  "updated_at": "2026-12-13T14:29:33+00:00",
+  "agent_name": "Prism",
+  "modern_title": "Deep Market & Demand Research Agent",
+  "legacy_title": "Market Research AI"
+}

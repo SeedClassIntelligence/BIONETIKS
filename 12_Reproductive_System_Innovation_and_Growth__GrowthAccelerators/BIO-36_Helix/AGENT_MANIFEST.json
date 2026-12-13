@@ -1,0 +1,49 @@
+{
+  "canonical_id": "BIO-36",
+  "agent_folder": "BIO-36_Helix",
+  "category_folder": "12_Reproductive_System_Innovation_and_Growth__GrowthAccelerators",
+  "category_label": "Reproductive System \u2014 Innovation and Growth",
+  "governing_executive": "GrowthAccelerators & Innovation Minds",
+  "begs_standard_version": "1.0-consolidated",
+  "mikh_framework_standard": "SCIA Canonical 79-Section Refined Standard (ID-01 + I-02..I-26 + K-02..K-29 + C-02..C-26)",
+  "autonomy_tier": "L0",
+  "components": {
+    "genome": {
+      "file": "genome/36_BIO-36_Growth_Forecasting_AI_Genome.md",
+      "status": "ASSEMBLED"
+    },
+    "mi": {
+      "file": "mi/MI-BIO-36-HELIX-FORECASTING-V1.0.yaml",
+      "module_id": "MI-BIO-36-HELIX-FORECASTING-V1.0",
+      "sections": "ID-01 + I-02..I-26 (26 sections)",
+      "sha256": "0bdc3fe99e925395e87c038ca65809eb10a0fdb66e740cf9a55f65b8d4b1057c",
+      "status": "MANUFACTURED_AND_VERIFIED_8_OF_8_V2_STRICT"
+    },
+    "mkh": {
+      "file": "mkh/MKH-BIO-36-HELIX-FORECASTING-V1.0.yaml",
+      "module_id": "MKH-BIO-36-HELIX-FORECASTING-V1.0",
+      "sections": "ID-01 + K-02..K-29 (29 sections)",
+      "sha256": "ab19cf8192ab79ae03b47b208fd71e8fb4c0c09c6159da9a10bad275495b17ec",
+      "status": "MANUFACTURED_AND_VERIFIED_11_OF_11_V2_STRICT"
+    },
+    "mikh": {
+      "file": "mikh/MIKH-BIO-36-HELIX-FORECASTING-79-V1.0.yaml",
+      "module_id": "MIKH-BIO-36-HELIX-FORECASTING-79-V1.0",
+      "sections": "79 canonical sections (ID-01, I-02..26, K-02..29, C-02..26) + manufacturing_records",
+      "sha256": "d9dff38b21862dd4778839d72847a5f5605fa96ed24dae9cc7069f3419bf595c",
+      "certification_status": "NOT_CERTIFIED",
+      "status": "COMPILED_AND_VERIFIED_17_OF_17_V2_STRICT_PENDING_VOL14_CERTIFICATION"
+    },
+    "tests": {
+      "dir": "tests/",
+      "engine": "tests/helix_forecasting_engine.py",
+      "suite": "tests/test_helix_mikh_verification.py",
+      "report": "tests/helix_verification_report.json",
+      "status": "VERIFIED_LOCAL_HARNESS_PASS"
+    }
+  },
+  "updated_at": "2026-12-13T16:30:17+00:00",
+  "agent_name": "Helix",
+  "modern_title": "Growth Forecasting & Scaling Trajectory Agent",
+  "legacy_title": "Growth Forecasting AI"
+}

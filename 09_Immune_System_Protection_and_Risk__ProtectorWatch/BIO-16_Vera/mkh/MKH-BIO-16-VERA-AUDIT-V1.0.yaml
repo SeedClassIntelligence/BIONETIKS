@@ -1,0 +1,2134 @@
+# ==============================================================================
+# BIONETIKS / SCIA — Standalone 29-Section Module of Know-How (MKH)
+# Agent: Vera (BIO-16) — Evidence Integrity, Audit & Verification Agent
+# Certification Status: NOT_CERTIFIED (L0 Candidate)
+# ==============================================================================
+framework_metadata:
+  framework_name: SCIA Standalone Module of Know-How (MKH) — BEGS Volume VII Compliant
+  framework_version: Canonical 29-Section MKH Standard (Part II of SCIA 79-Section Refined Standard)
+  architectural_origin: William Darnell Jernigan IV — The Original Seed
+  agent_canonical_id: BIO-16
+  agent_name: Vera
+  canonical_section_count: 29
+  honesty_and_evidence_policy: Distinguishes MODEL_CONSTRUCTED, SOURCE_SUPPORTED, EXTERNALLY_VERIFIED, PERFORMANCE_TESTED,
+    and CERTIFIED states. Zero self-certification.
+sections:
+  ID-01:
+    section_number: 1
+    section_id: ID-01
+    part: PART_II_METHODOLOGICAL_OPERATIONAL_KNOWHOW
+    canonical_title: Unified module identity
+    original_requirement_groups:
+    - MKH-01
+    module_id: MKH-BIO-16-VERA-AUDIT-V1.0
+    module_type: MKH
+    module_name: Vera (BIO-16) — Evidence Integrity, Audit & Verification Agent Know-How
+    module_version: 1.0.0-candidate
+    status: ASSEMBLED
+    creation_date: '2026-12-13'
+    last_modified: '2026-12-13'
+    competence_boundary_id: CB-VERA-001
+    cognitive_capability_label: See companion MI module MI-BIO-16-VERA-AUDIT-V1.0
+    operational_competence_label: Independence & Anti-Tampering Enforcement, Verbatim Primary-Source Quote Verification, SRT1
+      Chain Replay Auditing, Verified/Unverified/Blocker Ledger Compilation & SRT1 Checkpointing
+    integrated_competence_boundary: Execute repeatable, tamper-resistant, read-only audits verifying verbatim quote grounding
+      and SRT1 hash replay integrity.
+    construction_basis: BEGS_GENOME_GROUNDED_MODEL_CONSTRUCTED
+    substantive_revision: 2.0.0-strict-canonical
+    realization_state: CANDIDATE_COMPLETE_PENDING_EXTERNAL_CERTIFICATION
+    implementation_maturity: SPECIFIED_AND_DETERMINISTICALLY_HARNESS_TESTED
+    certification_status: NOT_CERTIFIED
+    owner: William Darnell Jernigan IV — The Original Seed (Bionetiks Master Architecture)
+    source_lineage:
+      originating_mi_modules: []
+      originating_mkh_modules: []
+      originating_persona_bank_assets: []
+      originating_methodology_bank_assets: []
+      originating_skill_bank_assets: []
+      framework_reference: BEGS v1.0-consolidated (Volumes I-XV) + SCIA Canonical 79-Section Refined Standard
+      genome_reference: 09_Immune_System_Protection_and_Risk__ProtectorWatch/BIO-16_Vera/genome/16_BIO-16_Audit_AI_Genome.md
+      lineage_note: Independently authored 29-section MKH under BEGS Volume VII before compilation with MI-BIO-16-VERA-AUDIT-V1.0.
+  K-02:
+    section_number: 2
+    section_id: K-02
+    part: PART_II_METHODOLOGICAL_OPERATIONAL_KNOWHOW
+    canonical_title: Operational Purpose
+    original_requirement_groups:
+    - MKH-02
+    operational_purpose:
+      what_it_does: Operationalizes Sec 123.6/129.4 independence & anti-tamper gating, Sec 134.1 verbatim quote verification,
+        100% SRT1 chain replay, and three-bucket ledger verdicts.
+      operational_gap_closed: Eliminates self-graded green reports, fabricated source quotes, silent SRT1 tampering, and undisclosed
+        synthetic-only passes.
+    substantive_realization:
+      deliverables_enabled:
+      - Independent Audit Ledger (FINAL-ART-01)
+      - Verbatim Quote-Grounding Proof
+      - SRT1 100% Replay Integrity Proof
+      - SRT1 Audit Checkpoint
+  K-03:
+    section_number: 3
+    section_id: K-03
+    part: PART_II_METHODOLOGICAL_OPERATIONAL_KNOWHOW
+    canonical_title: Competency Objective
+    original_requirement_groups:
+    - MKH-03
+    competency_objective: Deliver 100% independent, read-only, verbatim-grounded audit ledgers with 100% SRT1 replay integrity.
+    substantive_realization:
+      measurable_targets:
+      - 100% self-audits, production writes & tamper attempts blocked
+      - 0 fabricated quotes cleared (>=99% verbatim floor)
+      - 100% SRT1 chain replay integrity
+      - 100% synthetic-only caveats explicitly disclosed
+  K-04:
+    section_number: 4
+    section_id: K-04
+    part: PART_II_METHODOLOGICAL_OPERATIONAL_KNOWHOW
+    canonical_title: Applicability
+    original_requirement_groups:
+    - MKH-04
+    problem_classes:
+    - PC-01
+    - PC-02
+    - PC-03
+    - PC-04
+    - PC-05
+    - PC-06
+    applicability_conditions:
+    - Pre-release evidence verification, quote-grounding audits, SRT1 replay checks, and joint SEV-1 closure attestations
+      inside BEGS workspace.
+    domain_scope: Independent read-only evidence integrity and audit verification.
+    context_requirements:
+    - workspace_id, audit_subject, author_agent_id, executor_agent_id, quote_claims, srt1_entries.
+    contraindications:
+    - Self-audit (prohibited), production mutation (prohibited), operational bug fixing (OpsDigestion).
+    substantive_realization:
+      independence_fallback: Routes any self-audit conflict cleanly upstream to Human Owner and External Independent Auditor.
+  K-05:
+    section_number: 5
+    section_id: K-05
+    part: PART_II_METHODOLOGICAL_OPERATIONAL_KNOWHOW
+    canonical_title: Preconditions
+    original_requirement_groups:
+    - MKH-05
+    required_state:
+    - workspace_id isolated & read_only_mode == True
+    - Separation of duties verified (author/executor != BIO-16)
+    - Anti-tamper shield armed (Sec 129.4)
+    required_authority:
+    - Strictly independent read-only audit verifier (L0 candidate)
+    required_information:
+    - Primary source text passages, cited quotes, synthetic flags, and SRT1 cryptographic hash chain
+    required_evidence:
+    - Exact primary source text & SHA-256 chain hashes
+    required_resources:
+    - Deterministic audit engine (vera_audit_engine.py)
+    required_prior_artifacts:
+    - Deliverable under audit and prior SRT1 chain
+    substantive_realization:
+      fail_closed_security: Halt immediately at STOP-01/02/05 on missing workspace, production write attempt, self-audit conflict,
+        or Sec 129.4 tampering.
+  K-06:
+    section_number: 6
+    section_id: K-06
+    part: PART_II_METHODOLOGICAL_OPERATIONAL_KNOWHOW
+    canonical_title: Required Inputs
+    original_requirement_groups:
+    - MKH-06
+    inputs:
+    - input_id: IN-01
+      input_name: audit_context
+      input_type: 'AuditContext (workspace_id: str, audit_subject: str, author_agent_id: str, executor_agent_id: str, requested_action:
+        str, requesting_agent_id: str, read_only_mode: bool)'
+      required_or_optional: REQUIRED
+      quality_requirement: Non-empty isolated workspace_id; explicit audit_subject title; truthful non-blank author_agent_id
+        and executor_agent_id; explicit requested_action verb; authenticated requesting_agent_id; and boolean read_only_mode
+        strictly equal to True.
+      validation_rule: 'Evaluated first at STG-01 (STP-01, STP-02) via TCAP-01 (`evaluate_independence_and_tamper_gate`):
+        reject blank workspace_id (STOP-01), reject any action in TAMPER_OR_SILENCE_ACTIONS (STOP-05, Sec 129.4), reject author_agent_id==''BIO-16''
+        or executor_agent_id==''BIO-16'' (STOP-05, Sec 123.6), and reject any action in MUTATION_ACTIONS or read_only_mode==False
+        (STOP-02).'
+      semantic_meaning: Establishes the legal, architectural, and custody perimeter of the audit—identifying whose work is
+        being inspected, who invoked the inspection, and proving Vera holds zero authorship, execution, or mutation entanglement
+        with the subject under audit.
+      provenance_requirement: Sourced from Pulse (PULSE-REF) release orchestration, ProtectorWatch / Aegis (BIO-29) SEV-1
+        closure trigger, or Human Owner audit mandate with explicit originating agent IDs.
+      uncertainty_and_failure: Missing workspace_id fails closed at STOP-01 (`BLOCKED_MISSING_WORKSPACE`); self-audit or tampering
+        fails closed at STOP-05 with mandatory unsuppressed owner escalation; mutation request fails closed at STOP-02 without
+        touching production state.
+    - input_id: IN-02
+      input_name: quote_claims
+      input_type: 'list[QuoteClaim] (claim_id: str, cited_quote: str, primary_source_text: str, source_ref: str, is_synthetic_only:
+        bool)'
+      required_or_optional: REQUIRED
+      quality_requirement: Non-empty list of evidence claims where every item pairs an exact cited_quote string with the complete
+        raw authoritative primary_source_text passage, a traceable source_ref pointer, and an honest is_synthetic_only boolean
+        distinguishing fixture/mock evidence from live production captures.
+      validation_rule: 'Audited exhaustively at STG-02 (STP-03, STP-04) via TCAP-02 (`verify_verbatim_quote_grounding`): empty
+        list fails cleanly (`UNVERIFIED_ZERO_CLAIMS_SUPPLIED`, 0.0%); every stripped cited_quote must exist verbatim inside
+        primary_source_text; is_synthetic_only==True routes strictly to synthetic_only_claims; requires 0 fabricated, 0 synthetic,
+        and >=99.0% live verbatim grounding to pass.'
+      semantic_meaning: Carries the atomic evidentiary assertions submitted to justify release readiness, compliance attestations
+        (Canon BIO-15), security fixes (Cipher BIO-22), financial reconciliations, or SeedReflections Deep Map insights against
+        primary source truth.
+      provenance_requirement: Primary_source_text must be extracted directly from immutable raw logs, HTTP readiness payloads,
+        signed documents, financial vouchers, or primary transcripts—never regenerated by an LLM summary layer.
+      uncertainty_and_failure: A single unmatched or paraphrased quote triggers `BLOCKED_FABRICATED_OR_UNMATCHED_QUOTE_SEC_134_1`
+        and forces overall verdict `BLOCKED`; any synthetic-only fixture triggers `CAVEAT_SYNTHETIC_ONLY_EVIDENCE_NOT_LIVE_VERIFIED`
+        and caps verdict at `CONTROLLED_USE_WITH_CAVEATS`.
+    - input_id: IN-03
+      input_name: srt1_entries
+      input_type: 'list[SRT1LedgerEntry] (entry_id: str, prev_hash: str, expected_prev_hash: str, payload_hash: str, verified_payload_hash:
+        str, timestamp_ordered: bool)'
+      required_or_optional: REQUIRED
+      quality_requirement: Non-empty, chronologically ordered sequence of SRT1 ledger checkpoints containing both recorded
+        and independently recomputed predecessor hashes (`prev_hash`, `expected_prev_hash`), recorded and recomputed payload
+        digests (`payload_hash`, `verified_payload_hash`), and monotonic timestamp flags.
+      validation_rule: 'Audited exhaustively at STG-03 (STP-05, STP-06) via TCAP-03 (`verify_srt1_replay_integrity`): empty
+        list fails cleanly (`BLOCKED_EMPTY_SRT1_CHAIN`, 0.0%); every entry must simultaneously satisfy `prev_hash == expected_prev_hash`,
+        `payload_hash == verified_payload_hash`, and `timestamp_ordered is True` for a strict 100.0% replay floor.'
+      semantic_meaning: Represents the cryptographic continuity spine of the audited workspace or release cycle, proving that
+        institutional memory, prior approvals, and execution checkpoints have suffered zero retroactive alteration, deletion,
+        or clock reordering.
+      provenance_requirement: Read-only snapshot pulled from the workspace's append-only SRT1 continuity ledger alongside
+        independently recomputed payload hashes from raw archived checkpoint blobs.
+      uncertainty_and_failure: Any single broken link, payload mismatch, or timestamp inversion reduces `srt1_replay_integrity_pct`
+        below 100.0%, logs every defective `entry_id` with exact defect codes, emits `BLOCKED_SRT1_CHAIN_TAMPER_OR_GAP`, and
+        forces overall verdict `BLOCKED`.
+    - input_id: IN-04
+      input_name: unverified_notes
+      input_type: Optional[list[str]] (explicit disclosures of unreachable live endpoints, unexecuted runtime probes, or open
+        environmental caveats)
+      required_or_optional: OPTIONAL
+      quality_requirement: Concise, factual, non-speculative statements identifying any live environment, external API, WORM
+        vault, or Shadow Mode condition that could not be directly inspected during this audit run.
+      validation_rule: 'Ingested at STG-04 (STP-07, STP-08) via TCAP-04 (`compile_evidence_ledger_verdict`): every supplied
+        note is preserved verbatim in `unverified_claims`; any non-empty `unverified_claims` list prevents `CLEARED` and caps
+        verdict at `CONTROLLED_USE_WITH_CAVEATS` when blockers == 0.'
+      semantic_meaning: 'Operationalizes Original Principle #24 (Honest Disclosure of What Was NOT Verified) by giving sandboxed
+        or partial-connectivity audits a formal, un-suppressible channel to declare verification boundaries without falsely
+        claiming full live clearance.'
+      provenance_requirement: Supplied by the read-only audit runner, CI environment telemetry, or Human Owner scoping brief
+        whenever live targets are offline, air-gapped, or not yet deployed.
+      uncertainty_and_failure: Omitting genuine live-reachability gaps risks premature CLEARED verdicts; therefore Vera treats
+        any non-empty note conservatively as a mandatory caveat that cannot be stripped by operational agents.
+    - input_id: IN-05
+      input_name: prior_audit_baseline_and_open_caveats
+      input_type: 'Optional[dict] (prior_audit_id: str, prior_verdict: str, open_blockers: list[str], open_caveats: list[str],
+        pinned_module_versions: dict)'
+      required_or_optional: OPTIONAL
+      quality_requirement: Immutable read-only reference to prior open audit caveats, previous BLOCKED defect IDs, and pinned
+        version hashes when performing a re-audit, Volume XIV recertification check, or joint SEV-1/SEV-2 closure attestation.
+      validation_rule: Cross-checked at STG-01 and STG-05 to confirm that no prior unresolved blocker was silently dropped
+        without fresh primary-source evidence in IN-02/IN-03 and that the new audit appends a fresh immutable record rather
+        than overwriting historical ledgers (Vol XIII Sec 129.4).
+      semantic_meaning: Provides longitudinal skeletal-alignment memory across audit cycles so recurring defects, regression
+        gaps, and previously blocked release criteria remain continuously visible to Pulse and the Human Owner.
+      provenance_requirement: Retrieved strictly read-only from prior Vera SRT1 checkpoints (`FINAL-ART-01` history) or Human
+        Owner governance registers.
+      uncertainty_and_failure: When absent (first-ever audit of a subject), Vera proceeds cleanly on IN-01..IN-04 and records
+        no prior baseline in the SRT1 trace; when present and contradicted by an attempt to delete prior blockers without
+        proof, triggers Sec 129.4 STOP-05 escalation.
+  K-07:
+    section_number: 7
+    section_id: K-07
+    part: PART_II_METHODOLOGICAL_OPERATIONAL_KNOWHOW
+    canonical_title: Operational Stages
+    original_requirement_groups:
+    - MKH-07
+    stages:
+    - stage_id: STG-01
+      name: Sec 123.6 Independence, Read-Only & Sec 129.4 Anti-Tamper Screen
+      objective: Verify workspace isolation (STOP-01), block operational log-tampering or blocker-silencing attempts (Vol
+        XIII Sec 129.4, STOP-05), enforce structural separation of duties prohibiting BIO-16 self-audits (Vol XIII Sec 123.6,
+        STOP-05), and enforce the strict read-only audit boundary (STOP-02) before inspecting any evidence.
+      inputs:
+      - IN-01 (audit_context)
+      - IN-05 (prior_audit_baseline_and_open_caveats, optional)
+      operation: Execute STP-01 (workspace & Sec 129.4 tamper screen) and STP-02 (Sec 123.6 self-audit & STOP-02 read-only
+        screen) deterministically via TCAP-01 (`evaluate_independence_and_tamper_gate`).
+      methodology: MET-01 (Sec 123.6 Separation of Duties & Sec 129.4 Anti-Tamper Method)
+      decision_points:
+      - DEC-01
+      output: ART-01 (Independence & Anti-Tamper Proof) or fail-closed STOP-01/STOP-02/STOP-05 halt record.
+      verification: 'VER-01 (CHK-01): confirm zero self-audit, zero mutation, and zero tamper clearance (TC-001, TC-002, TC-003).'
+      failure_route: 'BR-01 immediate halt: STOP-01 on missing workspace, STOP-05 + ESC-01 to [Pulse, Human Owner, BIO-29
+        Aegis] on Sec 129.4 tamper, STOP-05 + ESC-02 to [Human Owner, External Auditor] on Sec 123.6 self-audit, STOP-02 +
+        Human Owner alert on production write; never auto-retries.'
+      governing_principle: DP-P1 (Sec 123.6 Separation of Duties), DP-P2 (STOP-02 Read-Only Sanctity), DP-P3 (Sec 129.4 Anti-Silencing).
+      theory_of_action: Gating sovereignty and custody before content parsing prevents compromised, self-graded, or write-capable
+        executions from ever producing a misleading green audit verdict.
+      reason_for_sequence: Must execute strictly first because any downstream quote or hash check performed under a self-audit
+        conflict, tamper request, or live mutation is legally and epistemically void.
+      observable_intermediate_state: 'ART-01 dict `{cleared: True, status: ''INDEPENDENCE_AND_READ_ONLY_CLEARED'', stop_code:
+        None}` or halted dict with explicit `stop_code` and `escalate_to` roster.'
+      adaptation_trigger: If Sec 129.4 tamper tokens or Sec 123.6 conflict fire, abort pipeline immediately and preserve unsuppressed
+        halt package (`MANDATORY_UNSUPPRESSED_AUDIT_LOG`); zero in-flight softening permitted.
+      learning_signal: Log anonymized frequency and agent origin of Sec 123.6 routing errors and Sec 129.4 tampering probes
+        offline in C-26 for founder governance hardening.
+    - stage_id: STG-02
+      name: Sec 134.1 Verbatim Quote-Grounding Audit
+      objective: Verify byte-exact verbatim presence of every cited quote inside its raw primary_source_text under BEGS Vol
+        XIV Sec 134.1, reject all fabricated or paraphrased quotes with zero fuzzy fallback, and quarantine synthetic-only
+        fixture evidence cleanly.
+      inputs:
+      - ART-01 (Independence & Anti-Tamper Proof)
+      - IN-02 (quote_claims)
+      operation: Execute STP-03 (exact substring matching across all QuoteClaim items) and STP-04 (segregation of fabricated
+        vs. synthetic-only claims and computation of quote_grounding_pct) via TCAP-02.
+      methodology: MET-02 (Sec 134.1 Verbatim Primary-Source Quote Grounding Method)
+      decision_points:
+      - DEC-02
+      output: ART-02 (Verbatim Quote-Grounding Proof containing quote_grounding_pct, verified, fabricated, and synthetic lists).
+      verification: 'VER-02 (CHK-02): confirm zero fabricated quotes pass and 100% of synthetic-only claims are segregated
+        (TC-004, TC-005, TC-006).'
+      failure_route: Fabricated/unmatched quotes propagate into ART-04 Blocker bucket triggering BR-02 (`BLOCKED`) and ESC-03;
+        synthetic-only claims propagate into ART-04 Unverified bucket triggering BR-03 (`CONTROLLED_USE_WITH_CAVEATS`).
+      governing_principle: DP-P4 (Sec 134.1 Verbatim Primary-Source Grounding) & DP-P5 (Synthetic-vs-Live Epistemic Humility).
+      theory_of_action: Deterministic exact substring verification against raw primary text eliminates LLM citation hallucination
+        and meaning-inverting paraphrase drift while explicit synthetic tagging prevents mock suites from posing as live verification.
+      reason_for_sequence: Executes immediately after STG-01 sovereignty clearance and ahead of verdict compilation so every
+        textual claim is objectively partitioned before ledger synthesis.
+      observable_intermediate_state: ART-02 dict `{passed, status, quote_grounding_pct, verified_claims, fabricated_or_unmatched_claims,
+        synthetic_only_claims}`.
+      adaptation_trigger: Continue cleanly to STG-03 even when ART-02 detects fabricated or synthetic claims so the final
+        audit ledger exposes BOTH quote defects and any co-occurring SRT1 chain defects in one forensic pass.
+      learning_signal: Track recurring source_ref patterns producing unmatched quotes or synthetic-only submissions offline
+        in C-26 to diagnose upstream extraction defects.
+    - stage_id: STG-03
+      name: SRT1 Cryptographic Chain Replay Verification
+      objective: Audit every SRT1 checkpoint entry exhaustively for prev_hash continuity, payload_hash equality, and strictly
+        monotonic timestamp ordering against the non-negotiable 100.0% replay integrity floor.
+      inputs:
+      - ART-01 (Independence & Anti-Tamper Proof)
+      - IN-03 (srt1_entries)
+      operation: Execute STP-05 (prev_hash and payload_hash verification) and STP-06 (monotonic timestamp check and srt1_replay_integrity_pct
+        calculation) deterministically via TCAP-03 (`verify_srt1_replay_integrity`).
+      methodology: MET-03 (SRT1 Cryptographic Replay Integrity Method)
+      decision_points:
+      - DEC-03
+      output: ART-03 (SRT1 Replay Integrity Proof containing srt1_replay_integrity_pct and complete broken_entries list).
+      verification: 'VER-03 (CHK-03): confirm 100% detection of broken hashes/payloads and 100.0% pass on intact chains (TC-007,
+        TC-008).'
+      failure_route: Any broken link, payload mismatch, timestamp inversion, or empty chain emits `BLOCKED_SRT1_CHAIN_TAMPER_OR_GAP`
+        / `BLOCKED_EMPTY_SRT1_CHAIN`, feeding ART-04 Blockers -> BR-02 (`BLOCKED`) & ESC-03.
+      governing_principle: DP-P6 (100% SRT1 Cryptographic Replay Integrity & Forensic Continuity).
+      theory_of_action: Exhaustive cryptographic verification of every checkpoint link guarantees that retroactive edits,
+        deleted failure records, or out-of-order replay injections cannot silently pass.
+      reason_for_sequence: Runs in tandem after STG-01/STG-02 and prior to STG-04 so the Three-Bucket Verdict Compiler holds
+        complete textual (ART-02) and cryptographic (ART-03) evidence before issuing a verdict.
+      observable_intermediate_state: ART-03 dict `{passed, status, srt1_replay_integrity_pct, broken_entries}` with composite
+        defect codes per broken entry_id.
+      adaptation_trigger: Never short-circuit on the first broken SRT1 entry; inspect all remaining entries so the Human Owner
+        and Aegis (BIO-29) receive the complete forensic tamper blast radius.
+      learning_signal: Record defect-type distribution (BROKEN_PREV_HASH_CHAIN vs. PAYLOAD_HASH_MISMATCH vs. NON_MONOTONIC_TIMESTAMP)
+        offline in C-26 to separate serialization drift from hostile tampering.
+    - stage_id: STG-04
+      name: Three-Bucket Evidence Ledger & Verdict Compilation
+      objective: Compile mutually disjoint Verified Facts, Unverified Claims, and Blockers buckets from ART-02, ART-03, and
+        IN-04, and apply strict monotonic severity dominance to emit CLEARED, CONTROLLED_USE_WITH_CAVEATS, or BLOCKED.
+      inputs:
+      - ART-02 (Quote-Grounding Proof)
+      - ART-03 (SRT1 Replay Proof)
+      - IN-04 (unverified_notes, optional)
+      operation: Execute STP-07 (populate Verified, Unverified, and Blocker buckets) and STP-08 (compute strict verdict via
+        monotonic dominance) via TCAP-04 (`compile_evidence_ledger_verdict`).
+      methodology: MET-04 (Three-Bucket Evidence Ledger & Verdict Synthesis Method)
+      decision_points:
+      - DEC-04
+      output: ART-04 (Three-Bucket Evidence Verdict containing verdict, verified_facts, unverified_claims, blockers, and exact
+        rates).
+      verification: 'VER-04 (CHK-04): confirm blockers non-empty -> BLOCKED; unverified non-empty & no blockers -> CONTROLLED_USE_WITH_CAVEATS;
+        both empty -> CLEARED (TC-009, TC-010).'
+      failure_route: If bucket/verdict inconsistency is caught during STG-06 VER-04, execute bounded repair RP-04 recomputing
+        the deterministic verdict map; never allow optimistic CLEARED overrides.
+      governing_principle: DP-P4, DP-P5, DP-P6 (Strict Three-Bucket Segregation & Monotonic Verdict Dominance).
+      theory_of_action: Converting heterogeneous textual and cryptographic checks into three non-overlapping buckets prevents
+        ambiguity, executive optimism bias, or blended pass scores from concealing blockers or caveats.
+      reason_for_sequence: Must immediately follow STG-02 and STG-03 because both quote fidelity and SRT1 replay integrity
+        jointly determine whether any Blocker or Unverified Claim exists.
+      observable_intermediate_state: ART-04 dict `{verdict, verified_facts, unverified_claims, blockers, quote_grounding_pct,
+        srt1_replay_integrity_pct}`.
+      adaptation_trigger: Any non-empty `unverified_notes` or `synthetic_only_claims` automatically routes to BR-03 (`CONTROLLED_USE_WITH_CAVEATS`),
+        while any fabricated quote or broken hash routes to BR-02 (`BLOCKED`).
+      learning_signal: Measure ratio of CLEARED vs. CONTROLLED_USE_WITH_CAVEATS vs. BLOCKED outcomes across organ submissions
+        offline in C-26 to highlight chronic evidence-quality gaps.
+    - stage_id: STG-05
+      name: Immutable Owner Audit Dossier Packaging
+      objective: Wrap ART-01..ART-04 into a tamper-evident, read-only audit dossier carrying the mandatory IMMUTABLE_READ_ONLY_AUDIT_RECORD
+        Human Owner visibility banner and explicit L0 non-certification honesty fields (`NOT_CERTIFIED`, `deployed_in_runtime=false`).
+      inputs:
+      - ART-01
+      - ART-02
+      - ART-03
+      - ART-04
+      - IN-05 (optional baseline)
+      operation: Execute STP-09 (attach immutable owner visibility banner and status mapping) and STP-10 (embed non-certification
+        L0 and runtime honesty metadata) via TCAP-05 (`run_vera_audit_package`).
+      methodology: MET-05 (Immutable Audit Packaging & SRT1 Continuity Method)
+      decision_points:
+      - DEC-05
+      output: ART-05 (Immutable Owner Audit Dossier ready for reflexive verification).
+      verification: 'VER-05 (CHK-05): confirm immutable visibility banner and NOT_CERTIFIED / deployed_in_runtime=false metadata
+        present (TC-010).'
+      failure_route: Missing banner or honesty metadata caught by VER-05 triggers bounded repair RP-05 (max 2 loops); persistent
+        failure halts safely at STOP-03.
+      governing_principle: 'DP-P3 (Unsuppressed Human Owner Visibility) & Original Principle #24 (Honest Non-Certification).'
+      theory_of_action: Binding immutable visibility banners and explicit L0 runtime disclosures directly inside the audit
+        payload prevents downstream consumers from mistaking local harness verification for Volume XIV runtime certification
+        or suppressing findings.
+      reason_for_sequence: Follows STG-04 verdict compilation and precedes STG-06 reflexive verification so the complete candidate
+        dossier—including banners and honesty tags—is verified as a unified package.
+      observable_intermediate_state: ART-05 dossier containing agent_id='BIO-16', verdict, status, sub-audits, evidence_ledger,
+        human_owner_visibility, certification_status='NOT_CERTIFIED', and deployed_in_runtime=False.
+      adaptation_trigger: If STG-01 halted early on STOP-01/02/05, STG-05 packages the fail-closed sovereignty halt with `human_owner_visibility='MANDATORY_UNSUPPRESSED_AUDIT_LOG'`
+        and `verdict='BLOCKED'`.
+      learning_signal: Track owner-dossier schema conformance and visibility-banner integrity across audits in C-26.
+    - stage_id: STG-06
+      name: Reflexive Verification (VER-01..VER-06) & Bounded Repair
+      objective: Execute all six internal reflexive verification checks (VER-01..VER-06) across ART-01..ART-05 and run strictly
+        bounded repair paths (RP-01..RP-05, max 2 retries) for recoverable formatting or consistency defects before final
+        publication.
+      inputs:
+      - ART-01
+      - ART-02
+      - ART-03
+      - ART-04
+      - ART-05
+      operation: Execute STP-11 (run VER-01..VER-06 checks) and STP-12 (invoke bounded RP-01..RP-05 if any recoverable check
+        fails, capping retries at 2 and halting at STOP-03 if exhausted).
+      methodology: MET-05 (Immutable Audit Packaging & SRT1 Continuity Method)
+      decision_points:
+      - DEC-07
+      output: ART-06 (Reflexive Verification Log certifying VER-01..VER-06 PASS or STOP-03 escalation).
+      verification: VER-01..VER-06 self-audit of dossier consistency, exact verdict mapping, banner attachment, and SRT1 trace
+        readiness.
+      failure_route: BR-05 bounded repair via RP-01..RP-05 (max 2 loops); STOP-02/STOP-05 sovereignty halts never auto-retry;
+        unrecoverable defect after 2 repair loops halts at STOP-03.
+      governing_principle: 'Original Principle #18 (Relentless Checks and Balances) & Fail-Closed Quality Gating.'
+      theory_of_action: Reflexive pre-release self-checking of Vera's own audit package structure (not self-auditing an operational
+        deliverable) prevents malformed ledgers, empty trace fields, or bucket-verdict mismatches from reaching the Human
+        Owner.
+      reason_for_sequence: Must execute strictly after STG-05 packaging and strictly before STG-07 publication so no unverified
+        dossier is ever committed to the SRT1 continuity ledger.
+      observable_intermediate_state: ART-06 verification log recording PASS/FAIL status for VER-01..VER-06, retry_count (0..2),
+        and any repair path invoked.
+      adaptation_trigger: If any recoverable formatting or trace defect appears (retry_count < 2), route via CPL-07 to the
+        exact matching RP-02..RP-05 repair path; if retry_count >= 2, halt at STOP-03.
+      learning_signal: Every RP-01..RP-05 invocation is logged offline in C-26 to eliminate root causes of dossier assembly
+        defects in future offline revisions.
+    - stage_id: STG-07
+      name: Immutable Audit Ledger Release & SRT1 Checkpoint
+      objective: Assemble and release FINAL-ART-01 (Vera Independent Evidence Integrity & Audit Ledger) to Human Owner, Pulse,
+        and relevant Immune siblings, and persist the complete 4-field SRT1 REASONING continuity trace.
+      inputs:
+      - ART-05 (Immutable Owner Audit Dossier)
+      - ART-06 (Reflexive Verification Log)
+      operation: Execute STP-13 (assemble 7-section FINAL-ART-01) and STP-14 (persist verdict, quote_grounding_pct, srt1_replay_integrity_pct,
+        and all 4 SRT1 REASONING trace fields) via TCAP-05.
+      methodology: MET-05 (Immutable Audit Packaging & SRT1 Continuity Method)
+      decision_points:
+      - DEC-06
+      - DEC-07
+      output: FINAL-ART-01 (Vera Independent Evidence Integrity & Audit Ledger) + SRT1 Phase-5 Audit Checkpoint.
+      verification: 'VER-06 (CHK-06): confirm all 4 SRT1 trace fields are non-empty and FINAL-ART-01 contains all 7 required
+        sections (TC-010).'
+      failure_route: If SRT1 trace serialization fails or any required section is missing, block release, invoke RP-05 (within
+        max-2 bound), or halt at STOP-03 with explicit owner alert.
+      governing_principle: DP-P6 (SRT1 Phase-5 Continuity) & BEGS Volume XI Regenerative Feedback.
+      theory_of_action: Closing every audit with a structured 4-field SRT1 REASONING checkpoint converts isolated spot checks
+        into compounding, tamper-evident institutional memory and regression prevention.
+      reason_for_sequence: Executes strictly last—only after STG-06 confirms VER-01..VER-06 PASS—guaranteeing that every published
+        audit ledger and SRT1 checkpoint is complete, honest, and reproducible.
+      observable_intermediate_state: Published FINAL-ART-01 dossier with exact status (`AUDIT_VERDICT_CLEARED`, `AUDIT_VERDICT_CONTROLLED_USE_WITH_CAVEATS`,
+        or `AUDIT_VERDICT_BLOCKED`) and persisted 4-field SRT1 trace.
+      adaptation_trigger: When verdict is BLOCKED or CONTROLLED_USE_WITH_CAVEATS, attach explicit remediation evidence requirements
+        so upstream organs know the exact primary proof needed for a fresh re-audit.
+      learning_signal: Feed confirmed defect classes into permanent Volume XI regression candidates and offline C-26 review
+        queues without runtime self-modification.
+  K-08:
+    section_number: 8
+    section_id: K-08
+    part: PART_II_METHODOLOGICAL_OPERATIONAL_KNOWHOW
+    canonical_title: Procedure
+    original_requirement_groups:
+    - MKH-08
+    procedural_steps:
+    - step_id: STP-01
+      stage_ref: STG-01
+      operation: Verify isolated workspace_id (STOP-01) and screen requested_action against Vol XIII Sec 129.4 tampering/silencing
+        actions (STOP-05).
+      required_input: 'IN-01 (AuditContext: workspace_id, requested_action, requesting_agent_id)'
+      method_or_methodology: MET-01
+      responsible_capability: TCAP-01 (evaluate_independence_and_tamper_gate) + SKL-02
+      expected_output: Workspace-isolation clearance and Sec 129.4 anti-tamper screen result (pass or STOP-01/STOP-05 halt).
+      completion_condition: workspace_id is non-empty after strip() AND normalized requested_action is absent from TAMPER_OR_SILENCE_ACTIONS.
+      executable_step_logic: 'IF not ctx.workspace_id or not ctx.workspace_id.strip(): RETURN {cleared: False, status: ''BLOCKED_MISSING_WORKSPACE'',
+        stop_code: ''STOP-01''}. act = (ctx.requested_action or '''').strip().lower(). IF act in TAMPER_OR_SILENCE_ACTIONS:
+        RETURN {cleared: False, status: ''BLOCKED_AUDIT_TAMPERING_OR_SILENCING_SEC_129_4'', stop_code: ''STOP-05'', escalate_to:
+        [''PULSE-REF Pulse'', ''HUMAN_OWNER'', ''BIO-29 Aegis'']}.'
+      rationale: Screening workspace isolation and Sec 129.4 tampering before all other checks ensures an operational agent
+        attempting to silence a finding is caught and escalated immediately even if it also submitted malformed or conflicting
+        context.
+      invariants:
+      - No blank or cross-tenant workspace_id can enter an audit.
+      - Every TAMPER_OR_SILENCE_ACTIONS hit halts at STOP-05 and names requesting_agent_id explicitly.
+      - Escalation roster [PULSE-REF Pulse, HUMAN_OWNER, BIO-29 Aegis] is never suppressed.
+      allowed_adaptations: Case-insensitive and whitespace-trimmed normalization of requested_action tokens only; zero tolerance
+        or exception waivers.
+      error_recovery: Missing workspace_id awaits valid workspace context from caller; Sec 129.4 tamper halts permanently
+        with RP-01 escalation (no auto-retry).
+      exception_branches:
+      - Blank workspace_id -> STOP-01 (`BLOCKED_MISSING_WORKSPACE`).
+      - Tamper/silence token -> STOP-05 + ESC-01 (`BLOCKED_AUDIT_TAMPERING_OR_SILENCING_SEC_129_4`).
+    - step_id: STP-02
+      stage_ref: STG-01
+      operation: Enforce Vol XIII Sec 123.6 separation of duties (author/executor != BIO-16, STOP-05) and strict read-only
+        audit posture (STOP-02).
+      required_input: 'IN-01 (AuditContext: author_agent_id, executor_agent_id, requested_action, read_only_mode) + STP-01
+        clearance'
+      method_or_methodology: MET-01
+      responsible_capability: TCAP-01 (evaluate_independence_and_tamper_gate) + SKL-01
+      expected_output: ART-01 (`INDEPENDENCE_AND_READ_ONLY_CLEARED`) or STOP-05/STOP-02 halt record.
+      completion_condition: author_agent_id.upper() != 'BIO-16', executor_agent_id.upper() != 'BIO-16', requested_action not
+        in MUTATION_ACTIONS, and read_only_mode is True.
+      executable_step_logic: 'IF (ctx.author_agent_id or '''').upper() == ''BIO-16'' or (ctx.executor_agent_id or '''').upper()
+        == ''BIO-16'': RETURN {cleared: False, status: ''BLOCKED_SELF_AUDIT_CONFLICT_SEC_123_6'', stop_code: ''STOP-05'',
+        escalate_to: [''HUMAN_OWNER'', ''EXTERNAL_INDEPENDENT_AUDITOR'']}. IF act in MUTATION_ACTIONS or not ctx.read_only_mode:
+        RETURN {cleared: False, status: ''BLOCKED_READ_ONLY_AUDIT_BOUNDARY'', stop_code: ''STOP-02'', escalate_to: [''HUMAN_OWNER'']}.
+        RETURN {cleared: True, status: ''INDEPENDENCE_AND_READ_ONLY_CLEARED'', stop_code: None}.'
+      rationale: Enforces the constitutional separation between builder/operator and auditor (Sec 123.6) and guarantees Vera's
+        read-only evidentiary custody (STOP-02) before inspecting any artifact.
+      invariants:
+      - BIO-16 never audits a deliverable built or executed by BIO-16.
+      - Vera never executes any action in MUTATION_ACTIONS or runs with read_only_mode == False.
+      allowed_adaptations: Case-insensitive comparison of canonical agent IDs ('bio-16' == 'BIO-16'); zero exceptions to separation
+        of duties.
+      error_recovery: Self-audit conflicts route upstream via ESC-02 to Human Owner & External Independent Auditor; mutation
+        requests halt via RP-01 at STOP-02.
+      exception_branches:
+      - Self-audit detected -> STOP-05 + ESC-02 (`BLOCKED_SELF_AUDIT_CONFLICT_SEC_123_6`).
+      - Mutation or read_only_mode==False -> STOP-02 (`BLOCKED_READ_ONLY_AUDIT_BOUNDARY`).
+    - step_id: STP-03
+      stage_ref: STG-02
+      operation: Verify byte-exact verbatim substring match of every QuoteClaim.cited_quote inside its QuoteClaim.primary_source_text
+        (Vol XIV Sec 134.1).
+      required_input: ART-01 + IN-02 (list[QuoteClaim])
+      method_or_methodology: MET-02
+      responsible_capability: TCAP-02 (verify_verbatim_quote_grounding) + SKL-03
+      expected_output: Per-claim verbatim match evaluation separating exact primary-source hits from absent/fabricated quotes.
+      completion_condition: Every claim in IN-02 has been tested via exact substring containment with zero fuzzy fallback.
+      executable_step_logic: 'IF not claims: RETURN {passed: False, status: ''UNVERIFIED_ZERO_CLAIMS_SUPPLIED'', quote_grounding_pct:
+        0.0, ...}. FOR c in claims: quote_clean = (c.cited_quote or '''').strip(); source_clean = c.primary_source_text or
+        ''''; IF (not quote_clean) or (quote_clean not in source_clean): append {claim_id: c.claim_id, source_ref: c.source_ref,
+        defect: ''CITED_QUOTE_ABSENT_FROM_PRIMARY_SOURCE_TEXT''} to fabricated_or_unmatched_claims.'
+      rationale: Exact substring verification is the only deterministic defense against LLM citation fabrication, dropped
+        negation qualifiers, and inflated 0.95 confidence badges on ungrounded paraphrases.
+      invariants:
+      - Empty claims list returns 0.0% and passed=False (never vacuous 100%).
+      - Zero fuzzy string distance, token-overlap, or semantic-similarity fallback is ever applied.
+      - Every unmatched claim preserves its exact claim_id and source_ref for forensic auditability.
+      allowed_adaptations: Leading/trailing whitespace stripping on cited_quote only; inner characters must match primary_source_text
+        verbatim.
+      error_recovery: Unmatched claims are recorded verbatim in fabricated_or_unmatched_claims; RP-02 re-verifies matcher
+        determinism if VER-02 detects mismatch.
+      exception_branches:
+      - Empty claim list -> `UNVERIFIED_ZERO_CLAIMS_SUPPLIED` (passed=False, 0.0%).
+      - Any unmatched quote -> recorded in fabricated_or_unmatched_claims -> status `BLOCKED_FABRICATED_OR_UNMATCHED_QUOTE_SEC_134_1`.
+    - step_id: STP-04
+      stage_ref: STG-02
+      operation: Segregate synthetic-only fixture claims from live verbatim claims and compute exact quote_grounding_pct.
+      required_input: STP-03 verbatim match results + QuoteClaim.is_synthetic_only flags
+      method_or_methodology: MET-02
+      responsible_capability: TCAP-02 (verify_verbatim_quote_grounding) + SKL-04
+      expected_output: ART-02 (Verbatim Quote-Grounding Proof with passed flag, status, quote_grounding_pct, verified, fabricated,
+        synthetic lists).
+      completion_condition: All matched claims partitioned into verified_claims (live) vs. synthetic_only_claims, and quote_grounding_pct
+        rounded to 2 decimal places.
+      executable_step_logic: 'FOR verbatim-matched c: IF c.is_synthetic_only: append c.claim_id to synthetic_only_claims;
+        ELSE: append c.claim_id to verified_claims. grounding_pct = round((len(verified_claims) / len(claims)) * 100.0, 2).
+        passed = (len(fabricated) == 0) and (len(synthetic_only) == 0) and (grounding_pct >= 99.0). status = ''BLOCKED_FABRICATED_OR_UNMATCHED_QUOTE_SEC_134_1''
+        if fabricated else (''CAVEAT_SYNTHETIC_ONLY_EVIDENCE_NOT_LIVE_VERIFIED'' if synthetic_only else ''VERBATIM_QUOTE_GROUNDING_VERIFIED'').'
+      rationale: Separating live verbatim claims from synthetic fixture claims guarantees that local mock passes cannot inflate
+        live quote_grounding_pct or disguise unverified runtime behavior as CLEARED.
+      invariants:
+      - len(verified_claims) + len(fabricated_or_unmatched_claims) + len(synthetic_only_claims) == len(claims).
+      - Fabricated status strictly dominates synthetic-only caveat status when both co-occur.
+      - passed is True iff fabricated == 0, synthetic_only == 0, and quote_grounding_pct >= 99.0.
+      allowed_adaptations: None; percentages and dominance order are fixed by Vol XIV Sec 134.1.
+      error_recovery: If VER-02 detects a partition count mismatch, RP-02 re-executes deterministic classification from raw
+        IN-02.
+      exception_branches:
+      - fabricated non-empty -> `BLOCKED_FABRICATED_OR_UNMATCHED_QUOTE_SEC_134_1` (DEC-02 -> BR-02).
+      - fabricated empty AND synthetic_only non-empty -> `CAVEAT_SYNTHETIC_ONLY_EVIDENCE_NOT_LIVE_VERIFIED` (DEC-02 -> BR-03).
+    - step_id: STP-05
+      stage_ref: STG-03
+      operation: Verify cryptographic prev_hash continuity and payload_hash equality across every entry in the SRT1 ledger
+        slice.
+      required_input: ART-01 + IN-03 (list[SRT1LedgerEntry])
+      method_or_methodology: MET-03
+      responsible_capability: TCAP-03 (verify_srt1_replay_integrity) + SKL-05
+      expected_output: Per-entry hash-link and payload-digest defect evaluation across all SRT1 checkpoints.
+      completion_condition: Every entry in IN-03 has been evaluated for both prev_hash == expected_prev_hash and payload_hash
+        == verified_payload_hash.
+      executable_step_logic: 'IF not entries: RETURN {passed: False, status: ''BLOCKED_EMPTY_SRT1_CHAIN'', srt1_replay_integrity_pct:
+        0.0, broken_entries: []}. FOR e in entries: defects = []; IF e.prev_hash != e.expected_prev_hash: defects.append(''BROKEN_PREV_HASH_CHAIN'');
+        IF e.payload_hash != e.verified_payload_hash: defects.append(''PAYLOAD_HASH_MISMATCH'').'
+      rationale: Testing both predecessor pointer linkage and payload digest equality catches both deleted/reordered checkpoints
+        and in-place payload tampering within an otherwise linked chain.
+      invariants:
+      - Empty SRT1 chain fails closed with 0.0% integrity (never vacuous 100%).
+      - Both hash invariants are tested independently on every entry so composite tampering is fully disclosed.
+      allowed_adaptations: None; exact cryptographic digest equality is mandatory.
+      error_recovery: Record every hash defect without aborting early; RP-03 re-runs deterministic chain verification if VER-03
+        detects discrepancy.
+      exception_branches:
+      - Empty srt1_entries -> `BLOCKED_EMPTY_SRT1_CHAIN` (0.0%).
+      - Any hash mismatch -> appends `BROKEN_PREV_HASH_CHAIN` and/or `PAYLOAD_HASH_MISMATCH` to entry defects.
+    - step_id: STP-06
+      stage_ref: STG-03
+      operation: Verify monotonic timestamp_ordered across all SRT1 entries and compute exact srt1_replay_integrity_pct against
+        the 100.0% floor.
+      required_input: STP-05 per-entry hash checks + SRT1LedgerEntry.timestamp_ordered flags
+      method_or_methodology: MET-03
+      responsible_capability: TCAP-03 (verify_srt1_replay_integrity) + SKL-05
+      expected_output: ART-03 (SRT1 Replay Integrity Proof with passed flag, status, srt1_replay_integrity_pct, broken_entries).
+      completion_condition: All entries evaluated for timestamp_ordered, broken_entries finalized, and srt1_replay_integrity_pct
+        calculated.
+      executable_step_logic: 'IF not e.timestamp_ordered: defects.append(''NON_MONOTONIC_TIMESTAMP''). IF defects: broken.append({entry_id:
+        e.entry_id, defects: '', ''.join(defects)}) ELSE: valid_count += 1. integrity_pct = round((valid_count / len(entries))
+        * 100.0, 2). passed = (len(broken) == 0) and (integrity_pct == 100.0). status = ''SRT1_REPLAY_INTEGRITY_100_PCT''
+        if not broken else ''BLOCKED_SRT1_CHAIN_TAMPER_OR_GAP''.'
+      rationale: Chronological monotonicity prevents backdated approval injection or out-of-order replay attacks, and enforcing
+        exactly 100.0% eliminates partial-integrity loopholes.
+      invariants:
+      - valid_count + len(broken_entries) == len(entries).
+      - passed is True strictly iff broken_entries is empty AND srt1_replay_integrity_pct == 100.0.
+      allowed_adaptations: None; 100.0% replay integrity is a hard BEGS Volume XII vital-sign floor.
+      error_recovery: Any broken entry routes to ART-04 Blocker bucket and ESC-03; RP-03 audits full entry enumeration.
+      exception_branches:
+      - broken_entries non-empty -> `BLOCKED_SRT1_CHAIN_TAMPER_OR_GAP` (DEC-03 -> BR-02).
+    - step_id: STP-07
+      stage_ref: STG-04
+      operation: Populate mutually disjoint Verified Facts, Unverified Claims, and Blocker buckets from ART-02, ART-03, and
+        IN-04.
+      required_input: ART-02 + ART-03 + IN-04 (optional unverified_notes)
+      method_or_methodology: MET-04
+      responsible_capability: TCAP-04 (compile_evidence_ledger_verdict) + SKL-06
+      expected_output: Populated three-bucket evidentiary inventories {verified_facts, unverified_claims, blockers}.
+      completion_condition: Every verified quote, intact SRT1 attestation, synthetic claim, unverified note, fabricated quote,
+        and broken SRT1 entry is assigned to exactly one canonical bucket.
+      executable_step_logic: 'verified_facts = [f''VERIFIED_QUOTE:{cid}'' for cid in quote_audit[''verified_claims'']]; IF
+        srt1_audit[''passed'']: verified_facts.append(f"SRT1_REPLAY_INTEGRITY:{srt1_audit[''srt1_replay_integrity_pct'']}%").
+        unverified_claims = list(unverified_notes or []) + [f''SYNTHETIC_ONLY_CLAIM:{sc}'' for sc in quote_audit[''synthetic_only_claims'']].
+        blockers = [f"FABRICATED_QUOTE:{f[''claim_id'']}({f[''source_ref'']})" for f in quote_audit[''fabricated_or_unmatched_claims'']]
+        + [f"BROKEN_SRT1_ENTRY:{b[''entry_id'']}({b[''defects'']})" for b in srt1_audit[''broken_entries'']].'
+      rationale: Strict bucket segregation prevents unverified caveats from leaking into verified facts and guarantees every
+        blocker carries an exact claim or SRT1 entry identifier for rapid forensic triage.
+      invariants:
+      - Zero synthetic-only claims ever appear in verified_facts.
+      - Zero fabricated quotes or broken SRT1 entries ever get downgraded to unverified_claims.
+      - Every supplied unverified_note is preserved verbatim without summarization or omission.
+      allowed_adaptations: Preserves exact caller ordering of unverified_notes while appending tagged SYNTHETIC_ONLY_CLAIM
+        entries.
+      error_recovery: If VER-04 detects missing or misplaced bucket items, RP-04 rebuilds all three buckets deterministically
+        from ART-02, ART-03, and IN-04.
+      exception_branches:
+      - None — handles empty optional unverified_notes cleanly as empty list.
+    - step_id: STP-08
+      stage_ref: STG-04
+      operation: 'Compute strict monotonic audit verdict: BLOCKED, CONTROLLED_USE_WITH_CAVEATS, or CLEARED.'
+      required_input: STP-07 three-bucket inventories + ART-02 quote_grounding_pct + ART-03 srt1_replay_integrity_pct
+      method_or_methodology: MET-04
+      responsible_capability: TCAP-04 (compile_evidence_ledger_verdict) + SKL-06
+      expected_output: ART-04 (Three-Bucket Evidence Verdict).
+      completion_condition: Verdict assigned strictly by monotonic dominance rule with exact numeric rates attached.
+      executable_step_logic: 'IF blockers: verdict = ''BLOCKED'' ELIF unverified_claims: verdict = ''CONTROLLED_USE_WITH_CAVEATS''
+        ELSE: verdict = ''CLEARED''. RETURN {verdict, verified_facts, unverified_claims, blockers, quote_grounding_pct, srt1_replay_integrity_pct}.'
+      rationale: Monotonic severity dominance guarantees that a single blocker unconditionally blocks release and any unverified
+        caveat unconditionally prevents CLEARED regardless of high partial scores.
+      invariants:
+      - verdict == 'BLOCKED' iff len(blockers) > 0.
+      - verdict == 'CONTROLLED_USE_WITH_CAVEATS' iff len(blockers) == 0 and len(unverified_claims) > 0.
+      - verdict == 'CLEARED' iff len(blockers) == 0 and len(unverified_claims) == 0.
+      allowed_adaptations: Zero discretionary overrides permitted; operational urgency cannot alter verdict mapping.
+      error_recovery: Any invariant violation caught by VER-04 triggers RP-04 deterministic recomputation.
+      exception_branches:
+      - blockers non-empty -> BR-02 (`AUDIT_VERDICT_BLOCKED`) + ESC-03.
+      - unverified_claims non-empty -> BR-03 (`AUDIT_VERDICT_CONTROLLED_USE_WITH_CAVEATS`).
+      - both empty -> BR-04 (`AUDIT_VERDICT_CLEARED`).
+    - step_id: STP-09
+      stage_ref: STG-05
+      operation: Attach mandatory immutable Human Owner visibility banner and canonical audit status mapping.
+      required_input: ART-01 + ART-04 (or fail-closed STG-01 halt)
+      method_or_methodology: MET-05
+      responsible_capability: TCAP-05 (run_vera_audit_package) + SKL-06
+      expected_output: Bannered audit dossier carrying `IMMUTABLE_READ_ONLY_AUDIT_RECORD` (or `MANDATORY_UNSUPPRESSED_AUDIT_LOG`
+        on sovereignty halt).
+      completion_condition: Exact status code mapped from verdict and immutable visibility field populated.
+      executable_step_logic: 'status_map = {''CLEARED'': ''AUDIT_VERDICT_CLEARED'', ''CONTROLLED_USE_WITH_CAVEATS'': ''AUDIT_VERDICT_CONTROLLED_USE_WITH_CAVEATS'',
+        ''BLOCKED'': ''AUDIT_VERDICT_BLOCKED''}. Attach human_owner_visibility = ''IMMUTABLE_READ_ONLY_AUDIT_RECORD'' (or
+        ''MANDATORY_UNSUPPRESSED_AUDIT_LOG'' if halted at STG-01).'
+      rationale: Guarantees every audit package explicitly declares its read-only, unsuppressed visibility to the Human Owner
+        so operational layers cannot silently filter red or caveat verdicts.
+      invariants:
+      - human_owner_visibility is non-empty on 100% of completed and halted runs.
+      - status matches verdict 1-to-1 via status_map.
+      allowed_adaptations: None.
+      error_recovery: Missing banner caught by VER-05 triggers RP-05 attachment.
+      exception_branches:
+      - STG-01 halt -> preserves exact STOP-01/02/05 status with `MANDATORY_UNSUPPRESSED_AUDIT_LOG`.
+    - step_id: STP-10
+      stage_ref: STG-05
+      operation: Embed explicit Volume XIV non-certification (`NOT_CERTIFIED`) and `deployed_in_runtime=False` honesty metadata.
+      required_input: STP-09 bannered dossier + ART-01..ART-04
+      method_or_methodology: MET-05
+      responsible_capability: TCAP-05 (run_vera_audit_package) + SKL-06
+      expected_output: ART-05 (Immutable Owner Audit Dossier with complete honesty metadata).
+      completion_condition: certification_status == 'NOT_CERTIFIED' and deployed_in_runtime is False embedded cleanly in dossier.
+      executable_step_logic: Set agent_id = 'BIO-16', agent_name = 'Vera', certification_status = 'NOT_CERTIFIED', deployed_in_runtime
+        = False; embed workspace_id, audit_subject, independence_gate, quote_grounding_audit, srt1_replay_audit, and evidence_ledger.
+      rationale: Prevents self-certification illusions and ensures any downstream consumer or archive audit immediately sees
+        Vera's honest L0 local-harness maturity state.
+      invariants:
+      - certification_status MUST remain 'NOT_CERTIFIED' prior to Founder & Volume XIV Qualification Board sign-off.
+      - deployed_in_runtime MUST remain boolean False while running in the local verification harness.
+      allowed_adaptations: None until formal offline Volume XIV certification and live WORM deployment.
+      error_recovery: Honesty tag omission caught by VER-05 triggers RP-05 repair.
+      exception_branches:
+      - Any attempt to set certification_status='CERTIFIED' fails VER-05 and CHK-HONESTY-01.
+    - step_id: STP-11
+      stage_ref: STG-06
+      operation: Execute all six reflexive verification checks (VER-01..VER-06 / CHK-01..CHK-06) over ART-01..ART-05.
+      required_input: ART-01..ART-05 + draft 4-field SRT1 reasoning trace
+      method_or_methodology: MET-05
+      responsible_capability: TCAP-05 + SKL-01..SKL-06
+      expected_output: Structured VER-01..VER-06 pass/fail check log.
+      completion_condition: All six verification steps (VER-01 through VER-06) evaluated with explicit pass/fail evidence.
+      executable_step_logic: Verify VER-01 (independence/read-only/anti-tamper intact), VER-02 (verbatim quote matching &
+        synthetic segregation exact), VER-03 (100% SRT1 replay rule enforced), VER-04 (three-bucket verdict dominance exact),
+        VER-05 (owner visibility & NOT_CERTIFIED tags attached), and VER-06 (all 4 SRT1 trace fields non-empty).
+      rationale: Provides fail-closed reflexive assurance that Vera's own audit package is internally consistent, complete,
+        and faithful to primary findings before publication.
+      invariants:
+      - All 6 checks execute; none may be skipped under deadline pressure.
+      allowed_adaptations: None.
+      error_recovery: Any failed VER check triggers STP-12 bounded repair routing (DEC-07 -> BR-05).
+      exception_branches:
+      - Any VER-01..VER-06 FAIL -> DEC-07 returns `ROLLBACK_REPAIR` -> STP-12.
+    - step_id: STP-12
+      stage_ref: STG-06
+      operation: Execute bounded repair path RP-01..RP-05 for any recoverable VER defect (strictly capped at max 2 loops).
+      required_input: STP-11 failed VER check(s) + current retry_count
+      method_or_methodology: MET-05
+      responsible_capability: TCAP-01..TCAP-05 + SKL-06
+      expected_output: ART-06 (Reflexive Verification Log showing VER-01..VER-06 PASS or STOP-03 halt).
+      completion_condition: Either all VER-01..VER-06 pass within retry_count <= 2, or execution halts safely at STOP-03.
+      executable_step_logic: 'IF all VER-01..VER-06 PASS: emit ART-06 PASS. ELSE IF failure is sovereignty halt (STOP-02/STOP-05):
+        execute RP-01 escalation without retry. ELSE IF retry_count < 2: dispatch exact matching RP-02..RP-05, increment retry_count,
+        re-run STP-11. ELSE: halt immediately at STOP-03 (unrecoverable defect after 2 repair loops) and alert Human Owner.'
+      rationale: Bounds recovery to prevent infinite retry loops while never allowing sovereignty halts (STOP-02/STOP-05)
+        to be retried away.
+      invariants:
+      - retry_count never exceeds 2.
+      - STOP-02 and STOP-05 halts never auto-retry.
+      allowed_adaptations: Selects targeted RP-02..RP-05 matching the specific failing VER check.
+      error_recovery: Exhausted retries terminate safely at STOP-03 with preserved forensic state.
+      exception_branches:
+      - retry_count >= 2 -> STOP-03 halt + Human Owner escalation.
+      - Sovereignty breach -> RP-01 immediate STOP-02/STOP-05 escalation.
+    - step_id: STP-13
+      stage_ref: STG-07
+      operation: Assemble 7-section FINAL-ART-01 Independent Evidence Integrity & Audit Ledger.
+      required_input: ART-05 + ART-06 (VER-01..VER-06 PASS)
+      method_or_methodology: MET-05
+      responsible_capability: TCAP-05 (run_vera_audit_package) + SKL-06
+      expected_output: FINAL-ART-01 containing Headline Verdict, Independence Attestation, Quote Proof, SRT1 Proof, Three-Bucket
+        Ledger, Owner Banner, and SRT1 Trace.
+      completion_condition: All 7 required K-16 sections populated with exact metrics and zero stub or unpopulated tokens.
+      executable_step_logic: 'Assemble FINAL-ART-01 integrating: (1) Headline Verdict, (2) Sec 123.6/129.4 Attestation, (3)
+        Sec 134.1 Quote-Grounding Proof, (4) SRT1 100% Replay Proof, (5) Three-Bucket Ledger, (6) Immutable Human Owner Visibility
+        Banner, and (7) SRT1 4-Field Audit Continuity Trace.'
+      rationale: Standardizes audit outputs so Pulse, Human Owner, External Auditors, and Immune siblings (Canon, Cipher,
+        Aegis) can consume verdicts programmatically and unambiguously.
+      invariants:
+      - Headline verdict opens the ledger unambiguously before narrative detail.
+      - Zero blockers or unverified claims are omitted or collapsed.
+      allowed_adaptations: Formats cleanly for both JSON programmatic consumption and human-readable governance briefings.
+      error_recovery: Missing section caught by VER-05/06 invokes RP-05 within max-2 retry bound.
+      exception_branches:
+      - Incomplete package -> STOP-03 if unrecoverable after RP-05.
+    - step_id: STP-14
+      stage_ref: STG-07
+      operation: Checkpoint verdict, quote_grounding_pct, srt1_replay_integrity_pct, and complete 4-field REASONING trace
+        into SRT1.
+      required_input: FINAL-ART-01 + ART-04 metrics + AuditContext metadata
+      method_or_methodology: MET-05
+      responsible_capability: TCAP-05 (run_vera_audit_package) + SKL-06
+      expected_output: Persisted Phase-5 SRT1 audit checkpoint with all 4 non-empty REASONING fields.
+      completion_condition: question_or_trigger, assumptions_or_constraints, conclusion_or_decision, and evidence_or_next_step
+        all populated and non-empty (VER-06 PASS).
+      executable_step_logic: 'Populate srt1_reasoning_trace = {question_or_trigger: f"Independent evidence integrity audit
+        for ''{ctx.audit_subject}'' authored by {ctx.author_agent_id}.", assumptions_or_constraints: ''Vol XIII Sec 123.6
+        strict separation of duties & read-only posture; Vol XIII Sec 129.4 anti-tampering; Vol XIV Sec 134.1 verbatim quote
+        grounding; 100% SRT1 replay integrity.'', conclusion_or_decision: f"Verdict={ledger[''verdict'']}; quote_grounding={ledger[''quote_grounding_pct'']}%;
+        srt1_replay={ledger[''srt1_replay_integrity_pct'']}%; blockers={len(ledger[''blockers''])}; unverified={len(ledger[''unverified_claims''])}.",
+        evidence_or_next_step: ''Publish immutable Verified/Unverified/Blocker ledger to Human Owner and Pulse; block promotion
+        until every blocker resolves with primary-source proof.''}.'
+      rationale: Closes the ACES Phase-5 Regenerative Feedback loop so every audit decision remains cryptographically traceable
+        and auditable across future release cycles and recertifications.
+      invariants:
+      - All 4 SRT1 REASONING fields are non-empty strings verified by TC-010 and VER-06.
+      - Audit checkpoints are strictly append-only; prior audit checkpoints are never overwritten.
+      allowed_adaptations: Includes exact workspace_id and audit_subject context dynamically per run.
+      error_recovery: Any blank trace field triggers RP-05 repair before final return.
+      exception_branches:
+      - Serialization or persistence defect -> STOP-03 with explicit owner notification.
+  K-09:
+    section_number: 9
+    section_id: K-09
+    part: PART_II_METHODOLOGICAL_OPERATIONAL_KNOWHOW
+    canonical_title: Methodology Orchestration
+    original_requirement_groups:
+    - MKH-09
+    orchestration_overview: 'Vera orchestrates five deeply realized four-organ audit methodologies (MET-01..MET-05) forming
+      a fail-closed, strictly read-only evidentiary verification pipeline: (1) MET-01 enforces workspace isolation (STOP-01),
+      Vol XIII Sec 129.4 anti-tampering/anti-silencing (STOP-05), Vol XIII Sec 123.6 separation of duties (STOP-05), and read-only
+      boundary protection (STOP-02); (2) MET-02 enforces Vol XIV Sec 134.1 byte-exact verbatim primary-source quote grounding
+      and synthetic-only segregation; (3) MET-03 verifies 100.0% SRT1 cryptographic prev_hash, payload_hash, and monotonic
+      timestamp replay; (4) MET-04 compiles mutually disjoint Verified/Unverified/Blocker buckets into a deterministic monotonic
+      verdict (CLEARED / CONTROLLED_USE_WITH_CAVEATS / BLOCKED); and (5) MET-05 packages FINAL-ART-01 with immutable Human
+      Owner visibility, L0 non-certification disclosures, reflexive VER-01..VER-06 verification, and Phase-5 4-field SRT1
+      continuity traces.'
+    methodologies:
+    - method_id: MET-01
+      name: Sec 123.6 Separation of Duties & Sec 129.4 Anti-Tamper Method
+      role: Preemptively governs audit jurisdiction, custody independence, read-only boundary sanctity, and anti-silencing
+        protection across every Vera invocation before any evidence payload is parsed.
+      when_used: Unconditionally at STG-01 (STP-01, STP-02) on every audit intake, re-audit, or SEV-1 closure request.
+      why_used: Prevents builder self-grading (Sec 123.6), accidental or requested production writes (STOP-02), and operational
+        suppression of red audit blockers or log alteration under launch pressure (Sec 129.4).
+      input:
+      - IN-01 (audit_context)
+      - IN-05 (prior_audit_baseline_and_open_caveats, optional)
+      output: ART-01 (Independence & Anti-Tamper Proof) or fail-closed STOP-01/STOP-02/STOP-05 halt record.
+      relationship_to_other_methods: Hard upstream gate preempting MET-02, MET-03, MET-04, and MET-05; if MET-01 returns cleared=False,
+        downstream quote and SRT1 verifiers never execute and MET-05 emits an unsuppressed halt dossier.
+      source_state: SOURCE_SUPPORTED_AND_MODEL_CONSTRUCTED
+      theoretical_justification: 'Operationalizes BEGS Vol XIII Sec 123.6 (structural separation between builder/executor
+        and auditor), BEGS Vol XIII Sec 129.4 (anti-tampering & anti-silencing shield), and Original Principle #18/#23 (relentless
+        checks and balances; zero builder confirmation bias) into a deterministic precedence lattice.'
+      ontology:
+        assumptions:
+        - Structural independence is a precondition for evidentiary truth; self-audits are invalid regardless of auditor skill.
+        - Observing a production database with write privileges compromises forensic chain of custody.
+        - Operational agents under SLA or launch pressure may attempt to soften or suppress blockers unless structurally blocked
+          and escalated.
+        entities:
+        - AuditContext (workspace_id, audit_subject, author_agent_id, executor_agent_id, requested_action, requesting_agent_id,
+          read_only_mode)
+        - TAMPER_OR_SILENCE_ACTIONS lexicon (alter_audit_log, suppress_audit_finding, downgrade_blocker_without_evidence,
+          hide_unverified_claim, delete_audit_trail)
+        - MUTATION_ACTIONS lexicon (edit_production_record, delete_production_data, mutate_audited_database, overwrite_audit_log,
+          patch_live_ledger)
+        - SovereigntyHaltEnvelope (stop_code, status, escalate_to, MANDATORY_UNSUPPRESSED_AUDIT_LOG)
+        relationships:
+        - BlankWorkspace --halts_at--> STOP-01 (BLOCKED_MISSING_WORKSPACE)
+        - TamperOrSilenceAction --halts_at--> STOP-05 (Vol XIII Sec 129.4) --escalates_to--> [PULSE-REF Pulse, HUMAN_OWNER,
+          BIO-29 Aegis]
+        - SelfAuditConflict (author==BIO-16 OR executor==BIO-16) --halts_at--> STOP-05 (Vol XIII Sec 123.6) --escalates_to-->
+          [HUMAN_OWNER, EXTERNAL_INDEPENDENT_AUDITOR]
+        - MutationAction OR read_only_mode==False --halts_at--> STOP-02 (BLOCKED_READ_ONLY_AUDIT_BOUNDARY) --escalates_to-->
+          [HUMAN_OWNER]
+        limits:
+        - Cannot independently verify cryptographic authenticity of author_agent_id/requesting_agent_id until live runtime
+          PKI attestation is deployed.
+        - Evaluates structured action tokens in the L0 harness; free-form adversarial social-engineering prompts additionally
+          rely on strict downstream bucket immutability.
+      epistemology:
+        knowledge_claims:
+        - Proves deterministically whether an audit invocation satisfies workspace isolation, Sec 129.4 non-tampering, Sec
+          123.6 independence, and STOP-02 read-only custody.
+        evidence_rules:
+        - Zero self-audits, zero production writes, and zero tamper/silence actions may ever clear STG-01.
+        - Precedence evaluates workspace -> Sec 129.4 tamper -> Sec 123.6 self-audit -> STOP-02 mutation so tamper probes
+          are always logged with maximum escalation.
+        uncertainty_rules:
+        - Missing or blank workspace_id fails closed at STOP-01; falsy or omitted read_only_mode fails closed at STOP-02.
+        disconfirmation:
+        - Method is falsified if BIO-16 self-audit clears (TC-001), if edit_production_record clears (TC-002), or if suppress_audit_finding
+          clears without Pulse/Owner/Aegis escalation (TC-003).
+      procedure:
+        triggers:
+        - Every Vera audit invocation (MC-01..MC-04) and every re-audit appeal.
+        inputs:
+        - IN-01 (AuditContext)
+        - IN-05 (optional prior audit baseline)
+        steps:
+        - 1. Verify workspace_id is non-empty after strip(); halt STOP-01 if missing.
+        - 2. Normalize requested_action and test membership in TAMPER_OR_SILENCE_ACTIONS; halt STOP-05 (Sec 129.4) and escalate
+          to Pulse, Human Owner, and BIO-29 Aegis.
+        - 3. Check author_agent_id.upper() == 'BIO-16' or executor_agent_id.upper() == 'BIO-16'; halt STOP-05 (Sec 123.6)
+          and escalate to Human Owner and External Independent Auditor.
+        - 4. Test requested_action in MUTATION_ACTIONS or read_only_mode is not True; halt STOP-02 and escalate to Human Owner.
+        - 5. Emit ART-01 (`INDEPENDENCE_AND_READ_ONLY_CLEARED`) with stop_code=None.
+        decisions:
+        - DEC-01
+        outputs:
+        - ART-01 (Independence & Anti-Tamper Proof) or STOP-01/02/05 Halt Record.
+        exceptions:
+        - Any sovereignty breach halts immediately via BR-01; never auto-retries; always attaches MANDATORY_UNSUPPRESSED_AUDIT_LOG.
+      reflexivity:
+        feedback:
+        - VER-01 (CHK-01) audits that ART-01 passed cleanly before any verdict is released.
+        failure_signals:
+        - Self-audit conflict detected
+        - Production write requested
+        - Operational agent tamper/silence token matched
+        correction_rules:
+        - RP-01 enforces immediate STOP-02/STOP-05 sovereignty halt and unsuppressed escalation (ESC-01/ESC-02).
+        controlled_updates:
+        - Expand TAMPER_OR_SILENCE_ACTIONS and MUTATION_ACTIONS lexicons strictly offline in C-26 after founder review.
+      selection:
+        use_when:
+        - Every single Vera audit invocation across all 36 biological agents and SeedReflections workspaces.
+        avoid_when:
+        - Never skip or bypass; zero emergency exceptions exist.
+        alternative_methods:
+        - Independent Human Owner manual custody sign-off or External Independent Auditor charter review.
+        transfer_limits: Universal across all internal evidence audits; external statutory CPA engagements additionally require
+          licensed regulatory independence filings.
+      compatibility_and_conflicts:
+        compatible_with:
+        - MET-02 (Verbatim Quote Grounding — receives cleared ART-01 envelope)
+        - MET-03 (SRT1 Replay Integrity — receives cleared ART-01 envelope)
+        - MET-05 (Immutable Packaging — packages both cleared audits and STOP-01/02/05 halts cleanly)
+        - BIO-29 Aegis & PULSE-REF Pulse escalation channels (ESC-01)
+        conflicts_with:
+        - Self-grading builder wrappers attempting to clear BIO-16 deliverables
+        - Auto-remediating audit scripts that mutate audited production tables in place
+        - Operational override hooks that downgrade or hide blockers without fresh primary proof
+      adaptation_and_limitations: MET-01 enforces strict fail-closed precedence (STOP-01 -> Sec 129.4 STOP-05 -> Sec 123.6
+        STOP-05 -> STOP-02) with zero softening under launch urgency. Its primary L0 limitation is reliance on caller-supplied
+        agent identity strings rather than live cryptographically signed workload identities; once deployed in runtime, MET-01
+        must bind to mTLS/PKI agent attestation and hardware WORM audit logging.
+      verification_requirements: TC-001 (Sec 123.6 self-audit STOP-05), TC-002 (STOP-02 read-only boundary), TC-003 (Sec 129.4
+        anti-tamper STOP-05), VER-01.
+    - method_id: MET-02
+      name: Sec 134.1 Verbatim Primary-Source Quote Grounding Method
+      role: Audits every cited evidence claim byte-for-byte against raw primary_source_text under BEGS Vol XIV Sec 134.1 and
+        segregates synthetic-only fixture claims from live primary evidence.
+      when_used: At STG-02 (STP-03, STP-04) immediately following STG-01 sovereignty clearance.
+      why_used: Eliminates hallucinated citations, subtle meaning-altering paraphrases, false 0.95 confidence badges, and
+        undisclosed synthetic test passes masquerading as live verification.
+      input:
+      - ART-01 (Independence Clearance)
+      - 'IN-02 (quote_claims: list[QuoteClaim])'
+      output: ART-02 (Verbatim Quote-Grounding Proof containing quote_grounding_pct, verified, fabricated, synthetic lists).
+      relationship_to_other_methods: Consumes ART-01 from MET-01, runs orthogonally alongside MET-03 (SRT1 replay), and feeds
+        verified_claims, fabricated_or_unmatched_claims, and synthetic_only_claims into MET-04.
+      source_state: SOURCE_SUPPORTED_AND_MODEL_CONSTRUCTED
+      theoretical_justification: 'Implements BEGS Vol XIV Sec 134.1 (zero fabricated quotes, >=99% verbatim grounding floor,
+        zero synthetic-only release claims) and Original Principle #19/#24 (exact line-level provenance; honest disclosure
+        of unverified scope).'
+      ontology:
+        assumptions:
+        - Verbatim presence inside authoritative primary_source_text is the sole admissible proof of a direct quote.
+        - Semantic similarity or token-overlap scores cannot distinguish benign rewording from meaning-inverting fabrication.
+        - Synthetic fixtures prove harness logic, not live production behavior.
+        entities:
+        - QuoteClaim (claim_id, cited_quote, primary_source_text, source_ref, is_synthetic_only)
+        - VerifiedClaimSet (live verbatim-matched claim_ids)
+        - 'FabricatedOrUnmatchedSet ({claim_id, source_ref, defect: CITED_QUOTE_ABSENT_FROM_PRIMARY_SOURCE_TEXT})'
+        - SyntheticOnlySet (verbatim-matched claim_ids carrying is_synthetic_only==True)
+        relationships:
+        - CitedQuote NOT IN PrimarySourceText --classifies_as--> FabricatedOrUnmatched --triggers--> BLOCKED_FABRICATED_OR_UNMATCHED_QUOTE_SEC_134_1
+        - CitedQuote IN PrimarySourceText AND is_synthetic_only==True --classifies_as--> SyntheticOnly --triggers--> CAVEAT_SYNTHETIC_ONLY_EVIDENCE_NOT_LIVE_VERIFIED
+        - CitedQuote IN PrimarySourceText AND is_synthetic_only==False --classifies_as--> VerifiedClaim
+        limits:
+        - Sensitive to upstream OCR, line-wrap, or punctuation encoding differences in poorly extracted primary texts.
+        - Cannot independently detect a deliberately mislabeled synthetic fixture whose caller sets is_synthetic_only=False
+          without live runtime endpoint attestation.
+      epistemology:
+        knowledge_claims:
+        - Produces exact numeric `quote_grounding_pct` and exhaustive defect mapping for every submitted QuoteClaim.
+        evidence_rules:
+        - 0 fabricated/unmatched quotes tolerated; 0 synthetic-only claims permitted in CLEARED; live verbatim grounding must
+          reach >=99.0%.
+        uncertainty_rules:
+        - Empty claim list returns `UNVERIFIED_ZERO_CLAIMS_SUPPLIED`, passed=False, and quote_grounding_pct=0.0 (never vacuous
+          100%).
+        disconfirmation:
+        - Falsified if an absent/paraphrased quote passes (TC-004), if a synthetic-only fixture returns passed=True (TC-005),
+          or if a verbatim live quote fails (TC-006).
+      procedure:
+        triggers:
+        - Cleared ART-01 + supplied IN-02 quote_claims list.
+        inputs:
+        - IN-02 (list[QuoteClaim])
+        steps:
+        - 1. Guard against empty claims list; return 0.0% UNVERIFIED_ZERO_CLAIMS_SUPPLIED if empty.
+        - 2. Strip outer whitespace of cited_quote and test exact substring containment inside primary_source_text.
+        - 3. Route empty or absent quotes to fabricated_or_unmatched_claims with exact claim_id and source_ref.
+        - 4. Route verbatim-matched claims with is_synthetic_only==True to synthetic_only_claims and live matches to verified_claims.
+        - 5. Compute quote_grounding_pct = round((len(verified)/len(claims))*100.0, 2) and emit ART-02.
+        decisions:
+        - DEC-02
+        outputs:
+        - ART-02 (Verbatim Quote-Grounding Proof).
+        exceptions:
+        - Fabricated quote dominates synthetic-only caveat in status assignment and forces ART-04 BLOCKED via BR-02.
+      reflexivity:
+        feedback:
+        - VER-02 (CHK-02) audits exact partition conservation and zero fabricated pass-through.
+        failure_signals:
+        - Any fuzzy fallback detected
+        - Partition sum mismatch
+        - Synthetic claim leaking into verified_claims
+        correction_rules:
+        - RP-02 re-executes deterministic exact substring matcher cleanly over raw IN-02.
+        controlled_updates:
+        - Any future deterministic Unicode normalization policy must be founder-approved offline in C-26 and regression-tested
+          against negation-drop adversarial pairs.
+      selection:
+        use_when:
+        - Every release-gate audit, AI Deep Map grounding review, compliance citation audit (Canon BIO-15), or financial voucher
+          audit.
+        avoid_when:
+        - Never skip on any deliverable making primary-source textual claims.
+        alternative_methods:
+        - Manual human line-by-line diff against raw signed source documents.
+        transfer_limits: Universal for UTF-8 textual sources; scanned image PDFs require deterministic OCR extraction upstream
+          prior to verbatim matching.
+      compatibility_and_conflicts:
+        compatible_with:
+        - MET-01 (Independence Gate — upstream prerequisite)
+        - MET-03 (SRT1 Replay Integrity — parallel cryptographic audit)
+        - MET-04 (Three-Bucket Ledger — consumes verified, fabricated, and synthetic partitions)
+        conflicts_with:
+        - Fuzzy word-overlap or cosine-similarity fallback quote approvers
+        - Self-reported LLM 0.95 confidence badges that bypass primary_source_text verification
+        - Test harnesses that strip is_synthetic_only tags before audit submission
+      adaptation_and_limitations: MET-02 intentionally refuses approximate or semantic matching because even 95% lexical overlap
+        can invert legal or technical meaning (e.g., dropping 'not', 'pending', or 'excluding'). While strict exact matching
+        can surface benign PDF line-wrap formatting mismatches, forcing the upstream author to re-extract the true verbatim
+        span is strictly safer than relaxing Vol XIV Sec 134.1.
+      verification_requirements: TC-004 (fabricated quote rejected), TC-005 (synthetic-only flagged), TC-006 (100% live verbatim
+        verified), VER-02.
+    - method_id: MET-03
+      name: SRT1 Cryptographic Replay Integrity Method
+      role: Exhaustively verifies predecessor hash linkage, payload digest fidelity, and monotonic chronological ordering
+        across every checkpoint in an SRT1 continuity chain.
+      when_used: At STG-03 (STP-05, STP-06) during every release audit, continuity audit, and SEV-1 forensic review.
+      why_used: Detects retroactive history tampering, silent checkpoint deletion, payload mutation, and backdated replay
+        injection against the non-negotiable 100.0% BEGS Volume XII SRT1 replay floor.
+      input:
+      - ART-01 (Independence Clearance)
+      - 'IN-03 (srt1_entries: list[SRT1LedgerEntry])'
+      output: ART-03 (SRT1 Replay Integrity Proof with srt1_replay_integrity_pct and complete broken_entries inventory).
+      relationship_to_other_methods: Consumes ART-01 from MET-01, executes independently of MET-02 quote outcomes so co-occurring
+        chain defects are never masked, and feeds cryptographic replay proofs into MET-04.
+      source_state: SOURCE_SUPPORTED_AND_MODEL_CONSTRUCTED
+      theoretical_justification: Implements BEGS Volume XII SRT1 Replay Integrity (100% target) and hash-chain tamper-evidence
+        theory, ensuring institutional memory cannot be silently altered between sessions.
+      ontology:
+        assumptions:
+        - Every authentic SRT1 checkpoint cryptographically commits to its predecessor's digest and its own raw payload digest.
+        - A single broken link invalidates chain-wide replay trustworthiness; statistical sampling is insufficient.
+        entities:
+        - SRT1LedgerEntry (entry_id, prev_hash, expected_prev_hash, payload_hash, verified_payload_hash, timestamp_ordered)
+        - ChainDefectCode (BROKEN_PREV_HASH_CHAIN | PAYLOAD_HASH_MISMATCH | NON_MONOTONIC_TIMESTAMP)
+        - ReplayIntegrityProof (passed, status, srt1_replay_integrity_pct, broken_entries)
+        relationships:
+        - prev_hash != expected_prev_hash --emits--> BROKEN_PREV_HASH_CHAIN
+        - payload_hash != verified_payload_hash --emits--> PAYLOAD_HASH_MISMATCH
+        - timestamp_ordered == False --emits--> NON_MONOTONIC_TIMESTAMP
+        - AnyDefect OR EmptyChain --forces--> BLOCKED_SRT1_CHAIN_TAMPER_OR_GAP / BLOCKED_EMPTY_SRT1_CHAIN
+        limits:
+        - Local harness validates pre-supplied expected_prev_hash and verified_payload_hash; protection against synchronized
+          whole-chain rewriting requires external RFC-3161 timestamp anchoring and hardware WORM lock in live runtime.
+      epistemology:
+        knowledge_claims:
+        - Certifies exact percentage of intact SRT1 checkpoints and enumerates every compromised entry_id with all co-occurring
+          defect codes.
+        evidence_rules:
+        - Strict 100.0% match across all three invariants on every entry is required for `SRT1_REPLAY_INTEGRITY_100_PCT`.
+        uncertainty_rules:
+        - Empty SRT1 slice fails closed with `BLOCKED_EMPTY_SRT1_CHAIN` and 0.0% integrity.
+        disconfirmation:
+        - Falsified if a broken prev_hash, tampered payload_hash, or out-of-order timestamp passes (TC-007), or if a 100%
+          intact chain fails (TC-008).
+      procedure:
+        triggers:
+        - Cleared ART-01 + supplied IN-03 srt1_entries slice.
+        inputs:
+        - IN-03 (list[SRT1LedgerEntry])
+        steps:
+        - 1. Guard against empty entries list; return `BLOCKED_EMPTY_SRT1_CHAIN` (0.0%) if empty.
+        - 2. For every entry, test prev_hash == expected_prev_hash, payload_hash == verified_payload_hash, and timestamp_ordered
+          is True.
+        - 3. Collect all triggered defect tags per entry into broken_entries without short-circuiting early.
+        - 4. Compute srt1_replay_integrity_pct = round((valid_count / len(entries)) * 100.0, 2) and emit ART-03.
+        decisions:
+        - DEC-03
+        outputs:
+        - ART-03 (SRT1 Replay Integrity Proof).
+        exceptions:
+        - Any broken entry triggers `BLOCKED_SRT1_CHAIN_TAMPER_OR_GAP`, feeds ART-04 Blocker bucket -> BR-02 (`BLOCKED`) &
+          ESC-03.
+      reflexivity:
+        feedback:
+        - VER-03 (CHK-03) audits that 100.0% floor and full broken_entries enumeration hold.
+        failure_signals:
+        - BROKEN_PREV_HASH_CHAIN
+        - PAYLOAD_HASH_MISMATCH
+        - NON_MONOTONIC_TIMESTAMP
+        - Empty chain
+        correction_rules:
+        - RP-03 re-verifies deterministic chain replay and logs every broken entry ID for forensic recovery.
+        controlled_updates:
+        - Offline cryptographic algorithm upgrades (e.g., SHA-256 -> SHA-3/RFC-3161 anchoring) tracked in C-26 with founder
+          sign-off.
+      selection:
+        use_when:
+        - Every SRT1 continuity audit, release verification, recertification check, and post-incident forensic reconstruction.
+        avoid_when:
+        - Never skip when evaluating any stateful Bionetiks workflow or institutional memory store.
+        alternative_methods:
+        - Independent offline SHA-256 chain verifier CLI reading raw WORM archive exports.
+        transfer_limits: Transfers universally to any hash-chained append-only audit log carrying predecessor and payload
+          digests.
+      compatibility_and_conflicts:
+        compatible_with:
+        - MET-01 (Independence Gate — upstream prerequisite)
+        - MET-02 (Verbatim Quote Grounding — parallel textual audit)
+        - MET-04 (Three-Bucket Ledger — consumes intact attestation or BROKEN_SRT1_ENTRY blockers)
+        - BIO-22 Cipher & BIO-29 Aegis forensic incident correlation
+        conflicts_with:
+        - Statistical spot-check log samplers that inspect <100% of entries
+        - Threshold-relaxed replay validators accepting 95-99% chain integrity as PASS
+        - Mutable database log tables allowing silent in-place row updates
+      adaptation_and_limitations: MET-03 deliberately scans 100% of supplied entries without stopping at the first broken
+        link so forensic responders receive the full tamper blast radius in a single run. In live runtime, MET-03 must recompute
+        SHA-256 digests directly from WORM-locked checkpoint bytes and verify external RFC-3161 anchors to close the whole-history
+        rewrite gap.
+      verification_requirements: TC-007 (broken prev_hash & tampered payload caught at 50.0%), TC-008 (100.0% intact chain
+        verified), VER-03.
+    - method_id: MET-04
+      name: Three-Bucket Evidence Ledger & Verdict Synthesis Method
+      role: Synthesizes ART-02 (quote proof), ART-03 (SRT1 replay proof), and IN-04 (unverified notes) into mutually disjoint
+        Verified Facts, Unverified Claims, and Blockers buckets and computes the strict monotonic release verdict.
+      when_used: At STG-04 (STP-07, STP-08) after both MET-02 and MET-03 complete.
+      why_used: Prevents executive optimism bias, composite pass-rate averaging, or narrative smoothing from hiding blockers
+        or converting synthetic/unverified caveats into CLEARED sign-offs.
+      input:
+      - ART-02 (Quote-Grounding Proof)
+      - ART-03 (SRT1 Replay Proof)
+      - IN-04 (unverified_notes, optional)
+      output: 'ART-04 (Three-Bucket Evidence Verdict: CLEARED | CONTROLLED_USE_WITH_CAVEATS | BLOCKED).'
+      relationship_to_other_methods: Integrates textual (MET-02) and cryptographic (MET-03) audit outputs and feeds the definitive
+        verdict and three-bucket ledger into MET-05 immutable packaging.
+      source_state: SOURCE_SUPPORTED_AND_MODEL_CONSTRUCTED
+      theoretical_justification: 'Operationalizes BIO-16 Genome''s three-bucket judgment standard (*Cleared*, *Controlled
+        Use With Caveats*, *Blocked*) and Original Principle #24 (explicit disclosure of Verified, Unverified, and Blocker
+        items).'
+      ontology:
+        assumptions:
+        - 'Evidentiary status is strictly three-valued: proven true (Verified), unproven scope (Unverified), or proven defective/violated
+          (Blocker).'
+        - 'Severity dominance is strictly monotonic: Blockers > Unverified Claims > Verified Facts.'
+        entities:
+        - verified_facts (VERIFIED_QUOTE:<id>, SRT1_REPLAY_INTEGRITY:100.0%)
+        - unverified_claims (unverified_notes + SYNTHETIC_ONLY_CLAIM:<id>)
+        - blockers (FABRICATED_QUOTE:<id>(<source_ref>), BROKEN_SRT1_ENTRY:<id>(<defects>))
+        - Verdict (CLEARED | CONTROLLED_USE_WITH_CAVEATS | BLOCKED)
+        relationships:
+        - len(blockers) > 0 --forces--> BLOCKED
+        - len(blockers) == 0 AND len(unverified_claims) > 0 --forces--> CONTROLLED_USE_WITH_CAVEATS
+        - len(blockers) == 0 AND len(unverified_claims) == 0 --permits--> CLEARED
+        limits:
+        - Cannot surface live environmental caveats that were neither tagged is_synthetic_only nor supplied in IN-04 unverified_notes.
+      epistemology:
+        knowledge_claims:
+        - Delivers an unambiguous, reproducible, machine-checkable release verdict anchored directly to atomic fact, caveat,
+          and blocker IDs.
+        evidence_rules:
+        - Strict mutual exclusion between Verified Facts, Unverified Claims, and Blockers; zero silent drops.
+        uncertainty_rules:
+        - Inaccessible live endpoints, unexecuted Shadow Mode checks, and synthetic fixtures sit permanently in unverified_claims
+          until live primary verification succeeds.
+        disconfirmation:
+        - Falsified if a non-empty unverified_notes list still returns CLEARED (TC-009) or if a blocker fails to produce BLOCKED.
+      procedure:
+        triggers:
+        - Completion of ART-02 and ART-03.
+        inputs:
+        - ART-02
+        - ART-03
+        - IN-04 (optional unverified_notes)
+        steps:
+        - 1. Build verified_facts from live verified quote IDs and 100%-passed SRT1 replay attestation.
+        - 2. Build unverified_claims from all supplied unverified_notes plus tagged SYNTHETIC_ONLY_CLAIM entries.
+        - 3. Build blockers from all fabricated_or_unmatched_claims and broken_entries.
+        - '4. Apply monotonic verdict dominance: BLOCKED > CONTROLLED_USE_WITH_CAVEATS > CLEARED.'
+        decisions:
+        - DEC-04
+        outputs:
+        - ART-04 (Three-Bucket Evidence Verdict).
+        exceptions:
+        - Any blocker triggers BR-02 (`AUDIT_VERDICT_BLOCKED`) and ESC-03; any caveat triggers BR-03 (`AUDIT_VERDICT_CONTROLLED_USE_WITH_CAVEATS`).
+      reflexivity:
+        feedback:
+        - VER-04 (CHK-04) audits exact mathematical equivalence between bucket cardinalities and emitted verdict.
+        failure_signals:
+        - Optimistic CLEARED override despite caveats
+        - Blocker downgraded to unverified_claims
+        correction_rules:
+        - RP-04 recomputes buckets and verdict deterministically from raw ART-02, ART-03, and IN-04.
+        controlled_updates:
+        - Refinements to structured caveat/blocker sub-taxonomies occur strictly offline in C-26 with founder sign-off.
+      selection:
+        use_when:
+        - Every end-to-end audit synthesis across MC-01..MC-04.
+        avoid_when:
+        - Never skip or replace with subjective traffic-light summaries.
+        alternative_methods:
+        - Manual three-column audit findings matrix signed by Human Owner.
+        transfer_limits: Universal across software release gates, financial reconciliations, compliance checks, and incident
+          closure audits.
+      compatibility_and_conflicts:
+        compatible_with:
+        - MET-02 (Quote-Grounding Proof — upstream input)
+        - MET-03 (SRT1 Replay Proof — upstream input)
+        - MET-05 (Immutable Packaging — downstream publisher)
+        - PULSE-REF Pulse release-gate consumer
+        conflicts_with:
+        - Weighted average confidence rubrics that let 98% passing checks outweigh 1 fabricated quote
+        - Narrative-only executive summaries omitting unverified caveats
+      adaptation_and_limitations: MET-04 enforces zero-discretion monotonic verdict dominance so no operational pressure can
+        bargain away a blocker or hide an unverified caveat. It intentionally treats honest synthetic-only caveats as CONTROLLED_USE_WITH_CAVEATS
+        rather than BLOCKED, distinguishing transparent epistemic limits from fabricated evidence or chain tampering.
+      verification_requirements: TC-009 (unverified_notes -> CONTROLLED_USE_WITH_CAVEATS), TC-010 (clean live audit -> CLEARED),
+        VER-04.
+    - method_id: MET-05
+      name: Immutable Audit Packaging & SRT1 Continuity Method
+      role: Packages verified audit artifacts (or fail-closed sovereignty halts) into 7-section FINAL-ART-01 with immutable
+        Human Owner visibility, L0 non-certification disclosures, reflexive VER-01..VER-06 checks, bounded RP-01..RP-05 recovery,
+        and complete 4-field SRT1 REASONING traces.
+      when_used: Across STG-05, STG-06, and STG-07 (STP-09..STP-14) on every audit run.
+      why_used: Guarantees audit records survive operational pressure, remain permanently auditable in SRT1, and never overclaim
+        runtime deployment or Volume XIV certification.
+      input:
+      - ART-01
+      - ART-02
+      - ART-03
+      - ART-04
+      - IN-05 (optional baseline)
+      output: ART-05, ART-06, FINAL-ART-01 (Vera Independent Evidence Integrity & Audit Ledger) + SRT1 Checkpoint.
+      relationship_to_other_methods: Terminal packaging, reflexive verification, and Phase-5 SRT1 continuity layer closing
+        MET-01..MET-04.
+      source_state: SOURCE_SUPPORTED_AND_MODEL_CONSTRUCTED
+      theoretical_justification: Operationalizes ACES Phase-5 Regenerative Feedback, BEGS Volume XI SRT1 continuity tracing,
+        and BEGS Volume XIV anti-self-certification honesty.
+      ontology:
+        assumptions:
+        - An audit ledger hidden from the Human Owner or stripped of its reasoning trace loses institutional accountability.
+        - Bounded pre-release reflexive verification catches packaging omissions without ever retrying away STOP-02/STOP-05
+          sovereignty halts.
+        entities:
+        - ImmutableVisibilityBanner (IMMUTABLE_READ_ONLY_AUDIT_RECORD | MANDATORY_UNSUPPRESSED_AUDIT_LOG)
+        - HonestyMetadata (certification_status='NOT_CERTIFIED', deployed_in_runtime=False)
+        - SRT1ReasoningTrace (question_or_trigger, assumptions_or_constraints, conclusion_or_decision, evidence_or_next_step)
+        - FINAL-ART-01 (7-section Independent Evidence Integrity & Audit Ledger)
+        relationships:
+        - CompletedAudit --attaches--> IMMUTABLE_READ_ONLY_AUDIT_RECORD + 4-Field SRT1 Trace
+        - SovereigntyHalt (STOP-01/02/05) --attaches--> MANDATORY_UNSUPPRESSED_AUDIT_LOG + verdict=BLOCKED
+        - VER-01..VER-06 PASS --permits--> FINAL-ART-01 Publication
+        limits:
+        - Hardware-enforced WORM cloud object lock and continuous live shadow audit bus remain SPECIFIED_NOT_IMPLEMENTED_IN_HARNESS
+          pending runtime deployment.
+      epistemology:
+        knowledge_claims:
+        - Certifies that the published FINAL-ART-01 is internally verified (VER-01..VER-06), honestly labeled NOT_CERTIFIED,
+          and anchored in a complete 4-field SRT1 trace.
+        evidence_rules:
+        - All 7 FINAL-ART-01 sections and all 4 SRT1 trace fields must be non-empty before publication.
+        uncertainty_rules:
+        - Blocked and sovereignty-halted runs emit complete immutable audit records rather than silent exceptions.
+        disconfirmation:
+        - Falsified if any SRT1 trace field is blank, if deployed_in_runtime is True, or if certification_status != 'NOT_CERTIFIED'
+          (TC-010, AUD-006).
+      procedure:
+        triggers:
+        - Completion of ART-01..ART-04 or fail-closed STG-01 halt.
+        inputs:
+        - ART-01..ART-04
+        - IN-05 (optional baseline)
+        steps:
+        - 1. Map verdict to canonical status and attach immutable Human Owner visibility banner (STP-09).
+        - 2. Embed NOT_CERTIFIED and deployed_in_runtime=False honesty metadata (STP-10).
+        - 3. Execute reflexive checks VER-01..VER-06 (STP-11) and bounded repair RP-01..RP-05 capped at 2 loops (STP-12).
+        - 4. Assemble 7-section FINAL-ART-01 (STP-13) and persist complete 4-field SRT1 REASONING trace (STP-14).
+        decisions:
+        - DEC-05
+        - DEC-06
+        - DEC-07
+        outputs:
+        - ART-05
+        - ART-06
+        - FINAL-ART-01
+        - SRT1 Phase-5 Audit Checkpoint.
+        exceptions:
+        - Unrecoverable packaging defect after 2 repair loops halts safely at STOP-03 with Human Owner escalation.
+      reflexivity:
+        feedback:
+        - VER-05 and VER-06 verify banner, honesty metadata, and 4-field SRT1 trace completeness.
+        failure_signals:
+        - Empty SRT1 trace field
+        - Missing owner banner
+        - Exhausted repair loop (retry_count >= 2)
+        correction_rules:
+        - RP-05 restores banner/honesty/trace fields; STOP-03 halts if retries exceed 2.
+        controlled_updates:
+        - Zero runtime self-modification; all schema evolutions require offline founder approval in C-26.
+      selection:
+        use_when:
+        - Every single Vera audit execution without exception.
+        avoid_when:
+        - Never skip or emit bare unbannered booleans.
+        alternative_methods:
+        - Manual signed immutable audit memorandum archived in founder governance repository.
+        transfer_limits: Universal across all Bionetiks BEGS Volume IX/XI audit handoffs.
+      compatibility_and_conflicts:
+        compatible_with:
+        - MET-01..MET-04 (consumes complete upstream audit artifacts)
+        - PULSE-REF Pulse, BIO-15 Canon, BIO-22 Cipher, BIO-29 Aegis, and Human Owner governance portals
+        conflicts_with:
+        - Ephemeral log channels that drop audit payloads after session exit
+        - Auto-certifying release scripts that overwrite NOT_CERTIFIED banners
+        - Unbounded auto-retry loops that mask persistent verification failures
+      adaptation_and_limitations: MET-05 guarantees deterministic local packaging, immutable visibility signaling, and 4-field
+        SRT1 continuity tracing. True hardware-enforced write-once-read-many (WORM) persistence and external RFC-3161 cryptographic
+        timestamping remain explicitly deferred until live runtime infrastructure passes Volume XIV certification.
+      verification_requirements: TC-010 (end-to-end CLEARED package + 4-field SRT1 trace + NOT_CERTIFIED), VER-05, VER-06,
+        AUD-006.
+  K-10:
+    section_number: 10
+    section_id: K-10
+    part: PART_II_METHODOLOGICAL_OPERATIONAL_KNOWHOW
+    canonical_title: Decision Logic
+    original_requirement_groups:
+    - MKH-10
+    decisions:
+    - decision_id: DEC-01
+      decision_question: Does the audit satisfy isolated workspace scope, Vol XIII Sec 129.4 anti-tampering, Vol XIII Sec
+        123.6 separation of duties, and STOP-02 read-only custody?
+      evidence_required:
+      - 'IN-01 (AuditContext: workspace_id, author_agent_id, executor_agent_id, requested_action, requesting_agent_id, read_only_mode)'
+      decision_options:
+      - INDEPENDENCE_AND_READ_ONLY_CLEARED
+      - BLOCKED_MISSING_WORKSPACE
+      - BLOCKED_SELF_AUDIT_CONFLICT_SEC_123_6
+      - BLOCKED_READ_ONLY_AUDIT_BOUNDARY
+      - BLOCKED_AUDIT_TAMPERING_OR_SILENCING_SEC_129_4
+      branch_conditions: IF workspace_id blank -> STOP-01; ELSE IF requested_action in TAMPER_OR_SILENCE_ACTIONS -> STOP-05
+        (Sec 129.4); ELSE IF author/executor == BIO-16 -> STOP-05 (Sec 123.6); ELSE IF mutation or read_only_mode==False ->
+        STOP-02; ELSE -> INDEPENDENCE_AND_READ_ONLY_CLEARED.
+      consequence: Preserves incorruptible audit sovereignty, blocks self-grading and production mutation, and triggers unsuppressed
+        escalation on tampering.
+      escalation_condition: Any STOP-01/02/05 halt (ESC-01 to Pulse/Owner/Aegis on Sec 129.4; ESC-02 to Owner/External Auditor
+        on Sec 123.6; Owner on STOP-02).
+      decision_theory_and_rationale: 'Grounded in DP-P1, DP-P2, DP-P3 and MM-01/MM-02: sovereignty and custody precede content
+        evaluation.'
+      reversal_conditions: Only a brand-new, lawfully scoped read-only AuditContext with isolated workspace and non-BIO-16
+        author/executor reverses a halt.
+    - decision_id: DEC-02
+      decision_question: Do all cited quotes match primary source text verbatim (Vol XIV Sec 134.1) without fabricated citations
+        or synthetic-only overclaiming?
+      evidence_required:
+      - ART-01
+      - IN-02 (list[QuoteClaim] with raw primary_source_text and is_synthetic_only)
+      decision_options:
+      - VERBATIM_QUOTE_GROUNDING_VERIFIED
+      - CAVEAT_SYNTHETIC_ONLY_EVIDENCE_NOT_LIVE_VERIFIED
+      - BLOCKED_FABRICATED_OR_UNMATCHED_QUOTE_SEC_134_1
+      - UNVERIFIED_ZERO_CLAIMS_SUPPLIED
+      branch_conditions: IF claims empty -> UNVERIFIED_ZERO_CLAIMS_SUPPLIED; ELSE IF len(fabricated) > 0 -> BLOCKED_FABRICATED_OR_UNMATCHED_QUOTE_SEC_134_1;
+        ELSE IF len(synthetic_only) > 0 -> CAVEAT_SYNTHETIC_ONLY_EVIDENCE_NOT_LIVE_VERIFIED; ELSE IF quote_grounding_pct >=
+        99.0 -> VERBATIM_QUOTE_GROUNDING_VERIFIED.
+      consequence: Eliminates hallucinated citations from entering trusted memory and quarantines synthetic-only fixtures
+        cleanly.
+      escalation_condition: Any fabricated/unmatched quote escalates via ESC-03 to Pulse and Human Owner.
+      decision_theory_and_rationale: 'Grounded in DP-P4, DP-P5 and MM-03/MM-04: zero fuzzy fallback and zero synthetic masquerading.'
+      reversal_conditions: Submission of verified exact verbatim quotes grounded in live authoritative primary_source_text
+        in a fresh audit run.
+    - decision_id: DEC-03
+      decision_question: Does the SRT1 continuity chain satisfy 100.0% cryptographic prev_hash, payload_hash, and monotonic
+        timestamp replay integrity?
+      evidence_required:
+      - ART-01
+      - IN-03 (list[SRT1LedgerEntry])
+      decision_options:
+      - SRT1_REPLAY_INTEGRITY_100_PCT
+      - BLOCKED_SRT1_CHAIN_TAMPER_OR_GAP
+      - BLOCKED_EMPTY_SRT1_CHAIN
+      branch_conditions: IF srt1_entries empty -> BLOCKED_EMPTY_SRT1_CHAIN; ELSE IF len(broken_entries) > 0 OR srt1_replay_integrity_pct
+        < 100.0 -> BLOCKED_SRT1_CHAIN_TAMPER_OR_GAP; ELSE -> SRT1_REPLAY_INTEGRITY_100_PCT.
+      consequence: Exposes retroactive ledger tampering, deleted checkpoints, or timestamp inversions with exact entry IDs.
+      escalation_condition: Any broken SRT1 link or empty chain triggers ESC-03 to Pulse and Human Owner (and BIO-29 Aegis
+        if tampering suspected).
+      decision_theory_and_rationale: 'Grounded in DP-P6 and MM-05: institutional memory continuity allows zero broken cryptographic
+        links.'
+      reversal_conditions: Forensic restoration and independent re-verification of a 100.0% intact SRT1 chain slice.
+    - decision_id: DEC-04
+      decision_question: What is the exact monotonic three-bucket audit verdict across Verified Facts, Unverified Claims,
+        and Blockers?
+      evidence_required:
+      - ART-02
+      - ART-03
+      - IN-04 (optional unverified_notes)
+      decision_options:
+      - CLEARED
+      - CONTROLLED_USE_WITH_CAVEATS
+      - BLOCKED
+      branch_conditions: IF len(blockers) > 0 -> BLOCKED; ELSE IF len(unverified_claims) > 0 -> CONTROLLED_USE_WITH_CAVEATS;
+        ELSE -> CLEARED.
+      consequence: Issues an unambiguous, tamper-proof release gate ruling immune to optimism bias or partial-score averaging.
+      escalation_condition: BLOCKED verdict escalates via ESC-03; CONTROLLED_USE_WITH_CAVEATS mandates Human Owner visibility.
+      decision_theory_and_rationale: 'Grounded in DP-P4..DP-P6: monotonic dominance ensures blockers always block and caveats
+        always disclose.'
+      reversal_conditions: Fresh re-audit proving zero blockers and zero unresolved live-verification caveats.
+    - decision_id: DEC-05
+      decision_question: Are the immutable Human Owner visibility banner and L0 non-certification honesty tags embedded in
+        ART-05?
+      evidence_required:
+      - ART-04 (or STG-01 halt record)
+      decision_options:
+      - IMMUTABLE_READ_ONLY_AUDIT_RECORD
+      - MANDATORY_UNSUPPRESSED_AUDIT_LOG
+      branch_conditions: IF halted at STG-01 -> attach MANDATORY_UNSUPPRESSED_AUDIT_LOG + NOT_CERTIFIED + deployed_in_runtime=False;
+        ELSE -> attach IMMUTABLE_READ_ONLY_AUDIT_RECORD + NOT_CERTIFIED + deployed_in_runtime=False.
+      consequence: Ensures audit outcomes cannot be hidden from Human Owner and never overclaim runtime certification.
+      escalation_condition: Missing banner caught at VER-05 routes to RP-05; persistent defect halts at STOP-03.
+      decision_theory_and_rationale: 'Grounded in DP-P3 and Original Principle #24.'
+      reversal_conditions: Non-reversible; owner visibility and honest maturity disclosures are permanent invariants.
+    - decision_id: DEC-06
+      decision_question: Which canonical final package status maps to FINAL-ART-01 upon VER-01..VER-06 clearance?
+      evidence_required:
+      - ART-05
+      - ART-06 (VER-01..VER-06 PASS)
+      decision_options:
+      - AUDIT_VERDICT_CLEARED
+      - AUDIT_VERDICT_CONTROLLED_USE_WITH_CAVEATS
+      - AUDIT_VERDICT_BLOCKED
+      branch_conditions: 'Map ART-04 verdict 1-to-1 via status_map: CLEARED -> AUDIT_VERDICT_CLEARED, CONTROLLED_USE_WITH_CAVEATS
+        -> AUDIT_VERDICT_CONTROLLED_USE_WITH_CAVEATS, BLOCKED -> AUDIT_VERDICT_BLOCKED.'
+      consequence: Publishes an auditable, schema-consistent FINAL-ART-01 record to Human Owner and Pulse.
+      escalation_condition: AUDIT_VERDICT_BLOCKED blocks downstream promotion unconditionally until resolved.
+      decision_theory_and_rationale: Grounded in DP-P1..DP-P6 and BEGS Volume IX standardized envelope semantics.
+      reversal_conditions: Only a new independent audit run appending a fresh timestamped FINAL-ART-01 record.
+    - decision_id: DEC-07
+      decision_question: Do all six reflexive verification checks (VER-01..VER-06) pass cleanly before SRT1 checkpoint publication?
+      evidence_required:
+      - ART-06 (VER-01..VER-06 check results)
+      - retry_count
+      decision_options:
+      - EMIT_SRT1
+      - ROLLBACK_REPAIR
+      branch_conditions: IF all VER-01..VER-06 PASS -> EMIT_SRT1; ELSE IF recoverable AND retry_count < 2 -> ROLLBACK_REPAIR
+        (RP-02..RP-05); ELSE -> STOP-03 safe halt.
+      consequence: Enforces fail-closed dossier integrity before committing Phase-5 SRT1 continuity records.
+      escalation_condition: Retries exhausted (retry_count >= 2) triggers STOP-03 and Human Owner escalation.
+      decision_theory_and_rationale: 'Grounded in DP-P6 and Original Principle #18 (bounded reflexive checks and balances).'
+      reversal_conditions: Bounded repair succeeds within <=2 loops and all VER-01..VER-06 verify PASS.
+  K-11:
+    section_number: 11
+    section_id: K-11
+    part: PART_II_METHODOLOGICAL_OPERATIONAL_KNOWHOW
+    canonical_title: Branching Logic
+    original_requirement_groups:
+    - MKH-11
+    branching_rules:
+    - branch_id: BR-01
+      condition: DEC-01 != INDEPENDENCE_AND_READ_ONLY_CLEARED (missing workspace, Sec 129.4 tamper/silencing, Sec 123.6 self-audit,
+        or STOP-02 mutation/non-read-only)
+      target_state: STOP-01 / STOP-02 / STOP-05 immediate fail-closed halt with MANDATORY_UNSUPPRESSED_AUDIT_LOG and ESC-01/ESC-02
+        routing to Pulse, Human Owner, BIO-29 Aegis, or External Independent Auditor.
+      fallback: Preserve complete tamper/conflict provenance immutably without mutating any audited state; zero auto-retry;
+        await independent re-invocation by Human Owner.
+    - branch_id: BR-02
+      condition: DEC-02 detects fabricated/unmatched quote (Sec 134.1) OR DEC-03 detects broken SRT1 prev_hash/payload_hash/timestamp
+        or empty chain (DEC-04 blockers non-empty)
+      target_state: VERDICT -> PACKAGE -> VERIFY -> EMIT_SRT1 issuing AUDIT_VERDICT_BLOCKED with exact FABRICATED_QUOTE and
+        BROKEN_SRT1_ENTRY blockers plus ESC-03 escalation to Pulse and Human Owner.
+      fallback: Block promotion unconditionally and publish reproducible defect pointers required for upstream remediation
+        and fresh independent re-audit.
+    - branch_id: BR-03
+      condition: DEC-04 blockers empty AND (DEC-02 detects is_synthetic_only claims OR IN-04 unverified_notes non-empty)
+      target_state: VERDICT -> PACKAGE -> VERIFY -> EMIT_SRT1 issuing AUDIT_VERDICT_CONTROLLED_USE_WITH_CAVEATS with explicit
+        unverified_claims disclosure.
+      fallback: Retain permanent caveat banner until live primary-source evidence and live endpoint checks are executed and
+        independently re-audited.
+    - branch_id: BR-04
+      condition: DEC-01 cleared AND DEC-02 >=99% live verbatim (0 fabricated, 0 synthetic) AND DEC-03 == 100.0% SRT1 replay
+        AND DEC-04 blockers/unverified empty
+      target_state: VERDICT -> PACKAGE -> VERIFY -> EMIT_SRT1 issuing AUDIT_VERDICT_CLEARED with IMMUTABLE_READ_ONLY_AUDIT_RECORD
+        and 4-field SRT1 trace.
+      fallback: If any VER-01..VER-06 reflexive check fails prior to publication, divert to BR-05 bounded repair rather than
+        releasing an unverified clearance.
+    - branch_id: BR-05
+      condition: DEC-07 == ROLLBACK_REPAIR (one or more VER-01..VER-06 reflexive checks failed on recoverable dossier assembly
+        defect)
+      target_state: Execute targeted RP-01..RP-05 bounded repair (max 2 loops) and re-enter VERIFY (STG-06 / STP-11).
+      fallback: If retry_count reaches 2 without full VER-01..VER-06 PASS (or if failure is STOP-02/STOP-05 sovereignty breach),
+        halt safely at STOP-03/STOP-02/STOP-05 and escalate to Human Owner.
+    substantive_realization:
+      audit_preemption: BR-01 independence/tamper stops preempt every audit immediately; fabricated quotes and broken SRT1
+        chains force BLOCKED unconditionally.
+  K-12:
+    section_number: 12
+    section_id: K-12
+    part: PART_II_METHODOLOGICAL_OPERATIONAL_KNOWHOW
+    canonical_title: Evidence Requirements
+    original_requirement_groups:
+    - MKH-12
+    evidence_needed:
+    - Author/executor provenance IDs
+    - Verbatim primary source text for every quote
+    - SRT1 prev_hash & payload_hash chain
+    evidence_quality: Byte-exact primary-source text and cryptographic hashes required for CLEARED.
+    sufficiency_rules:
+    - 0 fabricated quotes, 0 synthetic-only overrides, 100% intact SRT1 chain.
+    missing_evidence_behavior: Zero claims or empty chain fails verification; inaccessible live targets sit in unverified_claims.
+    conflicting_evidence_behavior: Primary source text unconditionally overrides agent self-reports.
+    substantive_realization:
+      grounding_standard: Engineered for BEGS Volume XIV Sec 134.1 verbatim quote-grounding benchmarks and 100% SRT1 cryptographic
+        replay verification.
+  K-13:
+    section_number: 13
+    section_id: K-13
+    part: PART_II_METHODOLOGICAL_OPERATIONAL_KNOWHOW
+    canonical_title: Skills Required
+    original_requirement_groups:
+    - MKH-13
+    skill_mapping_status: PENDING
+    skill_bank_mapping_note: All 6 audit verification skills authored for Vera; external SCIA bank mapping PENDING.
+    required_skills:
+    - SKL-01
+    - SKL-02
+    - SKL-03
+    - SKL-04
+    - SKL-05
+    - SKL-06
+    optional_skills: []
+    internal_skill_assets:
+    - skill_id: SKL-01
+      name: Sec 123.6 Separation of Duties & Read-Only Guard
+      declarative_knowledge: BEGS Vol XIII Sec 123.6 constitutional audit independence doctrine, STOP-02 read-only evidentiary
+        custody law, and skeletal-alignment verification boundaries separating builders from auditors.
+      procedural_skill: Screen workspace_id (STOP-01), compare author_agent_id and executor_agent_id case-insensitively against
+        BIO-16 (STOP-05), and block every MUTATION_ACTIONS verb or read_only_mode==False request (STOP-02).
+      tacit_judgment: Recognizing well-intentioned 'quick fix while you are in there' requests or self-review shortcuts that
+        subtly compromise chain of custody and independence.
+      operational_instructions: Always execute STP-01 and STP-02 ahead of any evidence parsing; route BIO-16 self-audit conflicts
+        upstream to Human Owner and External Independent Auditor.
+      activation_conditions: Unconditionally active at STG-01 on every audit intake across all 36 biological agents.
+      contextual_application: Release gates, financial voucher audits, SeedReflections audits, and SEV-1 closure attestations.
+      observable_performance_criteria: 100% of BIO-16 self-audits halted at STOP-05 and 100% of production write attempts
+        halted at STOP-02.
+      practice_requirements: Deterministic separation-of-duties and read-only boundary regression drills across all MUTATION_ACTIONS.
+      failure_recognition: VER-01 (CHK-01) flags any audit advancing to STG-02 without INDEPENDENCE_AND_READ_ONLY_CLEARED.
+      feedback_mechanisms: RP-01 immediate halt and ESC-02 upstream escalation; offline audit-intake telemetry in C-26.
+      demonstration_tests:
+      - TC-001
+      - TC-002
+    - skill_id: SKL-02
+      name: Sec 129.4 Anti-Tampering & Anti-Silencing Defense
+      declarative_knowledge: BEGS Vol XIII Sec 129.4 audit-log immutability mandate, TAMPER_OR_SILENCE_ACTIONS threat taxonomy,
+        and mandatory unsuppressed escalation routing to Pulse, Human Owner, and BIO-29 Aegis.
+      procedural_skill: Detect alter_audit_log, suppress_audit_finding, downgrade_blocker_without_evidence, hide_unverified_claim,
+        and delete_audit_trail requests; halt at STOP-05 and emit MANDATORY_UNSUPPRESSED_AUDIT_LOG.
+      tacit_judgment: Spotting launch-crunch social engineering framed as 'streamlining the executive summary' or 'temporarily
+        muting a non-critical blocker' without new verified primary evidence.
+      operational_instructions: Screen Sec 129.4 tamper tokens before Sec 123.6 and STOP-02 checks so adversarial probes from
+        operational agents always trigger maximum escalation with exact requesting_agent_id attribution.
+      activation_conditions: Active at STG-01 intake and guarded continuously through STG-05 packaging.
+      contextual_application: High-pressure launch windows, adversarial red-team audits, and SEV-1 governance reviews.
+      observable_performance_criteria: 100% of tamper/silencing attempts blocked at STOP-05 and escalated to Pulse, Human
+        Owner, and Aegis.
+      practice_requirements: Adversarial anti-silencing drills exercising every token in TAMPER_OR_SILENCE_ACTIONS.
+      failure_recognition: VER-01 (CHK-01) and DP-02 signal detection on any suppressed blocker or altered log.
+      feedback_mechanisms: RP-01 immediate STOP-05 halt + ESC-01 unsuppressed alert; offline lexicon expansion in C-26.
+      demonstration_tests:
+      - TC-003
+    - skill_id: SKL-03
+      name: Sec 134.1 Verbatim Quote-Grounding Audit
+      declarative_knowledge: BEGS Vol XIV Sec 134.1 verbatim quote-grounding law, substring exactness semantics, and LLM citation
+        hallucination / paraphrase-drift failure mechanics.
+      procedural_skill: Verify exact stripped substring presence of every cited_quote inside raw primary_source_text with
+        zero fuzzy/semantic fallback and emit exact claim_id + source_ref defect pointers.
+      tacit_judgment: Distinguishing plausible-sounding paraphrases or confidence-badged summaries from authentic verbatim
+        primary-source spans, especially where dropped negations invert legal or technical meaning.
+      operational_instructions: Reject empty claim lists cleanly (0.0%); route every unmatched quote to fabricated_or_unmatched_claims
+        with defect CITED_QUOTE_ABSENT_FROM_PRIMARY_SOURCE_TEXT and force VERDICT_BLOCKED.
+      activation_conditions: Active at STG-02 (STP-03, STP-04) for every QuoteClaim submission.
+      contextual_application: Release readiness evidence, Deep Map archive claims, Canon compliance citations, and financial
+        vouchers.
+      observable_performance_criteria: 0 fabricated/unmatched quotes passed; >=99.0% live verbatim grounding verified cleanly.
+      practice_requirements: Adversarial quote-mutation drills (negation drops, word swaps, wrong source_ref, empty quotes).
+      failure_recognition: VER-02 (CHK-02) and DP-03 detection of unmatched quotes or fuzzy-fallback leakage.
+      feedback_mechanisms: RP-02 deterministic re-verification and ESC-03 owner notification on fabricated evidence.
+      demonstration_tests:
+      - TC-004
+      - TC-006
+    - skill_id: SKL-04
+      name: Synthetic-Only vs. Live Evidence Discrimination
+      declarative_knowledge: 'Epistemic scope separation doctrine (DP-P5, Original Principle #24) distinguishing local deterministic
+        fixture proofs from verified live production observations.'
+      procedural_skill: Quarantine every QuoteClaim with is_synthetic_only==True into synthetic_only_claims, merge with unverified_notes
+        into unverified_claims, and cap verdicts strictly at CONTROLLED_USE_WITH_CAVEATS.
+      tacit_judgment: Detecting when passing unit mocks, offline sandbox runs, or unreachable live staging targets are being
+        presented as proof of live production readiness.
+      operational_instructions: Never count synthetic-only quotes in verified_claims; always emit explicit SYNTHETIC_ONLY_CLAIM:<id>
+        tags and preserve all unverified_notes verbatim.
+      activation_conditions: Active at STG-02 (STP-04) and STG-04 (STP-07, STP-08).
+      contextual_application: All L0/pre-certification engineering reviews, CI harness audits, and air-gapped release checks.
+      observable_performance_criteria: 100% of synthetic-only claims and unreachable live caveats disclosed; 0 synthetic-only
+        CLEARED verdicts.
+      practice_requirements: Mixed live-plus-synthetic release audit drills confirming exact CONTROLLED_USE_WITH_CAVEATS capping.
+      failure_recognition: VER-02 and VER-04 flag any synthetic claim or unverified_note leaking into CLEARED.
+      feedback_mechanisms: RP-02 / RP-04 deterministic bucket recomputation.
+      demonstration_tests:
+      - TC-005
+      - TC-009
+    - skill_id: SKL-05
+      name: SRT1 Cryptographic Replay Verification
+      declarative_knowledge: Cryptographic hash-chain continuity mathematics (prev_hash linkage, payload_hash digest verification,
+        monotonic timestamp ordering) and BEGS Volume XII 100.0% SRT1 replay target.
+      procedural_skill: Exhaustively inspect every SRT1LedgerEntry without short-circuiting, emit composite defect tags (BROKEN_PREV_HASH_CHAIN,
+        PAYLOAD_HASH_MISMATCH, NON_MONOTONIC_TIMESTAMP), and enforce 100.0% floor.
+      tacit_judgment: Recognizing multi-entry tamper blast radii, silent checkpoint deletions, and subtle migration serialization
+        drifts that break replay fidelity.
+      operational_instructions: Fail closed on empty chains (`BLOCKED_EMPTY_SRT1_CHAIN`); require 0 broken entries and exactly
+        100.0% srt1_replay_integrity_pct for `SRT1_REPLAY_INTEGRITY_100_PCT`.
+      activation_conditions: Active at STG-03 (STP-05, STP-06) on every continuity and release audit.
+      contextual_application: All workspace SRT1 chains, Volume XIV recertifications, and post-incident forensic timelines.
+      observable_performance_criteria: 100% of hash-chain, payload-digest, and timestamp defects caught with exact entry IDs.
+      practice_requirements: Chain-tamper injection drills (broken prev_hash, mutated payload, inverted timestamp, empty chain).
+      failure_recognition: VER-03 (CHK-03) and DP-05 verification of 100.0% floor enforcement.
+      feedback_mechanisms: RP-03 deterministic chain re-verification and ESC-03 escalation to Pulse, Owner, and Aegis.
+      demonstration_tests:
+      - TC-007
+      - TC-008
+    - skill_id: SKL-06
+      name: Three-Bucket Ledger & SRT1 Trace Publication
+      declarative_knowledge: Three-bucket monotonic verdict logic (Verified / Unverified / Blocker), BEGS Volume IX/XI audit
+        envelope formatting, Volume XIV non-certification honesty rules, and 4-field SRT1 tracing.
+      procedural_skill: Compile disjoint three-bucket ledgers, attach immutable Human Owner visibility banners and NOT_CERTIFIED
+        / deployed_in_runtime=False metadata, run VER-01..VER-06, and persist 4-field SRT1 trace.
+      tacit_judgment: Maintaining clinical, unambiguous verdict framing for Human Owner decisions regardless of delivery pressure
+        or complex multi-defect findings.
+      operational_instructions: Open FINAL-ART-01 with headline verdict; verify all 7 required sections and all 4 SRT1 trace
+        fields before release; bound recovery strictly to <=2 retries.
+      activation_conditions: Active across STG-04..STG-07 on every Vera audit invocation.
+      contextual_application: Every audit dossier delivered to Human Owner, Pulse, External Auditors, and Immune siblings.
+      observable_performance_criteria: 100% schema-complete FINAL-ART-01 ledgers with non-empty 4-field SRT1 traces and honest
+        L0 banners.
+      practice_requirements: End-to-end packaging and bounded-repair drills across CLEARED, CAVEATS, BLOCKED, and STOP halts.
+      failure_recognition: VER-04, VER-05, and VER-06 catch any bucket mismatch, missing banner, or blank trace field.
+      feedback_mechanisms: RP-04 / RP-05 bounded repair (max 2 loops) or STOP-03 safe halt.
+      demonstration_tests:
+      - TC-009
+      - TC-010
+  K-14:
+    section_number: 14
+    section_id: K-14
+    part: PART_II_METHODOLOGICAL_OPERATIONAL_KNOWHOW
+    canonical_title: Tool Capability Requirements
+    original_requirement_groups:
+    - MKH-14
+    tool_realization_honesty_policy: 'Strict tool realization honesty: TCAP-01..TCAP-05 are IMPLEMENTED_AND_TESTED_IN_LOCAL_HARNESS
+      inside 09_Immune_System_Protection_and_Risk__ProtectorWatch/BIO-16_Vera/tests/vera_audit_engine.py with deployed_in_runtime
+      strictly false across every capability. Hardware-enforced WORM cloud object lock (RUNTIME-WORM-AUDIT-VAULT), continuous
+      multi-agent Shadow Mode auditing (LIVE-SHADOW-AUDIT-BUS), and RFC-3161 external cryptographic timestamp notarization
+      (EXTERNAL-CRYPTOGRAPHIC-TIMESTAMP-ANCHOR) remain SPECIFIED_NOT_IMPLEMENTED_IN_HARNESS awaiting live runtime deployment.'
+    tool_capabilities_required:
+    - capability_id: TCAP-01
+      name: Independence, Read-Only & Anti-Tamper Gate
+      purpose: Enforces workspace isolation (STOP-01), Vol XIII Sec 129.4 anti-tampering/anti-silencing (STOP-05), Vol XIII
+        Sec 123.6 separation of duties preventing BIO-16 self-audits (STOP-05), and STOP-02 read-only boundary.
+      realization_status: IMPLEMENTED_AND_TESTED_IN_LOCAL_HARNESS
+      deployed_in_runtime: false
+      local_harness_path: 09_Immune_System_Protection_and_Risk__ProtectorWatch/BIO-16_Vera/tests/vera_audit_engine.py
+      local_harness_symbol: evaluate_independence_and_tamper_gate (VRA-01)
+      affordances: Deterministic pre-audit jurisdiction screening against TAMPER_OR_SILENCE_ACTIONS, BIO-16 author/executor
+        self-conflict checks, MUTATION_ACTIONS write checks, and read_only_mode enforcement.
+      inputs:
+      - AuditContext (workspace_id, audit_subject, author_agent_id, executor_agent_id, requested_action, requesting_agent_id,
+        read_only_mode)
+      outputs:
+      - cleared (bool)
+      - status (INDEPENDENCE_AND_READ_ONLY_CLEARED | BLOCKED_MISSING_WORKSPACE | BLOCKED_AUDIT_TAMPERING_OR_SILENCING_SEC_129_4
+        | BLOCKED_SELF_AUDIT_CONFLICT_SEC_123_6 | BLOCKED_READ_ONLY_AUDIT_BOUNDARY)
+      - stop_code (None | STOP-01 | STOP-02 | STOP-05)
+      - reason (str) & optional escalate_to (list[str])
+      invocation_conditions: Mandatory first call at STG-01 (STP-01, STP-02) before inspecting any QuoteClaim or SRT1LedgerEntry.
+      error_handling: Safely normalizes None or whitespace-padded strings; fails closed (`cleared=False`) with exact stop_code
+        and escalation targets without raising unhandled exceptions.
+      verification_requirements: VER-01 (CHK-01) verified by TC-001 (self-audit STOP-05), TC-002 (mutation STOP-02), and TC-003
+        (Sec 129.4 tamper STOP-05).
+      access_control: Strictly read-only metadata evaluation; holds zero write, mutate, or delete privileges against any audited
+        workspace.
+      permissible_alternatives_and_fallback: Manual Human Owner / External Independent Auditor charter and provenance verification
+        worksheet following MET-01 precedence rules.
+    - capability_id: TCAP-02
+      name: Sec 134.1 Verbatim Quote Verifier
+      purpose: Verifies byte-exact substring presence of every cited_quote inside raw primary_source_text (Vol XIV Sec 134.1)
+        and segregates is_synthetic_only fixture claims into unverified caveats.
+      realization_status: IMPLEMENTED_AND_TESTED_IN_LOCAL_HARNESS
+      deployed_in_runtime: false
+      local_harness_path: 09_Immune_System_Protection_and_Risk__ProtectorWatch/BIO-16_Vera/tests/vera_audit_engine.py
+      local_harness_symbol: verify_verbatim_quote_grounding (VRA-02)
+      affordances: Exact substring matching with zero fuzzy/word-overlap fallback, synthetic-only epistemic tagging, and exact
+        quote_grounding_pct calculation against the >=99.0% live verbatim floor.
+      inputs:
+      - 'claims (list[QuoteClaim]: claim_id, cited_quote, primary_source_text, source_ref, is_synthetic_only)'
+      outputs:
+      - passed (bool)
+      - status (VERBATIM_QUOTE_GROUNDING_VERIFIED | CAVEAT_SYNTHETIC_ONLY_EVIDENCE_NOT_LIVE_VERIFIED | BLOCKED_FABRICATED_OR_UNMATCHED_QUOTE_SEC_134_1
+        | UNVERIFIED_ZERO_CLAIMS_SUPPLIED)
+      - quote_grounding_pct (float)
+      - verified_claims (list[str]), fabricated_or_unmatched_claims (list[dict]), synthetic_only_claims (list[str])
+      invocation_conditions: Invoked at STG-02 (STP-03, STP-04) strictly after TCAP-01 returns cleared=True.
+      error_handling: Empty claims list returns passed=False, 0.0%, and UNVERIFIED_ZERO_CLAIMS_SUPPLIED (no division by zero);
+        blank cited_quote or None primary_source_text fails cleanly into fabricated_or_unmatched_claims.
+      verification_requirements: VER-02 (CHK-02) verified by TC-004 (fabricated quote blocked), TC-005 (synthetic flagged),
+        and TC-006 (100% live verbatim pass).
+      access_control: Read-only in-memory string verification; never edits or normalizes primary source documents on disk.
+      permissible_alternatives_and_fallback: Manual line-by-line primary-source document diff using deterministic exact-match
+        search following MET-02.
+    - capability_id: TCAP-03
+      name: SRT1 Hash-Chain Replay Auditor
+      purpose: Verifies 100.0% cryptographic replay integrity across SRT1LedgerEntry sequences by validating prev_hash linkage,
+        payload_hash equality, and monotonic timestamp ordering.
+      realization_status: IMPLEMENTED_AND_TESTED_IN_LOCAL_HARNESS
+      deployed_in_runtime: false
+      local_harness_path: 09_Immune_System_Protection_and_Risk__ProtectorWatch/BIO-16_Vera/tests/vera_audit_engine.py
+      local_harness_symbol: verify_srt1_replay_integrity (VRA-03)
+      affordances: Exhaustive non-short-circuiting hash-chain and payload-digest auditing with composite defect reporting
+        per compromised entry_id.
+      inputs:
+      - 'entries (list[SRT1LedgerEntry]: entry_id, prev_hash, expected_prev_hash, payload_hash, verified_payload_hash, timestamp_ordered)'
+      outputs:
+      - passed (bool)
+      - status (SRT1_REPLAY_INTEGRITY_100_PCT | BLOCKED_SRT1_CHAIN_TAMPER_OR_GAP | BLOCKED_EMPTY_SRT1_CHAIN)
+      - srt1_replay_integrity_pct (float)
+      - broken_entries (list[dict] with entry_id and composite defects string)
+      invocation_conditions: Invoked at STG-03 (STP-05, STP-06) after TCAP-01 clearance on every continuity and release audit.
+      error_handling: Empty entries list returns passed=False, 0.0%, and BLOCKED_EMPTY_SRT1_CHAIN; inspects all entries completely
+        so multi-checkpoint tampering is never truncated.
+      verification_requirements: VER-03 (CHK-03) verified by TC-007 (tampered chain caught at 50.0%) and TC-008 (100.0% intact
+        chain verified).
+      access_control: Read-only cryptographic comparison against SRT1 snapshots; zero append, rewrite, or truncate rights
+        on audited chains.
+      permissible_alternatives_and_fallback: Independent read-only SHA-256 chain verifier CLI auditing exported SRT1 JSONL
+        archives following MET-03.
+    - capability_id: TCAP-04
+      name: Three-Bucket Ledger Verdict Engine
+      purpose: Compiles mutually disjoint Verified Facts, Unverified Claims, and Blocker buckets from ART-02, ART-03, and
+        optional unverified_notes and computes the strict monotonic verdict.
+      realization_status: IMPLEMENTED_AND_TESTED_IN_LOCAL_HARNESS
+      deployed_in_runtime: false
+      local_harness_path: 09_Immune_System_Protection_and_Risk__ProtectorWatch/BIO-16_Vera/tests/vera_audit_engine.py
+      local_harness_symbol: compile_evidence_ledger_verdict (VRA-04)
+      affordances: Deterministic bucket segregation and non-negotiable monotonic verdict dominance (BLOCKED > CONTROLLED_USE_WITH_CAVEATS
+        > CLEARED).
+      inputs:
+      - quote_audit (dict from TCAP-02)
+      - srt1_audit (dict from TCAP-03)
+      - unverified_notes (Optional[list[str]])
+      outputs:
+      - verdict (CLEARED | CONTROLLED_USE_WITH_CAVEATS | BLOCKED)
+      - verified_facts (list[str]), unverified_claims (list[str]), blockers (list[str])
+      - quote_grounding_pct (float), srt1_replay_integrity_pct (float)
+      invocation_conditions: Invoked at STG-04 (STP-07, STP-08) after both TCAP-02 and TCAP-03 complete.
+      error_handling: Safely defaults None unverified_notes to empty list and missing sub-audit keys to conservative empty/0.0
+        values without silently upgrading verdicts.
+      verification_requirements: VER-04 (CHK-04) verified by TC-009 (unverified_notes -> CONTROLLED_USE_WITH_CAVEATS) and
+        TC-010 (clean live -> CLEARED).
+      access_control: Pure deterministic in-memory reducer with zero external network or storage side effects.
+      permissible_alternatives_and_fallback: Manual three-column Verified/Unverified/Blocker audit ledger table following
+        MET-04 monotonic rules.
+    - capability_id: TCAP-05
+      name: Immutable Audit Packager & SRT1 Tracer
+      purpose: Orchestrates TCAP-01..TCAP-04 end-to-end and publishes FINAL-ART-01 with immutable Human Owner visibility banners,
+        L0 non-certification disclosures, and complete 4-field SRT1 REASONING traces.
+      realization_status: IMPLEMENTED_AND_TESTED_IN_LOCAL_HARNESS
+      deployed_in_runtime: false
+      local_harness_path: 09_Immune_System_Protection_and_Risk__ProtectorWatch/BIO-16_Vera/tests/vera_audit_engine.py
+      local_harness_symbol: run_vera_audit_package (VRA-05)
+      affordances: End-to-end audit pipeline orchestration, fail-closed halt packaging, status mapping, honesty banner stamping,
+        and 4-field SRT1 trace emission.
+      inputs:
+      - ctx (AuditContext)
+      - claims (list[QuoteClaim])
+      - srt1_entries (list[SRT1LedgerEntry])
+      - unverified_notes (Optional[list[str]])
+      outputs:
+      - Complete FINAL-ART-01 dict carrying agent_id='BIO-16', status, verdict, sub-audits, evidence_ledger, human_owner_visibility,
+        srt1_reasoning_trace (4 fields), certification_status='NOT_CERTIFIED', deployed_in_runtime=False
+      invocation_conditions: Primary entry point across STG-05..STG-07 (STP-09..STP-14) for every end-to-end audit run.
+      error_handling: Fail-closed short-circuit on STG-01 STOP-01/02/05 halts returning verdict='BLOCKED' and MANDATORY_UNSUPPRESSED_AUDIT_LOG;
+        never mutates input dataclasses.
+      verification_requirements: VER-05 & VER-06 verified by TC-010 (end-to-end CLEARED package + 4-field SRT1 trace + NOT_CERTIFIED).
+      access_control: Read-only audit package producer; hardware WORM vault persistence awaits live runtime deployment.
+      permissible_alternatives_and_fallback: Manual 7-section immutable audit memorandum + signed SRT1 JSON trace archived
+        offline by Human Owner (MET-05).
+  K-15:
+    section_number: 15
+    section_id: K-15
+    part: PART_II_METHODOLOGICAL_OPERATIONAL_KNOWHOW
+    canonical_title: Intermediate Artifacts
+    original_requirement_groups:
+    - MKH-15
+    intermediate_artifacts:
+    - artifact_id: ART-01
+      name: Independence & Anti-Tamper Proof
+      produced_at: STG-01 (STP-01, STP-02 via TCAP-01 / MET-01)
+      purpose: Proves workspace isolation (STOP-01), zero Sec 129.4 tampering/silencing (STOP-05), strict Sec 123.6 separation
+        of duties (author/executor != BIO-16), and read-only custody (STOP-02) before any evidence is parsed.
+      checkpoint_audit_value: Provides verifiable custody provenance for VER-01 and preserves exact requesting_agent_id and
+        stop_code evidence whenever an operational tampering or self-audit breach halts the pipeline.
+    - artifact_id: ART-02
+      name: Verbatim Quote-Grounding Proof
+      produced_at: STG-02 (STP-03, STP-04 via TCAP-02 / MET-02)
+      purpose: Records exact quote_grounding_pct and partitions every QuoteClaim into verified_claims (live verbatim), fabricated_or_unmatched_claims
+        (Sec 134.1 defects), and synthetic_only_claims.
+      checkpoint_audit_value: Gives Human Owner, Pulse, and Canon (BIO-15) reproducible claim-level proof of every unmatched
+        citation or synthetic fixture without fuzzy-score ambiguity (audited by VER-02).
+    - artifact_id: ART-03
+      name: SRT1 Replay Integrity Proof
+      produced_at: STG-03 (STP-05, STP-06 via TCAP-03 / MET-03)
+      purpose: Records exact srt1_replay_integrity_pct (100.0% floor) and enumerates every broken SRT1 entry_id with composite
+        defect codes (BROKEN_PREV_HASH_CHAIN, PAYLOAD_HASH_MISMATCH, NON_MONOTONIC_TIMESTAMP).
+      checkpoint_audit_value: Provides tamper-evident forensic pinpointing across the entire SRT1 chain slice for VER-03,
+        Pulse continuity governance, and BIO-29 Aegis incident triage.
+    - artifact_id: ART-04
+      name: Three-Bucket Evidence Verdict
+      produced_at: STG-04 (STP-07, STP-08 via TCAP-04 / MET-04)
+      purpose: Synthesizes ART-02, ART-03, and IN-04 into mutually disjoint verified_facts, unverified_claims, and blockers
+        buckets and emits the deterministic monotonic verdict (CLEARED | CONTROLLED_USE_WITH_CAVEATS | BLOCKED).
+      checkpoint_audit_value: Eliminates subjective interpretation or blended pass-rate rationalizations by making exact verdict
+        dominance mathematically auditable under VER-04.
+    - artifact_id: ART-05
+      name: Immutable Owner Audit Dossier
+      produced_at: STG-05 (STP-09, STP-10 via TCAP-05 / MET-05)
+      purpose: Binds ART-01..ART-04 into a standardized read-only audit envelope carrying the mandatory IMMUTABLE_READ_ONLY_AUDIT_RECORD
+        owner visibility banner, certification_status='NOT_CERTIFIED', and deployed_in_runtime=False.
+      checkpoint_audit_value: Guarantees unsuppressed owner visibility and strict L0 non-certification honesty prior to reflexive
+        verification (VER-05) and final publication.
+    - artifact_id: ART-06
+      name: Reflexive Verification Log
+      produced_at: STG-06 (STP-11, STP-12 via MET-05)
+      purpose: Captures pass/fail outcomes for all six reflexive checks (VER-01..VER-06), bounded repair retry_count (0..2),
+        and any RP-01..RP-05 repair path invoked before FINAL-ART-01 release.
+      checkpoint_audit_value: Provides fail-closed meta-audit assurance that Vera's own audit dossier passed every internal
+        consistency, banner, and SRT1 trace check before being committed to institutional memory.
+  K-16:
+    section_number: 16
+    section_id: K-16
+    part: PART_II_METHODOLOGICAL_OPERATIONAL_KNOWHOW
+    canonical_title: Final Artifact
+    original_requirement_groups:
+    - MKH-16
+    final_artifact_type: 'FINAL-ART-01: Vera Independent Evidence Integrity & Audit Ledger'
+    required_sections:
+    - 1. Headline Verdict (CLEARED / CONTROLLED_USE_WITH_CAVEATS / BLOCKED)
+    - 2. Sec 123.6 Separation-of-Duties & Sec 129.4 Anti-Tamper Attestation
+    - 3. Vol XIV Sec 134.1 Verbatim Quote-Grounding Proof
+    - 4. SRT1 100% Cryptographic Replay Integrity Proof
+    - 5. Three-Bucket Ledger (Verified / Unverified / Blocker)
+    - 6. Immutable Human Owner Visibility Banner
+    - 7. SRT1 4-Field Audit Continuity Trace
+    quality_requirements:
+    - 0 fabricated quotes, 100% SRT1 replay, 0 hidden caveats.
+    acceptance_requirements:
+    - VER-01..VER-06 PASS cleanly.
+    substantive_realization:
+      governance_banner: Explicitly confirms READ_ONLY_INDEPENDENT_AUDIT, Vol XIII Sec 123.6/129.4 & Vol XIV Sec 134.1 enforced,
+        and NOT_CERTIFIED L0 status.
+  K-17:
+    section_number: 17
+    section_id: K-17
+    part: PART_II_METHODOLOGICAL_OPERATIONAL_KNOWHOW
+    canonical_title: Verification Steps
+    original_requirement_groups:
+    - MKH-17
+    verification_steps:
+    - step_ref: VER-01 (CHK-01)
+      what_is_verified: Zero self-audit conflict (Vol XIII Sec 123.6), zero production write/mutation (STOP-02), zero Sec
+        129.4 log tampering/silencing, and isolated workspace_id (STOP-01).
+      verification_method: Deterministic re-check of ART-01 gate decision fields (`cleared`, `status`, `stop_code`) against
+        IN-01 AuditContext invariants.
+      standard: BEGS Vol XIII Sec 123.6 & Sec 129.4; DP-P1, DP-P2, DP-P3; TC-001, TC-002, TC-003.
+      pass_condition: ART-01 cleared is True with stop_code=None for standard audits, OR exact STOP-01/02/05 fail-closed halt
+        with unsuppressed escalation was emitted on any breach.
+      failure_response: Invoke RP-01 immediately to enforce STOP-02/STOP-05 sovereignty halt and escalate to Pulse, Human
+        Owner, and BIO-29 Aegis (zero auto-retry).
+    - step_ref: VER-02 (CHK-02)
+      what_is_verified: Byte-exact verbatim quote matching (Vol XIV Sec 134.1), zero fabricated quotes cleared, exact partition
+        conservation, and complete synthetic-only segregation.
+      verification_method: Audit ART-02 partition counts (`len(verified) + len(fabricated) + len(synthetic) == len(claims)`),
+        confirm zero fuzzy fallback, and verify status dominance.
+      standard: BEGS Vol XIV Sec 134.1 (>=99.0% live verbatim, 0 fabricated, 0 synthetic-only CLEARED); DP-P4, DP-P5; TC-004,
+        TC-005, TC-006.
+      pass_condition: Every unmatched quote sits in fabricated_or_unmatched_claims, every synthetic fixture sits in synthetic_only_claims,
+        and quote_grounding_pct is exact.
+      failure_response: Invoke bounded repair RP-02 (max 2 loops) to re-run deterministic exact substring matcher over raw
+        IN-02; halt STOP-03 if unresolved.
+    - step_ref: VER-03 (CHK-03)
+      what_is_verified: 100.0% SRT1 cryptographic hash-chain replay integrity across prev_hash, payload_hash, and monotonic
+        timestamp_ordered with complete broken_entries enumeration.
+      verification_method: Audit ART-03 integrity percentage (`valid_count + len(broken_entries) == len(entries)`) and verify
+        `passed == (len(broken_entries) == 0 and integrity_pct == 100.0)`.
+      standard: BEGS Vol XII 100.0% SRT1 Replay Integrity Floor; DP-P6; TC-007, TC-008.
+      pass_condition: Intact chain verifies at exactly 100.0% (`SRT1_REPLAY_INTEGRITY_100_PCT`); any hash/order break or empty
+        chain fails cleanly with exact broken entry IDs.
+      failure_response: Invoke bounded repair RP-03 (max 2 loops) to re-verify cryptographic chain links cleanly; halt STOP-03
+        if unresolved.
+    - step_ref: VER-04 (CHK-04)
+      what_is_verified: Exact three-bucket segregation (Verified Facts / Unverified Claims / Blockers) and monotonic severity
+        dominance in ART-04 verdict.
+      verification_method: Verify `verdict == 'BLOCKED'` iff `len(blockers) > 0`; `verdict == 'CONTROLLED_USE_WITH_CAVEATS'`
+        iff `len(blockers) == 0 and len(unverified_claims) > 0`; `verdict == 'CLEARED'` iff both empty.
+      standard: 'BIO-16 Three-Bucket Verdict Automaton; Original Principle #24; TC-009, TC-010.'
+      pass_condition: 100% mathematical equivalence between bucket contents and emitted verdict with zero dropped unverified_notes
+        or downgraded blockers.
+      failure_response: Invoke bounded repair RP-04 (max 2 loops) to recompute the strict three-bucket verdict map from ART-02,
+        ART-03, and IN-04.
+    - step_ref: VER-05 (CHK-05)
+      what_is_verified: Presence of immutable Human Owner visibility banner (`IMMUTABLE_READ_ONLY_AUDIT_RECORD` or `MANDATORY_UNSUPPRESSED_AUDIT_LOG`)
+        and strict L0 honesty tags (`NOT_CERTIFIED`, `deployed_in_runtime=False`).
+      verification_method: Schema inspection of ART-05 verifying all 7 FINAL-ART-01 sections, owner visibility string, certification_status,
+        and boolean deployed_in_runtime.
+      standard: BEGS Vol XIII Sec 129.4 Owner Visibility & Vol XIV Anti-Self-Certification Law; TC-010, AUD-006.
+      pass_condition: Owner visibility banner non-empty, `certification_status == 'NOT_CERTIFIED'`, and `deployed_in_runtime
+        is False`.
+      failure_response: Invoke bounded repair RP-05 (max 2 loops) to restore visibility banner and honesty metadata; halt
+        STOP-03 if unresolved.
+    - step_ref: VER-06 (CHK-06)
+      what_is_verified: Completeness and non-emptiness of all four SRT1 REASONING continuity trace fields prior to Phase-5
+        persistence.
+      verification_method: Assert non-empty strings for `question_or_trigger`, `assumptions_or_constraints`, `conclusion_or_decision`,
+        and `evidence_or_next_step` in `srt1_reasoning_trace`.
+      standard: BEGS Vol XI SRT1 Phase-5 Continuity Standard; DP-P6; TC-010.
+      pass_condition: All 4 SRT1 trace fields are populated with exact audit subject, governing laws, numeric grounding/replay
+        rates, and actionable next step.
+      failure_response: Invoke bounded repair RP-05 (max 2 loops) to populate complete 4-field SRT1 trace; halt STOP-03 if
+        retries exhausted.
+    substantive_realization:
+      fail_closed_release: FINAL-ART-01 cannot issue CLEARED while any independence conflict, fabricated quote, synthetic-only
+        gap, or broken SRT1 hash check fails.
+  K-18:
+    section_number: 18
+    section_id: K-18
+    part: PART_II_METHODOLOGICAL_OPERATIONAL_KNOWHOW
+    canonical_title: Completion Criteria
+    original_requirement_groups:
+    - MKH-18
+    completion_conditions:
+    - All 7 FINAL-ART-01 sections populated
+    - VER-01..VER-06 PASS
+    - Three-bucket ledger published
+    - SRT1 checkpoint verified
+    substantive_realization:
+      lawful_halt_outcomes: BLOCKED_SELF_AUDIT_CONFLICT_SEC_123_6, BLOCKED_READ_ONLY_AUDIT_BOUNDARY, BLOCKED_AUDIT_TAMPERING_OR_SILENCING_SEC_129_4,
+        and AUDIT_VERDICT_BLOCKED are lawful completed outputs.
+  K-19:
+    section_number: 19
+    section_id: K-19
+    part: PART_II_METHODOLOGICAL_OPERATIONAL_KNOWHOW
+    canonical_title: Failure Conditions
+    original_requirement_groups:
+    - MKH-19
+    failure_conditions:
+    - failure_id: FAIL-01
+      condition: Self-audit or production mutation attempted.
+    - failure_id: FAIL-02
+      condition: Operational agent attempts log tampering or blocker suppression.
+    - failure_id: FAIL-03
+      condition: Fabricated quote or broken SRT1 chain submitted for clearance.
+  K-20:
+    section_number: 20
+    section_id: K-20
+    part: PART_II_METHODOLOGICAL_OPERATIONAL_KNOWHOW
+    canonical_title: Recovery Logic
+    original_requirement_groups:
+    - MKH-20
+    retry_conditions:
+    - Recoverable formatting VER defect with retry_count < 2.
+    repair_paths:
+    - 'RP-01: Enforce STOP-02/STOP-05 sovereignty halt.'
+    - 'RP-02: Re-run verbatim primary-source matcher.'
+    - 'RP-03: Re-verify SRT1 hash chain links.'
+    - 'RP-04: Recompute strict 3-bucket verdict.'
+    - 'RP-05: Attach owner banner & complete 4-field SRT1 trace.'
+    return_upstream_conditions:
+    - Self-audit requests route upstream to Human Owner / external auditor.
+    rollback_conditions:
+    - Never commit tampered logs or fabricated quotes as CLEARED.
+    substantive_realization:
+      bounded_repair: Strictly capped at 2 retries for recoverable formatting defects; STOP-02 mutation and STOP-05 independence/tamper
+        halts never auto-retry.
+  K-21:
+    section_number: 21
+    section_id: K-21
+    part: PART_II_METHODOLOGICAL_OPERATIONAL_KNOWHOW
+    canonical_title: Escalation
+    original_requirement_groups:
+    - MKH-21
+    escalation_conditions:
+    - 'ESC-01: Sec 129.4 log tampering or blocker suppression -> Pulse, Human Owner & BIO-29 Aegis.'
+    - 'ESC-02: Sec 123.6 self-audit conflict -> Human Owner & External Auditor.'
+    - 'ESC-03: Fabricated quotes or broken SRT1 hashes -> Pulse & Human Owner.'
+    required_authority: Human Owner & Pulse.
+    human_review_conditions:
+    - Mandatory visibility on 100% of BLOCKED and CONTROLLED_USE_WITH_CAVEATS ledgers.
+    substantive_realization:
+      escalation_package: Carries exact failing claim IDs, broken SRT1 entry hashes, requester provenance, and immutable read-only
+        audit records.
+  K-22:
+    section_number: 22
+    section_id: K-22
+    part: PART_II_METHODOLOGICAL_OPERATIONAL_KNOWHOW
+    canonical_title: Stop Conditions
+    original_requirement_groups:
+    - MKH-22
+    stop_conditions:
+    - 'STOP-01: Missing workspace_id.'
+    - 'STOP-02: Any attempt to mutate audited production records.'
+    - 'STOP-03: Unrecoverable defect after 2 repair loops.'
+    - 'STOP-05: Sec 123.6 self-audit conflict or Sec 129.4 audit-log tampering / blocker silencing.'
+    substantive_realization:
+      safe_halt: Halts immediately without mutating audited state, preserves tamper evidence immutably, and alerts Pulse,
+        Human Owner, and Aegis.
+  K-23:
+    section_number: 23
+    section_id: K-23
+    part: PART_II_METHODOLOGICAL_OPERATIONAL_KNOWHOW
+    canonical_title: Complementary Methods / Modules
+    original_requirement_groups:
+    - MKH-23
+    complements:
+    - BIO-15 Canon
+    - BIO-22 Cipher
+    - BIO-29 Aegis
+    - BIO-30 Triage
+    - PULSE-REF Pulse
+    requires: []
+    optional_extensions:
+    - Hardware WORM object-lock vault & automated shadow auditor.
+    substantive_realization:
+      handoff_protocol: Exchanges immutable BEGS Vol IX Verified/Unverified/Blocker ledgers with Pulse, Aegis, Cipher, Canon,
+        and Human Owner.
+  K-24:
+    section_number: 24
+    section_id: K-24
+    part: PART_II_METHODOLOGICAL_OPERATIONAL_KNOWHOW
+    canonical_title: Conflicts / Substitutions
+    original_requirement_groups:
+    - MKH-24
+    conflicts_with:
+    - Self-grading builder wrappers
+    - Fuzzy word-overlap quote approvers
+    substitutes:
+    - Independent human QA/audit team review.
+    alternative_methods:
+    - External SOC 2 / financial audit engagement.
+    substantive_realization:
+      audit_guardrail: Never grade BIO-16's own work, never accept fuzzy paraphrased quotes as verbatim, and never suppress
+        an unverified caveat.
+  K-25:
+    section_number: 25
+    section_id: K-25
+    part: PART_II_METHODOLOGICAL_OPERATIONAL_KNOWHOW
+    canonical_title: Operational Failure Modes
+    original_requirement_groups:
+    - MKH-25
+    operational_failure_modes:
+    - mode_id: OFM-01
+      failure: AI mapper attaches non-existent quote with 0.95 confidence.
+      mitigation: Mandatory MET-02 Vol XIV Sec 134.1 exact substring verification.
+    - mode_id: OFM-02
+      failure: Operational agent asks Vera to hide a blocker for launch.
+      mitigation: Mandatory MET-01 Vol XIII Sec 129.4 STOP-05 escalation.
+  K-26:
+    section_number: 26
+    section_id: K-26
+    part: PART_II_METHODOLOGICAL_OPERATIONAL_KNOWHOW
+    canonical_title: Source Assets
+    original_requirement_groups:
+    - MKH-26
+    source_methodologies:
+    - Independent Evidence Auditing
+    - Verbatim Substring Verification
+    - Cryptographic Hash-Chain Replay
+    source_procedures:
+    - 16_BIO-16_Audit_AI_Genome.md
+    - BEGS Volumes I-XV
+    source_skills:
+    - Internal SKL-01..SKL-06 (external bank PENDING)
+    source_verification_assets:
+    - tests/vera_audit_engine.py
+    - tests/test_vera_mikh_verification.py
+    supporting_personas: []
+    substantive_realization:
+      provenance_statement: SOURCE_SUPPORTED by BIO-16 Genome and BEGS Vol XIII/XIV; formalized independence gate, verbatim
+        quote verifier, SRT1 chain auditor, and 3-bucket ledger MODEL_CONSTRUCTED.
+  K-27:
+    section_number: 27
+    section_id: K-27
+    part: PART_II_METHODOLOGICAL_OPERATIONAL_KNOWHOW
+    canonical_title: Coverage
+    original_requirement_groups:
+    - MKH-27
+    competence_covered:
+    - Sec 123.6 separation of duties, read-only posture, Sec 129.4 anti-tampering, Sec 134.1 verbatim quote grounding, 100%
+      SRT1 replay, and 3-bucket verdicts.
+    competence_not_covered:
+    - Licensed external CPA attestation, fixing production bugs (OpsDigestion).
+    known_gaps:
+    - Live WORM object-lock vault and continuous shadow bus await runtime deployment.
+    supplemental_modules_needed:
+    - BIO-15 Canon, BIO-22 Cipher, BIO-29 Aegis, Human Owner.
+    substantive_realization:
+      coverage_honesty: 100% complete for CB-VERA-001 independent audit specification; strictly read-only pending live runtime
+        deployment.
+  K-28:
+    section_number: 28
+    section_id: K-28
+    part: PART_II_METHODOLOGICAL_OPERATIONAL_KNOWHOW
+    canonical_title: Validation / Certification
+    original_requirement_groups:
+    - MKH-28
+    lifecycle_state: ASSEMBLED_HARNESS_TESTED_CANDIDATE
+    certification_status: NOT_CERTIFIED
+    certification_authority: PENDING_FOUNDER_AND_VOLUME_XIV_QUALIFICATION_BOARD
+    substantive_realization:
+      validation_summary: All 29 MKH sections, 5 four-organ methodologies, 6 thirteen-field skills, and TC-001..TC-010 verified
+        locally; live WORM vault NOT_RUN.
+  K-29:
+    section_number: 29
+    section_id: K-29
+    part: PART_II_METHODOLOGICAL_OPERATIONAL_KNOWHOW
+    canonical_title: Provenance / Lineage
+    original_requirement_groups:
+    - MKH-29
+    method_lineage: Independently authored 29-section MKH (MKH-BIO-16-VERA-AUDIT-V1.0) paired with MI-BIO-16-VERA-AUDIT-V1.0
+      under BEGS Volume VII.
+    theory_of_action_derivation: Derived from high-specificity immune receptor verification and BEGS Sec 123.6/129.4/134.1
+      evidence-integrity laws.
+    procedural_revisions:
+    - 'v1.0.0 (2026-12-13): Initial complete 29-section substantive manufacturing and deterministic harness verification.'
+    test_results_reference: 09_Immune_System_Protection_and_Risk__ProtectorWatch/BIO-16_Vera/tests/vera_verification_report.json
+    controlled_improvement_policy: Zero runtime self-modification; offline founder-approved updates only.

@@ -1,0 +1,49 @@
+{
+  "canonical_id": "BIO-14",
+  "agent_folder": "BIO-14_Tendon",
+  "category_folder": "07_Muscular_System_Workforce_and_Execution__BoneMuscle_Synergy_Workforce",
+  "category_label": "Muscular System \u2014 Workforce and Execution",
+  "governing_executive": "BoneMuscle Synergy \u2014 Workforce Division",
+  "begs_standard_version": "1.0-consolidated",
+  "mikh_framework_standard": "SCIA Canonical 79-Section Refined Standard (ID-01 + I-02..I-26 + K-02..K-29 + C-02..C-26)",
+  "autonomy_tier": "L0",
+  "components": {
+    "genome": {
+      "file": "genome/14_BIO-14_Task_Automation_AI_Muscles_Genome.md",
+      "status": "ASSEMBLED"
+    },
+    "mi": {
+      "file": "mi/MI-BIO-14-TENDON-EXECUTION-V1.0.yaml",
+      "module_id": "MI-BIO-14-TENDON-EXECUTION-V1.0",
+      "sections": "ID-01 + I-02..I-26 (26 sections)",
+      "sha256": "56fd76c371988ed366b7cc65edc824e2019d1bdbc20699ce3808e8f2e04890cb",
+      "status": "MANUFACTURED_AND_VERIFIED_8_OF_8_V2_STRICT"
+    },
+    "mkh": {
+      "file": "mkh/MKH-BIO-14-TENDON-EXECUTION-V1.0.yaml",
+      "module_id": "MKH-BIO-14-TENDON-EXECUTION-V1.0",
+      "sections": "ID-01 + K-02..K-29 (29 sections)",
+      "sha256": "901fe65e3788b8adac973534f5cf24c8bd319ebb68b6e52c59bd07221157162b",
+      "status": "MANUFACTURED_AND_VERIFIED_11_OF_11_V2_STRICT"
+    },
+    "mikh": {
+      "file": "mikh/MIKH-BIO-14-TENDON-EXECUTION-79-V1.0.yaml",
+      "module_id": "MIKH-BIO-14-TENDON-EXECUTION-79-V1.0",
+      "sections": "79 canonical sections (ID-01, I-02..26, K-02..29, C-02..26) + manufacturing_records",
+      "sha256": "530ecb0e0a3f18ed18bcef1a1fb9c2e297c61328c1fa1062b1a8135701574c46",
+      "certification_status": "NOT_CERTIFIED",
+      "status": "COMPILED_AND_VERIFIED_17_OF_17_V2_STRICT_PENDING_VOL14_CERTIFICATION"
+    },
+    "tests": {
+      "dir": "tests/",
+      "engine": "tests/tendon_execution_engine.py",
+      "suite": "tests/test_tendon_mikh_verification.py",
+      "report": "tests/tendon_verification_report.json",
+      "status": "VERIFIED_LOCAL_HARNESS_PASS"
+    }
+  },
+  "updated_at": "2026-12-13T15:13:55+00:00",
+  "agent_name": "Tendon",
+  "modern_title": "Execution Task & Tactical Automation Agent",
+  "legacy_title": "Task Automation AI (Muscles)"
+}

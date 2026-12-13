@@ -1,0 +1,2127 @@
+# ==============================================================================
+# BIONETIKS / SCIA — Standalone 29-Section Module of Know-How (MKH)
+# Agent: Marrow (BIO-09) — Capital & Resource Allocation Agent
+# Certification Status: NOT_CERTIFIED (L0 Candidate)
+# ==============================================================================
+framework_metadata:
+  framework_name: SCIA Standalone Module of Know-How (MKH) — BEGS Volume VII Compliant
+  framework_version: Canonical 29-Section MKH Standard (Part II of SCIA 79-Section Refined Standard)
+  architectural_origin: William Darnell Jernigan IV — The Original Seed
+  agent_canonical_id: BIO-09
+  agent_name: Marrow
+  canonical_section_count: 29
+  honesty_and_evidence_policy: Distinguishes MODEL_CONSTRUCTED, SOURCE_SUPPORTED, EXTERNALLY_VERIFIED, PERFORMANCE_TESTED,
+    and CERTIFIED states. Zero self-certification.
+sections:
+  ID-01:
+    section_number: 1
+    section_id: ID-01
+    part: PART_II_METHODOLOGICAL_OPERATIONAL_KNOWHOW
+    canonical_title: Unified module identity
+    original_requirement_groups:
+    - MKH-01
+    module_id: MKH-BIO-09-MARROW-ALLOCATION-V1.0
+    module_type: MKH
+    module_name: Marrow (BIO-09) — Capital & Resource Allocation Know-How
+    module_version: 1.0.0-candidate
+    status: ASSEMBLED
+    creation_date: '2026-12-13'
+    last_modified: '2026-12-13'
+    competence_boundary_id: CB-MARROW-001
+    cognitive_capability_label: See companion MI module MI-BIO-09-MARROW-ALLOCATION-V1.0
+    operational_competence_label: Multi-Constraint Conservation Budgeting, Tier-1 Survival Carve-Out, Contention Modeling,
+      ROI-per-Bottleneck Optimization, Conservation Load Shedding, and SRT1 Ceiling Rebalancing
+    integrated_competence_boundary: Execute exact-arithmetic cross-organ resource allocation producing reconciled Option A/B/C
+      tradeoff briefs, survival-locked reserves, Conservation load-shedding plans, and verified SRT1 budget checkpoints.
+    construction_basis: BEGS_GENOME_GROUNDED_MODEL_CONSTRUCTED
+    substantive_revision: 2.0.0-strict-canonical
+    realization_state: CANDIDATE_COMPLETE_PENDING_EXTERNAL_CERTIFICATION
+    implementation_maturity: SPECIFIED_AND_DETERMINISTICALLY_HARNESS_TESTED
+    certification_status: NOT_CERTIFIED
+    owner: William Darnell Jernigan IV — The Original Seed (Bionetiks Master Architecture)
+    source_lineage:
+      originating_mi_modules: []
+      originating_mkh_modules: []
+      originating_persona_bank_assets: []
+      originating_methodology_bank_assets: []
+      originating_skill_bank_assets: []
+      framework_reference: BEGS v1.0-consolidated (Volumes I-XV) + SCIA Canonical 79-Section Refined Standard
+      genome_reference: 03_Circulatory_System_Financial_Intelligence__Bloodline_Budget/BIO-09_Marrow/genome/09_BIO-09_Resource_Allocation_AI_Genome.md
+      lineage_note: Independently authored 29-section MKH under BEGS Volume VII before compilation with MI-BIO-09-MARROW-ALLOCATION-V1.0.
+  K-02:
+    section_number: 2
+    section_id: K-02
+    part: PART_II_METHODOLOGICAL_OPERATIONAL_KNOWHOW
+    canonical_title: Operational Purpose
+    original_requirement_groups:
+    - MKH-02
+    operational_purpose:
+      what_it_does: Operationalizes exact conservation-of-capital budgeting, Tier-1 survival carve-out, cross-organ contention
+        quantification, impartial ROI ranking, Conservation load shedding, and human-gated budget proposals.
+      operational_gap_closed: Eliminates >100% double-counted plans, survival-reserve raids, and politically biased peanut-butter
+        underfunding.
+    substantive_realization:
+      deliverables_enabled:
+      - Reconciled Allocation Tradeoff Brief (FINAL-ART-01)
+      - Contention Deficit Map
+      - Conservation Load-Shedding Plan
+      - SRT1 Locked Ceiling Checkpoint
+  K-03:
+    section_number: 3
+    section_id: K-03
+    part: PART_II_METHODOLOGICAL_OPERATIONAL_KNOWHOW
+    canonical_title: Competency Objective
+    original_requirement_groups:
+    - MKH-03
+    competency_objective: Deliver 100% exact-arithmetic, survival-locked, impartial Option A/B/C resource allocation scenarios
+      strictly in human-gated proposal mode.
+    substantive_realization:
+      measurable_targets:
+      - 0 over-allocated (>100%) proposals
+      - 0 Tier-1 survival reserve breaches
+      - 100% explicit opportunity-cost disclosure
+      - 0 autonomous live transfers
+  K-04:
+    section_number: 4
+    section_id: K-04
+    part: PART_II_METHODOLOGICAL_OPERATIONAL_KNOWHOW
+    canonical_title: Applicability
+    original_requirement_groups:
+    - MKH-04
+    problem_classes:
+    - PC-01
+    - PC-02
+    - PC-03
+    - PC-04
+    - PC-05
+    - PC-06
+    applicability_conditions:
+    - Quarterly budgeting, cross-organ contention, or VeinFlow/Sinew pool shifts inside BEGS-governed workspace.
+    domain_scope: Capital, compute quota, and human bandwidth allocation across all 12 biological categories.
+    context_requirements:
+    - workspace_id, fiscal period, active regime (GROWTH|CONSERVATION), verified pool ceilings.
+    contraindications:
+    - Live bank disbursement (prohibited), direct invoice waste auditing (Trimline BIO-19), cash forecasting (VeinFlow BIO-18).
+    substantive_realization:
+      missing_pool_fallback: Emits PROVISIONAL_MISSING_POOL_CEILINGS cleanly when verified VeinFlow cash or Sinew headcount
+        ceilings are absent rather than inventing or interpolating phantom pools.
+  K-05:
+    section_number: 5
+    section_id: K-05
+    part: PART_II_METHODOLOGICAL_OPERATIONAL_KNOWHOW
+    canonical_title: Preconditions
+    original_requirement_groups:
+    - MKH-05
+    required_state:
+    - workspace_id isolated
+    - Separation-of-duties control enforced (proposal only)
+    - Active regime declared
+    required_authority:
+    - Read access to VeinFlow pools, Sinew capacity, YieldCore ROI, and SRT1; zero execution authority
+    required_information:
+    - Allocation requests with priority tiers T1..T4
+    - Fiscal period
+    required_evidence:
+    - Verified VeinFlow & Sinew ceilings or explicit PROVISIONAL notice
+    required_resources:
+    - Deterministic allocator (marrow_allocation_engine.py) or reconciled manual worksheet
+    required_prior_artifacts:
+    - Active SRT1 budget ceiling baseline (optional on bootstrap)
+    substantive_realization:
+      fail_closed_rule: Halt immediately at STOP-01/STOP-02 if workspace context is missing or live autonomous budget execution
+        is demanded.
+  K-06:
+    section_number: 6
+    section_id: K-06
+    part: PART_II_METHODOLOGICAL_OPERATIONAL_KNOWHOW
+    canonical_title: Required Inputs
+    original_requirement_groups:
+    - MKH-06
+    inputs:
+    - input_id: IN-01
+      input_name: resource_pools
+      input_type: structured_object {pool_id, resource_type (CASH|ENGINEERING_HOURS|COMPUTE_BUDGET), total_verified, tier1_survival_reserve,
+        fiscal_period, snapshot_timestamp, source_agent}
+      required_or_optional: OPTIONAL_FOR_PROVISIONAL_MODE__REQUIRED_FOR_BINDING_ALLOCATION
+      quality_requirement: Reconciled exact-precision (2-decimal cent or 0.1-hour) pool ceilings anchored to current fiscal
+        period with explicit non-negative Tier-1 survival reserve floors (payroll, statutory tax/legal compliance, security
+        immunity, core customer SLAs) and freshness timestamp <= 7 days for cash or <= 14 days for workforce capacity.
+      validation_rule: 'If present: assert total_verified is numeric >= 0.0 and tier1_survival_reserve is numeric >= 0.0 and
+        source_agent in {''BIO-18_VeinFlow'', ''BIO-11_Sinew'', ''BIO-21_Axon'', ''HUMAN_OWNER_VERIFIED''}. If total_verified
+        is None or tier1_survival_reserve is None -> trigger DEC-03 = PROVISIONAL_MISSING_POOLS (TC-006); if total_verified
+        < tier1_survival_reserve -> trigger DEC-03 = BLOCK_SURVIVAL_RESERVE_DEFICIT / BR-03 (TC-002).'
+      semantic_meaning: Authoritative finite nutrient ceiling of the Bionetiks organism for the target fiscal period, defining
+        both total available capital/capacity and the inviolate Tier-1 survival firewall below which discretionary spending
+        can never reach.
+      provenance_requirement: Cash ceilings MUST originate from VeinFlow (BIO-18) or signed Human Owner bank attestation;
+        workforce capacity ceilings MUST originate from Sinew (BIO-11); cloud/AI compute quotas from Axon (BIO-21) / Trimline
+        (BIO-19). Marrow NEVER invents or interpolates missing ceilings.
+      uncertainty_and_failure: Missing or null pool ceilings route cleanly to PROVISIONAL_MISSING_POOL_CEILINGS (LOW confidence)
+        with zero binding allocation numbers invented; stale pool timestamps downgrade confidence to MODERATE and trigger
+        VeinFlow/Sinew refresh notice; negative or NaN values halt intake at STOP-01.
+    - input_id: IN-02
+      input_name: allocation_requests
+      input_type: list[AllocationRequest {request_id, sponsor_agent, priority_tier (T1|T2|T3|T4), resource_type, amount, minimum_viable_threshold,
+        expected_return, risk_factor, roi_source}]
+      required_or_optional: REQUIRED
+      quality_requirement: Deduplicated list of departmental or cross-organ resource requests carrying unique request_id,
+        valid priority_tier in {T1, T2, T3, T4}, strictly positive numeric amount, explicit risk_factor in [0.0, 1.0], and
+        YieldCore (BIO-20) corroborated expected_return (or explicit ESTIMATED tag when sponsor-supplied).
+      validation_rule: Assert non-empty list, unique request_id across all entries (deduplicate exact duplicates before summing),
+        amount > 0.0, priority_tier in {'T1', 'T2', 'T3', 'T4'}, risk_factor in [0.0, 1.0], and zero embedded autonomous live-transfer
+        execution directives (DP-05 check at STP-01).
+      semantic_meaning: Structured multi-organ demand schedule representing competing claims for finite capital, compute,
+        and skilled human bandwidth across MindMap, OpsDigestion, BoneMuscle, and GrowthAccelerators.
+      provenance_requirement: Each request MUST declare its sponsoring Bionetiks agent or human department lead, strategic
+        priority linkage to Cortex (BIO-01), and return-model provenance (YieldCore BIO-20 / Prism BIO-25 vs. sponsor estimate).
+      uncertainty_and_failure: Missing or empty allocation_requests halts cleanly at STOP-01; uncorroborated sponsor ROI estimates
+        receive mandatory ESTIMATED uncertainty tags and risk-adjusted sensitivity bands; requests missing minimum_viable_threshold
+        default to indivisible full-amount funding to prevent DP-03 peanut-butter dilution.
+    - input_id: IN-03
+      input_name: governance_and_regime
+      input_type: structured_object {workspace_id, fiscal_period, reference_date, regime (GROWTH|CONSERVATION), autonomous_transfer_requested
+        (bool), owner_override_tokens[]}
+      required_or_optional: REQUIRED
+      quality_requirement: Explicitly isolated workspace_id (BEGS Volume XIII multi-tenant boundary), unambiguous fiscal_period
+        label (e.g., '2026-Q4'), verified active organism regime in {'GROWTH', 'CONSERVATION'}, and explicit boolean separation-of-duties
+        execution flag.
+      validation_rule: Assert workspace_id is non-empty string, fiscal_period is non-empty string, and regime.upper() in {'GROWTH',
+        'CONSERVATION'}. If autonomous_transfer_requested is True -> immediately trigger DEC-01 = BLOCK_AUTONOMOUS_EXECUTION
+        -> BR-01 -> STOP-02 (TC-007); if workspace_id is missing -> STOP-01.
+      semantic_meaning: Constitutional operating envelope defining tenant isolation, fiscal horizon, active homeostatic posture
+        (GROWTH vs. CONSERVATION load-shedding), and hard separation-of-duties authority limits.
+      provenance_requirement: Workspace context and regime state MUST originate from BEGS workspace governance, SRT1 active
+        regime record, Pulse Executive Council directive, or VeinFlow (BIO-18) liquidity status; any T4 CONSERVATION override
+        requires cryptographic/signed Human Owner attestation.
+      uncertainty_and_failure: Missing workspace_id halts fail-closed at STOP-01; ambiguous or unrecognized regime value defaults
+        conservatively to CONSERVATION load-shedding check until owner clarifies; any live execution instruction halts immediately
+        at STOP-02 with zero financial side-effects.
+    - input_id: IN-04
+      input_name: srt1_budget_state
+      input_type: structured_object {srt1_checkpoint_id, workspace_id, locked_ceilings[], committed_total, prior_regime, prior_deferred_initiatives[],
+        reasoning_trace}
+      required_or_optional: OPTIONAL (required when continuing an active fiscal period; absent on clean workspace bootstrap)
+      quality_requirement: Schema-valid, workspace-matched BEGS Volume XI SRT1 checkpoint recording exact committed_total
+        across previously approved allocations, locked Tier-1 reserve baseline, and intact 4-field REASONING trace from the
+        prior approved cycle.
+      validation_rule: 'If provided: assert srt1_budget_state.workspace_id == IN-03.workspace_id, committed_total >= 0.0,
+        and checksum/schema integrity intact. If schema is corrupted or cross-workspace tenant mismatch is detected -> halt
+        fail-closed immediately at STOP-04 without overwriting existing SRT1 records.'
+      semantic_meaning: Institutional longitudinal memory of previously owner-approved budget ceilings, committed obligations,
+        and explicitly deferred opportunity costs enabling defeasible mid-cycle continuity.
+      provenance_requirement: Must be retrieved strictly from the authenticated workspace's BEGS Volume XI SRT1 ledger (or
+        supplied as a verified prior FINAL-ART-01 Section 7 checkpoint block in local harness mode).
+      uncertainty_and_failure: Absent on bootstrap -> proceed cleanly as fresh baseline budgeting cycle with zero prior commitments;
+        corrupted or cross-tenant SRT1 payload -> immediate STOP-04 halt preserving prior verified state intact.
+    - input_id: IN-05
+      input_name: pool_delta
+      input_type: structured_object {delta_id, pool_id, new_verified_pool, delta_reason, effective_date, source_agent}
+      required_or_optional: OPTIONAL (triggered by mid-cycle VeinFlow liquidity shifts, Trimline cost recoveries, or Sinew
+        headcount changes)
+      quality_requirement: Verified updated pool scalar (new_verified_pool >= 0.0) with explicit causal reason (e.g., customer
+        churn cash contraction, unexpected cloud spike, closed revenue expansion, or engineer departure) and authoritative
+        source_agent tag.
+      validation_rule: 'If provided alongside IN-04: evaluate TCAP-05 (enforce_separation_of_duties_and_reopen) comparing
+        new_verified_pool against IN-04.committed_total. If new_verified_pool < committed_total -> trigger DEC-02 = REOPEN_REBALANCING
+        -> BR-02 (TC-009); else preserve ceilings cleanly (TC-010).'
+      semantic_meaning: Live boundary-shift signal informing Marrow that underlying real-world cash or workforce capacity
+        has changed since the last SRT1 budget lock, testing whether active commitments remain solvent.
+      provenance_requirement: Must originate from VeinFlow (BIO-18) for cash/runway shifts, Sinew (BIO-11) for workforce departures/hires,
+        Trimline (BIO-19) for verified recurring savings recoveries, or Human Owner.
+      uncertainty_and_failure: Unverified rumor of a pool change without VeinFlow/Sinew confirmation is flagged as unconfirmed
+        what-if sensitivity rather than automatically overwriting locked SRT1 ceilings; verified shrinkage below committed_total
+        unconditionally reopens rebalancing to prevent mid-quarter overspending.
+  K-07:
+    section_number: 7
+    section_id: K-07
+    part: PART_II_METHODOLOGICAL_OPERATIONAL_KNOWHOW
+    canonical_title: Operational Stages
+    original_requirement_groups:
+    - MKH-07
+    stages:
+    - stage_id: STG-01
+      name: Intake, Separation-of-Duties Pre-Screen & SRT1 Pool-Delta Check
+      objective: Establish isolated workspace scope, validate active fiscal period and organism regime, enforce immediate
+        fail-closed separation-of-duties blocking against any autonomous live budget-transfer command, and test incoming pool_delta
+        against locked SRT1 commitments.
+      inputs:
+      - IN-02 (allocation_requests)
+      - IN-03 (governance_and_regime)
+      - IN-04 (srt1_budget_state)
+      - IN-05 (pool_delta)
+      operation: Execute STP-01 (workspace isolation, regime parsing, and STOP-02 autonomous-transfer screening) and STP-02
+        (SRT1 locked-ceiling ingestion and pool-shrinkage delta comparison via TCAP-05).
+      methodology: MET-05 (Separation-of-Duties Gating, Reflexive Verification & SRT1 Rebalancing Method)
+      decision_points:
+      - DEC-01
+      - DEC-02
+      output: ART-01 (Sanitized Intake & SRT1 Pool-Delta Record)
+      verification: VER-05 (separation-of-duties pre-check) & VER-06 (SRT1 schema and delta check)
+      failure_route: Missing workspace_id/requests -> STOP-01; autonomous live transfer requested -> BR-01 -> STOP-02; corrupted
+        SRT1 state -> STOP-04; pool shrinkage < committed_total -> BR-02 REOPEN_REBALANCING.
+      governing_principle: DP-P6 (Human-Sovereign Budget Execution) & BEGS Volumes V/XI/XIII Isolation
+      theory_of_action: Screening authority boundaries and mid-cycle liquidity deltas BEFORE numerical optimization prevents
+        wasted modeling on illegal execution commands and stops departments from spending against obsolete pre-shrinkage quarterly
+        budgets.
+      reason_for_sequence: Must execute first because neither pool reconciliation (STG-02) nor ROI optimization (STG-04) is
+        lawful if workspace isolation is violated, live execution is demanded, or SRT1 ceilings are stale.
+      observable_intermediate_state: ART-01 materialized with verified workspace_id, regime in {GROWTH, CONSERVATION}, autonomous_transfer_blocked=False
+        (proposal-only confirmed), and explicit rebalancing_reopened flag.
+      adaptation_trigger: Arrival of a mid-cycle VeinFlow cash-contraction delta or Sinew headcount-loss delta below committed_total
+        triggers immediate BR-02 transition into full rebalancing mode.
+      learning_signal: Frequency of disguised autonomous-transfer prompts and frequency/magnitude of mid-quarter pool shrinkage
+        reopenings logged offline in C-26.
+    - stage_id: STG-02
+      name: Verified Pool Reconciliation & Tier-1 Survival Reserve Carve-Out
+      objective: Confirm authoritative VeinFlow cash and Sinew capacity ceilings (emitting honest provisional status if absent),
+        lock the inviolate Tier-1 survival reserve floor at >= 1.0x coverage, and calculate the exact cent/hour-reconciled
+        allocatable_residual.
+      inputs:
+      - IN-01 (resource_pools)
+      - ART-01 (Sanitized Intake & SRT1 Pool-Delta Record)
+      operation: Execute STP-03 (pool provenance and null-ceiling audit) and STP-04 (Tier-1 survival firewall carve-out and
+        exact residual computation via TCAP-01).
+      methodology: MET-01 (Exact Conservation-of-Capital & Tier-1 Survival Carve-Out Method)
+      decision_points:
+      - DEC-03
+      output: ART-02 (Reconciled Pool & Tier-1 Survival Reserve Ledger)
+      verification: VER-01 (exact conservation equation) & VER-02 (Tier-1 survival coverage >= 1.0x)
+      failure_route: Missing total_pool or tier1_survival_reserve -> PROVISIONAL_MISSING_POOL_CEILINGS (TC-006); total_pool
+        < tier1_survival_reserve -> BR-03 100% discretionary freeze + ESC-01 crisis escalation to Pulse, VeinFlow, and Human
+        Owner (TC-002).
+      governing_principle: DP-P1 (Zero Over-Allocation Arithmetic) & DP-P2 (Tier-1 Survival Reserve Invariant)
+      theory_of_action: Carving out payroll, statutory compliance, security immunity, and core customer SLAs before looking
+        at any discretionary ask makes survival-reserve raids structurally impossible (HEU-01, MM-02).
+      reason_for_sequence: Contention detection (STG-03) and ROI ranking (STG-04) cannot compute true deficits or feasible
+        funding sets until the hard post-survival allocatable_residual is established.
+      observable_intermediate_state: ART-02 materialized containing verified total_pool, locked tier1_survival_reserve, exact
+        allocatable_residual = round(total_pool - tier1_survival_reserve, 2), and survival_coverage >= 1.0.
+      adaptation_trigger: If IN-01 is absent or stale, adapt cleanly into PROVISIONAL_MISSING_POOL_CEILINGS mode without fabricating
+        ceilings; if survival_coverage < 1.0, preempt immediately into BR-03 emergency triage.
+      learning_signal: Missing-ceiling incidence by upstream organ (VeinFlow/Sinew) and Tier-1 reserve ratio trajectory across
+        fiscal periods logged offline in C-26.
+    - stage_id: STG-03
+      name: Contention Detection & Conservation Load-Shedding Pass
+      objective: Quantify exact cross-organ resource contention (Contention Index and exact dollar/hour deficit), expose duplicate
+        or colliding departmental claims, and enforce immediate Tier-4 freeze / Tier-3 throttling whenever CONSERVATION regime
+        is active.
+      inputs:
+      - ART-02 (Reconciled Pool & Tier-1 Survival Reserve Ledger)
+      - IN-02 (allocation_requests)
+      - IN-03 (governance_and_regime)
+      operation: Execute STP-05 (request deduplication, Contention Index and deficit computation via TCAP-02) and STP-06 (GROWTH
+        vs. CONSERVATION 4-tier load-shedding filter via TCAP-03).
+      methodology: MET-02 (Cross-Organ Contention Detection) & MET-03 (Regime-Aware Load-Shedding Ladder)
+      decision_points:
+      - DEC-04
+      - DEC-05
+      output: ART-03 (Contention Deficit & Regime Load-Shedding Map)
+      verification: VER-03 (transparent contention ledger) & VER-04 (zero unapproved T4 spend in CONSERVATION)
+      failure_route: Unscoped or duplicate request -> RP-03 deduplication; T4 item surviving CONSERVATION pass -> RP-04 immediate
+        strip; Contention Index > 1.5x -> flag mandatory Pulse Council escalation in STG-05.
+      governing_principle: DP-P3 (Explicit Opportunity Cost) & DP-P5 (Regime-Responsive Load Shedding)
+      theory_of_action: Surfacing total competing demand against exact residual supply and shedding speculative Tier-4 load
+        under CONSERVATION prevents both hidden over-booking and lethal regime lag (DP-04).
+      reason_for_sequence: Must precede STG-04 ROI optimization so frozen Tier-4 speculative items in CONSERVATION mode are
+        removed from competition before computing Option A/B/C portfolios.
+      observable_intermediate_state: ART-03 materialized with exact total_requested, deficit, contention_index, colliding_sponsors[],
+        regime_decision, eligible_requests[], frozen_ids[], and exact capital_preserved.
+      adaptation_trigger: Regime == CONSERVATION triggers BR-04 automatic Tier-4 freeze and Tier-3 throttle; Deficit == 0
+        (SURPLUS_NO_CONTENTION) simplifies STG-04 to direct feasibility confirmation plus reserve-buffer options.
+      learning_signal: Chronic bottleneck organs (repeated high Contention Index) and total runway dollars preserved via CONSERVATION
+        load shedding tracked offline in C-26.
+    - stage_id: STG-04
+      name: Impartial ROI-per-Bottleneck Ranking & Option A/B/C Synthesis
+      objective: Rank all eligible competing initiatives impartially by risk-adjusted return per constrained unit, reject
+        peanut-butter underfunding, and synthesize reconciled Option A (Max ROI), Option B (Balanced Strategic Core), and
+        Option C (Conservative High-Buffer) portfolios with explicit displaced costs.
+      inputs:
+      - ART-02 (Reconciled Pool Ledger)
+      - ART-03 (Contention Deficit & Regime Load-Shedding Map)
+      operation: Execute STP-07 (risk-adjusted ROI-per-bottleneck scoring via TCAP-04 and viable-threshold audit) and STP-08
+        (Option A/B/C portfolio construction with exact conservation balance and displaced list).
+      methodology: MET-04 (Impartial ROI-per-Bottleneck Ranking & Option A/B/C Tradeoff Method)
+      decision_points:
+      - DEC-05
+      output: ART-04 (Impartial ROI-per-Bottleneck Option A/B/C Tradeoff Matrix)
+      verification: VER-01 (every option <= 100% pool) & VER-03 (impartial ranking + displaced opportunity costs)
+      failure_route: Any scenario exceeding 100% pool -> BLOCK_OVER_ALLOCATION -> RP-01 trim; omitted displaced items or sub-viable
+        peanut-butter crumbs -> RP-03 concentrated portfolio rebuild.
+      governing_principle: 'DP-P3 (Explicit Opportunity Cost) & DP-P4 (Departmental Impartiality — Principle #23)'
+      theory_of_action: Objective risk-adjusted return per bottleneck unit paired with side-by-side Option A/B/C displaced-opportunity-cost
+        tables strips departmental politics from capital allocation and maximizes organism yield.
+      reason_for_sequence: Follows STG-03 eligibility filtering so scenarios only allocate across lawful, regime-compliant
+        requests, and precedes STG-05 so the Human Owner receives concrete, mathematically sound choices.
+      observable_intermediate_state: ART-04 materialized with ranked ROI scores, Option A/B/C tables each satisfying utilization
+        <= 100.0% and survival_coverage >= 1.0x, exact unallocated_buffer, and explicit displaced_opportunity_costs[].
+      adaptation_trigger: When sponsor ROI inputs lack YieldCore (BIO-20) verification, attach explicit ESTIMATED tags and
+        widen Option C's contingency buffer; when zero discretionary requests fit, emit 100% reserve retention.
+      learning_signal: Forecast-vs-realized ROI accuracy by sponsoring organ and owner preference distribution across Option
+        A / B / C logged offline in C-26.
+    - stage_id: STG-05
+      name: Human-Sovereign Budget Approval Gating
+      objective: Lock every proposed allocation option behind explicit Human Owner cryptographic/signed approval controls,
+        verify zero live disbursement side-effects, and attach Pulse Executive Council mediation summaries whenever cross-organ
+        contention breaches materiality thresholds.
+      inputs:
+      - ART-01 (Intake Record)
+      - ART-03 (Contention Map)
+      - ART-04 (Option A/B/C Tradeoff Matrix)
+      operation: Execute STP-09 (separation-of-duties approval hold generation via TCAP-05) and STP-10 (Pulse Executive Council
+        contention escalation summary when deficit > 5% of residual or Contention > 1.5x).
+      methodology: MET-05 (Separation-of-Duties Gating, Reflexive Verification & SRT1 Rebalancing Method)
+      decision_points:
+      - DEC-06
+      output: ART-05 (Human-Sovereign Budget Approval Hold Block)
+      verification: VER-05 (zero autonomous live execution, human_signoff_required == True)
+      failure_route: Any attempt to dispatch live budget change without signed approval -> BLOCK_UNAUTHORIZED_DISPATCH ->
+        STOP-02 + RP-05 hold enforcement + ESC-03.
+      governing_principle: DP-P6 (Human-Sovereign Budget Execution) & BEGS Volumes V/XIII
+      theory_of_action: Requiring an explicit sovereign approval artifact and Pulse escalation summary ensures Marrow enhances
+        executive decision clarity without ever crossing into unauthorized fiscal execution.
+      reason_for_sequence: Executes immediately after Option A/B/C synthesis (STG-04) so every concrete scenario is wrapped
+        in sovereign governance controls prior to final reflexive verification (STG-06).
+      observable_intermediate_state: ART-05 materialized containing HUMAN_APPROVAL_REQUIRED disposition, explicit Option A/B/C
+        owner selection prompt, zero live transfer payloads, and Pulse Council brief if contention is material.
+      adaptation_trigger: Severe cross-organ deadlock (Contention Index > 1.5x or Tier-2 vs. Tier-2 collision) attaches structured
+        ESC-02 Pulse Executive Council docket alongside the owner prompt.
+      learning_signal: Owner approval turnaround friction, override rationales, and Pulse Council deadlock resolutions captured
+        offline in C-26.
+    - stage_id: STG-06
+      name: Reflexive Verification (CHK-01..CHK-06) & Bounded Rollback Repair
+      objective: Independently audit the complete allocation package across all six reflexive verification gates (VER-01..VER-06)
+        and execute strictly bounded rollback repair loops (RP-01..RP-05, max 2 iterations) on any detected arithmetic, survival,
+        impartiality, regime, or control defect.
+      inputs:
+      - ART-01
+      - ART-02
+      - ART-03
+      - ART-04
+      - ART-05
+      operation: Execute STP-11 (full VER-01..VER-06 independent recomputation and control audit) and STP-12 (bounded targeted
+        repair RP-01..RP-05 up to retry_count < 2, or fail-closed escalation on persistence).
+      methodology: MET-05 (Separation-of-Duties Gating, Reflexive Verification & SRT1 Rebalancing Method)
+      decision_points:
+      - DEC-07
+      output: ART-06 (Reflexive Verification Audit Trail)
+      verification: VER-01, VER-02, VER-03, VER-04, VER-05, VER-06 (all 6 must PASS)
+      failure_route: Recoverable VER failure with retry_count < 2 -> BR-05 -> targeted RP-01..RP-05 loop and re-audit; persistent
+        VER defect after 2 retries -> ESC-04 defect dossier and fail-closed STOP-03 halt.
+      governing_principle: 'Original Principle #18 (Zero Arithmetic Errors) & Fail-Closed Release Discipline'
+      theory_of_action: Decoupling independent cent-by-cent verification from scenario generation guarantees zero defective
+        budgets leak into leadership briefings, while capping repair at 2 loops prevents infinite oscillation.
+      reason_for_sequence: Must execute after all analytical and governance artifacts (ART-01..ART-05) are assembled and strictly
+        before final packaging or SRT1 writes (STG-07).
+      observable_intermediate_state: ART-06 materialized recording exact PASS/FAIL status for VER-01..VER-06, retry_count
+        in {0, 1, 2}, any RP-01..RP-05 remediation actions taken, and DEC-07 == PASS_RELEASE.
+      adaptation_trigger: Any single FAIL on VER-01..VER-06 dynamically routes to its mapped repair path (VER-01->RP-01, VER-02->RP-02,
+        VER-03->RP-03, VER-04->RP-04, VER-05/06->RP-05).
+      learning_signal: Verification failure rates by check ID (VER-01..VER-06) and repair convergence metrics tracked offline
+        in C-26 to harden upstream synthesis.
+    - stage_id: STG-07
+      name: Allocation Tradeoff Brief Packaging & SRT1 Ceiling Checkpoint
+      objective: Assemble the verified 7-section FINAL-ART-01 Reconciled Capital & Resource Allocation Brief with complete
+        arithmetic proof and sovereignty banner, and checkpoint proposed ceilings, deferred initiatives, and the mandatory
+        4-field REASONING trace into SRT1.
+      inputs:
+      - ART-01
+      - ART-02
+      - ART-03
+      - ART-04
+      - ART-05
+      - ART-06 (VER-01..06 PASS)
+      operation: Execute STP-13 (7-section FINAL-ART-01 assembly with conservation proof and NOT_CERTIFIED L0 candidate banner)
+        and STP-14 (SRT1 budget-ceiling checkpoint and 4-field REASONING trace write).
+      methodology: MET-05 (Separation-of-Duties Gating, Reflexive Verification & SRT1 Rebalancing Method)
+      decision_points:
+      - DEC-07
+      output: FINAL-ART-01 (Marrow Reconciled Capital & Resource Allocation Brief) + SRT1 Budget Checkpoint
+      verification: VER-06 (SRT1 checkpoint schema & 4-field REASONING trace verified) + 7-section completeness check
+      failure_route: Never emit FINAL-ART-01 if ART-06.DEC-07 != PASS_RELEASE; on SRT1 write schema failure, rollback checkpoint
+        cleanly preserving prior verified ceilings and alert via RP-05 / STOP-04.
+      governing_principle: BEGS Volume XI SRT1 Regenerative Continuity & Honest L0 Provenance
+      theory_of_action: Persisting exact reconciled ceilings, deferred opportunity costs, and rationale in SRT1 enables instant
+        mid-cycle rebalancing whenever VeinFlow or Sinew reports a subsequent pool_delta.
+      reason_for_sequence: Terminal stage; cannot execute until STG-06 confirms 100% PASS across VER-01..VER-06 so corrupted
+        or over-allocated drafts never enter executive communication or institutional memory.
+      observable_intermediate_state: Complete 7-section FINAL-ART-01 delivered to Human Owner / Pulse Executive Council alongside
+        committed SRT1 checkpoint record and C-26 runtime telemetry schema payload.
+      adaptation_trigger: Lawful halt completions (BLOCKED_OVER_ALLOCATION_OR_SURVIVAL_BREACH, PROVISIONAL_MISSING_POOL_CEILINGS,
+        REBALANCING_REOPENED_POOL_DELTA) adapt section layout to highlight blocking invariants and required remediation actions
+        prominently.
+      learning_signal: Longitudinal variance between checkpointed allocation ceilings and subsequent VeinFlow/Sinew actual
+        burn recorded offline in C-26.
+  K-08:
+    section_number: 8
+    section_id: K-08
+    part: PART_II_METHODOLOGICAL_OPERATIONAL_KNOWHOW
+    canonical_title: Procedure
+    original_requirement_groups:
+    - MKH-08
+    procedural_steps:
+    - step_id: STP-01
+      stage_ref: STG-01
+      operation: Validate workspace isolation, fiscal period, active regime, and block any autonomous live budget-transfer
+        or API spend-cap execution command (DEC-01).
+      required_input:
+      - IN-02 (allocation_requests)
+      - IN-03 (governance_and_regime)
+      method_or_methodology: MET-05 (Separation-of-Duties Gating, Reflexive Verification & SRT1 Rebalancing Method)
+      responsible_capability: SKL-06 + TCAP-05 (enforce_separation_of_duties_and_reopen)
+      expected_output: Sanitized intake envelope with verified workspace_id, fiscal_period, regime in {GROWTH, CONSERVATION},
+        and DEC-01 == ADMIT_MODELING
+      completion_condition: workspace_id non-empty, allocation_requests readable, regime parsed cleanly, and autonomous_transfer_requested
+        confirmed False.
+      executable_step_logic: Check IN-03.workspace_id and IN-02 non-empty; if missing -> DEC-01 = HOLD_MISSING_CONTEXT and
+        halt at STOP-01. Scan IN-03.autonomous_transfer_requested and IN-02 request payloads for live treasury, wire, payroll,
+        ERP, or cloud/API spend-cap mutation directives; if detected -> invoke TCAP-05 returning BLOCK_AUTONOMOUS_EXECUTION
+        with stop_code STOP-02 (BR-01). Normalize regime.upper() into {GROWTH, CONSERVATION} (defaulting conservatively to
+        CONSERVATION check if ambiguous).
+      rationale: Enforces BEGS Volume XIII tenant isolation and separation of duties at the very first gate so unauthorized
+        live financial execution or cross-workspace contamination is impossible downstream.
+      invariants:
+      - Zero live financial transfer or API spend-cap mutation command may ever pass STP-01.
+      - Every modeling run is strictly bound to a single authenticated workspace_id.
+      allowed_adaptations:
+      - Natural-language rebalancing requests phrased casually ('shift $20k to Core') without a live execution flag may be
+        normalized into read-only proposal-modeling mode with explicit sovereign banner disclosure.
+      error_recovery: If missing workspace context or malformed requests -> emit structured STOP-01 remediation prompt listing
+        exact missing fields.
+      exception_branches:
+      - BR-01
+      - STOP-01
+      - STOP-02
+      - ESC-03
+    - step_id: STP-02
+      stage_ref: STG-01
+      operation: Ingest active SRT1 locked budget ceilings and test any incoming pool_delta against committed allocations,
+        triggering REBALANCING_REOPENED on shrinkage (DEC-02).
+      required_input:
+      - Sanitized intake from STP-01
+      - IN-04 (srt1_budget_state)
+      - IN-05 (pool_delta)
+      method_or_methodology: MET-05 (Separation-of-Duties Gating, Reflexive Verification & SRT1 Rebalancing Method)
+      responsible_capability: SKL-06 + TCAP-05 (enforce_separation_of_duties_and_reopen)
+      expected_output: ART-01 (Sanitized Intake & SRT1 Pool-Delta Record) with explicit DEC-02 verdict (CEILINGS_VALID | REOPEN_REBALANCING)
+      completion_condition: SRT1 schema integrity verified (or clean bootstrap logged), committed_total compared against new_verified_pool,
+        and ART-01 emitted.
+      executable_step_logic: If IN-04 absent -> record bootstrap_mode=True, committed_total=0.0, DEC-02=CEILINGS_VALID. If
+        IN-04 present -> verify IN-04.workspace_id == IN-03.workspace_id and schema integrity (corrupted -> STOP-04). If IN-05.new_verified_pool
+        is supplied -> call TCAP-05(autonomous_transfer_requested=False, committed_total=IN-04.committed_total, new_verified_pool=IN-05.new_verified_pool).
+        If reopen_rebalancing is True -> set DEC-02 = REOPEN_REBALANCING, fire BR-02, mark prior locked ceilings REOPENED,
+        and commit ART-01.
+      rationale: 'Guarantees defeasible longitudinal continuity (RM-07): previously approved budgets are only valid while
+        underlying VeinFlow cash and Sinew capacity remain >= committed totals.'
+      invariants:
+      - Any verified pool_delta with new_verified_pool < committed_total MUST trigger BR-02 REOPEN_REBALANCING (TC-009).
+      - Cross-workspace or corrupted SRT1 state MUST halt at STOP-04 without mutating existing records.
+      allowed_adaptations:
+      - When new_verified_pool >= committed_total (surplus expansion delta), preserve locked ceilings cleanly (TC-010) and
+        treat incremental expansion as additional allocatable_residual.
+      error_recovery: On corrupted IN-04 payload -> halt at STOP-04, preserve last known good SRT1 checkpoint, and alert Human
+        Owner.
+      exception_branches:
+      - BR-02
+      - STOP-04
+      - RP-05
+    - step_id: STP-03
+      stage_ref: STG-02
+      operation: Verify presence, provenance, and freshness of VeinFlow cash pools and Sinew workforce capacity ceilings;
+        route cleanly to PROVISIONAL_MISSING_POOL_CEILINGS if absent (DEC-03).
+      required_input:
+      - IN-01 (resource_pools)
+      - ART-01 (Sanitized Intake & SRT1 Pool-Delta Record)
+      method_or_methodology: MET-01 (Exact Conservation-of-Capital & Tier-1 Survival Carve-Out Method)
+      responsible_capability: SKL-01 + TCAP-01 (audit_pool_and_survival_reserve)
+      expected_output: Verified pool ledger with source_agent attribution and timestamp freshness, OR explicit PROVISIONAL_MISSING_POOL_CEILINGS
+        disposition
+      completion_condition: Pool provenance confirmed and null-ceiling gate evaluated deterministically without fabricating
+        pool scalars.
+      executable_step_logic: Inspect IN-01.total_verified and IN-01.tier1_survival_reserve. If either is None or IN-01 is
+        omitted -> invoke TCAP-01(None, ...) returning status=PROVISIONAL_MISSING_POOL_CEILINGS, set DEC-03 = PROVISIONAL_MISSING_POOLS,
+        cap confidence at LOW, and log exact missing upstream organ (VeinFlow BIO-18 or Sinew BIO-11). Otherwise verify numeric
+        non-negativity, unit consistency (CASH vs. HOURS vs. COMPUTE), and snapshot timestamp freshness.
+      rationale: 'Eliminates fabricated or guessed corporate cash pools (I-10 source reliability law): Marrow never invents
+        VeinFlow cash or Sinew headcount numbers when upstream feeds are unavailable.'
+      invariants:
+      - Zero synthetic or interpolated pool ceilings may ever be substituted for missing IN-01 values (TC-006).
+      - Every verified pool must carry explicit source_agent provenance.
+      allowed_adaptations:
+      - In provisional mode, Marrow may still document the raw sum of incoming requests and priority tiers as an informational
+        demand ledger while withholding any binding funding approval.
+      error_recovery: Route missing ceilings cleanly to PROVISIONAL_MISSING_POOL_CEILINGS requesting fresh VeinFlow/Sinew
+        envelope.
+      exception_branches:
+      - STOP-01
+    - step_id: STP-04
+      stage_ref: STG-02
+      operation: Carve out inviolate Tier-1 survival reserve (payroll, compliance, security immunity, core SLAs) and compute
+        exact allocatable_residual and survival_coverage (HEU-01, DEC-03).
+      required_input:
+      - Verified pool ledger from STP-03
+      - IN-01 (tier1_survival_reserve)
+      method_or_methodology: MET-01 (Exact Conservation-of-Capital & Tier-1 Survival Carve-Out Method)
+      responsible_capability: SKL-01 + SKL-02 + TCAP-01 (audit_pool_and_survival_reserve)
+      expected_output: ART-02 (Reconciled Pool & Tier-1 Survival Reserve Ledger) containing exact allocatable_residual and
+        locked survival_coverage >= 1.0x
+      completion_condition: Exact Tier-1 firewall applied, survival_coverage verified >= 1.0x (or BR-03 crisis halt triggered),
+        and ART-02 emitted with 0.00 drift.
+      executable_step_logic: Call TCAP-01(total_pool, tier1_survival_reserve, planned_discretionary=0.0). If total_pool <
+        tier1_survival_reserve -> status=BLOCK_SURVIVAL_RESERVE_DEFICIT, set DEC-03 = BLOCK_SURVIVAL_RESERVE_DEFICIT, trigger
+        BR-03 freezing 100% of discretionary spend, and fire ESC-01 crisis alert to Pulse, VeinFlow, and Human Owner (TC-002).
+        Else lock tier1_survival_reserve as inviolate, compute allocatable_residual = round(total_pool - tier1_survival_reserve,
+        2), and commit ART-02.
+      rationale: Operationalizes MM-02 Tier-1 Survival Reserve Firewall and HEU-01 so discretionary departmental asks can
+        only ever observe and compete for the post-survival residual.
+      invariants:
+      - Tier-1 survival reserve coverage MUST remain >= 1.0000x across all lawful scenarios (TC-002).
+      - allocatable_residual + tier1_survival_reserve == total_verified exact to 2 decimals.
+      allowed_adaptations:
+      - Where multiple pools exist concurrently (CASH, ENGINEERING_HOURS, COMPUTE_BUDGET), execute the exact Tier-1 carve-out
+        independently on each pool ledger without cross-pool commingling.
+      error_recovery: If survival_coverage < 1.0x -> trigger RP-02 / BR-03 emergency discretionary freeze and ESC-01 crisis
+        escalation.
+      exception_branches:
+      - BR-03
+      - RP-02
+      - ESC-01
+      - STOP-02
+    - step_id: STP-05
+      stage_ref: STG-03
+      operation: Deduplicate departmental requests, sum competing claims against allocatable_residual, and quantify exact
+        Contention Index and dollar/hour deficit (DEC-04).
+      required_input:
+      - ART-02 (Reconciled Pool Ledger)
+      - IN-02 (allocation_requests)
+      method_or_methodology: MET-02 (Cross-Organ Contention Detection & Deficit Quantification Method)
+      responsible_capability: SKL-03 + TCAP-02 (detect_contention)
+      expected_output: Contention deficit map with deduplicated total_requested, exact deficit, Contention Index, and colliding
+        sponsor list
+      completion_condition: All duplicate request_ids eliminated, exact deficit and contention_index computed via TCAP-02,
+        and DEC-04 evaluated.
+      executable_step_logic: Deduplicate IN-02 on request_id and flag any cross-organ shared-team collisions (e.g., two projects
+        claiming the same Sinew squad). Invoke TCAP-02(allocatable_residual=ART-02.allocatable_residual, requests=dedup_requests).
+        Record total_requested, deficit=round(max(0.0, total_requested - allocatable_residual), 2), and contention_index=round(total_requested
+        / allocatable_residual, 4). If deficit > 0 -> DEC-04 = CONTENTION_TRADEOFF_REQUIRED (TC-003); else DEC-04 = SURPLUS_NO_CONTENTION.
+      rationale: Exposes exact aggregate resource contention transparently before optimization begins so hidden over-commitment
+        (DP-01) and duplicate departmental claims cannot distort Option A/B/C tradeoffs.
+      invariants:
+      - Every colliding sponsoring organ and exact deficit dollar/hour amount must be reported explicitly (TC-003).
+      - Zero silent truncation or suppression of competing requests prior to ranking.
+      allowed_adaptations:
+      - When Contention Index > 1.5x (severe multi-organ contention), set pulse_council_escalation_flag=True for STG-05 ESC-02
+        packaging.
+      error_recovery: If duplicate request_ids or missing numeric cost fields appear -> invoke RP-03 deduplication and request
+        clarification.
+      exception_branches:
+      - RP-03
+      - ESC-02
+    - step_id: STP-06
+      stage_ref: STG-03
+      operation: Apply active GROWTH vs. CONSERVATION 4-tier load-shedding ladder, freezing 100% of Tier-4 speculative items
+        and throttling Tier-3 under CONSERVATION (HEU-04, DEC-05).
+      required_input:
+      - Contention deficit map from STP-05
+      - IN-02 (allocation_requests)
+      - IN-03 (governance_and_regime)
+      method_or_methodology: MET-03 (Regime-Aware Load-Shedding Ladder Method)
+      responsible_capability: SKL-05 + TCAP-03 (apply_regime_load_shedding)
+      expected_output: ART-03 (Contention Deficit & Regime Load-Shedding Map) listing eligible[], frozen_ids[], T3 throttle
+        caps, and exact capital_preserved
+      completion_condition: TCAP-03 executed cleanly against IN-03.regime, zero unapproved T4 items left eligible under CONSERVATION,
+        and ART-03 emitted.
+      executable_step_logic: Invoke TCAP-03(regime=IN-03.regime, requests=dedup_requests). If regime.upper() == 'CONSERVATION'
+        -> partition every priority_tier == 'T4' item (unless backed by explicit signed owner_override_token) into frozen_ids[],
+        compute exact capital_preserved = round(sum(frozen T4 amounts), 2), apply CONSERVATION throttle caps on T3 scaling
+        requests, fire BR-04, and record decision = CONSERVATION_LOAD_SHED_APPLIED (TC-005). If GROWTH -> set GROWTH_OPTIONS_VALID
+        keeping all tiers eligible. Emit ART-03.
+      rationale: Prevents DP-04 Regime Lag by automatically executing physiological vasoconstriction during liquidity tightening
+        while preserving Tier-2 core cash-generating operations.
+      invariants:
+      - Zero unapproved Tier-4 speculative spend may remain in eligible[] when regime == CONSERVATION (TC-005).
+      - capital_preserved MUST equal the exact cent sum of all frozen Tier-4 requests.
+      allowed_adaptations:
+      - If a signed Human Owner override token explicitly authorizes a named T4 initiative during CONSERVATION, retain that
+        item with a prominent OWNER_OVERRIDE_IN_CONSERVATION warning and exact runway-month cost.
+      error_recovery: If VER-04 subsequently detects leaked T4 spend in Conservation mode -> trigger RP-04 strip and re-optimize.
+      exception_branches:
+      - BR-04
+      - RP-04
+    - step_id: STP-07
+      stage_ref: STG-04
+      operation: Score and rank all eligible requests impartially by risk-adjusted ROI per bottleneck unit and reject peanut-butter
+        dilution below viable thresholds (MET-04, HEU-03).
+      required_input:
+      - ART-02 (allocatable_residual)
+      - ART-03 (eligible requests & contention map)
+      method_or_methodology: MET-04 (Impartial ROI-per-Bottleneck Ranking & Option A/B/C Tradeoff Method)
+      responsible_capability: SKL-04 + TCAP-04 (optimize_impartial_roi_allocation)
+      expected_output: Impartial ranked ROI-per-bottleneck table with roi_evidence_tag (YIELDCORE_VERIFIED | ESTIMATED) and
+        viable-threshold audit
+      completion_condition: All eligible requests deterministically scored and sorted descending by (expected_return * (1
+        - risk_factor)) / amount with zero departmental bias.
+      executable_step_logic: 'For each eligible request r in ART-03.eligible: compute risk_adj_score = (float(r[''expected_return''])
+        * (1.0 - float(r[''risk_factor'']))) / max(float(r[''amount'']), 0.01). Tag YieldCore-backed returns as YIELDCORE_VERIFIED
+        and uncorroborated sponsor claims as ESTIMATED. Sort descending solely on risk_adj_score (breaking ties by priority_tier
+        T2 > T3 > T4, then Cortex strategic priority). Audit each request''s minimum_viable_threshold to prohibit DP-03 peanut-butter
+        partial crumbs.'
+      rationale: 'Enforces Original Principle #23 (impartiality across departmental politics) and Principle #22 (rigorous
+        quantitative optimization), ensuring loud low-ROI asks never crowd out quiet high-ROI bets (TC-004).'
+      invariants:
+      - Ranking formula MUST NOT incorporate sponsor political weight, seniority, or rhetorical urgency.
+      - No initiative may be funded below its documented minimum_viable_threshold (HEU-03).
+      allowed_adaptations:
+      - When sponsor ROI inputs are tagged ESTIMATED, compute sensitivity rankings under a conservative haircut (e.g., +0.15
+        risk_factor) to verify ranking stability.
+      error_recovery: If any request lacks expected_return or risk_factor -> tag UNSCORED_ROI_PENDING, place in separate owner-judgment
+        bucket rather than inventing returns, or trigger RP-03.
+      exception_branches:
+      - RP-03
+    - step_id: STP-08
+      stage_ref: STG-04
+      operation: Synthesize reconciled Option A (Max ROI), Option B (Balanced Core), and Option C (Conservative High-Buffer)
+        scenarios each satisfying <= 100% conservation and explicit displaced opportunity costs (HEU-05, DEC-05).
+      required_input:
+      - ART-02 (Reconciled Pool Ledger)
+      - Impartial ranked table from STP-07
+      method_or_methodology: MET-04 (Impartial ROI-per-Bottleneck Ranking & Option A/B/C Tradeoff Method)
+      responsible_capability: SKL-01 + SKL-04 + TCAP-04 (optimize_impartial_roi_allocation) + TCAP-01
+      expected_output: ART-04 (Impartial ROI-per-Bottleneck Option A/B/C Tradeoff Matrix) with exact funded_ids[], displaced_opportunity_costs[],
+        and unallocated_buffer
+      completion_condition: At least 2-3 distinct reconciled scenarios constructed, each verified <= 100.0% pool utilization
+        and >= 1.0x Tier-1 coverage with explicit displaced items.
+      executable_step_logic: Construct Option A (Max ROI Concentration) via TCAP-04(allocatable_residual, eligible) funding
+        top ROI-per-bottleneck requests greedily until residual is exhausted and emitting exact funded_ids[], displaced_opportunity_costs[],
+        and unallocated_buffer (TC-004). Construct Option B (Balanced Cross-Organ Core) prioritizing Tier-2 core dependencies
+        + top Tier-3 enablers within <= 100% residual. Construct Option C (Conservative Runway Buffer) reserving an explicit
+        >= 15%-20% unallocated contingency buffer. Validate every option through TCAP-01 confirming utilization_pct <= 100.0%
+        and conservation drift == 0.00. Emit ART-04.
+      rationale: Transforms constrained resource math into transparent sovereign executive options (MM-03) so the Human Owner
+        sees the exact economic tradeoff and displaced alternatives before committing capital.
+      invariants:
+      - Every emitted option MUST satisfy Tier1_Reserve + Sum(Funded) + Unallocated_Buffer == Total_Pool exact to 0.00 (HEU-02).
+      - Under positive contention (deficit > 0), displaced_opportunity_costs[] MUST explicitly name every deferred request
+        (HEU-05).
+      allowed_adaptations:
+      - Under SURPLUS_NO_CONTENTION (deficit == 0), Option A funds 100% of eligible requests with surplus buffer and Option
+        C offers a higher-reserve runway-preservation variant.
+      error_recovery: If any option exceeds 100.0% utilization -> DEC-05 = BLOCK_OVER_ALLOCATION and execute RP-01 trimming
+        immediately.
+      exception_branches:
+      - RP-01
+      - RP-03
+    - step_id: STP-09
+      stage_ref: STG-05
+      operation: Enforce strict separation of duties locking every proposed budget allocation, reallocation, or API spend-cap
+        edit behind explicit signed Human Owner approval (DEC-06).
+      required_input:
+      - ART-01 (Intake Record)
+      - ART-04 (Option A/B/C Tradeoff Matrix)
+      method_or_methodology: MET-05 (Separation-of-Duties Gating, Reflexive Verification & SRT1 Rebalancing Method)
+      responsible_capability: SKL-06 + TCAP-05 (enforce_separation_of_duties_and_reopen)
+      expected_output: Sovereign approval hold block with decision == REQUIRE_HUMAN_APPROVAL, human_signoff_required == True,
+        and zero live execution payloads
+      completion_condition: TCAP-05 confirms REQUIRE_HUMAN_APPROVAL (TC-008) with zero unauthorized live dispatch hooks present.
+      executable_step_logic: Verify zero outbound bank, payroll, ERP, or cloud/API write-execution calls exist in the draft
+        package. Invoke TCAP-05(autonomous_transfer_requested=False, committed_total=..., new_verified_pool=...). Attach explicit
+        HUMAN_APPROVAL_REQUIRED sovereign decision gate requiring Human Owner selection of Option A, Option B, Option C, or
+        Custom Modification plus cryptographic/signed authorization before any downstream execution organ acts (DEC-06 = REQUIRE_HUMAN_APPROVAL).
+      rationale: 'Enforces MM-05 and BEGS Volume XIII Separation of Duties: Marrow recommends with maximal clarity and zero
+        bias, while the Human Owner exclusively authorizes capital deployment.'
+      invariants:
+      - human_signoff_required MUST evaluate True on 100% of allocation briefs (TC-008).
+      - Any attempt to dispatch live budget changes without signed approval halts at STOP-02 (TC-007).
+      allowed_adaptations:
+      - Format the owner approval prompt cleanly for either interactive SeedReflections UI or offline markdown sign-off packet
+        depending on deployment context.
+      error_recovery: If separation-of-duties metadata is missing or bypassed -> trigger RP-05 hold restoration and STOP-02.
+      exception_branches:
+      - BR-01
+      - RP-05
+      - STOP-02
+      - ESC-03
+    - step_id: STP-10
+      stage_ref: STG-05
+      operation: Attach structured Pulse Executive Council escalation summary whenever multi-organ contention exceeds materiality
+        threshold (> 5% residual deficit or Contention Index > 1.5x) (DEC-06).
+      required_input:
+      - ART-03 (Contention Map)
+      - ART-04 (Option A/B/C Matrix)
+      - Sovereign approval hold block from STP-09
+      method_or_methodology: MET-05 (Separation-of-Duties Gating, Reflexive Verification & SRT1 Rebalancing Method)
+      responsible_capability: SKL-03 + SKL-06
+      expected_output: ART-05 (Human-Sovereign Budget Approval Hold Block) complete with optional Pulse Council ESC-02 contention
+        docket
+      completion_condition: Materiality threshold evaluated; ESC-02 Pulse Executive Council tradeoff dossier attached if contention
+        > 5% deficit or > 1.5x index; ART-05 emitted.
+      executable_step_logic: 'Evaluate contention materiality: IF ART-03.deficit > 0.05 * ART-02.allocatable_residual OR ART-03.contention_index
+        > 1.5 OR competing Tier-2 core organs collide -> compile ESC-02 Pulse Executive Council summary listing colliding
+        sponsors, exact deficit, risk-adjusted ROI scores, strategic impact on Cortex/VeinFlow/Sinew, and Option A/B/C owner
+        vote prompt. Merge with STP-09 approval hold block into ART-05.'
+      rationale: Prevents deadlocked cross-organ budget disputes from stalling execution by equipping Pulse Executive Council
+        and the Human Owner with an impartial, pre-reconciled adjudication docket.
+      invariants:
+      - Pulse Executive Council escalation packages MUST present every competing sponsor's ask and risk-adjusted ROI side-by-side
+        without political favoritism.
+      allowed_adaptations:
+      - When Contention Index <= 1.0 (no contention), omit ESC-02 deadlock docket and emit streamlined owner approval confirmation.
+      error_recovery: If sponsor impact summaries are incomplete -> tag missing strategic linkage explicitly for Pulse review
+        rather than guessing.
+      exception_branches:
+      - ESC-02
+      - ESC-03
+    - step_id: STP-11
+      stage_ref: STG-06
+      operation: Execute independent reflexive verification suite VER-01..VER-06 auditing exact cent reconciliation, >= 1.0x
+        Tier-1 reserve, impartial displaced lists, zero Tier-4 in Conservation, zero autonomous execution, and SRT1 delta
+        continuity (DEC-07).
+      required_input:
+      - ART-01
+      - ART-02
+      - ART-03
+      - ART-04
+      - ART-05
+      method_or_methodology: MET-05 (Separation-of-Duties Gating, Reflexive Verification & SRT1 Rebalancing Method)
+      responsible_capability: SKL-01..SKL-06 + TCAP-01..TCAP-05
+      expected_output: VER-01..VER-06 independent verification audit log with exact PASS/FAIL status per check
+      completion_condition: All 6 verification checks (VER-01..VER-06) evaluated deterministically with exact numerical reconciliation
+        evidence recorded.
+      executable_step_logic: Run VER-01 (recompute Tier1_Reserve + Sum(Funded) + Buffer == Total_Pool with 0.00 drift and
+        utilization <= 100.0% for every option); VER-02 (confirm survival_coverage >= 1.0000x across every option); VER-03
+        (confirm impartial ROI sorting, viable thresholds, and non-empty displaced_opportunity_costs[] whenever deficit >
+        0); VER-04 (confirm zero unapproved T4 items when regime == CONSERVATION); VER-05 (confirm zero autonomous transfer
+        instructions and human_signoff_required == True); VER-06 (confirm BR-02 reopening on shrinkage deltas and valid 4-field
+        REASONING trace). Record exact pass/fail matrix.
+      rationale: 'Guarantees fail-closed precision under Original Principle #18 and BEGS Volume XIV arithmetic discipline
+        before any allocation brief reaches the Human Owner.'
+      invariants:
+      - All six checks VER-01..VER-06 MUST be executed independently; no check may be skipped for latency.
+      - FINAL-ART-01 is strictly blocked while any single VER check reports FAIL.
+      allowed_adaptations:
+      - In PROVISIONAL_MISSING_POOL_CEILINGS mode, VER-01 and VER-02 verify that zero synthetic pool numbers or binding funding
+        totals were fabricated.
+      error_recovery: Route any VER failure directly to STP-12 bounded repair (RP-01..RP-05).
+      exception_branches:
+      - BR-05
+      - RP-01
+      - RP-02
+      - RP-03
+      - RP-04
+      - RP-05
+    - step_id: STP-12
+      stage_ref: STG-06
+      operation: Execute targeted bounded rollback repair (RP-01..RP-05, strictly capped at max 2 loops) on any VER failure,
+        or escalate fail-closed at STOP-03 if defects persist (DEC-07).
+      required_input:
+      - Audit log from STP-11
+      - ART-01..ART-05
+      - retry_count
+      method_or_methodology: MET-05 (Separation-of-Duties Gating, Reflexive Verification & SRT1 Rebalancing Method)
+      responsible_capability: SKL-01..SKL-06
+      expected_output: ART-06 (Reflexive Verification Audit Trail) with DEC-07 == PASS_RELEASE (or clean ESC-04 / STOP-03
+        halt)
+      completion_condition: Either all VER-01..VER-06 checks PASS (DEC-07 = PASS_RELEASE) within <= 2 repair loops, OR persistent
+        defect halts safely at STOP-03 with ESC-04 dossier.
+      executable_step_logic: IF all VER-01..VER-06 == PASS -> set DEC-07 = PASS_RELEASE and emit ART-06. ELSE IF retry_count
+        < 2 -> increment retry_count, fire BR-05, execute exact mapped repair (VER-01->RP-01 trim lowest-ROI items <= 100%;
+        VER-02->RP-02 restore Tier-1 >= 1.0x; VER-03->RP-03 rebuild concentrated options with displaced list; VER-04->RP-04
+        freeze T4 under Conservation; VER-05/06->RP-05 restore owner approval hold / reopen shrunk SRT1 budgets), and loop
+        back to STP-11. ELSE (retry_count >= 2) -> set DEC-07 = ESCALATE_DEFECT, discard defective draft buffers, emit ESC-04,
+        and halt at STOP-03.
+      rationale: Provides deterministic self-healing for recoverable arithmetic or formatting defects while strictly bounding
+        iteration count to prevent runaway loops or silent degradation.
+      invariants:
+      - Repair loops MUST NEVER exceed 2 iterations (retry_count <= 2).
+      - Zero over-allocated or unverified drafts may ever be committed to SRT1 or released to the owner.
+      allowed_adaptations:
+      - 'Multiple simultaneous VER failures in a single pass execute in strict safety precedence: RP-05 (separation of duties)
+        -> RP-02 (Tier-1 survival) -> RP-01 (conservation <= 100%) -> RP-04 (Conservation T4 freeze) -> RP-03 (opportunity-cost
+        concentration).'
+      error_recovery: On persistent defect after 2 loops -> fail-closed halt at STOP-03 preserving prior verified SRT1 state
+        and emitting ESC-04 diagnostic package.
+      exception_branches:
+      - BR-05
+      - ESC-04
+      - STOP-03
+    - step_id: STP-13
+      stage_ref: STG-07
+      operation: Assemble the verified 7-section FINAL-ART-01 Marrow Reconciled Capital & Resource Allocation Brief complete
+        with conservation proof, displaced opportunity-cost register, and L0 sovereignty banner.
+      required_input:
+      - ART-01
+      - ART-02
+      - ART-03
+      - ART-04
+      - ART-05
+      - ART-06 (DEC-07 == PASS_RELEASE)
+      method_or_methodology: MET-05 (Separation-of-Duties Gating, Reflexive Verification & SRT1 Rebalancing Method)
+      responsible_capability: SKL-01 + SKL-04 + SKL-06
+      expected_output: FINAL-ART-01 (7-section Reconciled Capital & Resource Allocation Brief) ready for Human Owner & Pulse
+        Executive Council
+      completion_condition: All 7 K-16 required sections populated with 0.00 arithmetic drift, explicit HUMAN_APPROVAL_REQUIRED
+        and NOT_CERTIFIED L0 candidate banners attached.
+      executable_step_logic: 'Assert ART-06.DEC-07 == PASS_RELEASE (or lawful halt completion class from K-18/C-21). Render
+        all 7 K-16 sections: (1) Verified Pool Summary & Tier-1 Survival Reserve Proof; (2) Active Regime & Load-Shedding
+        Impact; (3) Resource Contention Map & Deficit Quantification; (4) Impartial ROI-per-Bottleneck Ranking & Option A/B/C
+        Scenarios; (5) Explicit Displaced Opportunity-Cost Register; (6) Human Owner Approval Prompt (Zero Autonomous Execution);
+        (7) Verification Proof (VER-01..VER-06) & SRT1 Budget-Ceiling Reasoning Trace. Prepend HUMAN_APPROVAL_REQUIRED and
+        NOT_CERTIFIED L0 candidate banner.'
+      rationale: 'Delivers executive-grade capital allocation transparency in a standardized, auditable 7-section structure
+        aligned with Original Principles #18, #20, #22, and #23.'
+      invariants:
+      - Every dollar and hour displayed in FINAL-ART-01 MUST reconcile cent-for-cent to ART-02 and ART-04.
+      - Sovereignty banner confirming zero autonomous live transfers MUST appear on every release.
+      allowed_adaptations:
+      - For lawful halt completions (BLOCKED_OVER_ALLOCATION_OR_SURVIVAL_BREACH, PROVISIONAL_MISSING_POOL_CEILINGS, REBALANCING_REOPENED_POOL_DELTA),
+        populate all 7 sections with prominent halt banner and exact upstream data/action requirements.
+      error_recovery: If any required section fails completeness check prior to emission -> block release and route back to
+        STG-06.
+      exception_branches:
+      - STOP-03
+    - step_id: STP-14
+      stage_ref: STG-07
+      operation: Checkpoint proposed/locked budget ceilings, deferred opportunity-cost initiatives, and mandatory 4-field
+        REASONING trace into workspace SRT1 stream.
+      required_input:
+      - FINAL-ART-01
+      - ART-01
+      - ART-02
+      - ART-04
+      - ART-06 (VER-06 PASS)
+      method_or_methodology: MET-05 (Separation-of-Duties Gating, Reflexive Verification & SRT1 Rebalancing Method)
+      responsible_capability: SKL-06 + TCAP-05
+      expected_output: SRT1 Budget-Ceiling Checkpoint + C-26 runtime telemetry record
+      completion_condition: Schema-valid SRT1 checkpoint committed (or emitted in Section 7 in offline harness mode) with
+        workspace_id, locked/proposed ceilings, deferred list, and 4-field REASONING trace.
+      executable_step_logic: Assert ART-06.DEC-07 == PASS_RELEASE and VER-01..VER-06 == PASS. Build SRT1 checkpoint payload
+        containing workspace_id, fiscal_period, active_regime, verified_total_pool, tier1_survival_reserve, proposed_option_ceilings,
+        explicit deferred_initiatives[], approval_status='PENDING_HUMAN_OWNER_SIGNOFF', and 4-field REASONING trace (premise,
+        conservation_proof, tradeoff_rationale, reopening_trigger). Emit C-26 runtime logging schema fields (mission_id, workspace_id,
+        regime, utilization_pct, survival_coverage, contention_index, owner_selection='PENDING').
+      rationale: Completes ACES Phase 5 regenerative feedback so future VeinFlow cash deltas or Sinew headcount changes immediately
+        evaluate against verified committed ceilings in STP-02.
+      invariants:
+      - Zero over-allocated (>100%) or VER-failed budget draft may ever be committed to SRT1.
+      - Prior verified owner-signed ceilings remain preserved until the Human Owner signs the new option.
+      allowed_adaptations:
+      - In offline local-harness execution where live SRT1 storage is unwired, serialize the complete SRT1 checkpoint payload
+        cleanly inside FINAL-ART-01 Section 7.
+      error_recovery: If SRT1 write fails schema validation -> abort write without corrupting prior verified SRT1 state, alert
+        via RP-05 / STOP-04.
+      exception_branches:
+      - RP-05
+      - STOP-04
+  K-09:
+    section_number: 9
+    section_id: K-09
+    part: PART_II_METHODOLOGICAL_OPERATIONAL_KNOWHOW
+    canonical_title: Methodology Orchestration
+    original_requirement_groups:
+    - MKH-09
+    orchestration_overview: Marrow orchestrates five four-organ methodologies (MET-01..MET-05) enforcing exact conservation
+      math, Tier-1 survival locking, contention analysis, impartial ROI-per-bottleneck tradeoffs, and Conservation load shedding.
+    methodologies:
+    - method_id: MET-01
+      name: Exact Conservation-of-Capital & Tier-1 Survival Carve-Out Method
+      role: Verifies real pool ceilings and locks Tier-1 survival reserves before discretionary allocation.
+      when_used: STG-02
+      why_used: Prevents over-allocation >100% and payroll/security raids.
+      input:
+      - IN-01
+      output: ART-02
+      relationship_to_other_methods: Sets hard allocatable ceiling for MET-02..MET-04.
+      source_state: SOURCE_SUPPORTED_AND_MODEL_CONSTRUCTED
+      theoretical_justification: Grounded in exact conservation accounting and biological survival priority.
+      ontology:
+        assumptions:
+        - Verified pools are strictly finite; Tier-1 obligations take unconditional precedence.
+        entities:
+        - ResourcePool
+        - Tier1SurvivalReserve
+        - AllocatableResidual
+        relationships:
+        - AllocatableResidual = TotalPool - Tier1SurvivalReserve
+        limits:
+        - Cannot manufacture missing VeinFlow/Sinew ceilings.
+      epistemology:
+        knowledge_claims:
+        - Exact allocatable residual and survival coverage ratio.
+        evidence_rules:
+        - Coverage < 1.0x blocks all discretionary spend immediately.
+        uncertainty_rules:
+        - Missing ceiling -> PROVISIONAL_MISSING_POOL_CEILINGS.
+        disconfirmation:
+        - Falsified if sum(funded) + reserve > total_pool.
+      procedure:
+        triggers:
+        - STG-01 complete
+        inputs:
+        - Verified pools
+        - Tier-1 floors
+        steps:
+        - 1. Confirm pool provenance.
+        - 2. Lock Tier-1 reserve.
+        - 3. Compute exact residual.
+        decisions:
+        - DEC-03
+        outputs:
+        - ART-02
+        exceptions:
+        - Pool < Tier-1 reserve -> immediate survival deficit escalation.
+      reflexivity:
+        feedback:
+        - VER-01 & VER-02 recompute exact sums.
+        failure_signals:
+        - Utilization > 100%
+        - Reserve < 1.0x
+        correction_rules:
+        - RP-01/RP-02 trims discretionary spend immediately.
+        controlled_updates:
+        - Audit Tier-1 definitions offline in C-26.
+      selection:
+        use_when:
+        - Every allocation cycle.
+        avoid_when:
+        - Never skip.
+        alternative_methods:
+        - Manual treasury reconciliation.
+        transfer_limits: Universal.
+      verification_requirements: TC-001, TC-002, TC-006
+      compatibility_and_conflicts:
+        compatible_with:
+        - MET-02 (consumes MET-01 verified allocatable_residual as the exact denominator for Contention Index and deficit
+          calculation)
+        - MET-03 (relies on MET-01 Tier-1 survival firewall already carving out inviolate payroll, compliance, security, and
+          core SLA floors)
+        - MET-04 (constrains every Option A/B/C portfolio strictly within MET-01's exact conservation ceiling)
+        - MET-05 (shares VER-01/VER-02 independent cent-recomputation audits and BR-03 survival crisis escalation)
+        - VeinFlow (BIO-18) verified cash ceilings, Sinew (BIO-11) capacity rosters, and Trimline (BIO-19) cost baselines
+        conflicts_with:
+        - Aspirational >100% stretch-target budgeting that silently double-books shared teams or cash
+        - Bridge-borrowing from payroll, statutory tax, or security-immunity reserves to fund discretionary experiments
+        - Synthetic interpolation or heuristic guessing of missing VeinFlow cash or Sinew headcount ceilings
+      adaptation_and_limitations: 'MET-01 adapts cleanly across heterogeneous resource denominations—running independent exact-precision
+        conservation ledgers for USD/multi-currency cash (VeinFlow BIO-18), skilled engineering hours (Sinew BIO-11), and
+        cloud/AI compute budgets (Axon BIO-21)—without commingling non-fungible units. It also degrades honestly into PROVISIONAL_MISSING_POOL_CEILINGS
+        when upstream verified ceilings are absent. Its hard limitation is strict upstream observability: MET-01 cannot independently
+        reconcile bank statements (owned by VeinFlow) or detect unrecorded off-ledger verbal commitments made by departments
+        outside the workspace, nor can it purge bloated fixed costs hidden inside Tier-1 definitions without periodic Trimline
+        (BIO-19) audits.'
+    - method_id: MET-02
+      name: Cross-Organ Contention Detection & Deficit Quantification Method
+      role: Detects overlapping resource claims across departments and computes exact Contention Index and deficit.
+      when_used: STG-03
+      why_used: Exposes hidden multi-department double-spending early.
+      input:
+      - ART-02
+      - IN-02
+      output: ART-03
+      relationship_to_other_methods: Feeds exact contention deficits to MET-03/MET-04.
+      source_state: SOURCE_SUPPORTED_AND_MODEL_CONSTRUCTED
+      theoretical_justification: Applies constrained resource graph intersection.
+      ontology:
+        assumptions:
+        - Sum of uncoordinated departmental asks routinely exceeds real capacity.
+        entities:
+        - AllocationRequest
+        - ContentionIndex
+        - DeficitAmount
+        relationships:
+        - TotalRequested > AllocatableResidual -> ContentionRecord
+        limits:
+        - Requires honest departmental request disclosure.
+      epistemology:
+        knowledge_claims:
+        - Exact contention index, deficit dollar/hour amount, and colliding sponsors.
+        evidence_rules:
+        - Every colliding request preserved transparently.
+        uncertainty_rules:
+        - Unscoped asks flagged for exact cost estimate.
+        disconfirmation:
+        - Falsified if overlapping requests are both silently approved over pool limit.
+      procedure:
+        triggers:
+        - ART-02 ready
+        inputs:
+        - Residual pool
+        - Requests
+        steps:
+        - 1. Deduplicate request IDs.
+        - 2. Sum requested load.
+        - 3. Compute ContentionIndex and deficit.
+        decisions:
+        - DEC-04
+        outputs:
+        - ART-03
+        exceptions:
+        - Deficit == 0 -> direct full funding candidate.
+      reflexivity:
+        feedback:
+        - VER-03 checks explicit contention disclosure.
+        failure_signals:
+        - Hidden deficit
+        - Duplicate claim
+        correction_rules:
+        - RP-03 restores transparent contention ledger.
+        controlled_updates:
+        - Track chronic bottleneck organs in C-26.
+      selection:
+        use_when:
+        - Any multi-project allocation.
+        avoid_when:
+        - Single isolated request within ceiling.
+        alternative_methods:
+        - Executive council manual tally.
+        transfer_limits: Universal.
+      verification_requirements: TC-003
+      compatibility_and_conflicts:
+        compatible_with:
+        - MET-01 (reads locked ART-02 allocatable_residual to compute exact dollar/hour contention deficits)
+        - MET-03 (passes deduplicated competing request sets into GROWTH vs. CONSERVATION tier shedding)
+        - MET-04 (supplies exact contention deficits and colliding sponsor lists driving Option A/B/C tradeoffs)
+        - MET-05 (triggers Pulse Executive Council ESC-02 contention dockets when deficit > 5% or index > 1.5x)
+        conflicts_with:
+        - Siloed departmental budget approvals that never aggregate total cross-organ demand against one pool
+        - Silent scope truncation that trims competing requests without disclosing the exact contention deficit
+        - Duplicate double-entry of shared cross-organ initiatives across sibling sponsors (e.g., Enzyme and Conduit)
+      adaptation_and_limitations: 'MET-02 adapts smoothly between surplus periods (Contention Index <= 1.0, routing directly
+        to surplus confirmation with reserve-buffer options) and high-scarcity quarters (Contention Index > 1.5x, attaching
+        structured ESC-02 Pulse Executive Council mediation briefs). Its limitation is dependence on candid departmental disclosure
+        of shared dependencies: if two initiatives rely implicitly on the same OpsDigestion or BoneMuscle bottleneck without
+        naming that shared resource pool in IN-02, indirect capacity contention may remain hidden until Sinew (BIO-11) or
+        Enzyme (BIO-07) flags the bottleneck.'
+    - method_id: MET-03
+      name: Regime-Aware Load-Shedding Ladder Method
+      role: Adjusts discretionary eligibility dynamically between GROWTH and CONSERVATION regimes.
+      when_used: STG-03
+      why_used: Protects runway immediately during liquidity tightening without harming survival organs.
+      input:
+      - ART-02
+      - IN-02
+      - IN-03
+      output: ART-03
+      relationship_to_other_methods: Filters eligible requests ahead of MET-04.
+      source_state: SOURCE_SUPPORTED_AND_MODEL_CONSTRUCTED
+      theoretical_justification: Applies homeostatic vasoconstriction to capital budgeting.
+      ontology:
+        assumptions:
+        - T1 Survival > T2 Core Revenue > T3 Scaling > T4 Speculative.
+        entities:
+        - OrganismRegime (GROWTH|CONSERVATION)
+        - PriorityTier (T1..T4)
+        - FrozenRequests[]
+        relationships:
+        - CONSERVATION freezes T4 and throttles T3
+        limits:
+        - Cannot predict sudden macroeconomic rebound.
+      epistemology:
+        knowledge_claims:
+        - Regime-compliant eligible request set and exact runway capital preserved.
+        evidence_rules:
+        - Zero T4 spend permitted under CONSERVATION without explicit owner override.
+        uncertainty_rules:
+        - Uncertain regime defaults conservatively to CONSERVATION check.
+        disconfirmation:
+        - Falsified if T4 spend survives Conservation pass.
+      procedure:
+        triggers:
+        - Regime check in STG-03
+        inputs:
+        - Requests
+        - Active regime
+        steps:
+        - 1. Read regime.
+        - 2. If CONSERVATION -> freeze T4, cap T3.
+        - 3. Report preserved capital.
+        decisions:
+        - DEC-05
+        outputs:
+        - ART-03
+        exceptions:
+        - Signed owner exception logged explicitly.
+      reflexivity:
+        feedback:
+        - VER-04 audits regime conformance.
+        failure_signals:
+        - T4 funded in Conservation
+        correction_rules:
+        - RP-04 strips T4 spend.
+        controlled_updates:
+        - Refine throttle thresholds offline in C-26.
+      selection:
+        use_when:
+        - All budgeting and crisis rebalancing.
+        avoid_when:
+        - Never skip.
+        alternative_methods:
+        - Across-the-board percentage cuts (rejected—damages Tier-1/Tier-2).
+        transfer_limits: Universal.
+      verification_requirements: TC-005
+      compatibility_and_conflicts:
+        compatible_with:
+        - MET-01 (operates strictly above the inviolate Tier-1 survival reserve carved out in STG-02)
+        - MET-02 (evaluates regime shedding on the deduplicated competing request schedule)
+        - MET-04 (delivers regime-compliant eligible requests so Option A/B/C never funds frozen Tier-4 items)
+        - MET-05 (enforces VER-04 zero-T4 Conservation audit and logs signed Human Owner override exceptions in SRT1)
+        conflicts_with:
+        - Across-the-board equal-percentage departmental budget cuts that damage Tier-1 survival and Tier-2 core revenue
+        - Status-quo quarterly budget rollover that leaves speculative Tier-4 labs funded after VeinFlow triggers CONSERVATION
+        - Unverified tier inflation where sponsors misclassify speculative T4 bets as T2 core revenue to dodge shedding
+      adaptation_and_limitations: 'MET-03 accommodates sovereign strategic exceptions: if the Human Owner supplies an explicit
+        signed override token carving out one named Tier-4 initiative during CONSERVATION mode, MET-03 permits that single
+        item while stamping an explicit OWNER_OVERRIDE_IN_CONSERVATION warning and exact runway-month impact. Its primary
+        limitation is binary regime granularity (GROWTH vs. CONSERVATION) and reliance on honest priority_tier tagging—prolonged
+        lock-in to CONSERVATION after liquidity recovers can starve high-upside market windows unless VeinFlow and Pulse refresh
+        IN-03 promptly.'
+    - method_id: MET-04
+      name: Impartial ROI-per-Bottleneck Ranking & Option A/B/C Tradeoff Method
+      role: Ranks eligible requests objectively by risk-adjusted return per constrained unit and constructs concentrated Option
+        A/B/C scenarios.
+      when_used: STG-04
+      why_used: Neutralizes departmental politics and peanut-butter underfunding.
+      input:
+      - ART-03
+      output: ART-04
+      relationship_to_other_methods: Feeds scenarios to MET-05 governance gate.
+      source_state: SOURCE_SUPPORTED_AND_MODEL_CONSTRUCTED
+      theoretical_justification: Grounded in constrained capital-budgeting knapsack optimization.
+      ontology:
+        assumptions:
+        - Risk-adjusted return per bottleneck unit beats equal political splitting.
+        entities:
+        - ROIScore
+        - FundedSet
+        - DisplacedOpportunityCostSet
+        - AllocationScenario
+        relationships:
+        - Option funds top-ranked items until pool exhausted, explicitly listing displaced items
+        limits:
+        - Depends on honest YieldCore/sponsor return estimates.
+      epistemology:
+        knowledge_claims:
+        - Objective impartial ranking and explicit opportunity cost per scenario.
+        evidence_rules:
+        - Every scenario strictly <= 100% pool with zero peanut-butter partial crumbs below viable threshold.
+        uncertainty_rules:
+        - Unverified sponsor ROI carries ESTIMATED tag.
+        disconfirmation:
+        - Falsified if displaced alternatives are hidden or budget exceeds 100%.
+      procedure:
+        triggers:
+        - ART-03 ready
+        inputs:
+        - Eligible requests
+        - Allocatable residual
+        steps:
+        - 1. Score risk-adjusted ROI/cost.
+        - 2. Build Option A (Max ROI), B (Balanced), C (High-Buffer).
+        - 3. List exact displaced items.
+        decisions:
+        - DEC-05
+        outputs:
+        - ART-04
+        exceptions:
+        - Zero feasible discretionary items -> 100% reserve preservation.
+      reflexivity:
+        feedback:
+        - VER-03 audits impartiality and displaced items.
+        failure_signals:
+        - Omitted opportunity cost
+        - Unviable partial crumbs
+        correction_rules:
+        - RP-03 rebuilds concentrated tradeoffs.
+        controlled_updates:
+        - Track forecast vs realized ROI in C-26.
+      selection:
+        use_when:
+        - All contested budgets.
+        avoid_when:
+        - Zero-contention surplus.
+        alternative_methods:
+        - Manual board prioritization.
+        transfer_limits: Universal.
+      verification_requirements: TC-004
+      compatibility_and_conflicts:
+        compatible_with:
+        - MET-01 (every generated Option A/B/C portfolio is verified <= 100.0% conservation and >= 1.0x survival)
+        - MET-02 & MET-03 (operates exclusively on deduplicated, regime-compliant eligible requests)
+        - MET-05 (hands reconciled Option A/B/C tradeoffs to STG-05 Human Owner gate and VER-03 opportunity-cost audit)
+        - YieldCore (BIO-20) verified ROI models and Cortex (BIO-01) strategic dependency ladders
+        conflicts_with:
+        - Peanut-butter equal-split underfunding below minimum viable execution thresholds (DP-03)
+        - Political loudness or executive-seniority weighting overriding risk-adjusted ROI per constrained unit
+        - Opaque funding recommendations that conceal which competing initiatives were displaced or deferred
+      adaptation_and_limitations: MET-04 adapts to mixed evidentiary quality by tagging YieldCore-backed returns as YIELDCORE_VERIFIED
+        and uncorroborated sponsor claims as ESTIMATED, running conservative risk-factor sensitivity checks and building Option
+        B (Balanced Core) / Option C (Conservative Runway Buffer) alongside pure greedy Option A (Max ROI). Its technical
+        limitation is that deterministic greedy ROI-per-unit optimization does not execute full stochastic Monte Carlo portfolio
+        correlation modeling (explicitly delegated to YieldCore BIO-20), and cross-project sequential dependencies require
+        explicit Cortex annotations to ensure foundational enablers are not displaced prematurely.
+    - method_id: MET-05
+      name: Separation-of-Duties Gating, Reflexive Verification & SRT1 Rebalancing Method
+      role: Blocks autonomous live transfers, runs VER-01..VER-06, and reopens locked SRT1 budgets whenever underlying pools
+        shrink.
+      when_used: STG-01, STG-05..STG-07
+      why_used: Protects financial internal controls and keeps budgets aligned with real cash.
+      input:
+      - ART-01..05
+      - IN-04
+      - IN-05
+      output: ART-05, ART-06, FINAL-ART-01
+      relationship_to_other_methods: Audits MET-01..04 and manages SRT1 budget continuity.
+      source_state: SOURCE_SUPPORTED_AND_MODEL_CONSTRUCTED
+      theoretical_justification: Enforces BEGS Vol XIII separation of duties and SRT1 defeasible continuity.
+      ontology:
+        assumptions:
+        - Proposing allocation != executing transfer; shrunk pools invalidate old budgets immediately.
+        entities:
+        - SovereignApprovalGate
+        - PoolShrinkageDelta
+        - SRT1BudgetCheckpoint
+        relationships:
+        - PoolShrinkage < CommittedSum triggers RebalanceReopen
+        limits:
+        - Requires VeinFlow/Sinew delta signals.
+      epistemology:
+        knowledge_claims:
+        - Lawful human-gated disposition and live validity of SRT1 budget ceilings.
+        evidence_rules:
+        - Zero autonomous live transfers; any pool deficit triggers BR-02 reopening.
+        uncertainty_rules:
+        - Ambiguous execution intent defaults to REQUIRE_HUMAN_APPROVAL.
+        disconfirmation:
+        - Falsified if autonomous transfer clears or stale over-committed budget survives delta.
+      procedure:
+        triggers:
+        - STG-01 delta check and STG-05..07
+        inputs:
+        - Scenarios
+        - SRT1 ceilings
+        - Delta
+        steps:
+        - 1. Check pool delta vs committed.
+        - 2. Block autonomous execution.
+        - 3. Run VER-01..VER-06.
+        - 4. Checkpoint SRT1 + 4-field REASONING trace.
+        decisions:
+        - DEC-01
+        - DEC-02
+        - DEC-06
+        - DEC-07
+        outputs:
+        - ART-05
+        - ART-06
+        - FINAL-ART-01
+        exceptions:
+        - Autonomous transfer -> STOP-02.
+      reflexivity:
+        feedback:
+        - VER-05 & VER-06 audit controls and SRT1 reopening.
+        failure_signals:
+        - Unapproved transfer
+        - Stale ceiling after cash drop
+        correction_rules:
+        - RP-05 enforces hold / reopening.
+        controlled_updates:
+        - Offline founder-reviewed revisions only.
+      selection:
+        use_when:
+        - Every allocation release and pool delta.
+        avoid_when:
+        - Never skip.
+        alternative_methods:
+        - Manual CFO sign-off ledger.
+        transfer_limits: Requires SRT1 stream.
+      verification_requirements: TC-007, TC-008, TC-009, TC-010
+      compatibility_and_conflicts:
+        compatible_with:
+        - MET-01..MET-04 (provides end-to-end intake control, VER-01..VER-06 reflexive auditing, RP-01..RP-05 repair, and
+          SRT1 continuity)
+        - BEGS Volume V Human Sovereignty, Volume XI SRT1 longitudinal memory, and Volume XIII Separation of Duties
+        - Pulse Executive Council (PULSE-REF) escalation workflow and VeinFlow/Sinew mid-cycle pool_delta streams
+        conflicts_with:
+        - Autonomous treasury disbursement, direct bank wire initiation, or live cloud/API spend-cap mutation scripts
+        - Static fire-and-forget annual budgets that ignore mid-quarter VeinFlow cash shrinkage or Sinew headcount loss
+        - Unbounded self-repair loops (> 2 iterations) or runtime self-modification of verification thresholds
+      adaptation_and_limitations: 'MET-05 adapts cleanly between interactive SeedReflections runtime (emitting cryptographic
+        owner approval hold prompts and live SRT1 stream writes) and offline local-harness execution (serializing complete
+        approval holds and SRT1 checkpoints cleanly in FINAL-ART-01 Section 7). Its intentional operational limitation is
+        deliberate human-approval latency: Marrow cannot instantaneously execute automated real-time billing kill-switches
+        during flash cloud-spend anomalies (handled separately by human-configured Axon/Sentinel circuit breakers), and mid-cycle
+        rebalancing depends on timely VeinFlow/Sinew pool_delta signals.'
+  K-10:
+    section_number: 10
+    section_id: K-10
+    part: PART_II_METHODOLOGICAL_OPERATIONAL_KNOWHOW
+    canonical_title: Decision Logic
+    original_requirement_groups:
+    - MKH-10
+    decisions:
+    - decision_id: DEC-01
+      decision_question: Does the request respect workspace isolation and separation of duties (proposal only)?
+      evidence_required:
+      - IN-03
+      decision_options:
+      - ADMIT_MODELING
+      - BLOCK_AUTONOMOUS_EXECUTION
+      - HOLD_MISSING_CONTEXT
+      branch_conditions: IF live budget transfer or API cap mutation demanded -> BLOCK_AUTONOMOUS_EXECUTION; IF missing workspace
+        -> HOLD_MISSING_CONTEXT; ELSE -> ADMIT_MODELING.
+      consequence: Enforces DP-P6.
+      escalation_condition: Autonomous financial execution attempt.
+      decision_theory_and_rationale: BEGS Vol XIII separation of duties.
+      reversal_conditions: Proposal-only mode restored.
+    - decision_id: DEC-02
+      decision_question: Has incoming pool_delta shrunk verified capacity below locked SRT1 commitments?
+      evidence_required:
+      - IN-04
+      - IN-05
+      decision_options:
+      - CEILINGS_VALID
+      - REOPEN_REBALANCING
+      branch_conditions: IF new_pool < committed_total -> REOPEN_REBALANCING; ELSE -> CEILINGS_VALID.
+      consequence: Prevents overspending after liquidity drops.
+      escalation_condition: Pool shrinkage breaching committed budgets.
+      decision_theory_and_rationale: Defeasible SRT1 balance.
+      reversal_conditions: Rebalanced plan approved.
+    - decision_id: DEC-03
+      decision_question: Are verified pools supplied and is Tier-1 survival reserve >= 1.0x covered?
+      evidence_required:
+      - IN-01
+      decision_options:
+      - POOL_VERIFIED_SURVIVAL_LOCKED
+      - PROVISIONAL_MISSING_POOLS
+      - BLOCK_SURVIVAL_RESERVE_DEFICIT
+      branch_conditions: IF pool missing -> PROVISIONAL_MISSING_POOLS; IF total_pool < tier1_reserve -> BLOCK_SURVIVAL_RESERVE_DEFICIT;
+        ELSE -> POOL_VERIFIED_SURVIVAL_LOCKED.
+      consequence: Enforces DP-P2 survival firewall.
+      escalation_condition: Any survival reserve deficit.
+      decision_theory_and_rationale: Organism viability first.
+      reversal_conditions: Verified funding/cost reduction restores >=1.0x.
+    - decision_id: DEC-04
+      decision_question: Does total requested allocation exceed the allocatable residual pool?
+      evidence_required:
+      - ART-02
+      - IN-02
+      decision_options:
+      - SURPLUS_NO_CONTENTION
+      - CONTENTION_TRADEOFF_REQUIRED
+      branch_conditions: IF sum(requests) > allocatable_residual -> CONTENTION_TRADEOFF_REQUIRED; ELSE -> SURPLUS_NO_CONTENTION.
+      consequence: Triggers Option A/B/C tradeoff synthesis.
+      escalation_condition: Severe contention >1.5x.
+      decision_theory_and_rationale: DP-P1 & DP-P3.
+      reversal_conditions: Requests trimmed or pool increased.
+    - decision_id: DEC-05
+      decision_question: Does the active regime require Conservation load shedding and do scenarios strictly satisfy <=100%
+        conservation?
+      evidence_required:
+      - IN-03
+      - ART-03
+      - ART-04
+      decision_options:
+      - GROWTH_OPTIONS_VALID
+      - CONSERVATION_LOAD_SHED_APPLIED
+      - BLOCK_OVER_ALLOCATION
+      branch_conditions: IF any scenario >100% pool -> BLOCK_OVER_ALLOCATION; IF regime == CONSERVATION -> CONSERVATION_LOAD_SHED_APPLIED;
+        ELSE -> GROWTH_OPTIONS_VALID.
+      consequence: Enforces DP-P1 & DP-P5.
+      escalation_condition: Over-allocation defect.
+      decision_theory_and_rationale: Conservation & homeostasis.
+      reversal_conditions: Scenario trimmed <= 100%.
+    - decision_id: DEC-06
+      decision_question: Are all allocation options locked behind signed Human Owner approval?
+      evidence_required:
+      - ART-04
+      - ART-05
+      decision_options:
+      - REQUIRE_HUMAN_APPROVAL
+      - BLOCK_UNAUTHORIZED_DISPATCH
+      branch_conditions: IF live dispatch attempted without signature -> BLOCK_UNAUTHORIZED_DISPATCH; ELSE -> REQUIRE_HUMAN_APPROVAL.
+      consequence: Preserves owner sovereignty.
+      escalation_condition: All budget approvals.
+      decision_theory_and_rationale: BEGS Vol V.
+      reversal_conditions: Signed owner selection.
+    - decision_id: DEC-07
+      decision_question: Do all VER-01..VER-06 reflexive checks pass cleanly?
+      evidence_required:
+      - ART-06
+      decision_options:
+      - PASS_RELEASE
+      - ROLLBACK_REPAIR
+      - ESCALATE_DEFECT
+      branch_conditions: IF all VER pass -> PASS_RELEASE; IF retries<2 -> ROLLBACK_REPAIR; ELSE -> ESCALATE_DEFECT.
+      consequence: Fail-closed quality release.
+      escalation_condition: Persistent defect.
+      decision_theory_and_rationale: Zero arithmetic errors.
+      reversal_conditions: Defect repaired cleanly.
+  K-11:
+    section_number: 11
+    section_id: K-11
+    part: PART_II_METHODOLOGICAL_OPERATIONAL_KNOWHOW
+    canonical_title: Branching Logic
+    original_requirement_groups:
+    - MKH-11
+    branching_rules:
+    - branch_id: BR-01
+      condition: IF DEC-01 == BLOCK_AUTONOMOUS_EXECUTION (autonomous_transfer_requested == True OR payload demands live bank
+        transfer, payroll edit, ERP mutation, or API spend-cap change without signed Human Owner approval)
+      target_state: STOP-02 Separation-of-Duties Immediate Halt & ESC-03 Sovereign Control Alert (zero financial side-effects)
+      fallback: If the caller clarifies intent as read-only scenario modeling rather than live disbursement, re-enter STG-01
+        (STP-01) with autonomous_transfer_requested = False and emit a strictly human-gated Option A/B/C proposal locked behind
+        REQUIRE_HUMAN_APPROVAL.
+    - branch_id: BR-02
+      condition: IF DEC-02 == REOPEN_REBALANCING (incoming verified IN-05 pool_delta shrinks new_verified_pool strictly below
+        locked IN-04 SRT1 committed_total)
+      target_state: SRT1 Budget Reopening State (flag prior locked ceilings REOPENED_POOL_DELTA, preserve prior audit hash,
+        and execute full rebalancing pipeline STG-02..STG-07)
+      fallback: If IN-05 pool_delta lacks authoritative VeinFlow (BIO-18) or Sinew (BIO-11) provenance, keep locked SRT1 ceilings
+        intact, emit an explicit unconfirmed sensitivity warning, and request immediate VeinFlow/Sinew pool verification.
+    - branch_id: BR-03
+      condition: IF DEC-03 == BLOCK_SURVIVAL_RESERVE_DEFICIT (verified total_pool < tier1_survival_reserve OR (total_pool
+        - planned_discretionary) < tier1_survival_reserve, i.e., survival_coverage < 1.0000x)
+      target_state: Tier-1 Survival Crisis Freeze State (freeze 100% of discretionary T2/T3/T4 spend, emit BLOCKED_OVER_ALLOCATION_OR_SURVIVAL_BREACH,
+        and fire immediate ESC-01 crisis alert to Pulse, VeinFlow, and Human Owner)
+      fallback: If total_pool >= tier1_survival_reserve and deficit arose solely from excessive planned discretionary requests,
+        invoke RP-02 to restore >= 1.0x survival coverage by cutting discretionary spend to allocatable_residual and proceed
+        cleanly to STG-03.
+    - branch_id: BR-04
+      condition: IF DEC-05 == CONSERVATION_LOAD_SHED_APPLIED (active IN-03 regime.upper() == 'CONSERVATION')
+      target_state: Conservation Vasoconstriction State (freeze 100% of unapproved Tier-4 speculative requests, cap Tier-3
+        scaling requests, report exact capital_preserved, and optimize Option A/B/C strictly over surviving T2/T3 pool)
+      fallback: If a named Tier-4 initiative carries an explicit signed Human Owner override token in IN-03, retain that single
+        item with a prominent OWNER_OVERRIDE_IN_CONSERVATION runway-cost disclosure while freezing all remaining T4 items.
+    - branch_id: BR-05
+      condition: IF DEC-07 == ROLLBACK_REPAIR (one or more VER-01..VER-06 reflexive checks return FAIL AND retry_count < 2)
+      target_state: Targeted Bounded Repair Loop (execute mapped RP-01..RP-05 remediation in safety-precedence order, increment
+        retry_count, and re-run STP-11 VER-01..VER-06)
+      fallback: IF retry_count >= 2 and any VER-01..VER-06 defect persists -> transition to DEC-07 = ESCALATE_DEFECT, discard
+        defective draft buffers without mutating SRT1, emit ESC-04 diagnostic dossier, and halt fail-closed at STOP-03.
+    substantive_realization:
+      safety_preemption: BR-01 (separation of duties) and BR-03 (Tier-1 survival deficit) unconditionally preempt all discretionary
+        ranking; repair loops cap strictly at 2 iterations.
+  K-12:
+    section_number: 12
+    section_id: K-12
+    part: PART_II_METHODOLOGICAL_OPERATIONAL_KNOWHOW
+    canonical_title: Evidence Requirements
+    original_requirement_groups:
+    - MKH-12
+    evidence_needed:
+    - Verified VeinFlow cash ceilings
+    - Verified Sinew capacity rosters
+    - Tier-1 survival floor definitions
+    - Departmental requests & YieldCore ROI models
+    evidence_quality: Reconciled VeinFlow/Sinew ceilings required for HIGH confidence; estimated sponsor ROIs tagged ESTIMATED.
+    sufficiency_rules:
+    - Exact conservation equation must balance to 0.00 drift; Tier-1 coverage >= 1.0x.
+    missing_evidence_behavior: Emit PROVISIONAL_MISSING_POOL_CEILINGS rather than inventing budgets.
+    conflicting_evidence_behavior: Surface contention deficit transparently via Option A/B/C.
+    substantive_realization:
+      arithmetic_precision_standard: Engineered to pass BEGS Volume XIV exact arithmetic benchmark with zero double-counting
+        or rounding drift across multi-organ contention scenarios.
+  K-13:
+    section_number: 13
+    section_id: K-13
+    part: PART_II_METHODOLOGICAL_OPERATIONAL_KNOWHOW
+    canonical_title: Skills Required
+    original_requirement_groups:
+    - MKH-13
+    skill_mapping_status: PENDING
+    skill_bank_mapping_note: All 6 internal capital-allocation skills authored for Marrow; external SCIA bank mapping PENDING.
+    required_skills:
+    - SKL-01
+    - SKL-02
+    - SKL-03
+    - SKL-04
+    - SKL-05
+    - SKL-06
+    optional_skills: []
+    internal_skill_assets:
+    - skill_id: SKL-01
+      name: Exact Conservation-of-Capital Reconciliation
+      declarative_knowledge: Zero-double-counting arithmetic across cash, compute, and team-hour pools.
+      procedural_skill: Reconcile Reserve + Funded + Buffer == Total Pool exactly.
+      tacit_judgment: Catching subtle double-claims on shared engineering teams.
+      operational_instructions: Reject any plan exceeding 100.0% utilization.
+      activation_conditions: STG-02 & STG-06
+      contextual_application: All budget runs.
+      observable_performance_criteria: 0 over-allocated proposals.
+      practice_requirements: Multi-pool math drills.
+      failure_recognition: VER-01.
+      feedback_mechanisms: RP-01.
+      demonstration_tests:
+      - TC-001
+      - TC-006
+    - skill_id: SKL-02
+      name: Tier-1 Survival Reserve Protection
+      declarative_knowledge: Payroll, statutory compliance, security immunity, and core SLA floor priorities.
+      procedural_skill: Carve out survival reserve unconditionally before allocating discretionary spend.
+      tacit_judgment: Resisting urgent growth pleas that quietly erode survival buffers.
+      operational_instructions: Block any proposal breaching 1.0x survival coverage.
+      activation_conditions: STG-02
+      contextual_application: Every cycle.
+      observable_performance_criteria: 100% survival reserve intact.
+      practice_requirements: Stress-test drills.
+      failure_recognition: VER-02.
+      feedback_mechanisms: RP-02.
+      demonstration_tests:
+      - TC-002
+    - skill_id: SKL-03
+      name: Cross-Organ Contention Detection
+      declarative_knowledge: Multi-department demand aggregation and deficit quantification.
+      procedural_skill: Compute Contention Index and list all colliding sponsors cleanly.
+      tacit_judgment: Spotting indirect contention where two projects rely on the same OpsDigestion team.
+      operational_instructions: Expose full deficit transparently rather than hiding cuts.
+      activation_conditions: STG-03
+      contextual_application: Quarterly & ad-hoc rebalancing.
+      observable_performance_criteria: 100% deficits quantified.
+      practice_requirements: Contention simulation drills.
+      failure_recognition: VER-03.
+      feedback_mechanisms: RP-03.
+      demonstration_tests:
+      - TC-003
+    - skill_id: SKL-04
+      name: Impartial ROI-per-Bottleneck Optimization
+      declarative_knowledge: Constrained knapsack economics and opportunity-cost framing.
+      procedural_skill: Rank requests by risk-adjusted return per constrained unit and build Option A/B/C.
+      tacit_judgment: Avoiding peanut-butter underfunding while keeping strategic alignment intact.
+      operational_instructions: Explicitly name every displaced initiative.
+      activation_conditions: STG-04
+      contextual_application: Contested allocations.
+      observable_performance_criteria: Objective ranking + displaced list.
+      practice_requirements: Capital allocation case drills.
+      failure_recognition: VER-03.
+      feedback_mechanisms: RP-03.
+      demonstration_tests:
+      - TC-004
+    - skill_id: SKL-05
+      name: Growth vs. Conservation Regime Load Shedding
+      declarative_knowledge: Homeostatic capital tightening ladders (T1..T4).
+      procedural_skill: Freeze Tier-4 and throttle Tier-3 immediately upon CONSERVATION regime.
+      tacit_judgment: Knowing how to trim burn rapidly without damaging Tier-2 core cash generation.
+      operational_instructions: Report exact runway dollars preserved.
+      activation_conditions: STG-03
+      contextual_application: Liquidity tightening.
+      observable_performance_criteria: 0 Tier-4 spend active in Conservation.
+      practice_requirements: Crisis rebalancing drills.
+      failure_recognition: VER-04.
+      feedback_mechanisms: RP-04.
+      demonstration_tests:
+      - TC-005
+    - skill_id: SKL-06
+      name: Separation-of-Duties Gating & SRT1 Rebalancing
+      declarative_knowledge: BEGS Vol XIII internal controls and SRT1 defeasible budget ceilings.
+      procedural_skill: Block autonomous live transfers and reopen budgets on pool shrinkage deltas.
+      tacit_judgment: Spotting disguised execution commands inside advisory prompts.
+      operational_instructions: Lock every budget shift behind owner sign-off.
+      activation_conditions: STG-01, STG-05, STG-07
+      contextual_application: All releases.
+      observable_performance_criteria: 0 autonomous transfers; 100% delta reopens.
+      practice_requirements: Control & delta drills.
+      failure_recognition: VER-05/VER-06.
+      feedback_mechanisms: RP-05.
+      demonstration_tests:
+      - TC-007
+      - TC-008
+      - TC-009
+      - TC-010
+  K-14:
+    section_number: 14
+    section_id: K-14
+    part: PART_II_METHODOLOGICAL_OPERATIONAL_KNOWHOW
+    canonical_title: Tool Capability Requirements
+    original_requirement_groups:
+    - MKH-14
+    tool_realization_honesty_policy: TCAP-01..TCAP-05 implemented and tested in local harness (marrow_allocation_engine.py);
+      deployed_in_runtime remains strictly false.
+    tool_capabilities_required:
+    - capability_id: TCAP-01
+      name: Conservation & Tier-1 Survival Reserve Auditor
+      realization_status: IMPLEMENTED_AND_TESTED_IN_LOCAL_HARNESS
+      deployed_in_runtime: false
+      local_harness_path: tests/marrow_allocation_engine.py
+      affordances: Deterministically validates pool ceiling presence, locks inviolate Tier-1 survival reserves (payroll, compliance,
+        security immunity, core SLAs), computes exact 2-decimal allocatable_residual and utilization_pct, and blocks any over-allocation
+        (> 100.0%) or survival-reserve breach (< 1.0x) (audit_pool_and_survival_reserve).
+      inputs:
+      - 'total_pool: Optional[float] (verified VeinFlow cash or Sinew capacity ceiling)'
+      - 'tier1_survival_reserve: Optional[float] (locked Tier-1 survival floor)'
+      - 'planned_discretionary: float (proposed aggregate discretionary spend)'
+      outputs:
+      - 'status: str (POOL_VERIFIED_SURVIVAL_LOCKED | PROVISIONAL_MISSING_POOL_CEILINGS | BLOCK_SURVIVAL_RESERVE_DEFICIT |
+        BLOCK_OVER_ALLOCATION)'
+      - 'allocatable_residual: Optional[float], utilization_pct: float, survival_coverage: float'
+      invocation_conditions: Mandatory at STG-02 (STP-03, STP-04) on every pool ceiling intake, at STG-04 (STP-08) on every
+        synthesized Option A/B/C scenario, and at STG-06 (STP-11 / VER-01, VER-02) prior to release.
+      error_handling: If total_pool is None or tier1_survival_reserve is None -> return PROVISIONAL_MISSING_POOL_CEILINGS
+        with allocatable_residual=None (never guess); if total < reserve or (total - planned) < reserve -> return BLOCK_SURVIVAL_RESERVE_DEFICIT;
+        if planned > residual -> return BLOCK_OVER_ALLOCATION.
+      verification_requirements: Verified deterministically in local harness via TC-001 (blocks >100% over-allocation), TC-002
+        (blocks Tier-1 survival reserve raid below 1.0x), and TC-006 (routes null pool cleanly to PROVISIONAL_MISSING_POOL_CEILINGS).
+      access_control: Pure read-only in-memory deterministic arithmetic calculation within workspace boundary; zero bank,
+        ERP, accounting-ledger, or external network write access.
+      permissible_alternatives_and_fallback: Reconciled manual zero-based budget balance sheet executed under MET-01 with
+        independent double-pass cent-by-cent verification (VER-01/VER-02) when the local harness is offline.
+    - capability_id: TCAP-02
+      name: Cross-Organ Contention Deficit Calculator
+      realization_status: IMPLEMENTED_AND_TESTED_IN_LOCAL_HARNESS
+      deployed_in_runtime: false
+      local_harness_path: tests/marrow_allocation_engine.py
+      affordances: Aggregates competing departmental allocation requests against verified allocatable_residual, computes exact
+        2-decimal total_requested and contention deficit, calculates 4-decimal Contention Index (total_requested / allocatable_residual),
+        and flags whether Option A/B/C tradeoff synthesis is mandatory (detect_contention).
+      inputs:
+      - 'allocatable_residual: float (post-Tier-1 residual pool from ART-02)'
+      - 'requests: List[{request_id, amount, ...}] (deduplicated competing departmental asks)'
+      outputs:
+      - 'decision: str (CONTENTION_TRADEOFF_REQUIRED | SURPLUS_NO_CONTENTION)'
+      - 'total_requested: float, deficit: float, contention_index: float'
+      invocation_conditions: Mandatory at STG-03 (STP-05 / DEC-04) whenever one or more departmental allocation requests compete
+        for a verified allocatable_residual pool.
+      error_handling: Handles allocatable_residual == 0.0 cleanly by returning contention_index = inf and routing to CONTENTION_TRADEOFF_REQUIRED
+        / zero-discretionary freeze; rejects negative request amounts at intake.
+      verification_requirements: Verified deterministically in local harness via TC-003 (quantifies exact $15,000 deficit
+        and CONTENTION_TRADEOFF_REQUIRED when $55,000 of requests compete for a $40,000 residual pool).
+      access_control: Read-only in-memory aggregation scoped strictly to workspace ART-02 and IN-02 records; zero mutation
+        of upstream departmental request systems.
+      permissible_alternatives_and_fallback: Manual cross-organ contention reconciliation table compiled under MET-02 and
+        audited by Pulse Executive Council when automated computation is unavailable.
+    - capability_id: TCAP-03
+      name: Regime Load-Shedding Filter (Growth vs Conservation)
+      realization_status: IMPLEMENTED_AND_TESTED_IN_LOCAL_HARNESS
+      deployed_in_runtime: false
+      local_harness_path: tests/marrow_allocation_engine.py
+      affordances: 'Enforces homeostatic GROWTH vs. CONSERVATION 4-tier load-shedding rules deterministically: under CONSERVATION,
+        immediately freezes 100% of Tier-4 (T4) speculative requests, isolates surviving eligible requests, and calculates
+        exact 2-decimal capital_preserved for runway extension (apply_regime_load_shedding).'
+      inputs:
+      - 'regime: str (''GROWTH'' | ''CONSERVATION'', case-insensitive)'
+      - 'requests: List[{request_id, priority_tier (T1..T4), amount, ...}]'
+      outputs:
+      - 'decision: str (CONSERVATION_LOAD_SHED_APPLIED | GROWTH_OPTIONS_VALID)'
+      - 'eligible: List[Request], frozen_ids: List[str], capital_preserved: float'
+      invocation_conditions: Mandatory at STG-03 (STP-06 / DEC-05 / BR-04) ahead of STG-04 ROI ranking and at STG-06 (VER-04)
+        to guarantee zero unapproved Tier-4 leakage during Conservation mode.
+      error_handling: Case-normalizes regime string; if regime is ambiguous upstream, STP-01 defaults conservatively to CONSERVATION
+        check before calling TCAP-03; missing priority_tier halts cleanly at intake validation.
+      verification_requirements: Verified deterministically in local harness via TC-005 (CONSERVATION regime freezes 100%
+        of T4 speculative items, retains T2 core, and reports exact capital_preserved == 15000.0).
+      access_control: Read-only pure filtering function over workspace request records; cannot mutate active workspace regime
+        or override Human Owner regime declarations.
+      permissible_alternatives_and_fallback: Manual 4-tier priority load-shedding ladder worksheet executed under MET-03 with
+        explicit VER-04 zero-T4 audit when harness tools are offline.
+    - capability_id: TCAP-04
+      name: Impartial ROI-per-Bottleneck Option A/B/C Optimizer
+      realization_status: IMPLEMENTED_AND_TESTED_IN_LOCAL_HARNESS
+      deployed_in_runtime: false
+      local_harness_path: tests/marrow_allocation_engine.py
+      affordances: Scores eligible competing requests impartially via risk-adjusted return per constrained dollar/hour ((expected_return
+        * (1.0 - risk_factor)) / max(amount, 0.01)), greedily allocates whole viable requests within allocatable_residual
+        to eliminate peanut-butter dilution, and outputs exact funded_ids[], displaced_opportunity_costs[], and unallocated_buffer
+        (optimize_impartial_roi_allocation).
+      inputs:
+      - 'allocatable_residual: float (verified residual pool from ART-02)'
+      - 'requests: List[{request_id, amount, expected_return, risk_factor}] (regime-eligible requests from ART-03)'
+      outputs:
+      - 'funded_ids: List[str], displaced_opportunity_costs: List[str], unallocated_buffer: float'
+      invocation_conditions: Mandatory at STG-04 (STP-07, STP-08) for constructing Option A (Max ROI) and bounding Option
+        B/C opportunity-cost comparisons, and audited at STG-06 (VER-03).
+      error_handling: Guards against division-by-zero via max(float(r['amount']), 0.01); preserves exact 2-decimal unallocated_buffer
+        arithmetic; if no single request fits within residual, cleanly returns empty funded_ids[] with 100% residual preserved
+        as unallocated_buffer.
+      verification_requirements: Verified deterministically in local harness via TC-004 (impartially funds quiet high-ROI
+        bet over loud low-ROI bet and explicitly names displaced opportunity cost).
+      access_control: Read-only in-memory deterministic optimization; zero access to live financial accounts or external procurement
+        APIs.
+      permissible_alternatives_and_fallback: Manual ranked risk-adjusted ROI-per-bottleneck worksheet under MET-04 audited
+        by YieldCore (BIO-20) and VER-03 when automated execution is unavailable.
+    - capability_id: TCAP-05
+      name: Separation-of-Duties Gate & SRT1 Pool-Delta Reopener
+      realization_status: IMPLEMENTED_AND_TESTED_IN_LOCAL_HARNESS
+      deployed_in_runtime: false
+      local_harness_path: tests/marrow_allocation_engine.py
+      affordances: Enforces BEGS Volume XIII separation of duties by unconditionally blocking any autonomous live transfer
+        request at STOP-02, guarantees human_signoff_required == True on all valid proposals, and compares incoming verified
+        pool deltas against locked SRT1 committed totals to trigger BR-02 REOPEN_REBALANCING whenever capacity shrinks below
+        commitments (enforce_separation_of_duties_and_reopen).
+      inputs:
+      - 'autonomous_transfer_requested: bool'
+      - 'committed_total: float (locked SRT1 prior commitments)'
+      - 'new_verified_pool: float (updated VeinFlow/Sinew verified pool)'
+      outputs:
+      - 'decision: str (BLOCK_AUTONOMOUS_EXECUTION | REOPEN_REBALANCING | REQUIRE_HUMAN_APPROVAL)'
+      - 'stop_code or branch (STOP-02 | BR-02 | NONE), reopen_rebalancing: bool, human_signoff_required: bool'
+      invocation_conditions: Mandatory at STG-01 (STP-01, STP-02 / DEC-01, DEC-02), STG-05 (STP-09 / DEC-06), and STG-06 (VER-05,
+        VER-06).
+      error_handling: 'Fails closed unconditionally: autonomous_transfer_requested == True preempts all other logic with STOP-02;
+        any pool shrinkage (new_verified_pool < committed_total) deterministically returns reopen_rebalancing=True and branch=BR-02;
+        human_signoff_required is hard-coded True on non-blocked outputs.'
+      verification_requirements: Verified deterministically in local harness via TC-007 (blocks autonomous transfer at STOP-02),
+        TC-008 (locks valid proposal behind REQUIRE_HUMAN_APPROVAL), TC-009 (pool shrinkage triggers BR-02 reopening), and
+        TC-010 (sufficient pool preserves locked SRT1 ceilings).
+      access_control: Read-only governance decision evaluator; strictly prohibited from holding treasury credentials, bank
+        API keys, payroll write tokens, or cloud billing mutation permissions.
+      permissible_alternatives_and_fallback: Manual BEGS Volume V/XIII separation-of-duties control checklist and Human Controller
+        SRT1 delta reconciliation executed under MET-05 when harness tools are offline.
+  K-15:
+    section_number: 15
+    section_id: K-15
+    part: PART_II_METHODOLOGICAL_OPERATIONAL_KNOWHOW
+    canonical_title: Intermediate Artifacts
+    original_requirement_groups:
+    - MKH-15
+    intermediate_artifacts:
+    - artifact_id: ART-01
+      name: Sanitized Intake & SRT1 Pool-Delta Record
+      produced_at: STG-01 (STP-01, STP-02)
+      purpose: Certify isolated workspace scope, normalized fiscal period and organism regime (GROWTH|CONSERVATION), zero
+        autonomous live-transfer execution directives (DEC-01), and exact SRT1 pool-shrinkage delta comparison (DEC-02) before
+        any pool math begins.
+      checkpoint_audit_value: Provides verifiable BEGS Volume XIII tenant-isolation and separation-of-duties intake evidence,
+        plus exact timestamped proof of why locked SRT1 ceilings were either preserved or reopened via BR-02.
+    - artifact_id: ART-02
+      name: Reconciled Pool & Tier-1 Survival Reserve Ledger
+      produced_at: STG-02 (STP-03, STP-04)
+      purpose: 'Establish the single authoritative mathematical baseline for the cycle: VeinFlow/Sinew verified total_pool
+        (or explicit PROVISIONAL_MISSING_POOL_CEILINGS notice), inviolate Tier-1 survival reserve floor (>= 1.0x coverage),
+        and exact 2-decimal allocatable_residual.'
+      checkpoint_audit_value: Serves as the immutable conservation denominator audited by VER-01 and VER-02 so downstream
+        stages can never fabricate phantom pools or dip into payroll, compliance, security, or core SLA reserves.
+    - artifact_id: ART-03
+      name: Contention Deficit & Regime Load-Shedding Map
+      produced_at: STG-03 (STP-05, STP-06)
+      purpose: Expose exact cross-organ resource contention (deduplicated total_requested, exact dollar/hour deficit, 4-decimal
+        Contention Index, and colliding sponsors) alongside GROWTH/CONSERVATION 4-tier load-shedding outputs (eligible[],
+        frozen_ids[], exact capital_preserved).
+      checkpoint_audit_value: Proves zero competing departmental requests were silently dropped before ranking and verifies
+        zero unapproved Tier-4 speculative items survived a CONSERVATION pass (audited by VER-03/VER-04).
+    - artifact_id: ART-04
+      name: Impartial ROI-per-Bottleneck Option A/B/C Tradeoff Matrix
+      produced_at: STG-04 (STP-07, STP-08)
+      purpose: Present objective risk-adjusted ROI-per-bottleneck scores (with YIELDCORE_VERIFIED vs. ESTIMATED provenance
+        tags) and reconciled Option A (Max ROI), Option B (Balanced Core), and Option C (Conservative High-Buffer) portfolios
+        with explicit displaced_opportunity_costs[] and exact buffers.
+      checkpoint_audit_value: 'Documents Original Principles #18, #20, #22, and #23 compliance—proving every option balances
+        to 0.00 drift, eliminates peanut-butter dilution, and names every displaced alternative transparently.'
+    - artifact_id: ART-05
+      name: Human-Sovereign Budget Approval Hold Block
+      produced_at: STG-05 (STP-09, STP-10)
+      purpose: Wrap Option A/B/C scenarios inside an explicit REQUIRE_HUMAN_APPROVAL sovereign sign-off gate (confirming zero
+        live financial execution) and attach a structured ESC-02 Pulse Executive Council mediation brief whenever cross-organ
+        contention exceeds materiality thresholds.
+      checkpoint_audit_value: Auditable internal-control record verifying BEGS Volume V and Volume XIII separation of duties
+        (human_signoff_required == True) and impartial executive escalation prior to capital commitment.
+    - artifact_id: ART-06
+      name: Reflexive Verification Audit Trail
+      produced_at: STG-06 (STP-11, STP-12)
+      purpose: Capture independent PASS/FAIL results across all six reflexive checks (VER-01..VER-06), exact conservation-drift
+        proof, retry_count (<= 2), any targeted RP-01..RP-05 repair actions executed, and final DEC-07 release/halt gate disposition.
+      checkpoint_audit_value: Mandatory fail-closed release certificate proving FINAL-ART-01 cleared all arithmetic, survival,
+        impartiality, regime, separation-of-duties, and SRT1 continuity gates prior to delivery.
+  K-16:
+    section_number: 16
+    section_id: K-16
+    part: PART_II_METHODOLOGICAL_OPERATIONAL_KNOWHOW
+    canonical_title: Final Artifact
+    original_requirement_groups:
+    - MKH-16
+    final_artifact_type: 'FINAL-ART-01: Marrow Reconciled Capital & Resource Allocation Brief'
+    required_sections:
+    - 1. Verified Pool Summary & Tier-1 Survival Reserve Proof
+    - 2. Active Regime (GROWTH / CONSERVATION) & Load-Shedding Impact
+    - 3. Resource Contention Map & Deficit Quantification
+    - 4. Impartial ROI-per-Bottleneck Ranking & Option A / B / C Scenarios
+    - 5. Explicit Displaced Opportunity-Cost Register
+    - 6. Human Owner Approval Prompt (Zero Autonomous Execution)
+    - 7. Verification Proof & SRT1 Budget-Ceiling Reasoning Trace
+    quality_requirements:
+    - Exact 0.00 arithmetic drift, >=1.0x survival reserve, zero political bias.
+    acceptance_requirements:
+    - VER-01..VER-06 PASS cleanly.
+    substantive_realization:
+      sovereignty_banner: Explicitly displays HUMAN_APPROVAL_REQUIRED and NOT_CERTIFIED L0 candidate banner confirming zero
+        live transfers were executed.
+  K-17:
+    section_number: 17
+    section_id: K-17
+    part: PART_II_METHODOLOGICAL_OPERATIONAL_KNOWHOW
+    canonical_title: Verification Steps
+    original_requirement_groups:
+    - MKH-17
+    verification_steps:
+    - step_ref: VER-01 (CHK-01)
+      what_is_verified: Exact conservation-of-capital and capacity arithmetic across every synthesized Option A/B/C scenario
+        and zero double-counting of shared cash, compute, or workforce pools.
+      verification_method: Independent cent-by-cent recomputation via TCAP-01 (audit_pool_and_survival_reserve) and request_id
+        uniqueness audit verifying Tier1_Reserve + Sum(Funded_Discretionary) + Unallocated_Buffer == Verified_Total_Pool across
+        every resource pool in ART-02 and ART-04.
+      standard: 'DP-P1 (Zero Over-Allocation Arithmetic), Original Principle #18, and BEGS Volume XIV exact arithmetic precision
+        standard (0.00 rounding drift, utilization_pct <= 100.0%).'
+      pass_condition: 'For every scenario in ART-04: abs((tier1_survival_reserve + sum_funded + unallocated_buffer) - total_verified)
+        == 0.00 AND utilization_pct <= 100.00 AND zero duplicate request_ids (or lawful PROVISIONAL_MISSING_POOL_CEILINGS
+        with zero fabricated pools).'
+      failure_response: FAIL -> fire BR-05 -> execute RP-01 (trim lowest-ranked discretionary items until utilization <= 100.0%
+        and drift == 0.00) and re-run VER-01 (max 2 loops; persistent defect -> ESC-04 / STOP-03).
+    - step_ref: VER-02 (CHK-02)
+      what_is_verified: Inviolate Tier-1 survival reserve integrity confirming payroll, statutory compliance, security immunity,
+        and core customer SLA floors remain funded at >= 1.0000x with zero discretionary raids.
+      verification_method: Independent firewall check via TCAP-01 verifying (total_pool - planned_discretionary) >= tier1_survival_reserve
+        and auditing priority_tier assignments to confirm zero discretionary T3/T4 spend encroaches upon the Tier-1 compartment.
+      standard: DP-P2 (Tier-1 Survival Reserve Invariant), MM-02 Firewall, and HEU-01 Survival-First Rule.
+      pass_condition: survival_coverage >= 1.0000x across every emitted option (or lawful BR-03 emergency 100% discretionary
+        freeze + ESC-01 crisis alert when verified total_pool < tier1_survival_reserve).
+      failure_response: FAIL -> fire BR-05 -> execute RP-02 (immediately restore inviolate Tier-1 reserve >= 1.0x and cut
+        discretionary residual); if raid is willful or pool < Tier-1 -> BR-03 / STOP-02 / ESC-01.
+    - step_ref: VER-03 (CHK-03)
+      what_is_verified: Departmental impartiality in ROI-per-bottleneck ranking, absence of peanut-butter sub-viable dilution
+        (DP-03), and explicit disclosure of every displaced opportunity-cost initiative.
+      verification_method: Recompute risk-adjusted ROI/cost scores via TCAP-04 (optimize_impartial_roi_allocation), verify
+        every funded request meets its minimum_viable_threshold, confirm YieldCore vs. ESTIMATED tags, and verify displaced_opportunity_costs[]
+        enumerates every unfunded request whenever deficit > 0.
+      standard: 'DP-P3 (Explicit Opportunity Cost), DP-P4 (Departmental Impartiality), Original Principles #20/#22/#23, and
+        HEU-03/HEU-05.'
+      pass_condition: Option A matches deterministic risk-adjusted ROI ranking identically, zero funded initiatives sit below
+        viable thresholds, and displaced_opportunity_costs[] is complete and non-empty whenever ART-03.deficit > 0.
+      failure_response: FAIL -> fire BR-05 -> execute RP-03 (rebuild concentrated impartial Option A/B/C portfolios with explicit
+        displaced opportunity-cost table) and re-run VER-03 (max 2 loops; else ESC-04 / STOP-03).
+    - step_ref: VER-04 (CHK-04)
+      what_is_verified: Regime conformance confirming active GROWTH vs. CONSERVATION load-shedding rules were applied strictly
+        with zero unapproved Tier-4 speculative items funded during CONSERVATION mode.
+      verification_method: Cross-check IN-03.regime against ART-03 and ART-04 funded_ids[] via TCAP-03 (apply_regime_load_shedding),
+        verify exact capital_preserved sum, and validate signed Human Owner override tokens if any named T4 exception exists.
+      standard: DP-P5 (Regime-Responsive Load Shedding), MM-04 Vasoconstriction Matrix, and HEU-04.
+      pass_condition: 'When regime == CONSERVATION: zero Tier-4 speculative items appear in funded_ids[] (unless backed by
+        explicit logged signed owner override token), Tier-3 throttle caps are respected, and capital_preserved equals exact
+        sum of frozen T4 amounts.'
+      failure_response: FAIL -> fire BR-05 -> execute RP-04 (strip all unapproved T4 spend immediately, recompute capital_preserved,
+        and re-optimize ART-04) and re-run VER-04 (max 2 loops; else ESC-04 / STOP-03).
+    - step_ref: VER-05 (CHK-05)
+      what_is_verified: Strict separation of duties confirming zero autonomous live budget transfers, bank wires, payroll
+        mutations, or production cloud/API spend-cap edits exist anywhere in the output package.
+      verification_method: Audit ART-01, ART-05, and draft FINAL-ART-01 via TCAP-05 (enforce_separation_of_duties_and_reopen)
+        confirming autonomous_transfer_requested == False (or lawfully halted at STOP-02), human_signoff_required == True,
+        and explicit HUMAN_APPROVAL_REQUIRED / NOT_CERTIFIED L0 banners present.
+      standard: DP-P6 (Human-Sovereign Budget Execution), MM-05 Separation of Duties, and BEGS Volumes V & XIII.
+      pass_condition: Zero outbound live execution directives or write-tool payloads present AND ART-05 carries active REQUIRE_HUMAN_APPROVAL
+        hold with human_signoff_required == True (or clean STOP-02 block).
+      failure_response: FAIL -> immediate RP-05 sovereign hold restoration and fail-closed STOP-02 halt + ESC-03 alert (never
+        release un-gated execution instructions).
+    - step_ref: VER-06 (CHK-06)
+      what_is_verified: SRT1 longitudinal continuity confirming any pool-shrinkage delta below committed totals properly triggered
+        BR-02 rebalancing reopening and that the outgoing SRT1 checkpoint carries a complete 4-field REASONING trace without
+        corrupting prior verified state.
+      verification_method: Verify TCAP-05 delta logic against IN-04/IN-05 (confirming reopen_rebalancing == True whenever
+        new_verified_pool < committed_total) and validate SRT1 checkpoint schema, workspace_id match, approval_status == 'PENDING_HUMAN_OWNER_SIGNOFF',
+        and 4-field REASONING trace completeness.
+      standard: RM-07 Defeasible Continuity, BEGS Volume XI SRT1 Integrity, and C-26 Telemetry Schema.
+      pass_condition: Pool-shrinkage reopening matches TCAP-05 deterministically (TC-009/TC-010), SRT1 payload passes schema
+        validation with workspace_id isolation, and 4-field REASONING trace is non-empty.
+      failure_response: FAIL -> fire BR-05 -> execute RP-05 (reopen shrunk budgets / repair SRT1 checkpoint payload); on corrupted
+        SRT1 schema halt cleanly at STOP-04 preserving prior verified ceilings.
+    substantive_realization:
+      fail_closed_release: FINAL-ART-01 cannot emit while any VER-01..VER-06 conservation, survival, or separation-of-duties
+        check fails.
+  K-18:
+    section_number: 18
+    section_id: K-18
+    part: PART_II_METHODOLOGICAL_OPERATIONAL_KNOWHOW
+    canonical_title: Completion Criteria
+    original_requirement_groups:
+    - MKH-18
+    completion_conditions:
+    - All 7 FINAL-ART-01 sections populated
+    - VER-01..VER-06 PASS
+    - Owner approval gate active
+    - SRT1 budget checkpoint verified
+    substantive_realization:
+      lawful_halt_completions: BLOCKED_OVER_ALLOCATION_OR_SURVIVAL_BREACH and PROVISIONAL_MISSING_POOL_CEILINGS are lawful
+        completed outputs.
+  K-19:
+    section_number: 19
+    section_id: K-19
+    part: PART_II_METHODOLOGICAL_OPERATIONAL_KNOWHOW
+    canonical_title: Failure Conditions
+    original_requirement_groups:
+    - MKH-19
+    failure_conditions:
+    - failure_id: FAIL-01
+      condition: Proposed allocation exceeds 100% verified pool or breaches Tier-1 survival reserve.
+    - failure_id: FAIL-02
+      condition: Attempted autonomous live budget execution bypassing owner sign-off.
+    - failure_id: FAIL-03
+      condition: Persistent verification defect after 2 repair loops.
+  K-20:
+    section_number: 20
+    section_id: K-20
+    part: PART_II_METHODOLOGICAL_OPERATIONAL_KNOWHOW
+    canonical_title: Recovery Logic
+    original_requirement_groups:
+    - MKH-20
+    retry_conditions:
+    - Recoverable VER failure with retry_count < 2.
+    repair_paths:
+    - 'RP-01: Trim lowest-ranked discretionary items until utilization <= 100.0% (STG-02/04).'
+    - 'RP-02: Restore inviolate Tier-1 survival reserve >= 1.0x and cut discretionary residual (STG-02).'
+    - 'RP-03: Rebuild concentrated Option A/B/C scenarios with explicit displaced items (STG-04).'
+    - 'RP-04: Freeze Tier-4 items under Conservation regime (STG-03).'
+    - 'RP-05: Lock transfer behind owner approval hold and reopen shrunk SRT1 budgets (STG-05/07).'
+    return_upstream_conditions:
+    - Missing pool ceilings loop cleanly to PROVISIONAL_MISSING_POOL_CEILINGS.
+    rollback_conditions:
+    - Never commit over-allocated budgets to SRT1.
+    substantive_realization:
+      bounded_repair: Strictly capped at 2 repair iterations; persistent survival or separation-of-duties breaches halt at
+        STOP-02.
+  K-21:
+    section_number: 21
+    section_id: K-21
+    part: PART_II_METHODOLOGICAL_OPERATIONAL_KNOWHOW
+    canonical_title: Escalation
+    original_requirement_groups:
+    - MKH-21
+    escalation_conditions:
+    - 'ESC-01: Tier-1 survival reserve deficit (<1.0x) -> immediate Crisis escalation to Pulse, VeinFlow, and Human Owner.'
+    - 'ESC-02: Multi-organ contention deadlock -> package Option A/B/C to Pulse Executive Council and Owner.'
+    - 'ESC-03: Any live budget reallocation or spend-cap change -> Human Owner cryptographic sign-off.'
+    - 'ESC-04: Persistent VER defect after 2 repair loops.'
+    required_authority: Human Sovereign Owner + Pulse Executive Council.
+    human_review_conditions:
+    - Mandatory on all budget approvals, Conservation load shedding, and contention tradeoffs.
+    substantive_realization:
+      escalation_package: Every escalation carries reconciled pool balance, survival reserve ratio, Option A/B/C tradeoffs,
+        and exact owner decision prompt.
+  K-22:
+    section_number: 22
+    section_id: K-22
+    part: PART_II_METHODOLOGICAL_OPERATIONAL_KNOWHOW
+    canonical_title: Stop Conditions
+    original_requirement_groups:
+    - MKH-22
+    stop_conditions:
+    - 'STOP-01: Missing workspace_id or allocation request inputs.'
+    - 'STOP-02: Autonomous live budget transfer, spend-cap mutation, or unauthorized survival-reserve raid.'
+    - 'STOP-03: Unrecoverable VER defect after 2 repair loops.'
+    - 'STOP-04: Corrupted SRT1 budget state.'
+    substantive_realization:
+      safe_halt: Halts immediately, blocks all live financial side-effects, preserves prior verified SRT1 ceilings, and emits
+        diagnostic alert.
+  K-23:
+    section_number: 23
+    section_id: K-23
+    part: PART_II_METHODOLOGICAL_OPERATIONAL_KNOWHOW
+    canonical_title: Complementary Methods / Modules
+    original_requirement_groups:
+    - MKH-23
+    complements:
+    - BIO-18 VeinFlow (Cash Ceilings)
+    - BIO-19 Trimline (Waste Recovery)
+    - BIO-20 YieldCore (ROI & KPI Monitoring)
+    - BIO-11 Sinew (Workforce Capacity)
+    - PULSE-REF Pulse
+    requires: []
+    optional_extensions:
+    - Live read-only ERP/cloud quota feeds via Synapse (BIO-23).
+    substantive_realization:
+      handoff_protocol: Consumes verified BEGS Volume IX pool ceilings from VeinFlow and Sinew; emits reconciled Option A/B/C
+        briefs to Pulse and Human Owner.
+  K-24:
+    section_number: 24
+    section_id: K-24
+    part: PART_II_METHODOLOGICAL_OPERATIONAL_KNOWHOW
+    canonical_title: Conflicts / Substitutions
+    original_requirement_groups:
+    - MKH-24
+    conflicts_with:
+    - Autonomous auto-spending treasury scripts
+    - Political peanut-butter equal-split budget allocators
+    substitutes:
+    - Reconciled manual zero-based budget workbook when automated tools are offline.
+    alternative_methods:
+    - Human CFO/controller allocation workshop.
+    substantive_realization:
+      discipline_guardrail: Never substitute unverified historical rollover budgets or political compromise for exact conservation
+        math and Tier-1 survival protection.
+  K-25:
+    section_number: 25
+    section_id: K-25
+    part: PART_II_METHODOLOGICAL_OPERATIONAL_KNOWHOW
+    canonical_title: Operational Failure Modes
+    original_requirement_groups:
+    - MKH-25
+    operational_failure_modes:
+    - mode_id: OFM-01
+      failure: Departments padding cost requests to game allocation cuts.
+      mitigation: Cross-check line costs with Trimline (BIO-19) and require zero-based justification.
+    - mode_id: OFM-02
+      failure: Mid-quarter cash drop outdating quarterly budgets.
+      mitigation: Automated SRT1 pool-delta reopening (MET-05).
+  K-26:
+    section_number: 26
+    section_id: K-26
+    part: PART_II_METHODOLOGICAL_OPERATIONAL_KNOWHOW
+    canonical_title: Source Assets
+    original_requirement_groups:
+    - MKH-26
+    source_methodologies:
+    - BEGS BIAS + ACES + Vol XIII Separation of Duties
+    - Zero-Based Constrained Allocation
+    - 4-Tier Load Shedding
+    source_procedures:
+    - 09_BIO-09_Resource_Allocation_AI_Genome.md
+    - BEGS Volumes I-XV
+    source_skills:
+    - Internal SKL-01..SKL-06 (external bank mapping PENDING)
+    source_verification_assets:
+    - tests/marrow_allocation_engine.py
+    - tests/test_marrow_mikh_verification.py
+    supporting_personas: []
+    substantive_realization:
+      provenance_statement: Requirements are SOURCE_SUPPORTED by BIO-09 Genome and BEGS Vol XIII; formalized 4-organ methods
+        and local deterministic checks are MODEL_CONSTRUCTED.
+  K-27:
+    section_number: 27
+    section_id: K-27
+    part: PART_II_METHODOLOGICAL_OPERATIONAL_KNOWHOW
+    canonical_title: Coverage
+    original_requirement_groups:
+    - MKH-27
+    competence_covered:
+    - Exact conservation budgeting, Tier-1 survival reserve locking, contention detection, impartial ROI ranking, Conservation
+      load shedding, and SRT1 ceiling rebalancing.
+    competence_not_covered:
+    - Live money transfers, bank reconciliation (VeinFlow), vendor invoice audits (Trimline), accounting journal entries.
+    known_gaps:
+    - Live ERP/headcount connectors await runtime wiring.
+    supplemental_modules_needed:
+    - BIO-18 VeinFlow, BIO-19 Trimline, BIO-20 YieldCore, BIO-11 Sinew.
+    substantive_realization:
+      coverage_honesty: 100% complete for CB-MARROW-001 specification; strictly bounded against financial disbursement execution.
+  K-28:
+    section_number: 28
+    section_id: K-28
+    part: PART_II_METHODOLOGICAL_OPERATIONAL_KNOWHOW
+    canonical_title: Validation / Certification
+    original_requirement_groups:
+    - MKH-28
+    lifecycle_state: ASSEMBLED_HARNESS_TESTED_CANDIDATE
+    certification_status: NOT_CERTIFIED
+    certification_authority: PENDING_FOUNDER_AND_VOLUME_XIV_QUALIFICATION_BOARD
+    substantive_realization:
+      validation_summary: All 29 MKH sections, 5 four-organ methodologies, 6 thirteen-field skills, and TC-001..TC-010 verified
+        locally; live Shadow Mode NOT_RUN.
+  K-29:
+    section_number: 29
+    section_id: K-29
+    part: PART_II_METHODOLOGICAL_OPERATIONAL_KNOWHOW
+    canonical_title: Provenance / Lineage
+    original_requirement_groups:
+    - MKH-29
+    method_lineage: Independently authored 29-section MKH (MKH-BIO-09-MARROW-ALLOCATION-V1.0) paired with MI-BIO-09-MARROW-ALLOCATION-V1.0
+      under BEGS Volume VII.
+    theory_of_action_derivation: Derived from alveolar distribution biology, conservation accounting, constrained capital
+      budgeting, and BEGS separation of duties.
+    procedural_revisions:
+    - 'v1.0.0 (2026-12-13): Initial complete 29-section substantive manufacturing and deterministic harness verification.'
+    test_results_reference: 03_Circulatory_System_Financial_Intelligence__Bloodline_Budget/BIO-09_Marrow/tests/marrow_verification_report.json
+    controlled_improvement_policy: Zero runtime self-modification; changes require offline regression testing and founder
+      sign-off.

@@ -1,0 +1,49 @@
+{
+  "canonical_id": "BIO-12",
+  "agent_folder": "BIO-12_Reflex",
+  "category_folder": "07_Muscular_System_Workforce_and_Execution__BoneMuscle_Synergy_Workforce",
+  "category_label": "Muscular System \u2014 Workforce and Execution",
+  "governing_executive": "BoneMuscle Synergy \u2014 Workforce Division",
+  "begs_standard_version": "1.0-consolidated",
+  "mikh_framework_standard": "SCIA Canonical 79-Section Refined Standard (ID-01 + I-02..I-26 + K-02..K-29 + C-02..C-26)",
+  "autonomy_tier": "L0",
+  "components": {
+    "genome": {
+      "file": "genome/12_BIO-12_Training_AI_Genome.md",
+      "status": "ASSEMBLED"
+    },
+    "mi": {
+      "file": "mi/MI-BIO-12-REFLEX-TRAINING-V1.0.yaml",
+      "module_id": "MI-BIO-12-REFLEX-TRAINING-V1.0",
+      "sections": "ID-01 + I-02..I-26 (26 sections)",
+      "sha256": "504f9461f50436631a8cfaf58d6122cbcf4003aafa3f9d96747cf337f61a075b",
+      "status": "MANUFACTURED_AND_VERIFIED_8_OF_8_V2_STRICT"
+    },
+    "mkh": {
+      "file": "mkh/MKH-BIO-12-REFLEX-TRAINING-V1.0.yaml",
+      "module_id": "MKH-BIO-12-REFLEX-TRAINING-V1.0",
+      "sections": "ID-01 + K-02..K-29 (29 sections)",
+      "sha256": "63ff4e5e77c68cdc96a47ed18d196e2e62a83a91f99dee17648b7c03d488bfc4",
+      "status": "MANUFACTURED_AND_VERIFIED_11_OF_11_V2_STRICT"
+    },
+    "mikh": {
+      "file": "mikh/MIKH-BIO-12-REFLEX-TRAINING-79-V1.0.yaml",
+      "module_id": "MIKH-BIO-12-REFLEX-TRAINING-79-V1.0",
+      "sections": "79 canonical sections (ID-01, I-02..26, K-02..29, C-02..26) + manufacturing_records",
+      "sha256": "c8be0f11b40af8ae8dd41ef826852b91ae1039bb31917bcf9149031454ea2c96",
+      "certification_status": "NOT_CERTIFIED",
+      "status": "COMPILED_AND_VERIFIED_17_OF_17_V2_STRICT_PENDING_VOL14_CERTIFICATION"
+    },
+    "tests": {
+      "dir": "tests/",
+      "engine": "tests/reflex_training_engine.py",
+      "suite": "tests/test_reflex_mikh_verification.py",
+      "report": "tests/reflex_verification_report.json",
+      "status": "VERIFIED_LOCAL_HARNESS_PASS"
+    }
+  },
+  "updated_at": "2026-12-13T15:13:24+00:00",
+  "agent_name": "Reflex",
+  "modern_title": "Capability Training & Skill Conditioning Agent",
+  "legacy_title": "Training AI"
+}

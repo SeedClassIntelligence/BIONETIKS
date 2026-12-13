@@ -1,0 +1,49 @@
+{
+  "canonical_id": "BIO-02",
+  "agent_folder": "BIO-02_Vigil",
+  "category_folder": "09_Immune_System_Protection_and_Risk__ProtectorWatch",
+  "category_label": "Immune System \u2014 Protection and Risk",
+  "governing_executive": "ProtectorWatch (with Vera & CrisisControllers)",
+  "begs_standard_version": "1.0-consolidated",
+  "mikh_framework_standard": "SCIA Canonical 79-Section Refined Standard (ID-01 + I-02..I-26 + K-02..K-29 + C-02..C-26)",
+  "autonomy_tier": "L0",
+  "components": {
+    "genome": {
+      "file": "genome/02_BIO-02_Risk_Assessment_AI_Genome.md",
+      "status": "ASSEMBLED"
+    },
+    "mi": {
+      "file": "mi/MI-BIO-02-VIGIL-RISK-V1.0.yaml",
+      "module_id": "MI-BIO-02-VIGIL-RISK-V1.0",
+      "sections": "ID-01 + I-02..I-26 (26 sections)",
+      "sha256": "2fce5a6152b7d61764f2b9b460f1c49fc9e912de15cc5c4d7d5539e4a06d1d31",
+      "status": "MANUFACTURED_AND_VERIFIED_8_OF_8_V2_STRICT"
+    },
+    "mkh": {
+      "file": "mkh/MKH-BIO-02-VIGIL-RISK-V1.0.yaml",
+      "module_id": "MKH-BIO-02-VIGIL-RISK-V1.0",
+      "sections": "ID-01 + K-02..K-29 (29 sections)",
+      "sha256": "12e7bf62ef0ae18c39084a35ea0f0560ea01f5db4d416957806fdb196b796c66",
+      "status": "MANUFACTURED_AND_VERIFIED_11_OF_11_V2_STRICT"
+    },
+    "mikh": {
+      "file": "mikh/MIKH-BIO-02-VIGIL-RISK-79-V1.0.yaml",
+      "module_id": "MIKH-BIO-02-VIGIL-RISK-79-V1.0",
+      "sections": "79 canonical sections (ID-01, I-02..26, K-02..29, C-02..26) + manufacturing_records",
+      "sha256": "81190e2678288e5325f766b67fef7746146634141156eacf438ac33dd6f35c4c",
+      "certification_status": "NOT_CERTIFIED",
+      "status": "COMPILED_AND_VERIFIED_17_OF_17_V2_STRICT_PENDING_VOL14_CERTIFICATION"
+    },
+    "tests": {
+      "dir": "tests/",
+      "engine": "tests/vigil_risk_engine.py",
+      "suite": "tests/test_vigil_mikh_verification.py",
+      "report": "tests/vigil_verification_report.json",
+      "status": "VERIFIED_LOCAL_HARNESS_PASS"
+    }
+  },
+  "updated_at": "2026-12-13T15:43:56+00:00",
+  "agent_name": "Vigil",
+  "modern_title": "Pre-Emptive Risk Assessment Agent",
+  "legacy_title": "Risk Assessment AI"
+}

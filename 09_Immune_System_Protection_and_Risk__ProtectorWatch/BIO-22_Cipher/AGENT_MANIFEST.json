@@ -1,0 +1,49 @@
+{
+  "canonical_id": "BIO-22",
+  "agent_folder": "BIO-22_Cipher",
+  "category_folder": "09_Immune_System_Protection_and_Risk__ProtectorWatch",
+  "category_label": "Immune System \u2014 Protection and Risk",
+  "governing_executive": "ProtectorWatch (with Vera & CrisisControllers)",
+  "begs_standard_version": "1.0-consolidated",
+  "mikh_framework_standard": "SCIA Canonical 79-Section Refined Standard (ID-01 + I-02..I-26 + K-02..K-29 + C-02..C-26)",
+  "autonomy_tier": "L0",
+  "components": {
+    "genome": {
+      "file": "genome/22_BIO-22_Cybersecurity_AI_Nervous_Genome.md",
+      "status": "ASSEMBLED"
+    },
+    "mi": {
+      "file": "mi/MI-BIO-22-CIPHER-PERIMETER-V1.0.yaml",
+      "module_id": "MI-BIO-22-CIPHER-PERIMETER-V1.0",
+      "sections": "ID-01 + I-02..I-26 (26 sections)",
+      "sha256": "ebca910349c79806ee085f782fa06a0e8ef399010f6b15f4b717e68bd6681a1d",
+      "status": "MANUFACTURED_AND_VERIFIED_8_OF_8_V2_STRICT"
+    },
+    "mkh": {
+      "file": "mkh/MKH-BIO-22-CIPHER-PERIMETER-V1.0.yaml",
+      "module_id": "MKH-BIO-22-CIPHER-PERIMETER-V1.0",
+      "sections": "ID-01 + K-02..K-29 (29 sections)",
+      "sha256": "950e3d8d17b714e775f1684406245a6b2d4dcaf3472e514a34e7eae58ad2d842",
+      "status": "MANUFACTURED_AND_VERIFIED_11_OF_11_V2_STRICT"
+    },
+    "mikh": {
+      "file": "mikh/MIKH-BIO-22-CIPHER-PERIMETER-79-V1.0.yaml",
+      "module_id": "MIKH-BIO-22-CIPHER-PERIMETER-79-V1.0",
+      "sections": "79 canonical sections (ID-01, I-02..26, K-02..29, C-02..26) + manufacturing_records",
+      "sha256": "b8518ad06d7e257122e3461901626f9362908c878f8e2176a89a44fb404bbccb",
+      "certification_status": "NOT_CERTIFIED",
+      "status": "COMPILED_AND_VERIFIED_17_OF_17_V2_STRICT_PENDING_VOL14_CERTIFICATION"
+    },
+    "tests": {
+      "dir": "tests/",
+      "engine": "tests/cipher_perimeter_engine.py",
+      "suite": "tests/test_cipher_mikh_verification.py",
+      "report": "tests/cipher_verification_report.json",
+      "status": "VERIFIED_LOCAL_HARNESS_PASS"
+    }
+  },
+  "updated_at": "2026-12-13T15:43:14+00:00",
+  "agent_name": "Cipher",
+  "modern_title": "Network Perimeter & Signal Cybersecurity Agent",
+  "legacy_title": "Cybersecurity AI (Nervous)"
+}

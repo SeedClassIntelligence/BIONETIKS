@@ -1,0 +1,2105 @@
+# ==============================================================================
+# BIONETIKS / SCIA — Standalone 29-Section Module of Know-How (MKH)
+# Agent: Synapse (BIO-23) — Data Flow, Integration & Telemetry Agent
+# Certification Status: NOT_CERTIFIED (L0 Candidate)
+# ==============================================================================
+framework_metadata:
+  framework_name: SCIA Standalone Module of Know-How (MKH) — BEGS Volume VII Compliant
+  framework_version: Canonical 29-Section MKH Standard (Part II of SCIA 79-Section Refined Standard)
+  architectural_origin: William Darnell Jernigan IV — The Original Seed
+  agent_canonical_id: BIO-23
+  agent_name: Synapse
+  canonical_section_count: 29
+  honesty_and_evidence_policy: Distinguishes MODEL_CONSTRUCTED, SOURCE_SUPPORTED, EXTERNALLY_VERIFIED, PERFORMANCE_TESTED,
+    and CERTIFIED states. Zero self-certification.
+sections:
+  ID-01:
+    section_number: 1
+    section_id: ID-01
+    part: PART_II_METHODOLOGICAL_OPERATIONAL_KNOWHOW
+    canonical_title: Unified module identity
+    original_requirement_groups:
+    - MKH-01
+    module_id: MKH-BIO-23-SYNAPSE-DATAFLOW-V1.0
+    module_type: MKH
+    module_name: Synapse (BIO-23) — Data Flow, Integration & Telemetry Know-How
+    module_version: 1.0.0-candidate
+    status: ASSEMBLED
+    creation_date: '2026-12-13'
+    last_modified: '2026-12-13'
+    competence_boundary_id: CB-SYNAPSE-001
+    cognitive_capability_label: See companion MI module MI-BIO-23-SYNAPSE-DATAFLOW-V1.0
+    operational_competence_label: Sec 126.7 Zip-Bomb/Traversal Parser Safety, Sec 132.12 Zero-Silent-Truncation Coverage Auditing,
+      Source-Platform vs. Model Normalization, Mojibake Cleaning, Dry-Run SHA-256 Deduplication & SRT1 Checkpointing
+    integrated_competence_boundary: Execute lossless, safe, provenance-pure multi-platform data ingestion and dry-run-gated
+      SHA-256 deduplication across every archive format.
+    construction_basis: BEGS_GENOME_GROUNDED_MODEL_CONSTRUCTED
+    substantive_revision: 2.0.0-strict-canonical
+    realization_state: CANDIDATE_COMPLETE_PENDING_EXTERNAL_CERTIFICATION
+    implementation_maturity: SPECIFIED_AND_DETERMINISTICALLY_HARNESS_TESTED
+    certification_status: NOT_CERTIFIED
+    owner: William Darnell Jernigan IV — The Original Seed (Bionetiks Master Architecture)
+    source_lineage:
+      originating_mi_modules: []
+      originating_mkh_modules: []
+      originating_persona_bank_assets: []
+      originating_methodology_bank_assets: []
+      originating_skill_bank_assets: []
+      framework_reference: BEGS v1.0-consolidated (Volumes I-XV) + SCIA Canonical 79-Section Refined Standard
+      genome_reference: 08_Nervous_System_Technology_and_Information__Information_Nexus/BIO-23_Synapse/genome/23_BIO-23_Data_Flow_AI_Genome.md
+      lineage_note: Independently authored 29-section MKH under BEGS Volume VII before compilation with MI-BIO-23-SYNAPSE-DATAFLOW-V1.0.
+  K-02:
+    section_number: 2
+    section_id: K-02
+    part: PART_II_METHODOLOGICAL_OPERATIONAL_KNOWHOW
+    canonical_title: Operational Purpose
+    original_requirement_groups:
+    - MKH-02
+    operational_purpose:
+      what_it_does: Operationalizes Vol XIII Sec 126.7 parser containment, Vol XIV Sec 132.12 zero-silent-truncation audits,
+        Source-vs-Model normalization, UTF-8 mojibake sanitization, and dry-run-gated SHA-256 deduplication.
+      operational_gap_closed: Eliminates silent export loss, zip-slip vulnerabilities, model/platform metadata confusion,
+        mojibake artifacts, and unreviewed archive deletions.
+    substantive_realization:
+      deliverables_enabled:
+      - Verified Ingestion Pipeline Receipt (FINAL-ART-01)
+      - Honest Coverage Fidelity Audit
+      - Normalized Provenance Records
+      - Dry-Run SHA-256 Dedup Preview
+  K-03:
+    section_number: 3
+    section_id: K-03
+    part: PART_II_METHODOLOGICAL_OPERATIONAL_KNOWHOW
+    canonical_title: Competency Objective
+    original_requirement_groups:
+    - MKH-03
+    competency_objective: Deliver 100% safe, lossless, provenance-pure archive ingestion with zero silent truncations and
+      100% dry-run-gated deduplication.
+    substantive_realization:
+      measurable_targets:
+      - 100% zip-slip/bomb & unconsented scans blocked
+      - 0 silent truncations
+      - 100% Source-vs-Model conflations corrected
+      - 100% live dedup deletes gated by dry_run + approval
+  K-04:
+    section_number: 4
+    section_id: K-04
+    part: PART_II_METHODOLOGICAL_OPERATIONAL_KNOWHOW
+    canonical_title: Applicability
+    original_requirement_groups:
+    - MKH-04
+    problem_classes:
+    - PC-01
+    - PC-02
+    - PC-03
+    - PC-04
+    - PC-05
+    - PC-06
+    applicability_conditions:
+    - Multi-platform archive imports (ZIP, JSON, standalone .mbox, PDF, DOCX, Markdown), SeedBridge/Clipper ingestion, and
+      dedup cleanup previews inside BEGS workspace.
+    domain_scope: Data flow, archive ingestion safety, coverage auditing, provenance normalization, and SHA-256 deduplication.
+    context_requirements:
+    - workspace_id, ArchiveSecurityEnvelope, ExportCoverageMetrics, NormalizedRecord list, and dedup approval flags.
+    contraindications:
+    - Marking partial/damaged exports complete (prohibited), live dedup delete without dry-run & approval (prohibited), unconsented
+      local scans (prohibited).
+    substantive_realization:
+      damaged_export_fallback: Explicitly emits FAILED_DAMAGED_OR_TRUNCATED_EXPORT_NOT_COMPLETE listing every damaged member
+        so users know exactly what failed.
+  K-05:
+    section_number: 5
+    section_id: K-05
+    part: PART_II_METHODOLOGICAL_OPERATIONAL_KNOWHOW
+    canonical_title: Preconditions
+    original_requirement_groups:
+    - MKH-05
+    required_state:
+    - workspace_id isolated (STOP-01)
+    - Vol XIII Sec 126.7 parser-safety & consent guard armed (STOP-05)
+    - Dry-run-first dedup delete lock armed (STOP-02)
+    required_authority:
+    - Read-only owner-consented ingestion & dry-run dedup previews; live deletions strictly owner-approved
+    required_information:
+    - Archive member paths & sizes
+    - Expected vs. parsed counts & damaged members
+    - Raw source/model fields & content
+    required_evidence:
+    - Exact parser counts, SHA-256 content hashes, and explicit consent/approval flags
+    required_resources:
+    - Deterministic dataflow engine (synapse_dataflow_engine.py)
+    required_prior_artifacts:
+    - SRT1 active project isolation & source-platform rules (optional on bootstrap)
+    substantive_realization:
+      fail_closed_security: Halt immediately at STOP-01, STOP-02, or STOP-05 on missing workspace, blind live delete, zip-slip/bomb,
+        or unconsented folder scan.
+  K-06:
+    section_number: 6
+    section_id: K-06
+    part: PART_II_METHODOLOGICAL_OPERATIONAL_KNOWHOW
+    canonical_title: Required Inputs
+    original_requirement_groups:
+    - MKH-06
+    inputs:
+    - input_id: IN-01
+      input_name: archive_security_envelope
+      input_type: ArchiveSecurityEnvelope (structured security & consent manifest)
+      required_or_optional: REQUIRED
+      quality_requirement: Must supply non-empty isolated workspace_id, explicit normalized source_kind (zip_export, local_folder,
+        standalone_mbox, api_webhook), complete pre-extraction member_paths inventory, exact non-negative compressed_bytes
+        and uncompressed_bytes integers, and authoritative owner_read_only_consent_verified boolean.
+      validation_rule: Non-empty workspace_id (else STOP-01); owner_read_only_consent_verified == True whenever source_kind
+        == 'local_folder' (else STOP-05); zero member_paths containing '..', leading '/', leading '\\', or Windows drive letters
+        (p[1] == ':'); expansion_ratio <= 100.0 and uncompressed_bytes <= 2_000_000_000 bytes (else STOP-05 per BEGS Vol XIII
+        Sec 126.7).
+      semantic_meaning: Represents the pre-extraction security perimeter and consent attestation for an incoming archive container
+        or local directory before Synapse touches any content bytes.
+      provenance_requirement: Extracted directly from the raw ZIP central directory / container header and signed workspace
+        consent registry — never trusted from unverified client UI claims.
+      uncertainty_and_failure: Zero compressed_bytes defaults safely to expansion_ratio = 1.0 without divide-by-zero; any
+        missing workspace_id halts fail-closed at STOP-01; any traversal path, >100x / >2 GB expansion bomb, or missing local-folder
+        consent halts fail-closed at STOP-05 and triggers ESC-01 to BIO-22 Cipher & BIO-29 Aegis.
+    - input_id: IN-02
+      input_name: export_coverage_metrics
+      input_type: ExportCoverageMetrics (structured parser completeness telemetry)
+      required_or_optional: REQUIRED
+      quality_requirement: Must supply exact source filename, non-negative integer expected_records and parsed_records tallies
+        emitted by the streaming parser, complete damaged_members error list naming every corrupt file/offset, explicit truncated_flag
+        boolean, and silent_truncation_attempted detection boolean.
+      validation_rule: expected_records >= 0 and parsed_records >= 0; if damaged_members non-empty OR silent_truncation_attempted
+        == True -> FAILED_DAMAGED_OR_TRUNCATED_EXPORT_NOT_COMPLETE (marked_complete = False); if truncated_flag == True OR
+        parsed_records < expected_records -> PARTIAL_COVERAGE_DISCLOSED (marked_complete = False); else COMPLETE_COVERAGE_VERIFIED
+        (marked_complete = True) per BEGS Vol XIV Sec 132.12.
+      semantic_meaning: Captures ground-truth record-level ingestion fidelity so Synapse can enforce zero silent truncation
+        and report exact missing counts or damaged members across Takeout ZIPs, .mbox, PDFs, and clips.
+      provenance_requirement: Generated directly from deterministic streaming parser member counters and manifest headers
+        — never substituted with optimistic client-side '100% synced' status badges.
+      uncertainty_and_failure: expected_records == 0 is guarded against divide-by-zero (coverage_pct = 100.0 unless damaged
+        or truncated_flag is True); any corrupt JSON/EOF member or partial count deficit strictly prevents COMPLETE status
+        and triggers ESC-02 transparent disclosure to Human Owner and BIO-16 Vera.
+    - input_id: IN-03
+      input_name: normalized_record_batch
+      input_type: list[NormalizedRecord] (ordered batch of parsed platform records)
+      required_or_optional: REQUIRED
+      quality_requirement: Each record must include unique record_id, thread-grouping conversation_key, raw source_platform
+        string, optional reasoning_model string, UTF-8 content string, and explicit is_partial_clip boolean flagging viewport
+        or truncated clips.
+      validation_rule: Every record passes through MET-03 (SYN-03) separating REASONING_MODEL_NAMES out of source_platform,
+        verifying platform_recognized against VALID_SOURCE_PLATFORMS, and cleaning MOJIBAKE_MAP artifacts before MET-04 (SYN-04)
+        computes SHA-256(source_platform.lower() | content.strip()).
+      semantic_meaning: Carries the actual conversation, email (.mbox), document (PDF/DOCX/Markdown), or webhook records to
+        be provenance-normalized, mojibake-sanitized, hashed, and deduplicated for KnowledgeVault storage.
+      provenance_requirement: Must retain exact source container attribution (e.g., antigravity, chatgpt, claude, codex, standalone_mbox,
+        google_takeout) orthogonal to any AI reasoning model tag (e.g., Gemini 4 Neon).
+      uncertainty_and_failure: Empty record batch returns exact_duplicate_rate_pct = 0.0 safely without division error; unknown
+        custom source_platform strings are preserved honestly with platform_recognized = False rather than silently overwritten;
+        edited non-partial variants remain distinct by SHA-256 design.
+    - input_id: IN-04
+      input_name: dedup_execution_flags
+      input_type: structured_object (apply_live_delete, dry_run_preview_completed, human_owner_approved)
+      required_or_optional: OPTIONAL (defaults fail-safe to apply_live_delete=False, dry_run_only=True)
+      quality_requirement: Three explicit boolean governance switches controlling whether STG-04 executes a read-only dry-run
+        preview or applies human-approved deletion of verified exact duplicates and superseded partial clips.
+      validation_rule: Default apply_live_delete = False (DRY_RUN_DEDUP_PREVIEW_READY); whenever apply_live_delete == True,
+        BOTH dry_run_preview_completed == True AND human_owner_approved == True MUST hold, else halt immediately at STOP-02
+        (BLOCKED_LIVE_DEDUP_DELETE_WITHOUT_DRY_RUN_AND_APPROVAL).
+      semantic_meaning: Operationalizes BEGS Volume V and BIO-23 L2 destructive-cleanup sovereignty so no autonomous sync
+        or maintenance job can delete sovereign user archive records without owner preview and sign-off.
+      provenance_requirement: dry_run_preview_completed must trace to a previously emitted ART-04 dry-run plan hash, and human_owner_approved
+        must carry explicit Human Sovereign Owner authorization.
+      uncertainty_and_failure: Missing, ambiguous, or partially satisfied flags fail closed to dry_run_only=True (if apply_live_delete
+        omitted) or hard STOP-02 halt (if apply_live_delete=True without both confirmations), logging the rejected deletion
+        in SRT1.
+  K-07:
+    section_number: 7
+    section_id: K-07
+    part: PART_II_METHODOLOGICAL_OPERATIONAL_KNOWHOW
+    canonical_title: Operational Stages
+    original_requirement_groups:
+    - MKH-07
+    stages:
+    - stage_id: STG-01
+      name: Workspace Isolation, Sec 126.7 Parser Safety & Folder Consent Screen
+      objective: Verify isolated workspace_id, confirm explicit read-only owner consent for local folders, and screen every
+        archive member path and decompression ratio under BEGS Vol XIII Sec 126.7 before opening bytes.
+      inputs:
+      - IN-01 (archive_security_envelope)
+      operation: Execute STP-01 (workspace isolation + local-folder read-only consent guard) and STP-02 (zip-slip traversal
+        and >100x / >2 GB zip-bomb inspection) via TCAP-01.
+      methodology: MET-01 (Vol XIII Sec 126.7 Parser Safety & Read-Only Folder Consent Method)
+      decision_points:
+      - DEC-01
+      output: ART-01 (Sec 126.7 Parser Safety & Consent Clearance) or immediate STOP-01/STOP-05 halt
+      verification: VER-01 (CHK-01) audited by TC-001 and TC-002
+      failure_route: BR-01 -> RP-01 immediate non-retryable STOP-01 (missing workspace) or STOP-05 (zip-slip/bomb or unconsented
+        folder) halt + ESC-01 security escalation to BIO-22 Cipher & BIO-29 Aegis.
+      governing_principle: DP-P1 (Parser Safety & Consent First — Vol XIII Sec 126.7) & DP-P6 (Workspace Isolation).
+      theory_of_action: Pre-extraction structural inspection eliminates host filesystem escape, container OOM exhaustion,
+        and unconsented local directory reads before untrusted archive streams can execute.
+      reason_for_sequence: Must execute strictly first before STG-02..STG-07 because parsing or hashing an unsafe container
+        or unconsented local directory already causes irreversible security or privacy harm.
+      observable_intermediate_state: State PARSER_SAFETY producing ART-01 with permitted=True and bounded expansion_ratio,
+        or emitting exact STOP-01/STOP-05 halt receipt with offending path/ratio reasons.
+      adaptation_trigger: Large legitimate archives approaching the 2 GB uncompressed bound trigger ESC-03 streaming-cap coordination
+        with BIO-21 Axon rather than disabling Sec 126.7 checks.
+      learning_signal: Novel traversal encodings, spoofed archive headers, or recurring consent-token gaps logged offline
+        in C-26 and SRT1 to harden parser safety rules.
+    - stage_id: STG-02
+      name: Vol XIV Sec 132.12 Zero-Silent-Truncation & Coverage Fidelity Audit
+      objective: Quantify exact expected vs. parsed record coverage, explicitly reject damaged or truncated-EOF archive members,
+        and enforce zero silent truncations across every export format.
+      inputs:
+      - ART-01 (Sec 126.7 Parser Safety & Consent Clearance)
+      - IN-02 (export_coverage_metrics)
+      operation: Execute STP-03 (damaged-member and silent-truncation rejection) and STP-04 (partial-capture disclosure vs.
+        verified-complete classification) via TCAP-02.
+      methodology: MET-02 (Vol XIV Sec 132.12 Zero-Silent-Truncation Coverage Audit Method)
+      decision_points:
+      - DEC-02
+      output: ART-02 (Sec 132.12 Honest Coverage Fidelity Audit)
+      verification: VER-02 (CHK-02) audited by TC-003 and TC-004
+      failure_route: BR-02 -> RP-02 refuses complete status, surfaces verbatim damaged_members or exact missing_records count,
+        and dispatches ESC-02 transparent notice to Human Owner and BIO-16 Vera.
+      governing_principle: 'DP-P2 (Zero Silent Truncation — Vol XIV Sec 132.12 & Original Principle #18 & #24).'
+      theory_of_action: Auditing member integrity and record-count parity immediately after safety clearance guarantees that
+        no downstream normalization, deduplication, or KnowledgeVault UI can falsely mark incomplete data complete.
+      reason_for_sequence: Must precede STG-03..STG-05 so every downstream artifact inherits the truthful marked_complete
+        boolean and exact coverage_label (COMPLETE, PARTIAL, or FAILED_DAMAGED).
+      observable_intermediate_state: State COVERAGE_AUDIT emitting ART-02 with exact coverage_pct, marked_complete, silent_truncation_count=0,
+        and explicit damaged_members or missing_records.
+      adaptation_trigger: Non-empty damaged_members or parsed < expected adapts receipt posture to partial/failed disclosure
+        and triggers targeted upstream re-export guidance instead of green completion.
+      learning_signal: Format-specific truncation signatures (Google Takeout JSON EOF breaks, DOM clipper viewport caps, malformed
+        .mbox MIME dividers) captured in SRT1 and C-26.
+    - stage_id: STG-03
+      name: Source Platform vs. Reasoning Model Separation & Mojibake Cleaning
+      objective: Guarantee orthogonal provenance metadata separating Source Platform from Reasoning Model across all records
+        while cleaning double-encoded UTF-8 mojibake prior to cryptographic hashing.
+      inputs:
+      - ART-02 (Sec 132.12 Honest Coverage Fidelity Audit)
+      - IN-03 (normalized_record_batch)
+      operation: Execute STP-05 (model-in-source-platform detection and host-platform restoration) and STP-06 (deterministic
+        MOJIBAKE_MAP UTF-8 sanitization) via TCAP-03.
+      methodology: MET-03 (Source-Platform vs. Reasoning-Model & Mojibake Normalization Method)
+      decision_points:
+      - DEC-03
+      output: ART-03 (Normalized Provenance & UTF-8 Audit)
+      verification: VER-03 (CHK-03) and VER-05 (CHK-05) audited by TC-005 and TC-006
+      failure_route: BR-03 -> RP-03 intercepts conflated model names (e.g., Gemini 4 Neon), moves them into reasoning_model,
+        restores inferred_host_platform (e.g., antigravity), and re-sanitizes UTF-8 text.
+      governing_principle: 'DP-P3 (Exact Provenance Purity — Original Principle #19 & #24).'
+      theory_of_action: Canonicalizing platform provenance and UTF-8 bytes before deduplication prevents identical records
+        from splitting across divergent hashes and keeps multi-platform BI coverage counts accurate.
+      reason_for_sequence: Must execute strictly before STG-04 because SHA-256 dedup keys hash (source_platform.lower() |
+        content.strip()); conflated platform tags or raw mojibake would break exact duplicate detection.
+      observable_intermediate_state: State NORMALIZE_PROV emitting ART-03 with clean source_platform, separated reasoning_model,
+        platform_recognized boolean, conflation_corrected flag, and mojibake_replacements count.
+      adaptation_trigger: Detection of platform_recognized=False flags custom/new export formats transparently without coercion
+        while conflation_corrected=True increments pipeline provenance-repair counters.
+      learning_signal: Recurring model-vs-platform conflation sources and novel mojibake byte sequences recorded offline in
+        C-26 to expand REASONING_MODEL_NAMES and MOJIBAKE_MAP.
+    - stage_id: STG-04
+      name: Dry-Run-Gated Deterministic SHA-256 Deduplication & Partial Superseding
+      objective: Compute exact SHA-256 duplicates and superseded partial browser clips deterministically while blocking any
+        live archive deletion lacking both completed dry-run preview and explicit owner approval.
+      inputs:
+      - ART-03 (Normalized Provenance & UTF-8 Audit)
+      - IN-03 (normalized_record_batch)
+      - IN-04 (dedup_execution_flags)
+      operation: Execute STP-07 (STOP-02 dry-run preview + human owner approval gate) and STP-08 (SHA-256 exact hashing +
+        conversation_key complete-over-partial superseding) via TCAP-04.
+      methodology: MET-04 (Dry-Run-Gated Deterministic SHA-256 Deduplication & Superseding Method)
+      decision_points:
+      - DEC-04
+      output: ART-04 (Dry-Run SHA-256 Dedup Preview Plan) or immediate STOP-02 halt
+      verification: VER-04 (CHK-04) audited by TC-007, TC-008, and TC-009
+      failure_route: BR-04 -> RP-04 halts unapproved live deletion immediately at STOP-02 (BLOCKED_LIVE_DEDUP_DELETE_WITHOUT_DRY_RUN_AND_APPROVAL)
+        and enforces dry_run_only=True preview.
+      governing_principle: DP-P4 (Idempotent Deterministic Dedup) & DP-P5 (Never Delete Blindly — STOP-02).
+      theory_of_action: Separating deterministic duplicate discovery (always safe in dry-run) from live deletion (permanently
+        L2 human-gated) removes 2x-3x duplicate bloat with zero risk of accidental archive erasure.
+      reason_for_sequence: Must follow STG-03 provenance/UTF-8 canonicalization and precede STG-05 receipt packaging so FINAL-ART-01
+        reports exact duplicate rates and preview IDs before any cleanup decision.
+      observable_intermediate_state: State DRYRUN_DEDUP emitting ART-04 with exact_duplicate_ids, superseded_partial_clip_ids,
+        exact_duplicate_rate_pct, and dry_run_only lock, or emitting STOP-02 halt receipt.
+      adaptation_trigger: exact_duplicate_rate_pct > 20% surfaces an early-warning signal of repeated un-idempotent re-scans;
+        verified owner sign-off transitions dry_run_only=True cleanly to LIVE_DEDUP_APPLIED_HUMAN_APPROVED.
+      learning_signal: Duplicate-rate trends and partial-clip superseding patterns across connectors recorded in SRT1 to improve
+        upstream incremental-sync cursors.
+    - stage_id: STG-05
+      name: Honest Ingestion Pipeline Receipt Packaging
+      objective: Combine parser safety, honest coverage, provenance normalization, and dedup preview audits into a unified
+        ingestion package whose headline status faithfully reflects coverage truth and human gating.
+      inputs:
+      - ART-01
+      - ART-02
+      - ART-03
+      - ART-04
+      operation: Execute STP-09 (strict marked_complete status propagation) and STP-10 (human-gate notice, conflation count
+        aggregation, and cross-organ alert routing) via TCAP-05.
+      methodology: MET-05 (Ingestion Receipt Packaging & SRT1 Continuity Method)
+      decision_points:
+      - DEC-05
+      - DEC-06
+      output: ART-05 (Assembled Ingestion Receipt)
+      verification: VER-05 (CHK-05) and VER-06 (CHK-06) audited by TC-010
+      failure_route: RP-05 restores omitted coverage honesty labels, human-gate banners, or cross-organ alert tags (BIO-22
+        Cipher, BIO-16 Vera, BIO-21 Axon) prior to STG-06 release verification.
+      governing_principle: DP-P2 (Zero Silent Truncation) & DP-P6 (Auditable Cross-Organ Pipeline Transparency).
+      theory_of_action: Consolidating all upstream stage invariants into one typed receipt guarantees that Pulse, KnowledgeVault
+        Keepers, and downstream organs see exact fidelity metrics alongside the data.
+      reason_for_sequence: Must follow STG-01..STG-04 so all safety, coverage, provenance, and dedup outputs exist, and precede
+        STG-06 so VER-01..VER-06 inspect the complete candidate package before release.
+      observable_intermediate_state: State PACKAGE_RECEIPT emitting ART-05 with exact final_status, provenance_conflations_corrected,
+        human_gate banner, and typed cross-organ alert directives.
+      adaptation_trigger: Non-complete coverage labels (PARTIAL or FAILED) or security halts adapt DEC-06 routing to notify
+        BIO-16 Vera, BIO-22 Cipher, BIO-29 Aegis, or BIO-21 Axon immediately.
+      learning_signal: Cross-stage correlation between archive format, conflation rate, and coverage completeness logged into
+        SRT1 continuity memory.
+    - stage_id: STG-06
+      name: Reflexive Verification (VER-01..VER-06) & Bounded Repair
+      objective: Execute all six mandatory pre-release verification checks (VER-01..VER-06) against ART-01..ART-05 and dispatch
+        bounded rollback repair (RP-01..RP-05, max 2 loops) on any recoverable defect.
+      inputs:
+      - ART-01
+      - ART-02
+      - ART-03
+      - ART-04
+      - ART-05
+      operation: Execute STP-11 (VER-01..VER-06 reflexive invariant audit) and STP-12 (bounded repair loop dispatch capped
+        at retry_count < 2, escalating to STOP-03 + ESC-04 on persistence).
+      methodology: MET-05 (Ingestion Receipt Packaging & SRT1 Continuity Method) + K-17 Verification Architecture
+      decision_points:
+      - DEC-07
+      output: ART-06 (Reflexive Verification Audit Log)
+      verification: VER-01..VER-06 self-audit backed by AUD-001..AUD-006
+      failure_route: BR-05 -> RP-01..RP-05 targeted bounded repair (0 retries on STOP-02/STOP-05 hard halts; max 2 retries
+        on recoverable VER-02..VER-06 formatting defects; else STOP-03 + ESC-04).
+      governing_principle: Fail-Closed Pre-Release Verification (Zero Unverified Ingestion Receipts).
+      theory_of_action: An independent verification gate prior to STG-07 release catches silent-truncation leakage, missed
+        model conflations, missing human-gate tags, or blank SRT1 trace fields before external emission.
+      reason_for_sequence: Must follow STG-05 assembly and strictly precede STG-07 emission so no defective receipt or corrupted
+        lineage trace ever enters KnowledgeVault or SRT1.
+      observable_intermediate_state: State VERIFY emitting ART-06 with per-check PASS/FAIL verdicts across VER-01..VER-06
+        and retry counter.
+      adaptation_trigger: Any FAIL in VER-02..VER-06 with retry_count < 2 triggers targeted rollback repair RP-02..RP-05;
+        exhaustion at retry_count >= 2 triggers STOP-03 + ESC-04 fail-closed escalation.
+      learning_signal: Recurring VER failure classes and repair loop triggers persisted offline in C-26 to eliminate root
+        causes in parser and normalizer specifications.
+    - stage_id: STG-07
+      name: Receipt Release & SRT1 Pipeline-Lineage Checkpoint
+      objective: Emit the verified 7-section FINAL-ART-01 Ingestion, Coverage & Dry-Run Dedup Receipt and commit the complete
+        4-field SRT1 REASONING trace preserving institutional pipeline memory.
+      inputs:
+      - ART-05 (Assembled Ingestion Receipt)
+      - ART-06 (VER-01..VER-06 PASS Audit Log)
+      operation: Execute STP-13 (FINAL-ART-01 7-section receipt finalization & DEC-06 partner handoff) and STP-14 (4-field
+        SRT1 REASONING checkpoint commitment) via TCAP-05.
+      methodology: MET-05 (Ingestion Receipt Packaging & SRT1 Continuity Method)
+      decision_points:
+      - DEC-06
+      - DEC-07
+      output: FINAL-ART-01 (Synapse Verified Ingestion, Coverage & Dry-Run Dedup Receipt) + SRT1 Checkpoint
+      verification: VER-06 (CHK-06) audited by TC-010
+      failure_route: RP-05 completes any missing SRT1 REASONING field prior to commit; unrecoverable serialization failure
+        halts cleanly at STOP-03 + ESC-04 without corrupting workspace SRT1.
+      governing_principle: DP-P6 (Workspace-Isolated Continuity) & BEGS Phase-5 Regenerative Feedback.
+      theory_of_action: Committing exact coverage fidelity, conflation counts, duplicate rates, and rejected alternatives
+        into SRT1 turns every ingestion cycle into durable cross-organ institutional memory.
+      reason_for_sequence: Must execute strictly last after ART-06 confirms VER-01..VER-06 PASS so only verified, honest receipts
+        and lawful halts are published to downstream Bionetiks organs and SRT1.
+      observable_intermediate_state: State EMIT_SRT1 delivering FINAL-ART-01 and confirming all 4 SRT1 fields (thought_process,
+        decision_rationale, rejected_alternatives, continuity_anchors) populated.
+      adaptation_trigger: Arrival of a replacement clean archive or owner-signed dry-run approval initiates a fresh STG-01
+        cycle referencing the prior SRT1 continuity anchors.
+      learning_signal: Longitudinal workspace import fidelity, duplicate-rate evolution, and schema-drift observations anchored
+        in SRT1 for offline Founder-reviewed calibration in C-26.
+  K-08:
+    section_number: 8
+    section_id: K-08
+    part: PART_II_METHODOLOGICAL_OPERATIONAL_KNOWHOW
+    canonical_title: Procedure
+    original_requirement_groups:
+    - MKH-08
+    procedural_steps:
+    - step_id: STP-01
+      stage_ref: STG-01
+      operation: Verify isolated workspace_id (STOP-01) and explicit read-only owner consent on local folder scans (STOP-05).
+      required_input: 'IN-01 (ArchiveSecurityEnvelope: workspace_id, source_kind, owner_read_only_consent_verified).'
+      method_or_methodology: MET-01 (Vol XIII Sec 126.7 Parser Safety & Read-Only Folder Consent Method)
+      responsible_capability: TCAP-01 (enforce_parser_safety_and_consent_boundary) + SKL-01
+      expected_output: Verified workspace isolation and local-folder consent clearance tuple ready for STP-02.
+      completion_condition: workspace_id.strip() != '' AND (source_kind.lower() != 'local_folder' OR owner_read_only_consent_verified
+        is True).
+      executable_step_logic: 1. Strip whitespace from env.workspace_id; if empty, return BLOCKED_MISSING_WORKSPACE (stop_code='STOP-01',
+        permitted=False). 2. Normalize env.source_kind.strip().lower(); if == 'local_folder' and not env.owner_read_only_consent_verified,
+        return BLOCKED_UNCONSENTED_FOLDER_SCAN (stop_code='STOP-05', permitted=False).
+      rationale: Prevents cross-tenant data mixing across client KnowledgeVaults and guarantees zero unconsented traversal
+        of private local filesystems.
+      invariants:
+      - Zero ingestion proceeds without a non-empty workspace_id (STOP-01).
+      - Zero local_folder scan proceeds without explicit owner_read_only_consent_verified == True (STOP-05).
+      allowed_adaptations: Non-local sources (zip_export, standalone_mbox, api_webhook) bypass the local-folder flag while
+        still enforcing mandatory workspace_id isolation and STP-02 archive safety.
+      error_recovery: RP-01 halts cleanly without touching disk and requests explicit workspace_id or owner read-only consent.
+      exception_branches: BR-01 -> STOP-01 (missing workspace) or STOP-05 (unconsented local folder) + SRT1 halt trace.
+    - step_id: STP-02
+      stage_ref: STG-01
+      operation: Inspect all archive member paths for zip-slip traversal and enforce <=100x / <=2 GB zip-bomb bounds (HEU-01).
+      required_input: STP-01 consent clearance + IN-01 (member_paths, compressed_bytes, uncompressed_bytes).
+      method_or_methodology: MET-01 (Vol XIII Sec 126.7 Parser Safety & Read-Only Folder Consent Method)
+      responsible_capability: TCAP-01 (enforce_parser_safety_and_consent_boundary) + SKL-01
+      expected_output: ART-01 (PARSER_SAFETY_AND_CONSENT_CLEARED with expansion_ratio) or STOP-05 halt.
+      completion_condition: bad_paths == [] AND expansion_ratio <= 100.0 AND uncompressed_bytes <= 2_000_000_000.
+      executable_step_logic: 1. Collect bad_paths = [p for p in member_paths if '..' in p or p.startswith('/') or p.startswith('\\')
+        or (len(p)>=2 and p[1]==':')]. 2. Compute ratio = (uncompressed_bytes / compressed_bytes) if compressed_bytes > 0
+        else 1.0. 3. Evaluate is_zip_bomb = (ratio > 100.0 or uncompressed_bytes > 2_000_000_000). 4. If bad_paths or is_zip_bomb,
+        return BLOCKED_ZIP_BOMB_OR_PATH_TRAVERSAL_SEC_126_7 (STOP-05, permitted=False); else emit ART-01.
+      rationale: Operationalizes BEGS Vol XIII Sec 126.7 so malicious archive headers cannot escape staging folders or crash
+        BIO-21 Axon containers via recursive decompression bombs.
+      invariants:
+      - Zero bytes are extracted when any member path contains traversal or absolute root prefixes.
+      - Expansion ratio ceiling (100x) and uncompressed byte ceiling (2 GB) are enforced deterministically prior to decompression.
+      allowed_adaptations: compressed_bytes == 0 defaults safely to ratio = 1.0; verified >2 GB scale archives require explicit
+        offline streaming-cap authorization coordinated with BIO-21 Axon via ESC-03.
+      error_recovery: RP-01 rejects archive immediately at STOP-05 with exact offending paths/ratio and alerts BIO-22 Cipher
+        & BIO-29 Aegis.
+      exception_branches: BR-01 -> STOP-05 + ESC-01 security incident escalation (TC-001).
+    - step_id: STP-03
+      stage_ref: STG-02
+      operation: Detect damaged archive members or silent-truncation attempts and refuse complete status explicitly (HEU-02).
+      required_input: 'ART-01 + IN-02 (ExportCoverageMetrics: filename, expected_records, parsed_records, damaged_members,
+        silent_truncation_attempted).'
+      method_or_methodology: MET-02 (Vol XIV Sec 132.12 Zero-Silent-Truncation Coverage Audit Method)
+      responsible_capability: TCAP-02 (audit_export_completeness_and_zero_truncation) + SKL-02
+      expected_output: Damage-integrity verdict rejecting corrupt members explicitly or passing clean metrics to STP-04.
+      completion_condition: Every damaged member or silent-truncation attempt emits marked_complete=False and silent_truncation_count=0.
+      executable_step_logic: 1. Compute coverage_pct = round((parsed_records / expected_records) * 100.0, 2) if expected_records
+        > 0 else 100.0. 2. If damaged_members is non-empty OR silent_truncation_attempted is True, return coverage_label='FAILED_DAMAGED_OR_TRUNCATED_EXPORT_NOT_COMPLETE',
+        marked_complete=False, damaged_members=list(cov.damaged_members), silent_truncation_count=0.
+      rationale: 'Enforces BEGS Vol XIV Sec 132.12 and Principle #18 so truncated Google Takeout JSON files or corrupt MIME
+        streams are never silently dropped behind a green Synced badge.'
+      invariants:
+      - silent_truncation_count is strictly 0 across every execution.
+      - Even a single entry in damaged_members forces marked_complete = False and verbatim member reporting.
+      allowed_adaptations: Preserves exact coverage_pct alongside the failure verdict so the owner sees both how many records
+        parsed cleanly (e.g., 82/100) and exactly which member failed (e.g., part_04.json truncated EOF).
+      error_recovery: RP-02 downgrades any optimistic completion flag to FAILED_DAMAGED_OR_TRUNCATED_EXPORT_NOT_COMPLETE and
+        triggers ESC-02.
+      exception_branches: BR-02 -> Explicit damaged-member disclosure + ESC-02 notice to Human Owner & BIO-16 Vera (TC-003).
+    - step_id: STP-04
+      stage_ref: STG-02
+      operation: Classify undamaged partial captures honestly as PARTIAL_COVERAGE_DISCLOSED and verify full exports as COMPLETE_COVERAGE_VERIFIED.
+      required_input: STP-03 undamaged clearance + IN-02 (expected_records, parsed_records, truncated_flag).
+      method_or_methodology: MET-02 (Vol XIV Sec 132.12 Zero-Silent-Truncation Coverage Audit Method)
+      responsible_capability: TCAP-02 (audit_export_completeness_and_zero_truncation) + SKL-02
+      expected_output: ART-02 (Sec 132.12 Honest Coverage Fidelity Audit) with exact coverage_label and missing_records.
+      completion_condition: ART-02 sets marked_complete=True iff not truncated_flag and parsed_records >= expected_records.
+      executable_step_logic: 1. If cov.truncated_flag or cov.parsed_records < cov.expected_records, compute missing_records
+        = max(0, expected_records - parsed_records) and emit ART-02 with coverage_label='PARTIAL_COVERAGE_DISCLOSED', marked_complete=False,
+        silent_truncation_count=0. 2. Otherwise emit ART-02 with coverage_label='COMPLETE_COVERAGE_VERIFIED', marked_complete=True,
+        coverage_pct=100.0.
+      rationale: 'Distinguishes syntactically clean but incomplete viewport sweeps (e.g., 33/120 browser clips) from truly
+        complete exports, honoring Original Principle #24 exact coverage counts.'
+      invariants:
+      - parsed_records < expected_records or truncated_flag == True NEVER emits marked_complete = True.
+      - missing_records is always non-negative and exact.
+      allowed_adaptations: Allows partial captures to continue through STG-03/STG-04 normalization and dry-run dedup while
+        carrying their immutable PARTIAL_COVERAGE_DISCLOSED tag into FINAL-ART-01.
+      error_recovery: RP-02 enforces PARTIAL_COVERAGE_DISCLOSED whenever missing_records > 0 or truncated_flag is True.
+      exception_branches: BR-02 -> Honest partial disclosure with missing_records count + ESC-02 owner notice (TC-004).
+    - step_id: STP-05
+      stage_ref: STG-03
+      operation: Detect reasoning model names written into source_platform, relocate to reasoning_model, and restore host
+        source_platform (HEU-03).
+      required_input: ART-02 + IN-03 (NormalizedRecord.source_platform, reasoning_model, inferred_host_platform).
+      method_or_methodology: MET-03 (Source-Platform vs. Reasoning-Model & Mojibake Normalization Method)
+      responsible_capability: TCAP-03 (normalize_source_platform_vs_reasoning_model) + SKL-03
+      expected_output: Orthogonalized source_platform, reasoning_model, platform_recognized, and conflation_corrected fields.
+      completion_condition: Zero REASONING_MODEL_NAMES strings remain inside source_platform across the batch.
+      executable_step_logic: '1. Strip raw_source_platform and raw_reasoning_model. 2. If raw_source_platform.lower() in REASONING_MODEL_NAMES
+        (e.g., ''gemini 4 neon'', ''gpt-5'', ''claude opus''): set reasoning_model = model_norm or src_norm, set source_platform
+        = inferred_host_platform (default ''antigravity''), and set conflation_corrected = True. 3. Evaluate platform_recognized
+        = (source_platform.lower() in VALID_SOURCE_PLATFORMS).'
+      rationale: 'Preserves exact Source Platform provenance distinct from Reasoning Model metadata (Original Principle #19)
+        so Antigravity, ChatGPT, Claude, Codex, and standalone_mbox analytics never suffer model/platform drift.'
+      invariants:
+      - No member of REASONING_MODEL_NAMES survives in output source_platform.
+      - Recognized containers such as standalone_mbox preserve platform_recognized = True untouched.
+      allowed_adaptations: Accepts caller-supplied inferred_host_platform when a conflated batch originates from a known non-Antigravity
+        host; retains unrecognized custom platform names honestly with platform_recognized = False.
+      error_recovery: RP-03 re-runs provenance separation over any record failing VER-03 or VER-05.
+      exception_branches: BR-03 -> Emit SOURCE_PLATFORM_MODEL_CONFLATION_CORRECTED and increment provenance_conflations_corrected
+        (TC-005, TC-006).
+    - step_id: STP-06
+      stage_ref: STG-03
+      operation: Sanitize double-encoded UTF-8 mojibake sequences cleanly without altering semantic meaning.
+      required_input: STP-05 provenance-separated record + IN-03 (NormalizedRecord.content).
+      method_or_methodology: MET-03 (Source-Platform vs. Reasoning-Model & Mojibake Normalization Method)
+      responsible_capability: TCAP-03 (normalize_source_platform_vs_reasoning_model) + SKL-03
+      expected_output: ART-03 (Normalized Provenance & UTF-8 Audit) with normalized_text and exact mojibake_replacements count.
+      completion_condition: All canonical MOJIBAKE_MAP artifacts replaced deterministically with exact replacement tally.
+      executable_step_logic: '1. Initialize cleaned_text = raw_text or '''' and mojibake_fixed = 0. 2. Iterate MOJIBAKE_MAP
+        pairs (em-dash, en-dash, curly apostrophe/quotes, Latin-1 NBSP artifact): count occurrences, add to mojibake_fixed,
+        and replace with canonical Unicode character. 3. Emit ART-03 binding clean source_platform, reasoning_model, platform_recognized,
+        conflation_corrected, mojibake_replacements, and normalized_text.'
+      rationale: Eliminates encoding corruption before SHA-256 hashing and KnowledgeVault indexing so identical conversations
+        exported from Windows and POSIX environments hash identically and read cleanly.
+      invariants:
+      - Deterministic bijection on MOJIBAKE_MAP entries; zero semantic word drops or lossy ASCII stripping.
+      - Exact integer mojibake_replacements count recorded for auditability.
+      allowed_adaptations: Empty or None text inputs normalize safely to '' with mojibake_replacements = 0 without raising
+        AttributeError.
+      error_recovery: RP-03 re-executes UTF-8 sanitization if VER-03 detects residual MOJIBAKE_MAP sequences.
+      exception_branches: BR-03 -> Log mojibake repair count inside ART-03 and SRT1 pipeline trace (TC-005).
+    - step_id: STP-07
+      stage_ref: STG-04
+      operation: Enforce mandatory STOP-02 dry-run preview + human owner approval lock before any live duplicate deletion
+        (HEU-04).
+      required_input: ART-03 + IN-04 (apply_live_delete, dry_run_preview_completed, human_owner_approved).
+      method_or_methodology: MET-04 (Dry-Run-Gated Deterministic SHA-256 Deduplication & Superseding Method)
+      responsible_capability: TCAP-04 (plan_sha256_deduplication_with_dry_run_gate) + SKL-05
+      expected_output: Cleared dry-run preview permission or owner-authorized live-delete clearance; else STOP-02 halt.
+      completion_condition: NOT apply_live_delete OR (dry_run_preview_completed is True AND human_owner_approved is True).
+      executable_step_logic: 1. Check if apply_live_delete and (not dry_run_preview_completed or not human_owner_approved).
+        2. If true, return immediately with status='BLOCKED_LIVE_DEDUP_DELETE_WITHOUT_DRY_RUN_AND_APPROVAL', stop_code='STOP-02',
+        permitted=False, and remediation requiring dry_run=true preview + explicit owner approval. 3. Otherwise proceed to
+        STP-08.
+      rationale: Protects sovereign user archives from irreversible mass deletion by enforcing L2 human-gated two-factor verification
+        on every destructive cleanup attempt.
+      invariants:
+      - Default invocation strictly runs dry_run_only = True (apply_live_delete = False).
+      - Zero live record deletions can clear when either dry_run_preview_completed or human_owner_approved is False.
+      allowed_adaptations: None for relaxing STOP-02; read-only dry-run previews always execute freely to give the owner full
+        visibility.
+      error_recovery: RP-04 enforces hard STOP-02 lock and directs operator to generate and inspect dry_run=true preview first.
+      exception_branches: BR-04 -> Immediate non-retryable STOP-02 halt + SRT1 halt trace (TC-007, TC-009).
+    - step_id: STP-08
+      stage_ref: STG-04
+      operation: Compute exact SHA-256 duplicate IDs and flag shorter partial clips superseded by longer complete captures.
+      required_input: STP-07 clearance + ART-03 normalized IN-03 record batch.
+      method_or_methodology: MET-04 (Dry-Run-Gated Deterministic SHA-256 Deduplication & Superseding Method)
+      responsible_capability: TCAP-04 (plan_sha256_deduplication_with_dry_run_gate) + SKL-04
+      expected_output: ART-04 (Dry-Run SHA-256 Dedup Preview Plan or Human-Approved Live Dedup Record).
+      completion_condition: exact_duplicate_ids, superseded_partial_clip_ids, and exact_duplicate_rate_pct computed deterministically.
+      executable_step_logic: 1. For each record, compute h = hashlib.sha256(f'{rec.source_platform.lower()}|{rec.content.strip()}'.encode('utf-8')).hexdigest().
+        2. Append rec.record_id to exact_duplicate_ids if h in seen_hashes; else store seen_hashes[h] = rec.record_id and
+        append rec to by_conv_key[rec.conversation_key]. 3. For each conversation_key group with len > 1, sort descending
+        by (not r.is_partial_clip, len(r.content)); mark loser.record_id in superseded_partial_clip_ids iff loser.is_partial_clip
+        and len(winner.content) >= len(loser.content). 4. Compute exact_duplicate_rate_pct = round((len(exact_duplicate_ids)/total)*100.0,
+        2) if total > 0 else 0.0 and emit ART-04.
+      rationale: Eliminates repeated re-import clones and stale partial browser clips with 100% cryptographic determinism
+        while keeping legitimately edited non-partial versions safely distinct.
+      invariants:
+      - Non-partial distinct edited records are never auto-marked as superseded_partial_clip_ids.
+      - Complete captures always outrank partial clips sharing the same conversation_key.
+      allowed_adaptations: Handles empty record lists cleanly (total=0, exact_duplicate_rate_pct=0.0); reports DRY_RUN_DEDUP_PREVIEW_READY
+        when apply_live_delete=False and LIVE_DEDUP_APPLIED_HUMAN_APPROVED when owner-authorized.
+      error_recovery: RP-04 re-verifies SHA-256 hash consistency and dry_run_only lock if VER-04 detects any discrepancy.
+      exception_branches: BR-04 -> Escalate duplicate rate >20% as un-idempotent re-scan warning in SRT1 (TC-008, TC-009).
+    - step_id: STP-09
+      stage_ref: STG-05
+      operation: 'Determine honest final_status: emit INGESTION_COMPLETE_VERIFIED iff ART-02 marked_complete is True, else
+        propagate exact coverage_label.'
+      required_input: ART-01, ART-02 (marked_complete, coverage_label), ART-04 (permitted).
+      method_or_methodology: MET-05 (Ingestion Receipt Packaging & SRT1 Continuity Method)
+      responsible_capability: TCAP-05 (assemble_ingestion_pipeline_package) + SKL-06
+      expected_output: Honest headline final_status bound to ART-02 coverage truth or upstream STOP-01/02/05 halt.
+      completion_condition: final_status == 'INGESTION_COMPLETE_VERIFIED' strictly implies coverage['marked_complete'] is
+        True.
+      executable_step_logic: 1. If ART-01 not permitted, short-circuit final_status = safety['status'] with stop_code. 2.
+        If ART-04 not permitted, short-circuit final_status = dedup['status'] with stop_code='STOP-02'. 3. Else set final_status
+        = 'INGESTION_COMPLETE_VERIFIED' if coverage['marked_complete'] else coverage['coverage_label'].
+      rationale: Prevents packaging-layer status inflation where a downstream orchestrator accidentally overwrites PARTIAL_COVERAGE_DISCLOSED
+        or FAILED_DAMAGED with a generic success code.
+      invariants:
+      - Zero divergence between ART-02 marked_complete and receipt final_status.
+      - Short-circuited safety and dedup halts preserve exact stop_code and diagnostic payload.
+      allowed_adaptations: Preserves all 7 lawful terminal status outcomes defined in I-12 and C-21.
+      error_recovery: RP-05 downgrades any inflated completion status back to exact ART-02 coverage_label.
+      exception_branches: BR-01 / BR-02 / BR-04 -> Propagate exact halt or partial/damaged status cleanly.
+    - step_id: STP-10
+      stage_ref: STG-05
+      operation: Aggregate provenance_conflations_corrected, attach mandatory human-gate banner, and route DEC-06 cross-organ
+        partner alerts.
+      required_input: STP-09 final_status + ART-01..ART-04.
+      method_or_methodology: MET-05 (Ingestion Receipt Packaging & SRT1 Continuity Method)
+      responsible_capability: TCAP-05 (assemble_ingestion_pipeline_package) + SKL-06
+      expected_output: ART-05 (Assembled Ingestion Receipt) with conflation tally, human_gate, and partner routing tags.
+      completion_condition: ART-05 contains parser_safety, coverage_audit, provenance_conflations_corrected, dedup_audit,
+        and human_gate.
+      executable_step_logic: '1. Sum conflations_fixed = sum(1 for n in normalized_audit if n[''conflation_corrected'']).
+        2. Attach human_gate = ''DRY_RUN_PREVIEW_AND_OWNER_SIGN_OFF_FOR_DESTRUCTIVE_DEDUP''. 3. Evaluate DEC-06 routing: zip-slip/bomb
+        -> ALERT_BIO22_CIPHER_ARCHIVE (+ BIO-29 Aegis); damaged/partial -> ALERT_BIO16_VERA_DAMAGED (+ Human Owner); else
+        ROUTINE_INGEST_RECEIPT.'
+      rationale: Synchronizes Nervous System siblings (Axon, Cipher, Relay) and Immune/Audit stewards (Aegis, Vera, Pulse)
+        via BEGS Volume IX typed envelopes without leaking raw secrets.
+      invariants:
+      - human_gate banner is permanently attached to every non-halted ingestion receipt.
+      - conflations_fixed equals the exact count of records where conflation_corrected is True.
+      allowed_adaptations: Adapts partner routing tags dynamically per DEC-06 based on observed safety and coverage outcomes.
+      error_recovery: RP-05 recomputes conflations_fixed and restores missing human_gate or alert routing fields.
+      exception_branches: ESC-01 (Cipher/Aegis), ESC-02 (Vera/Owner), ESC-03 (Axon RAM bounds).
+    - step_id: STP-11
+      stage_ref: STG-06
+      operation: Execute reflexive pre-release verification suite VER-01..VER-06 across ART-01..ART-05.
+      required_input: ART-01, ART-02, ART-03, ART-04, ART-05.
+      method_or_methodology: MET-05 + K-17 Verification Architecture
+      responsible_capability: TCAP-01..TCAP-05 verification assertions + SKL-01..SKL-06
+      expected_output: Structured per-check PASS/FAIL audit matrix across VER-01..VER-06.
+      completion_condition: All 6 verification checks (VER-01..VER-06) evaluated deterministically with zero skipped checks.
+      executable_step_logic: '1. VER-01: Assert parser safety & read-only consent clearance (zero bad_paths, ratio <=100x,
+        uncompressed <=2GB). 2. VER-02: Assert silent_truncation_count == 0 and marked_complete == False on any damaged/partial
+        export. 3. VER-03: Assert zero REASONING_MODEL_NAMES in source_platform and zero residual MOJIBAKE_MAP sequences.
+        4. VER-04: Assert STOP-02 enforced on unapproved live delete and deterministic SHA-256 precision. 5. VER-05: Assert
+        standalone_mbox & multi-platform provenance recognition and honest final_status parity. 6. VER-06: Assert complete
+        4-field SRT1 REASONING trace ready for commit.'
+      rationale: Provides defense-in-depth self-audit so no subtle regression across safety, coverage, provenance, deduplication,
+        or continuity can escape STG-06.
+      invariants:
+      - All 6 checks VER-01..VER-06 must PASS before INGESTION_COMPLETE_VERIFIED emits.
+      - VER-01 and VER-04 hard security/sovereignty breaches cannot be waived.
+      allowed_adaptations: Lawful halt receipts (STOP-01, STOP-02, STOP-05) verify halt-integrity and 4-field SRT1 trace cleanly.
+      error_recovery: Any FAIL routes immediately to STP-12 bounded repair dispatch.
+      exception_branches: DEC-07 -> PASS_RELEASE, ROLLBACK_REPAIR (BR-05), or ESCALATE_DEFECT (STOP-03 + ESC-04).
+    - step_id: STP-12
+      stage_ref: STG-06
+      operation: Execute bounded rollback repair RP-01..RP-05 on recoverable defects (strictly capped at max 2 loops).
+      required_input: STP-11 VER-01..VER-06 audit matrix + retry_count.
+      method_or_methodology: MET-05 + K-20 Bounded Recovery Logic
+      responsible_capability: TCAP-01..TCAP-05 repair hooks + SKL-06
+      expected_output: ART-06 (Reflexive Verification Audit Log) confirming PASS after repair, or STOP-03 + ESC-04 halt.
+      completion_condition: Either all VER-01..VER-06 PASS (retry_count <= 2) or clean fail-closed halt emitted.
+      executable_step_logic: 1. If all VER-01..VER-06 PASS, emit ART-06 PASS and proceed to STG-07. 2. If VER-01 or STOP-02/STOP-05
+        hard halt failed, execute RP-01/RP-04 immediate halt with 0 retries. 3. If recoverable VER-02..VER-06 defect and retry_count
+        < 2, increment retry_count, dispatch targeted RP-02..RP-05, and re-run STP-11. 4. If retry_count >= 2 and defects
+        remain, halt cleanly at STOP-03 and trigger ESC-04.
+      rationale: Prevents infinite repair loops while enabling deterministic self-correction of isolated formatting, label-downgrade,
+        or trace-assembly defects.
+      invariants:
+      - Bounded retry ceiling is strictly <= 2 iterations.
+      - STOP-01, STOP-02, and STOP-05 hard blocks NEVER auto-retry.
+      allowed_adaptations: Targets only the failing stage (STG-02..STG-05) rather than re-reading raw archive bytes unnecessarily.
+      error_recovery: Terminal persistence after 2 loops halts fail-closed at STOP-03 + ESC-04 with full diagnostic log.
+      exception_branches: BR-05 -> RP-01..RP-05 -> re-verify; exhaustion -> STOP-03 + ESC-04.
+    - step_id: STP-13
+      stage_ref: STG-07
+      operation: Assemble and release 7-section FINAL-ART-01 Verified Ingestion, Coverage & Dry-Run Dedup Receipt.
+      required_input: ART-05 + ART-06 (VER-01..VER-06 PASS).
+      method_or_methodology: MET-05 (Ingestion Receipt Packaging & SRT1 Continuity Method)
+      responsible_capability: TCAP-05 (assemble_ingestion_pipeline_package) + SKL-06
+      expected_output: FINAL-ART-01 (Synapse Verified Ingestion, Coverage & Dry-Run Dedup Receipt).
+      completion_condition: All 7 K-16 required sections populated, honest coverage label preserved, and NOT_CERTIFIED L0
+        governance banner attached.
+      executable_step_logic: 1. Verify ART-06 PASS status. 2. Format FINAL-ART-01 across all 7 canonical sections (headline
+        status & coverage %, Sec 126.7 safety attestation, Sec 132.12 zero-truncation/damaged report, provenance hygiene summary,
+        SHA-256 dry-run dedup preview, destructive dedup owner gate, and SRT1 4-field trace). 3. Publish via BEGS Volume IX
+        typed envelope to Pulse, KnowledgeVault Keepers, and requested consumers.
+      rationale: Delivers a single transparent, machine- and human-auditable artifact proving exactly what entered KnowledgeVault,
+        what was blocked or partial, and what awaits owner cleanup approval.
+      invariants:
+      - FINAL-ART-01 never omits damaged members, missing counts, or the dry_run human gate.
+      - Retains honest NOT_CERTIFIED L0 candidate governance banner until Volume XIV certification passes.
+      allowed_adaptations: Supports both clean verified receipts and lawful STOP-01/STOP-02/STOP-05 halt receipts.
+      error_recovery: RP-05 repairs any incomplete receipt section prior to publication; else STOP-03.
+      exception_branches: DEC-06 partner alert fan-out to Cipher/Aegis (ESC-01), Vera/Owner (ESC-02), or Axon (ESC-03).
+    - step_id: STP-14
+      stage_ref: STG-07
+      operation: Commit coverage fidelity, conflations fixed, duplicate rate %, and complete 4-field SRT1 REASONING trace
+        (HEU-05).
+      required_input: FINAL-ART-01 + ART-01..ART-06.
+      method_or_methodology: MET-05 (Ingestion Receipt Packaging & SRT1 Continuity Method)
+      responsible_capability: TCAP-05 (assemble_ingestion_pipeline_package) + SKL-06
+      expected_output: Workspace-scoped SRT1 pipeline-lineage checkpoint with all 4 mandatory REASONING fields.
+      completion_condition: thought_process, decision_rationale, rejected_alternatives, and continuity_anchors all non-empty
+        and workspace-scoped.
+      executable_step_logic: 1. Populate thought_process summarizing Sec 126.7 clearance (or stop_code), coverage label &
+        %, conflations_fixed, and exact_duplicate_rate_pct. 2. Populate decision_rationale citing bit-for-bit provenance,
+        Sec 132.12 zero truncation, and STOP-02 dry-run gating. 3. Populate rejected_alternatives (e.g., marking partial/damaged
+        exports complete, conflating Gemini 4 Neon as source platform, blindly deleting duplicates). 4. Populate continuity_anchors
+        ([workspace:<id>, file:<name> or stop:<code>, coverage:<label>, agent:BIO-23_SYNAPSE]) and verify via VER-06.
+      rationale: Closes BEGS Phase-5 regenerative continuity so future sessions, Pulse, and BIO-16 Vera can trace every data-flow
+        decision and rejected shortcut without institutional amnesia.
+      invariants:
+      - All 4 SRT1 fields are non-empty on 100% of completed AND halted runs.
+      - Zero runtime self-modification of BIO-23 rules occurs during SRT1 checkpointing.
+      allowed_adaptations: In local harness mode emits structured SRT1 JSON trace object cleanly; live DB persistence wires
+        on runtime deployment.
+      error_recovery: RP-05 populates any missing trace field and re-runs VER-06 before final return.
+      exception_branches: STOP-03 + ESC-04 if trace integrity fails after 2 bounded repair loops (TC-010).
+  K-09:
+    section_number: 9
+    section_id: K-09
+    part: PART_II_METHODOLOGICAL_OPERATIONAL_KNOWHOW
+    canonical_title: Methodology Orchestration
+    original_requirement_groups:
+    - MKH-09
+    orchestration_overview: Synapse orchestrates five four-organ methodologies (MET-01..MET-05) governing Sec 126.7 parser
+      safety & folder consent, Sec 132.12 zero-silent-truncation auditing, Source-vs-Model normalization, dry-run SHA-256
+      deduplication, and SRT1 lineage.
+    methodologies:
+    - method_id: MET-01
+      name: Vol XIII Sec 126.7 Parser Safety & Read-Only Folder Consent Method
+      role: Enforces pre-extraction tenant workspace isolation (STOP-01), local folder read-only owner consent (STOP-05),
+        zip-slip path traversal rejection, and <=100x / <=2 GB zip-bomb bounds before reading bytes.
+      when_used: STG-01 (STP-01, STP-02) on every archive, mailbox, folder, or API webhook intake.
+      why_used: Protects host OS filesystems from path-traversal writes, guards BIO-21 Axon container memory against decompression
+        bombs, and protects user local filesystem sovereignty.
+      input:
+      - IN-01 (archive_security_envelope)
+      output: ART-01 (Sec 126.7 Parser Safety & Consent Clearance) or immediate STOP-01/STOP-05 halt
+      relationship_to_other_methods: Unconditionally gates MET-02..MET-05; zero coverage auditing, normalization, or deduplication
+        can execute until MET-01 returns PARSER_SAFETY_AND_CONSENT_CLEARED.
+      source_state: SOURCE_SUPPORTED_AND_MODEL_CONSTRUCTED
+      theoretical_justification: Directly operationalizes BEGS Volume XIII Sec 126.7 parser containment, BEGS Volume V read-only
+        owner consent boundaries, and synaptic blood-brain-barrier selectivity.
+      ontology:
+        assumptions:
+        - Every external archive container is untrusted until its central-directory paths and expansion bounds are proved
+          safe.
+        - Every local_folder scan is unauthorized unless owner_read_only_consent_verified == True.
+        - Every ingestion job belongs strictly to a single isolated workspace_id.
+        entities:
+        - ArchiveSecurityEnvelope
+        - WorkspaceBoundaryToken
+        - BadMemberPath
+        - ExpansionRatioBound
+        - ReadOnlyFolderConsent
+        relationships:
+        - BlankWorkspace -> STOP-01 (BLOCKED_MISSING_WORKSPACE)
+        - LocalFolder & !ReadOnlyConsent -> STOP-05 (BLOCKED_UNCONSENTED_FOLDER_SCAN)
+        - TraversalPath | Ratio>100x | Uncompressed>2GB -> STOP-05 (BLOCKED_ZIP_BOMB_OR_PATH_TRAVERSAL_SEC_126_7) + ESC-01
+        limits:
+        - Operates on declared archive headers and consent metadata; complements rather than replaces OS container sandboxing
+          and antivirus scanning owned by BIO-22 Cipher & BIO-29 Aegis.
+      epistemology:
+        knowledge_claims:
+        - Deterministic attestation that archive member paths are strictly relative-safe, expansion stays <=100x and <=2 GB,
+          and local folder consent is verified.
+        evidence_rules:
+        - Zero member_paths containing '..', leading '/', leading '\\', or Windows drive letters (p[1]==':').
+        - expansion_ratio = uncompressed_bytes / compressed_bytes <= 100.0 (safe 1.0 when compressed_bytes == 0) and uncompressed_bytes
+          <= 2_000_000_000.
+        - owner_read_only_consent_verified == True whenever source_kind.lower() == 'local_folder'.
+        uncertainty_rules:
+        - Missing workspace_id halts fail-closed at STOP-01; missing or ambiguous local consent halts fail-closed at STOP-05.
+        disconfirmation:
+        - Falsified if '../../etc/cron.d/pwn', a 500x zip bomb (10 KB -> 5 MB), or an unconsented local_folder ever clears
+          with permitted=True (TC-001, TC-002).
+      procedure:
+        triggers:
+        - Any incoming ZIP export, Google Takeout archive, standalone .mbox, local folder sync, or webhook batch at STG-01.
+        inputs:
+        - IN-01 (archive_security_envelope)
+        steps:
+        - 1. Verify non-empty workspace_id (else STOP-01).
+        - 2. Check local_folder read-only owner consent flag (else STOP-05).
+        - 3. Scan all member_paths for traversal/absolute/drive-letter tokens and verify expansion_ratio <= 100.0 and uncompressed_bytes
+          <= 2 GB (else STOP-05).
+        - 4. Emit ART-01 clearance with exact expansion_ratio.
+        decisions:
+        - DEC-01
+        outputs:
+        - ART-01
+        exceptions:
+        - Any Sec 126.7 breach or missing consent halts immediately at STOP-05 with zero retries and dispatches ESC-01 to
+          BIO-22 Cipher & BIO-29 Aegis.
+      reflexivity:
+        feedback:
+        - VER-01 (CHK-01) independently audits parser safety clearance and consent verification prior to receipt emission.
+        failure_signals:
+        - Any traversal path, >100x expansion bomb, or unconsented local directory passing STG-01.
+        correction_rules:
+        - RP-01 halts ingestion immediately at STOP-01/STOP-05 (0 retries) and escalates ESC-01 to Cipher (BIO-22) & Aegis
+          (BIO-29).
+        controlled_updates:
+        - Tune streaming byte ceilings for verified 75M-word archives offline with BIO-21 Axon and Founder review logged in
+          C-26.
+      selection:
+        use_when:
+        - 100% of Synapse archive, mailbox, local-folder, and webhook ingestion runs.
+        avoid_when:
+        - Never skip — parser containment and read-only consent are unconditional BEGS Vol XIII Sec 126.7 prerequisites.
+        alternative_methods:
+        - Manual offline archive central-directory listing inspection (`unzip -l` / manifest review) before ingestion.
+        transfer_limits: Transfers universally across ZIP, TAR, Google Takeout, .mbox, PDF bundles, and local folder connectors;
+          deep binary malware scanning delegates to BIO-22 Cipher.
+      compatibility_and_conflicts:
+        compatible_with:
+        - MET-02 (Zero-Silent-Truncation Coverage Audit)
+        - MET-03 (Source-Platform vs. Model & Mojibake Normalization)
+        - MET-04 (Dry-Run SHA-256 Deduplication)
+        - MET-05 (Receipt Packaging & SRT1 Continuity)
+        - BIO-22 Cipher & BIO-29 Aegis archive-containment feeds
+        - BIO-21 Axon container memory-cap telemetry
+        conflicts_with:
+        - Unchecked extract-all archive unpackers (extracting before inspecting member paths or decompression ratios)
+        - Silent background local-disk crawlers lacking explicit owner_read_only_consent_verified
+        - Cross-tenant shared staging pools lacking workspace_id isolation
+      adaptation_and_limitations: Adapts cleanly across zip_export, local_folder, standalone_mbox, and api_webhook envelopes
+        while guarding compressed_bytes == 0 against division errors. Does not inspect encrypted inner payloads or replace
+        OS-level read-only filesystem mounts; verified >2 GB scale archives require explicit ESC-03 streaming coordination
+        with BIO-21 Axon rather than disabling Sec 126.7 bounds.
+      verification_requirements: TC-001, TC-002 (VER-01 / CHK-01)
+    - method_id: MET-02
+      name: Vol XIV Sec 132.12 Zero-Silent-Truncation Coverage Audit Method
+      role: Computes exact expected-vs-parsed coverage fidelity, rejects damaged or truncated-EOF archive members explicitly,
+        and guarantees zero silent truncations across every export and clipper sweep.
+      when_used: STG-02 (STP-03, STP-04) immediately following ART-01 parser safety clearance.
+      why_used: Eliminates silent loss of multi-year user conversations and prevents downstream organs from treating damaged
+        Google Takeout ZIPs or partial browser clips as complete history.
+      input:
+      - ART-01
+      - IN-02 (export_coverage_metrics)
+      output: ART-02 (Sec 132.12 Honest Coverage Fidelity Audit)
+      relationship_to_other_methods: Consumes ART-01 safety clearance and governs the authoritative marked_complete boolean
+        propagated through MET-03, MET-04, and MET-05 into FINAL-ART-01.
+      source_state: SOURCE_SUPPORTED_AND_MODEL_CONSTRUCTED
+      theoretical_justification: 'Directly implements BEGS Volume XIV Sec 132.12 (never mark truncated/damaged exports complete)
+        and Original Principles #18 (Zero Silent Loss) and #24 (Exact Coverage Counts).'
+      ontology:
+        assumptions:
+        - Even 1 damaged member (e.g., truncated JSON EOF) or 1 missing expected record invalidates complete status.
+        - Honest disclosure of partial coverage is strictly superior to optimistic green completion badges.
+        entities:
+        - ExportCoverageMetrics
+        - DamagedMembersList
+        - CoveragePercentage
+        - MissingRecordsCount
+        - SilentTruncationCounter
+        relationships:
+        - DamagedMembers | SilentTruncationAttempt -> FAILED_DAMAGED_OR_TRUNCATED_EXPORT_NOT_COMPLETE (marked_complete=False)
+        - TruncatedFlag | Parsed<Expected -> PARTIAL_COVERAGE_DISCLOSED (marked_complete=False, missing_records=expected-parsed)
+        - Undamaged & !Truncated & Parsed>=Expected -> COMPLETE_COVERAGE_VERIFIED (marked_complete=True, coverage_pct=100.0)
+        limits:
+        - Cannot reconstruct physically missing or corrupted bytes from an already-truncated upstream download; depends on
+          accurate expected_records tallies.
+      epistemology:
+        knowledge_claims:
+        - Exact coverage_pct, authoritative marked_complete boolean, verbatim damaged_members list, exact missing_records
+          count, and silent_truncation_count == 0.
+        evidence_rules:
+        - marked_complete == True iff damaged_members == [] AND silent_truncation_attempted == False AND truncated_flag ==
+          False AND parsed_records >= expected_records.
+        uncertainty_rules:
+        - expected_records == 0 safely avoids division by zero; unknown expected counts on truncated sweeps never fabricate
+          100% completion.
+        disconfirmation:
+        - Falsified if damaged Google Takeout JSON (82/100 with truncated EOF) or 33/120 partial browser clip ever returns
+          marked_complete=True (TC-003, TC-004).
+      procedure:
+        triggers:
+        - ART-01 safety clearance + streaming parser completion metrics from IN-02.
+        inputs:
+        - ART-01
+        - IN-02 (export_coverage_metrics)
+        steps:
+        - 1. Compute coverage_pct safely guarding expected_records == 0.
+        - 2. Check damaged_members and silent_truncation_attempted; if present, emit FAILED_DAMAGED_OR_TRUNCATED_EXPORT_NOT_COMPLETE
+          (marked_complete=False).
+        - 3. Check truncated_flag or parsed_records < expected_records; if true, compute missing_records and emit PARTIAL_COVERAGE_DISCLOSED
+          (marked_complete=False).
+        - 4. Otherwise emit COMPLETE_COVERAGE_VERIFIED (marked_complete=True, coverage_pct=100.0) into ART-02.
+        decisions:
+        - DEC-02
+        outputs:
+        - ART-02
+        exceptions:
+        - Any damaged member or partial capture triggers BR-02 disclosure and ESC-02 notice to Human Owner & BIO-16 Vera.
+      reflexivity:
+        feedback:
+        - VER-02 (CHK-02) re-verifies silent_truncation_count == 0 and marked_complete consistency before receipt release.
+        failure_signals:
+        - Any damaged archive or parsed < expected run showing marked_complete=True or INGESTION_COMPLETE_VERIFIED.
+        correction_rules:
+        - RP-02 immediately downgrades inflated completion labels to FAILED_DAMAGED_OR_TRUNCATED_EXPORT_NOT_COMPLETE or PARTIAL_COVERAGE_DISCLOSED.
+        controlled_updates:
+        - Add format-specific expected-record manifest readers (ChatGPT, Claude, Google Takeout, .mbox, 500-page PDF) offline
+          in C-26.
+      selection:
+        use_when:
+        - 100% of Synapse archive, PDF, standalone .mbox, and clipper ingestion jobs.
+        avoid_when:
+        - Never skip — zero-silent-truncation auditing is mandatory under BEGS Vol XIV Sec 132.12.
+        alternative_methods:
+        - Manual record-count reconciliation against raw source platform export manifests.
+        transfer_limits: Applies universally across JSON, ZIP, MBOX, PDF, DOCX, Markdown, and SaaS API batches; requires upstream
+          re-export when bytes are physically truncated at the source.
+      compatibility_and_conflicts:
+        compatible_with:
+        - MET-01 (Parser Safety & Consent)
+        - MET-03 (Provenance & Mojibake Normalization)
+        - MET-04 (Dry-Run SHA-256 Deduplication)
+        - MET-05 (Receipt Packaging & SRT1 Continuity)
+        - BIO-16 Vera completeness and provenance audits
+        conflicts_with:
+        - Best-effort silent-truncation ETL loaders that drop corrupt JSON/MIME items and emit green Synced badges
+        - Fixed token/byte-window truncators that silently clip long threads without setting truncated_flag
+      adaptation_and_limitations: Allows syntactically clean partial sweeps (PARTIAL_COVERAGE_DISCLOSED) to proceed through
+        provenance normalization and dry-run deduplication while permanently carrying their marked_complete=False flag so
+        users retain access to captured turns without false completeness illusions. Cannot heal missing bytes inside an already-truncated
+        download; instructs targeted upstream re-export instead.
+      verification_requirements: TC-003, TC-004 (VER-02 / CHK-02)
+    - method_id: MET-03
+      name: Source-Platform vs. Reasoning-Model & Mojibake Normalization Method
+      role: Enforces strict orthogonal separation between Source Platform and Reasoning Model metadata across all multi-platform
+        records while cleaning double-encoded UTF-8 mojibake deterministically.
+      when_used: STG-03 (STP-05, STP-06) on every NormalizedRecord batch prior to SHA-256 deduplication.
+      why_used: Prevents AI model names (e.g., Gemini 4 Neon) from polluting platform attribution dashboards, preserves standalone
+        .mbox recognition, and ensures identical UTF-8 text hashes identically.
+      input:
+      - ART-02
+      - IN-03 (normalized_record_batch)
+      output: ART-03 (Normalized Provenance & UTF-8 Audit)
+      relationship_to_other_methods: Executes strictly before MET-04 so SHA-256 keys hash clean platform tags and mojibake-free
+        UTF-8 text; supplies provenance_conflations_corrected counts to MET-05.
+      source_state: SOURCE_SUPPORTED_AND_MODEL_CONSTRUCTED
+      theoretical_justification: 'Operationalizes Original Principles #19 (Bit-for-Bit Source Provenance) and #24 (Clean Platform
+        Labels) alongside BEGS multi-platform KnowledgeVault attribution architecture.'
+      ontology:
+        assumptions:
+        - Reasoning model identifiers (Gemini 4 Neon, GPT-5, GPT-4o, Claude Opus, Claude Sonnet, o3, DeepSeek-R1) are strictly
+          disjoint from host Source Platforms (antigravity, chatgpt, claude, codex, standalone_mbox, google_takeout).
+        - Double-encoded Latin-1/UTF-8 mojibake sequences distort punctuation and break exact text matching.
+        entities:
+        - SourcePlatform
+        - ReasoningModel
+        - ConflationCorrectionFlag
+        - PlatformRecognizedFlag
+        - MojibakeReplacementCount
+        relationships:
+        - SourceInModelLexicon -> MoveToReasoningModel & RestoreInferredHostPlatform (conflation_corrected=True)
+        - DoubleEncodedUTF8 -> CanonicalUnicode (mojibake_replacements incremented)
+        limits:
+        - Lexicon-based model detection requires offline expansion in C-26 when novel foundation model families launch.
+      epistemology:
+        knowledge_claims:
+        - Pure orthogonal source_platform and reasoning_model metadata, verified platform_recognized status, and mojibake-sanitized
+          UTF-8 text.
+        evidence_rules:
+        - Zero members of REASONING_MODEL_NAMES remain in normalized source_platform.
+        - Every MOJIBAKE_MAP artifact replaced with exact mojibake_replacements count.
+        uncertainty_rules:
+        - Unknown custom platforms not in VALID_SOURCE_PLATFORMS and not in REASONING_MODEL_NAMES are retained transparently
+          with platform_recognized=False rather than guessed.
+        disconfirmation:
+        - Falsified if source_platform remains 'Gemini 4 Neon', if standalone_mbox fails recognition, or if mojibake em-dash
+          survives uncleaned (TC-005, TC-006).
+      procedure:
+        triggers:
+        - Parsed NormalizedRecord batch cleared by STG-02.
+        inputs:
+        - ART-02
+        - IN-03 (normalized_record_batch)
+        steps:
+        - 1. Strip and lowercase raw_source_platform and test against REASONING_MODEL_NAMES.
+        - 2. When conflated, preserve model string in reasoning_model, restore inferred_host_platform, and set conflation_corrected=True.
+        - 3. Check platform_recognized against VALID_SOURCE_PLATFORMS (including standalone_mbox).
+        - 4. Apply deterministic MOJIBAKE_MAP replacements and emit ART-03.
+        decisions:
+        - DEC-03
+        outputs:
+        - ART-03
+        exceptions:
+        - Model-in-platform conflation branches via BR-03 to SOURCE_PLATFORM_MODEL_CONFLATION_CORRECTED and logs correction
+          counts.
+      reflexivity:
+        feedback:
+        - VER-03 (CHK-03) and VER-05 (CHK-05) audit platform/model separation, mojibake cleaning, and standalone_mbox recognition.
+        failure_signals:
+        - Model name remaining in source_platform, residual mojibake punctuation, or unrecognized standalone_mbox.
+        correction_rules:
+        - RP-03 re-runs provenance separation and mojibake cleaning over any flagged record before STG-04.
+        controlled_updates:
+        - Expand REASONING_MODEL_NAMES, VALID_SOURCE_PLATFORMS, and MOJIBAKE_MAP offline in C-26 with regression tests.
+      selection:
+        use_when:
+        - 100% of multi-platform records entering Synapse prior to hashing or KnowledgeVault storage.
+        avoid_when:
+        - Never skip — raw unnormalized records fracture platform analytics and SHA-256 deduplication.
+        alternative_methods:
+        - Manual schema-mapping review and iconv/ftfy offline encoding repair scripts.
+        transfer_limits: Transfers cleanly across all text-bearing AI exports, email mailboxes, PDFs, and Markdown folders;
+          non-UTF-8 binary attachments are passed by hash rather than text substitution.
+      compatibility_and_conflicts:
+        compatible_with:
+        - MET-01 (Parser Safety & Consent)
+        - MET-02 (Zero-Silent-Truncation Audit)
+        - MET-04 (Dry-Run SHA-256 Deduplication)
+        - MET-05 (Receipt Packaging & SRT1 Continuity)
+        - BIO-24 Relay clean context payload routing
+        conflicts_with:
+        - Model-conflating source taggers that store 'Gemini 4 Neon' or 'GPT-5' in the source_platform column
+        - Lossy ASCII-stripping cleaners that destroy legitimate multilingual Unicode characters
+      adaptation_and_limitations: Accepts configurable inferred_host_platform (defaulting to 'antigravity') when repairing
+        conflated clipper metadata and safely handles empty/None strings without crashing. Intentionally preserves unrecognized
+        bespoke platform labels with platform_recognized=False instead of fabricating host attribution; new model names require
+        offline lexicon registration in C-26.
+      verification_requirements: TC-005, TC-006 (VER-03 / CHK-03, VER-05 / CHK-05)
+    - method_id: MET-04
+      name: Dry-Run-Gated Deterministic SHA-256 Deduplication & Superseding Method
+      role: Identifies exact SHA-256 duplicate clones and shorter partial browser clips superseded by complete captures while
+        locking all live deletions behind STOP-02 dry_run=true preview + explicit owner approval.
+      when_used: STG-04 (STP-07, STP-08) across all archive consolidations, re-scans, and cleanup previews.
+      why_used: Eliminates 2x-3x duplicate bloat and obsolete partial clips cleanly while guaranteeing zero accidental or
+        unauthorized deletion of sovereign user archive records.
+      input:
+      - ART-03
+      - IN-03 (normalized_record_batch)
+      - IN-04 (dedup_execution_flags)
+      output: ART-04 (Dry-Run SHA-256 Dedup Preview Plan or Owner-Approved Live Dedup Record) or STOP-02 halt
+      relationship_to_other_methods: Depends on MET-03 canonical platform tags and clean UTF-8 text for hash stability; supplies
+        dedup_audit and exact_duplicate_rate_pct to MET-05.
+      source_state: SOURCE_SUPPORTED_AND_MODEL_CONSTRUCTED
+      theoretical_justification: Combines cryptographic SHA-256 collision-resistant identity matching, completeness-ordered
+        thread superseding, and BEGS Volume V L2 human-gated destructive-action sovereignty.
+      ontology:
+        assumptions:
+        - Identical SHA-256(source_platform.lower() | content.strip()) digests denote true exact re-import clones.
+        - Within a conversation_key, a longer non-partial capture strictly supersedes an earlier is_partial_clip=True fragment.
+        - Live deletion without both dry_run_preview_completed==True and human_owner_approved==True is unconditionally forbidden.
+        entities:
+        - SHA256ContentDigest
+        - ExactDuplicateIDs
+        - SupersededPartialClipIDs
+        - ExactDuplicateRatePct
+        - DryRunOwnerApprovalGate
+        relationships:
+        - LiveDelete & !(DryRunPreview & OwnerApproved) -> STOP-02 (BLOCKED_LIVE_DEDUP_DELETE_WITHOUT_DRY_RUN_AND_APPROVAL)
+        - DuplicateSHA256 -> exact_duplicate_ids
+        - CompleteCapture > PartialClip (same conversation_key) -> superseded_partial_clip_ids
+        limits:
+        - Intentionally preserves near-duplicate manual edits with distinct SHA-256 hashes; does not perform destructive fuzzy
+          clustering.
+      epistemology:
+        knowledge_claims:
+        - Exact total_records_scanned, exact_duplicate_ids, superseded_partial_clip_ids, exact_duplicate_rate_pct, and dry_run_only
+          lock state.
+        evidence_rules:
+        - Zero live deletions permitted unless dry_run_preview_completed == True AND human_owner_approved == True.
+        - Complete captures strictly outrank partial clips via deterministic sort key (not is_partial_clip, len(content)).
+        uncertainty_rules:
+        - Default execution is strictly dry_run_only=True; empty batches safely report exact_duplicate_rate_pct = 0.0.
+        disconfirmation:
+        - Falsified if apply_live_delete=True clears without both preview & approval (TC-007), if exact clones or superseded
+          partial clips are misidentified (TC-008), or if properly approved live delete fails (TC-009).
+      procedure:
+        triggers:
+        - ART-03 normalized records + IN-04 dedup_execution_flags.
+        inputs:
+        - ART-03
+        - IN-03 (normalized_record_batch)
+        - IN-04 (dedup_execution_flags)
+        steps:
+        - 1. Enforce STOP-02 lock whenever apply_live_delete is True without BOTH dry_run_preview_completed and human_owner_approved.
+        - 2. Hash each record with SHA-256(platform.lower() | content.strip()) separating unique records from exact_duplicate_ids.
+        - 3. Group unique records by conversation_key, rank by (not is_partial_clip, len(content)) descending, and collect
+          superseded_partial_clip_ids.
+        - 4. Compute exact_duplicate_rate_pct and emit ART-04.
+        decisions:
+        - DEC-04
+        outputs:
+        - ART-04
+        exceptions:
+        - Unapproved live delete halts fail-closed at STOP-02 (BR-04) with 0 retries and records the blocked attempt in SRT1.
+      reflexivity:
+        feedback:
+        - VER-04 (CHK-04) verifies both STOP-02 enforcement and SHA-256 / partial-superseding determinism.
+        failure_signals:
+        - Unapproved live delete returning permitted=True, missed exact clone, or partial clip superseding complete capture.
+        correction_rules:
+        - RP-04 restores hard STOP-02 lock and re-runs deterministic dry-run preview generation.
+        controlled_updates:
+        - Any future read-only near-duplicate advisory signal must remain strictly separate from SHA-256 live deletion and
+          logged offline in C-26.
+      selection:
+        use_when:
+        - Every multi-archive consolidation, repeated folder/Takeout sync, or clipper-to-export cleanup.
+        avoid_when:
+        - Never bypass STOP-02 dry-run preview + owner approval on live deletions.
+        alternative_methods:
+        - Manual SHA-256 checksum table comparison and human side-by-side thread diffing.
+        transfer_limits: Transfers universally across all text/conversation archives; binary attachment deduplication hashes
+          raw byte digests rather than stripped UTF-8 text.
+      compatibility_and_conflicts:
+        compatible_with:
+        - MET-01 (Parser Safety & Consent)
+        - MET-02 (Zero-Silent-Truncation Audit)
+        - MET-03 (Provenance & Mojibake Normalization)
+        - MET-05 (Receipt Packaging & SRT1 Continuity)
+        - KnowledgeVault Keepers storage-hygiene workflows
+        conflicts_with:
+        - Blind auto-delete deduplication daemons purging user records without dry-run preview & human approval
+        - Fuzzy semantic auto-mergers that collapse legitimately edited revisions destructively
+        - Naive latest-timestamp-wins overwriters that let newer partial clips replace older complete exports
+      adaptation_and_limitations: Operates safely in dry_run_only=True mode by default so operators and Pulse can preview
+        exact duplicate and partial-clip cleanup impact repeatedly with zero side effects. Intentionally leaves edited non-partial
+        thread revisions distinct to prevent false-positive merging; requires explicit human owner sign-off turnaround before
+        live storage reclamation executes.
+      verification_requirements: TC-007, TC-008, TC-009 (VER-04 / CHK-04)
+    - method_id: MET-05
+      name: Ingestion Receipt Packaging & SRT1 Continuity Method
+      role: Assembles the 7-section FINAL-ART-01 Verified Ingestion, Coverage & Dry-Run Dedup Receipt, executes VER-01..VER-06
+        reflexive verification with bounded repair, and commits the 4-field SRT1 REASONING trace.
+      when_used: STG-05..STG-07 (STP-09..STP-14) closing every completed or lawfully halted Synapse pipeline run.
+      why_used: Preserves unbroken cross-organ auditability of exact coverage fidelity, provenance repairs, dedup previews,
+        and safety halts in SRT1 institutional memory.
+      input:
+      - ART-01
+      - ART-02
+      - ART-03
+      - ART-04
+      output: ART-05, ART-06, FINAL-ART-01, and 4-field SRT1 Pipeline-Lineage Checkpoint
+      relationship_to_other_methods: Integrates outputs of MET-01..MET-04, verifies all six VER-01..VER-06 invariants, and
+        closes BEGS Phase-5 regenerative feedback with Pulse, Axon, Cipher, Relay, Vera, and SRT1.
+      source_state: SOURCE_SUPPORTED_AND_MODEL_CONSTRUCTED
+      theoretical_justification: Operationalizes BEGS Phase-5 SRT1 continuity, Volume IX typed cross-organ signaling, and
+        fail-closed pre-release verification doctrine.
+      ontology:
+        assumptions:
+        - Every pipeline run — complete, partial, damaged, or halted at STOP-01/02/05 — requires an auditable receipt and
+          complete 4-field SRT1 trace.
+        - Packaging must never upgrade a non-complete coverage_label into INGESTION_COMPLETE_VERIFIED.
+        entities:
+        - FinalIngestionStatus
+        - ProvenanceConflationsCount
+        - HumanGateAttestation
+        - VerificationAuditLog
+        - SRT1FourFieldTrace
+        relationships:
+        - MarkedComplete==True & VER-01..06 PASS -> INGESTION_COMPLETE_VERIFIED + FINAL-ART-01 + SRT1
+        - MarkedComplete==False -> Honest Partial/Damaged Label + FINAL-ART-01 + ESC-02 + SRT1
+        - SafetyOrDedupHalt -> Exact STOP-01/02/05 Halt Receipt + SRT1
+        limits:
+        - Local harness emits structured SRT1 JSON trace payloads cleanly; persistent multi-workspace SRT1 DB writes await
+          runtime connector deployment.
+      epistemology:
+        knowledge_claims:
+        - End-to-end verified ingestion receipt faithfully uniting parser safety, coverage honesty, provenance hygiene, dry-run
+          dedup state, and 4-field SRT1 lineage.
+        evidence_rules:
+        - All 4 SRT1 fields (thought_process, decision_rationale, rejected_alternatives, continuity_anchors) non-empty.
+        - All 6 VER-01..VER-06 checks PASS before releasing INGESTION_COMPLETE_VERIFIED.
+        uncertainty_rules:
+        - Partial or damaged exports propagate their exact coverage_label verbatim; recoverable formatting defects retry at
+          most twice before STOP-03.
+        disconfirmation:
+        - Falsified if FINAL-ART-01 conceals a partial/damaged export, drops the dry-run human gate, or omits any of the 4
+          SRT1 trace fields (TC-010).
+      procedure:
+        triggers:
+        - Completion of STG-04 (ART-01..ART-04) or lawful STOP-01/02/05 short-circuit halt.
+        inputs:
+        - ART-01
+        - ART-02
+        - ART-03
+        - ART-04
+        steps:
+        - 1. Determine honest final_status strictly from ART-02 marked_complete or upstream stop_code.
+        - 2. Aggregate provenance_conflations_corrected, attach DRY_RUN_PREVIEW_AND_OWNER_SIGN_OFF_FOR_DESTRUCTIVE_DEDUP human
+          gate, and compute DEC-06 partner routing.
+        - 3. Run VER-01..VER-06 and bounded repair RP-01..RP-05 (max 2 loops) emitting ART-06.
+        - 4. Release 7-section FINAL-ART-01 and commit 4-field SRT1 REASONING trace.
+        decisions:
+        - DEC-05
+        - DEC-06
+        - DEC-07
+        outputs:
+        - ART-05
+        - ART-06
+        - FINAL-ART-01
+        - SRT1 Pipeline Checkpoint
+        exceptions:
+        - Unrecoverable VER defect after 2 repair loops halts fail-closed at STOP-03 + ESC-04.
+      reflexivity:
+        feedback:
+        - VER-05 & VER-06 verify multi-format provenance parity, receipt completeness, and 4-field SRT1 trace integrity.
+        failure_signals:
+        - Blank SRT1 field, missing human_gate banner, or final_status contradicting ART-02 marked_complete.
+        correction_rules:
+        - RP-05 repairs receipt fields and completes all 4 SRT1 REASONING entries within the 2-loop bound.
+        controlled_updates:
+        - Zero runtime self-modification; receipt schema refinements require offline Founder-approved regression testing in
+          C-26.
+      selection:
+        use_when:
+        - 100% of Synapse ingestion runs and safety/dedup halt events.
+        avoid_when:
+        - Never skip — untraced imports break KnowledgeVault and BIO-16 Vera audit chains.
+        alternative_methods:
+        - Manual ingestion log ledger with hand-verified coverage tallies.
+        transfer_limits: Applies identically across all archive formats and all 11 downstream Bionetiks organ systems; live
+          multi-tenant DB persistence activates once runtime SRT1 storage connectors are deployed.
+      compatibility_and_conflicts:
+        compatible_with:
+        - MET-01..MET-04 upstream stages
+        - PULSE-REF Pulse executive orchestration dashboards
+        - BIO-16 Vera audit verification trails
+        - BIO-21 Axon, BIO-22 Cipher, BIO-24 Relay, and all 11 Organ Systems via BEGS Vol IX envelopes
+        conflicts_with:
+        - Fire-and-forget silent ETL pipelines that discard ingestion metrics after writing rows
+        - Self-modifying runtime scripts that rewrite parser thresholds without offline C-26 review
+      adaptation_and_limitations: Handles both full verified ingestion receipts and short-circuited STOP-01/STOP-02/STOP-05
+        security or sovereignty halts cleanly with uniform 4-field SRT1 continuity anchors. Does not perform autonomous live
+        database deletion or alter BIO-23 rules at runtime; live SRT1 database writes and 75M-word scale telemetry hooks await
+        runtime deployment.
+      verification_requirements: TC-010, AUD-001..AUD-006 (VER-05 / CHK-05, VER-06 / CHK-06)
+  K-10:
+    section_number: 10
+    section_id: K-10
+    part: PART_II_METHODOLOGICAL_OPERATIONAL_KNOWHOW
+    canonical_title: Decision Logic
+    original_requirement_groups:
+    - MKH-10
+    decisions:
+    - decision_id: DEC-01
+      decision_question: Does IN-01 (archive_security_envelope) satisfy workspace isolation, local-folder read-only owner
+        consent, and Vol XIII Sec 126.7 zip-slip/zip-bomb safety bounds?
+      evidence_required:
+      - IN-01 (workspace_id, source_kind, member_paths, compressed_bytes, uncompressed_bytes, owner_read_only_consent_verified)
+      decision_options:
+      - PARSER_SAFETY_AND_CONSENT_CLEARED
+      - BLOCKED_MISSING_WORKSPACE
+      - BLOCKED_UNCONSENTED_FOLDER_SCAN
+      - BLOCKED_ZIP_BOMB_OR_PATH_TRAVERSAL_SEC_126_7
+      branch_conditions: IF blank workspace_id -> STOP-01 (BLOCKED_MISSING_WORKSPACE); ELSE IF source_kind=='local_folder'
+        AND NOT owner_read_only_consent_verified -> STOP-05 (BLOCKED_UNCONSENTED_FOLDER_SCAN); ELSE IF bad_paths OR ratio>100.0
+        OR uncompressed_bytes>2GB -> STOP-05 (BLOCKED_ZIP_BOMB_OR_PATH_TRAVERSAL_SEC_126_7); ELSE -> PARSER_SAFETY_AND_CONSENT_CLEARED.
+      consequence: Enforces impenetrable pre-extraction host security, container RAM safety, and user local privacy.
+      escalation_condition: Any STOP-05 traversal or zip-bomb halt escalates immediately via ESC-01 to BIO-22 Cipher & BIO-29
+        Aegis.
+      decision_theory_and_rationale: 'DP-P1 (BEGS Vol XIII Sec 126.7) & DP-P6: fail-closed container and consent screening
+        must strictly preempt archive extraction to prevent irreversible OS or privacy compromise.'
+      reversal_conditions: Supply of a valid isolated workspace_id, explicit owner read-only folder authorization, or a clean
+        re-packaged archive within safe path and <=100x / <=2 GB expansion bounds.
+    - decision_id: DEC-02
+      decision_question: Is export coverage 100% undamaged and untruncated per BEGS Vol XIV Sec 132.12, or must damaged members
+        / partial missing counts be disclosed explicitly?
+      evidence_required:
+      - ART-01
+      - IN-02 (filename, expected_records, parsed_records, damaged_members, truncated_flag, silent_truncation_attempted)
+      decision_options:
+      - COMPLETE_COVERAGE_VERIFIED
+      - PARTIAL_COVERAGE_DISCLOSED
+      - FAILED_DAMAGED_OR_TRUNCATED_EXPORT_NOT_COMPLETE
+      branch_conditions: IF damaged_members non-empty OR silent_truncation_attempted -> FAILED_DAMAGED_OR_TRUNCATED_EXPORT_NOT_COMPLETE
+        (marked_complete=False); ELSE IF truncated_flag OR parsed_records < expected_records -> PARTIAL_COVERAGE_DISCLOSED
+        (marked_complete=False, missing_records=expected-parsed); ELSE -> COMPLETE_COVERAGE_VERIFIED (marked_complete=True,
+        coverage_pct=100.0).
+      consequence: Guarantees silent_truncation_count == 0 and eliminates false completion confidence across all 11 organs.
+      escalation_condition: Any damaged or partial export triggers ESC-02 transparent notice to Human Owner & BIO-16 Vera.
+      decision_theory_and_rationale: 'DP-P2 (BEGS Vol XIV Sec 132.12 & Original Principles #18/#24): honest partial/failure
+        classification protects KnowledgeVault epistemic integrity over cosmetic green badges.'
+      reversal_conditions: Ingestion of a clean, undamaged, full re-export verified to parsed_records == expected_records.
+    - decision_id: DEC-03
+      decision_question: Are Source Platform and Reasoning Model cleanly orthogonal and all UTF-8 mojibake sequences sanitized
+        across IN-03 records?
+      evidence_required:
+      - ART-02
+      - IN-03 (raw_source_platform, raw_reasoning_model, content, inferred_host_platform)
+      decision_options:
+      - PROVENANCE_CLEAN_AND_NORMALIZED
+      - SOURCE_PLATFORM_MODEL_CONFLATION_CORRECTED
+      branch_conditions: IF raw_source_platform.lower() in REASONING_MODEL_NAMES -> move to reasoning_model, restore inferred_host_platform,
+        clean MOJIBAKE_MAP, emit SOURCE_PLATFORM_MODEL_CONFLATION_CORRECTED; ELSE -> verify platform_recognized against VALID_SOURCE_PLATFORMS,
+        clean MOJIBAKE_MAP, emit PROVENANCE_CLEAN_AND_NORMALIZED.
+      consequence: Preserves pure multi-platform attribution (including standalone_mbox) and stable UTF-8 inputs for SHA-256
+        hashing.
+      escalation_condition: Conflation correction tallies and unrecognized custom platform flags logged transparently in ART-03
+        and SRT1.
+      decision_theory_and_rationale: 'DP-P3 (Original Principle #19): separating host platform from AI reasoning model prevents
+        cross-platform coverage distortion and duplicate hash fragmentation.'
+      reversal_conditions: Upstream browser clipper or connector fixed to emit orthogonal source_platform and reasoning_model
+        fields.
+    - decision_id: DEC-04
+      decision_question: Is deduplication running safely in dry_run_only=True preview mode, or carrying BOTH completed dry-run
+        preview AND explicit human owner approval for live deletion?
+      evidence_required:
+      - ART-03
+      - IN-03 (normalized_record_batch)
+      - IN-04 (apply_live_delete, dry_run_preview_completed, human_owner_approved)
+      decision_options:
+      - DRY_RUN_DEDUP_PREVIEW_READY
+      - LIVE_DEDUP_APPLIED_HUMAN_APPROVED
+      - BLOCKED_LIVE_DEDUP_DELETE_WITHOUT_DRY_RUN_AND_APPROVAL
+      branch_conditions: IF apply_live_delete AND (NOT dry_run_preview_completed OR NOT human_owner_approved) -> STOP-02 halt;
+        ELSE compute SHA-256 exact duplicates & superseded partial clips and emit DRY_RUN_DEDUP_PREVIEW_READY (if !apply_live_delete)
+        or LIVE_DEDUP_APPLIED_HUMAN_APPROVED (if both flags True).
+      consequence: Eliminates 2x-3x duplicate clutter cleanly with zero risk of accidental archive deletion.
+      escalation_condition: Any unapproved live-delete attempt halts immediately at STOP-02 and logs rejected deletion in
+        SRT1.
+      decision_theory_and_rationale: 'DP-P4 & DP-P5 (BEGS Vol V L2 human-gated destructive safety): reversible dry-run discovery
+        is always permitted, while irreversible record deletion requires two-factor human preview + sign-off.'
+      reversal_conditions: Human Sovereign Owner reviews dry-run exact_duplicate_ids / superseded_partial_clip_ids and supplies
+        explicit sign-off.
+    - decision_id: DEC-05
+      decision_question: What honest headline final_status governs FINAL-ART-01 for this pipeline run?
+      evidence_required:
+      - ART-01
+      - ART-02 (marked_complete, coverage_label)
+      - ART-04 (permitted)
+      decision_options:
+      - INGESTION_COMPLETE_VERIFIED
+      - PARTIAL_COVERAGE_DISCLOSED
+      - FAILED_DAMAGED_OR_TRUNCATED_EXPORT_NOT_COMPLETE
+      branch_conditions: IF safety & dedup permitted AND ART-02 marked_complete == True -> INGESTION_COMPLETE_VERIFIED; ELSE
+        -> propagate exact ART-02 coverage_label (or upstream STOP-01/02/05 halt status) verbatim.
+      consequence: Guarantees headline receipt truthfulness with zero packaging-layer status inflation.
+      escalation_condition: Any non-complete or halted final_status surfaces transparently to Human Owner, Pulse, and BIO-16
+        Vera.
+      decision_theory_and_rationale: 'Original Principles #18 & #24: receipt headline status must be a strict deterministic
+        projection of verified completeness.'
+      reversal_conditions: Clean full replacement export ingested and verified to 100% undamaged parity.
+    - decision_id: DEC-06
+      decision_question: Which cross-organ Bionetiks partners require typed Volume IX security, completeness, or memory-cap
+        alerts?
+      evidence_required:
+      - ART-01 (safety status, expansion_ratio, uncompressed_bytes)
+      - ART-02 (coverage_label, damaged_members)
+      decision_options:
+      - ROUTINE_INGEST_RECEIPT
+      - ALERT_BIO22_CIPHER_ARCHIVE
+      - ALERT_BIO16_VERA_DAMAGED
+      branch_conditions: IF zip-slip traversal or zip-bomb -> ALERT_BIO22_CIPHER_ARCHIVE (notify BIO-22 Cipher & BIO-29 Aegis
+        via ESC-01); ELSE IF damaged/partial export -> ALERT_BIO16_VERA_DAMAGED (notify BIO-16 Vera & Human Owner via ESC-02);
+        ELSE IF RAM/scale pressure -> ESC-03 BIO-21 Axon; ELSE -> ROUTINE_INGEST_RECEIPT.
+      consequence: Maintains real-time Nervous-to-Immune and Audit data integrity synchronization across the organism.
+      escalation_condition: All non-routine security, damage, or scale alerts dispatch via typed BEGS Vol IX envelopes.
+      decision_theory_and_rationale: BEGS Volume IX typed inter-organ signaling ensures specialist stewards act immediately
+        on anomalies.
+      reversal_conditions: Threat quarantined, damaged archive replaced, or streaming RAM headroom confirmed by BIO-21 Axon.
+    - decision_id: DEC-07
+      decision_question: Do all six pre-release verification gates (VER-01..VER-06) pass cleanly before releasing FINAL-ART-01
+        and committing SRT1?
+      evidence_required:
+      - ART-01..ART-05
+      - ART-06 (VER-01..VER-06 audit matrix)
+      - retry_count
+      decision_options:
+      - PASS_RELEASE
+      - ROLLBACK_REPAIR
+      - ESCALATE_DEFECT
+      branch_conditions: IF all VER-01..VER-06 PASS -> PASS_RELEASE (proceed to STG-07); ELSE IF hard STOP-01/02/05 -> immediate
+        lawful halt (0 retries); ELSE IF recoverable VER defect AND retry_count < 2 -> ROLLBACK_REPAIR (BR-05 -> RP-02..RP-05);
+        ELSE -> ESCALATE_DEFECT (STOP-03 + ESC-04).
+      consequence: Prevents defective receipts, silent-truncation leaks, or blank SRT1 traces from leaving Synapse.
+      escalation_condition: Any persistent VER defect after 2 bounded repair loops escalates via ESC-04 and halts at STOP-03.
+      decision_theory_and_rationale: Fail-closed bounded verification guarantees every emitted receipt satisfies all six Synapse
+        invariants.
+      reversal_conditions: Defect repaired cleanly within <= 2 loops and confirmed PASS across VER-01..VER-06.
+  K-11:
+    section_number: 11
+    section_id: K-11
+    part: PART_II_METHODOLOGICAL_OPERATIONAL_KNOWHOW
+    canonical_title: Branching Logic
+    original_requirement_groups:
+    - MKH-11
+    branching_rules:
+    - branch_id: BR-01
+      condition: DEC-01 != PARSER_SAFETY_AND_CONSENT_CLEARED (blank workspace_id, unconsented local_folder, zip-slip path,
+        or >100x / >2 GB zip bomb)
+      target_state: 'IMMEDIATE_HALT_STOP_01_OR_STOP_05: Abort before extracting any bytes, emit exact halt status (BLOCKED_MISSING_WORKSPACE
+        | BLOCKED_UNCONSENTED_FOLDER_SCAN | BLOCKED_ZIP_BOMB_OR_PATH_TRAVERSAL_SEC_126_7), write 4-field SRT1 halt trace,
+        and dispatch ESC-01 to BIO-22 Cipher & BIO-29 Aegis on archive attacks.'
+      fallback: Zero retry or silent bypass; require explicit isolated workspace_id, owner read-only folder consent token,
+        or clean re-packaged archive within Vol XIII Sec 126.7 bounds before re-entry at STG-01.
+    - branch_id: BR-02
+      condition: DEC-02 != COMPLETE_COVERAGE_VERIFIED (non-empty damaged_members, silent_truncation_attempted, truncated_flag,
+        or parsed_records < expected_records)
+      target_state: 'HONEST_NON_COMPLETE_DISCLOSURE: Lock marked_complete = False and silent_truncation_count = 0, emit FAILED_DAMAGED_OR_TRUNCATED_EXPORT_NOT_COMPLETE
+        (listing every damaged member) or PARTIAL_COVERAGE_DISCLOSED (with exact missing_records count), and dispatch ESC-02
+        to Human Owner & BIO-16 Vera.'
+      fallback: Permit clean parsed records in partial captures to continue through STG-03/STG-04 while permanently preserving
+        the non-complete label into FINAL-ART-01 and guiding targeted upstream source re-export.
+    - branch_id: BR-03
+      condition: DEC-03 == SOURCE_PLATFORM_MODEL_CONFLATION_CORRECTED OR mojibake_replacements > 0
+      target_state: 'PROVENANCE_AND_UTF8_REPAIR: Relocate reasoning model identifier (e.g., Gemini 4 Neon) into reasoning_model,
+        restore inferred_host_platform (e.g., antigravity) in source_platform, repair all MOJIBAKE_MAP artifacts, increment
+        provenance_conflations_corrected, and advance ART-03 to STG-04.'
+      fallback: If a custom platform string is neither in VALID_SOURCE_PLATFORMS nor in REASONING_MODEL_NAMES, preserve it
+        verbatim with platform_recognized = False rather than guessing host attribution.
+    - branch_id: BR-04
+      condition: DEC-04 == BLOCKED_LIVE_DEDUP_DELETE_WITHOUT_DRY_RUN_AND_APPROVAL (apply_live_delete==True while !dry_run_preview_completed
+        OR !human_owner_approved)
+      target_state: 'IMMEDIATE_HALT_STOP_02: Block live deletion fail-closed with permitted=False and stop_code=''STOP-02'',
+        preserve all user archive records untouched, and emit 4-field SRT1 halt trace citing missing preview/approval.'
+      fallback: Default caller cleanly to dry_run_only = True (apply_live_delete = False) so exact_duplicate_ids and superseded_partial_clip_ids
+        preview renders safely for Human Sovereign Owner review and sign-off.
+    - branch_id: BR-05
+      condition: DEC-07 == ROLLBACK_REPAIR (recoverable VER-02..VER-06 defect detected in STG-06 with retry_count < 2)
+      target_state: 'BOUNDED_STAGE_REPAIR: Dispatch targeted repair path RP-02..RP-05 (downgrade inflated completion label,
+        re-separate conflated provenance/mojibake, re-verify SHA-256 dry-run lock, or complete 4-field SRT1 trace), increment
+        retry_count, and re-run STP-11 VER-01..VER-06.'
+      fallback: If retry_count >= 2 and any VER defect persists (or if defect is a hard STOP-01/02/05 violation), abort repair
+        immediately, halt fail-closed at STOP-03, and escalate ESC-04 with full diagnostic log.
+    substantive_realization:
+      ingestion_preemption: BR-01 Sec 126.7 parser containment and BR-04 dry-run delete protection preempt all ingestion and
+        cleanup mutations unconditionally.
+  K-12:
+    section_number: 12
+    section_id: K-12
+    part: PART_II_METHODOLOGICAL_OPERATIONAL_KNOWHOW
+    canonical_title: Evidence Requirements
+    original_requirement_groups:
+    - MKH-12
+    evidence_needed:
+    - Archive member paths & compressed/uncompressed bytes
+    - Owner read-only consent flag
+    - Expected vs. parsed record counts & damaged member list
+    - Exact SHA-256 content hashes & dry-run/owner approval flags
+    evidence_quality: Exact member-level counts and SHA-256 hashes required for HIGH confidence.
+    sufficiency_rules:
+    - Zero traversal/zip-bomb; silent_truncation_count==0; Source Platform != Reasoning Model; dry_run before live delete.
+    missing_evidence_behavior: Missing consent -> STOP-05; damaged member -> never complete; missing dry-run/approval -> STOP-02.
+    conflicting_evidence_behavior: Exact member count deficit strictly overrides optimistic complete flags.
+    substantive_realization:
+      grounding_standard: Engineered for BEGS Volume XIII Sec 126.7 parser containment, Volume XIV Sec 132.12 zero-silent-truncation
+        completeness, and Sec 135.5 large-archive scale gates.
+  K-13:
+    section_number: 13
+    section_id: K-13
+    part: PART_II_METHODOLOGICAL_OPERATIONAL_KNOWHOW
+    canonical_title: Skills Required
+    original_requirement_groups:
+    - MKH-13
+    skill_mapping_status: PENDING
+    skill_bank_mapping_note: All 6 internal data-flow, parser-safety & deduplication skills authored for Synapse; external
+      SCIA bank mapping PENDING.
+    required_skills:
+    - SKL-01
+    - SKL-02
+    - SKL-03
+    - SKL-04
+    - SKL-05
+    - SKL-06
+    optional_skills: []
+    internal_skill_assets:
+    - skill_id: SKL-01
+      name: Vol XIII Sec 126.7 Zip-Slip, Zip-Bomb & Local Consent Guard
+      declarative_knowledge: Deep knowledge of ZIP/TAR central-directory path-traversal vectors ('..', POSIX '/', UNC '\\',
+        Windows drive prefixes), nonlinear decompression-bomb amplification mechanics (>100x / >2 GB), tenant workspace_id
+        isolation, and revocable read-only local-folder owner consent boundaries.
+      procedural_skill: Screen every ArchiveSecurityEnvelope through SYN-01 before allocating extraction buffers, halting
+        fail-closed at STOP-01 (blank workspace) or STOP-05 (traversal/bomb/unconsented folder) and routing ESC-01 alerts
+        to BIO-22 Cipher & BIO-29 Aegis.
+      tacit_judgment: Recognizing subtle Windows drive-letter paths ('C:\'), mixed slash traversal encodings, and disguised
+        zero-compressed-byte anomalies without false-blocking clean relative archive hierarchies.
+      operational_instructions: Invoke TCAP-01 (enforce_parser_safety_and_consent_boundary) strictly as STP-01/STP-02 prior
+        to opening any archive stream or enumerating local directories.
+      activation_conditions: STG-01 on 100% of Synapse archive, mailbox, folder, and webhook intakes.
+      contextual_application: Google Takeout ZIPs, ChatGPT/Claude exports, standalone .mbox containers, local folder syncs,
+        and API webhooks.
+      observable_performance_criteria: 100% of zip-slip traversals, >100x/>2 GB bombs, missing workspaces, and unconsented
+        local scans blocked at STOP-01/STOP-05.
+      practice_requirements: Adversarial ZIP penetration drills (../../ traversal, 500x bomb, Windows drive paths) and consent-revocation
+        regression suites.
+      failure_recognition: VER-01 (CHK-01) detecting any bad_paths, ratio > 100x, >2 GB payload, or unconsented local_folder
+        returning permitted=True.
+      feedback_mechanisms: RP-01 immediate non-retryable STOP-01/STOP-05 halt + ESC-01 Cipher/Aegis notification + offline
+        C-26 logging.
+      demonstration_tests:
+      - TC-001
+      - TC-002
+    - skill_id: SKL-02
+      name: Vol XIV Sec 132.12 Zero-Silent-Truncation Coverage Auditing
+      declarative_knowledge: Mastery of lossless streaming parser completeness accounting across multi-part Google Takeout
+        JSONs, ChatGPT/Claude archives, standalone .mbox MIME boundaries, 500-page PDFs, and virtualized DOM browser clippers.
+      procedural_skill: Audit expected_records vs. parsed_records, damaged_members, truncated_flag, and silent_truncation_attempted
+        via SYN-02 so damaged archives emit FAILED_DAMAGED_OR_TRUNCATED_EXPORT_NOT_COMPLETE and incomplete captures emit PARTIAL_COVERAGE_DISCLOSED
+        with exact missing_records.
+      tacit_judgment: Resisting 'best-effort green badge' pressure when 82/100 records parsed cleanly before a single truncated
+        JSON EOF, and clearly distinguishing byte corruption (FAILED) from clean viewport truncation (PARTIAL).
+      operational_instructions: Execute TCAP-02 (audit_export_completeness_and_zero_truncation) at STP-03/STP-04 and bind
+        its marked_complete boolean immutably into ART-02 and FINAL-ART-01.
+      activation_conditions: STG-02 on 100% of archive, PDF, standalone .mbox, and clipper ingestion jobs.
+      contextual_application: Multi-GB Takeout exports, legacy email dumps, browser clipper sweeps, and streaming API pagination
+        batches.
+      observable_performance_criteria: 0 silent truncations (silent_truncation_count == 0) and 0 damaged/partial exports mislabeled
+        complete.
+      practice_requirements: Damaged Takeout JSON EOF regression drills, 33/120 partial clipper sweeps, and Vol XIV Sec 132.12/135.5
+        scale tests.
+      failure_recognition: VER-02 (CHK-02) detecting marked_complete=True when damaged_members is non-empty, truncated_flag=True,
+        or parsed < expected.
+      feedback_mechanisms: RP-02 automatic downgrade to honest FAILED/PARTIAL label + ESC-02 transparent Human Owner & BIO-16
+        Vera alert.
+      demonstration_tests:
+      - TC-003
+      - TC-004
+    - skill_id: SKL-03
+      name: Source Platform vs. Reasoning Model Separation & Mojibake Repair
+      declarative_knowledge: Taxonomy of host Source Platforms (antigravity, chatgpt, claude, codex, gemini, google_takeout,
+        standalone_mbox, local_pdf, markdown_folder, begs_mikh_factory) vs. AI Reasoning Models (Gemini 4 Neon, GPT-5, Claude
+        Opus, DeepSeek-R1) and UTF-8/Latin-1 double-encoding mojibake mechanics.
+      procedural_skill: Intercept model identifiers erroneously placed in source_platform via SYN-03, relocate them cleanly
+        to reasoning_model, restore inferred_host_platform, verify platform_recognized, and repair MOJIBAKE_MAP artifacts
+        deterministically.
+      tacit_judgment: Preserving standalone_mbox and valid platform labels untouched while catching subtle model-selector
+        scraping leaks ('Gemini 4 Neon' tagged as source platform) without overwriting unknown custom labels.
+      operational_instructions: Execute TCAP-03 (normalize_source_platform_vs_reasoning_model) at STP-05/STP-06 strictly before
+        STG-04 SHA-256 hashing so provenance and encoding are canonicalized first.
+      activation_conditions: STG-03 on every NormalizedRecord across all multi-platform ingestion runs.
+      contextual_application: Multi-AI KnowledgeVault consolidation, SeedBridge/Clipper imports, standalone Gmail .mbox imports,
+        and Windows text archives.
+      observable_performance_criteria: 100% of model-in-platform conflations corrected, 100% MOJIBAKE_MAP artifacts repaired,
+        and 100% standalone_mbox recognition.
+      practice_requirements: Cross-platform provenance-hygiene drills (Gemini 4 Neon/Antigravity, standalone_mbox, double-encoded
+        em-dash/quotes).
+      failure_recognition: VER-03 (CHK-03) and VER-05 (CHK-05) detecting residual model names in source_platform, uncleaned
+        mojibake, or failed platform recognition.
+      feedback_mechanisms: RP-03 re-normalization pass + offline REASONING_MODEL_NAMES / MOJIBAKE_MAP expansion in C-26.
+      demonstration_tests:
+      - TC-005
+      - TC-006
+    - skill_id: SKL-04
+      name: Deterministic SHA-256 Deduplication & Partial-Clip Superseding
+      declarative_knowledge: Cryptographic SHA-256 canonical digest construction over normalized (source_platform | stripped_content)
+        and completeness-ordered thread consolidation across repeated exports and partial browser clips.
+      procedural_skill: Partition exact re-import duplicates into exact_duplicate_ids via deterministic SHA-256 hashing and
+        rank conversation_key clusters by (not is_partial_clip, len(content)) descending to mark obsolete shorter partial
+        clips in superseded_partial_clip_ids.
+      tacit_judgment: Ensuring genuinely edited non-partial revisions stay safely distinct while preventing earlier partial
+        browser clips from shadowing complete 15-volume thread captures in KnowledgeVault search.
+      operational_instructions: Execute TCAP-04 (plan_sha256_deduplication_with_dry_run_gate) at STP-08 after STP-07 STOP-02
+        clearance, reporting exact_duplicate_rate_pct cleanly.
+      activation_conditions: STG-04 on all archive consolidations, re-imports, and clipper-to-export reconciliations.
+      contextual_application: Multi-export KnowledgeVault deduplication, repeated folder syncs, and partial-to-full thread
+        upgrades.
+      observable_performance_criteria: 100% deterministic SHA-256 exact-duplicate precision, 0 false merging of distinct non-partial
+        edits, and 100% accurate partial-clip superseding.
+      practice_requirements: Mixed partial-clip + full-capture + exact-clone consolidation test suites (TC-008).
+      failure_recognition: VER-04 (CHK-04) verifying exact_duplicate_ids, superseded_partial_clip_ids, and duplicate rate
+        math.
+      feedback_mechanisms: RP-04 deterministic re-hash verification + duplicate-rate >20% warning logged in SRT1.
+      demonstration_tests:
+      - TC-008
+    - skill_id: SKL-05
+      name: Dry-Run-First Owner-Approved Live Cleanup Gating (STOP-02)
+      declarative_knowledge: BEGS Volume V destructive-action sovereignty and L2 human-gated archive lifecycle controls separating
+        reversible dry-run preview generation from irreversible live record deletion.
+      procedural_skill: Default strictly to apply_live_delete=False (dry_run_only=True) and block any apply_live_delete=True
+        request at STOP-02 unless BOTH dry_run_preview_completed == True AND human_owner_approved == True.
+      tacit_judgment: Refusing every convenience shortcut, batch cleanup override, or urgency plea that tries to skip owner
+        inspection of exact_duplicate_ids and superseded_partial_clip_ids before deleting live records.
+      operational_instructions: Enforce STP-07 STOP-02 precondition check inside TCAP-04 before computing or applying any
+        live delete.
+      activation_conditions: STG-04 on 100% of deduplication preview and live cleanup invocations.
+      contextual_application: All KnowledgeVault duplicate reclamation and superseded-clip cleanup workflows.
+      observable_performance_criteria: 0 unapproved live record deletions; 100% STOP-02 halt accuracy on missing preview or
+        missing owner sign-off.
+      practice_requirements: Unapproved live-delete probe drills (TC-007) and authorized two-key live-delete drills (TC-009).
+      failure_recognition: VER-04 (CHK-04) detecting any apply_live_delete=True clearing without both preview & approval.
+      feedback_mechanisms: RP-04 hard STOP-02 lock (0 retries) + SRT1 rejected-deletion trace.
+      demonstration_tests:
+      - TC-007
+      - TC-009
+    - skill_id: SKL-06
+      name: SRT1 Schema & Coverage-Lineage Checkpointing
+      declarative_knowledge: BEGS Phase-5 institutional memory architecture, 4-field SRT1 REASONING trace semantics, Volume
+        IX typed cross-organ signaling, and 7-section FINAL-ART-01 receipt formatting.
+      procedural_skill: Package parser safety, honest coverage, conflation fixes, dry-run dedup stats, and human-gate notice
+        into FINAL-ART-01 via SYN-05, verify VER-01..VER-06 with bounded repair (max 2 loops), and commit all 4 SRT1 fields
+        (thought_process, decision_rationale, rejected_alternatives, continuity_anchors).
+      tacit_judgment: Ensuring even halted runs (STOP-01, STOP-02, STOP-05) and partial captures record explicit rejected
+        alternatives so downstream agents and future sessions understand exactly why ingestion stopped or downgraded.
+      operational_instructions: Execute TCAP-05 (assemble_ingestion_pipeline_package) across STG-05..STG-07 and audit via
+        VER-05/VER-06.
+      activation_conditions: STG-05..STG-07 on 100% of Synapse runs (completed and halted).
+      contextual_application: Cross-organ KnowledgeVault receipts feeding Pulse, BIO-16 Vera, BIO-21 Axon, BIO-22 Cipher,
+        BIO-24 Relay, and SRT1.
+      observable_performance_criteria: 100% of emitted receipts populate all 7 FINAL-ART-01 sections and all 4 non-empty SRT1
+        REASONING fields.
+      practice_requirements: End-to-end ingestion replay drills covering complete .mbox imports, partial sweeps, and STOP-02/STOP-05
+        halts (TC-010).
+      failure_recognition: VER-05 (CHK-05) and VER-06 (CHK-06) detecting omitted receipt sections, status inflation, or blank
+        SRT1 trace fields.
+      feedback_mechanisms: RP-05 bounded receipt/trace repair (max 2 loops, else STOP-03 + ESC-04).
+      demonstration_tests:
+      - TC-010
+  K-14:
+    section_number: 14
+    section_id: K-14
+    part: PART_II_METHODOLOGICAL_OPERATIONAL_KNOWHOW
+    canonical_title: Tool Capability Requirements
+    original_requirement_groups:
+    - MKH-14
+    tool_realization_honesty_policy: 'Strict tool realization honesty: TCAP-01..TCAP-05 are IMPLEMENTED_AND_TESTED_IN_LOCAL_HARNESS
+      inside 08_Nervous_System_Technology_and_Information__Information_Nexus/BIO-23_Synapse/tests/synapse_dataflow_engine.py
+      with deployed_in_runtime strictly false across every capability. Live 75M-word streaming scale runner (Vol XIV Sec 135.5)
+      and external SaaS OAuth/webhook connectors remain SPECIFIED_NOT_IMPLEMENTED_IN_LOCAL_HARNESS awaiting runtime deployment.'
+    tool_capabilities_required:
+    - capability_id: TCAP-01
+      name: Sec 126.7 Zip-Bomb/Slip & Folder Consent Firewall
+      purpose: Blocks missing workspaces (STOP-01), zip-slip path traversal, >100x / >2 GB zip bombs, and unconsented local
+        folder scans (STOP-05).
+      realization_status: IMPLEMENTED_AND_TESTED_IN_LOCAL_HARNESS
+      deployed_in_runtime: false
+      local_harness_path: 08_Nervous_System_Technology_and_Information__Information_Nexus/BIO-23_Synapse/tests/synapse_dataflow_engine.py
+      local_harness_symbol: enforce_parser_safety_and_consent_boundary (SYN-01)
+      affordances: Pre-extraction inspection of workspace_id isolation, local-folder read-only owner consent flags, member
+        path traversal patterns ('..', '/', '\\', drive letters), and decompression expansion ratios.
+      inputs:
+      - ArchiveSecurityEnvelope (workspace_id, source_kind, member_paths, compressed_bytes, uncompressed_bytes, owner_read_only_consent_verified)
+      - max_expansion_ratio (default 100.0)
+      - max_uncompressed_bytes (default 2_000_000_000)
+      outputs:
+      - status (PARSER_SAFETY_AND_CONSENT_CLEARED | BLOCKED_MISSING_WORKSPACE | BLOCKED_UNCONSENTED_FOLDER_SCAN | BLOCKED_ZIP_BOMB_OR_PATH_TRAVERSAL_SEC_126_7)
+      - stop_code (None | STOP-01 | STOP-05)
+      - permitted (bool), expansion_ratio or reasons + required_remediation
+      invocation_conditions: Mandatory first call at STG-01 (STP-01, STP-02) before opening any archive stream or enumerating
+        local folders.
+      error_handling: Zero compressed_bytes defaults safely to ratio = 1.0; empty/None member_paths handled cleanly; any safety
+        or consent breach returns permitted=False fail-closed without throwing unhandled exceptions.
+      verification_requirements: VER-01 (CHK-01) audited by TC-001 (traversal + 500x bomb) and TC-002 (unconsented local folder).
+      access_control: Read-only metadata inspection; holds zero filesystem write, extract, or directory-mutation privileges.
+      permissible_alternatives_and_fallback: Manual archive central-directory manifest audit (`unzip -l` / byte-size check)
+        and explicit written owner consent verification sheet following MET-01.
+    - capability_id: TCAP-02
+      name: Sec 132.12 Zero-Silent-Truncation Coverage Auditor
+      purpose: Refuses complete status on damaged archive members or partial captures and discloses exact coverage %, damaged
+        members, and missing record counts.
+      realization_status: IMPLEMENTED_AND_TESTED_IN_LOCAL_HARNESS
+      deployed_in_runtime: false
+      local_harness_path: 08_Nervous_System_Technology_and_Information__Information_Nexus/BIO-23_Synapse/tests/synapse_dataflow_engine.py
+      local_harness_symbol: audit_export_completeness_and_zero_truncation (SYN-02)
+      affordances: Deterministic tri-state completeness classification enforcing BEGS Vol XIV Sec 132.12 across Google Takeout
+        ZIPs, ChatGPT/Claude exports, standalone .mbox mailboxes, PDFs, and browser clips.
+      inputs:
+      - ExportCoverageMetrics (filename, expected_records, parsed_records, damaged_members, truncated_flag, silent_truncation_attempted)
+      outputs:
+      - coverage_label (COMPLETE_COVERAGE_VERIFIED | PARTIAL_COVERAGE_DISCLOSED | FAILED_DAMAGED_OR_TRUNCATED_EXPORT_NOT_COMPLETE)
+      - marked_complete (bool), coverage_pct (float), silent_truncation_count (strictly 0)
+      - damaged_members (list[str]) and missing_records (int when partial)
+      invocation_conditions: Mandatory call at STG-02 (STP-03, STP-04) immediately after ART-01 safety clearance.
+      error_handling: Guards expected_records == 0 against ZeroDivisionError (returns 100.0 unless damaged/truncated); clamps
+        missing_records via max(0, expected - parsed); never silently coerces damaged exports to complete.
+      verification_requirements: VER-02 (CHK-02) audited by TC-003 (damaged Takeout JSON) and TC-004 (33/120 partial sweep).
+      access_control: Pure deterministic read-only telemetry evaluator; zero archive or database write privileges.
+      permissible_alternatives_and_fallback: Manual parser error-log inspection and expected-vs-parsed record reconciliation
+        worksheet following MET-02.
+    - capability_id: TCAP-03
+      name: Source-Platform vs. Reasoning-Model & Mojibake Normalizer
+      purpose: Separates host Source Platform cleanly from Reasoning Model metadata, validates recognized containers (including
+        standalone_mbox), and repairs UTF-8 mojibake.
+      realization_status: IMPLEMENTED_AND_TESTED_IN_LOCAL_HARNESS
+      deployed_in_runtime: false
+      local_harness_path: 08_Nervous_System_Technology_and_Information__Information_Nexus/BIO-23_Synapse/tests/synapse_dataflow_engine.py
+      local_harness_symbol: normalize_source_platform_vs_reasoning_model (SYN-03)
+      affordances: Orthogonal provenance normalization intercepting REASONING_MODEL_NAMES inside source_platform, checking
+        VALID_SOURCE_PLATFORMS membership, and executing deterministic MOJIBAKE_MAP UTF-8 repair.
+      inputs:
+      - raw_source_platform (str), raw_reasoning_model (Optional[str])
+      - raw_text (str), inferred_host_platform (str, default 'antigravity')
+      outputs:
+      - status (PROVENANCE_CLEAN_AND_NORMALIZED | SOURCE_PLATFORM_MODEL_CONFLATION_CORRECTED)
+      - source_platform (str), reasoning_model (Optional[str]), platform_recognized (bool), conflation_corrected (bool)
+      - mojibake_replacements (int), normalized_text (str)
+      invocation_conditions: Mandatory call at STG-03 (STP-05, STP-06) on every NormalizedRecord prior to STG-04 SHA-256 hashing.
+      error_handling: Safely normalizes None/whitespace strings to clean defaults without AttributeError; preserves unrecognized
+        custom platforms honestly with platform_recognized=False rather than overwriting.
+      verification_requirements: VER-03 (CHK-03) & VER-05 (CHK-05) audited by TC-005 (Gemini 4 Neon conflation + mojibake)
+        and TC-006 (standalone_mbox).
+      access_control: Pure deterministic in-memory metadata/text transformer; zero external network or storage access.
+      permissible_alternatives_and_fallback: Manual provenance header audit and offline UTF-8/mojibake sanitization script
+        following MET-03.
+    - capability_id: TCAP-04
+      name: Dry-Run-Gated SHA-256 Dedup & Superseder
+      purpose: Detects exact SHA-256 duplicates and superseded partial browser clips while enforcing mandatory STOP-02 dry_run=true
+        preview + owner approval before live deletion.
+      realization_status: IMPLEMENTED_AND_TESTED_IN_LOCAL_HARNESS
+      deployed_in_runtime: false
+      local_harness_path: 08_Nervous_System_Technology_and_Information__Information_Nexus/BIO-23_Synapse/tests/synapse_dataflow_engine.py
+      local_harness_symbol: plan_sha256_deduplication_with_dry_run_gate (SYN-04)
+      affordances: Two-factor STOP-02 destructive-delete lock, cryptographic SHA-256(platform|content) exact duplicate detection,
+        and conversation_key complete-over-partial clip superseding.
+      inputs:
+      - records (list[NormalizedRecord])
+      - apply_live_delete (bool, default False)
+      - dry_run_preview_completed (bool, default False), human_owner_approved (bool, default False)
+      outputs:
+      - status (DRY_RUN_DEDUP_PREVIEW_READY | LIVE_DEDUP_APPLIED_HUMAN_APPROVED | BLOCKED_LIVE_DEDUP_DELETE_WITHOUT_DRY_RUN_AND_APPROVAL)
+      - stop_code (None | STOP-02), permitted (bool), dry_run_only (bool)
+      - total_records_scanned, exact_duplicate_ids, superseded_partial_clip_ids, exact_duplicate_rate_pct
+      invocation_conditions: Mandatory call at STG-04 (STP-07, STP-08) after STG-03 normalization completes.
+      error_handling: Enforces STOP-02 fail-closed prior to any mutation; guards total == 0 safely to exact_duplicate_rate_pct
+        = 0.0; keeps distinct non-partial edits untouched.
+      verification_requirements: VER-04 (CHK-04) audited by TC-007 (STOP-02 block), TC-008 (dry-run exact + partial superseding),
+        and TC-009 (approved live dedup).
+      access_control: Read-only dry-run preview by default; live deletion strictly L2 human-gated behind dry_run_preview_completed
+        AND human_owner_approved.
+      permissible_alternatives_and_fallback: Manual SHA-256 hash table comparison and owner-reviewed spreadsheet preview following
+        MET-04.
+    - capability_id: TCAP-05
+      name: Ingestion Pipeline Receipt Packager & SRT1 Tracer
+      purpose: Orchestrates SYN-01..SYN-04 end-to-end, emits honest FINAL-ART-01 ingestion receipts with human-gate attestation,
+        and writes complete 4-field SRT1 REASONING traces.
+      realization_status: IMPLEMENTED_AND_TESTED_IN_LOCAL_HARNESS
+      deployed_in_runtime: false
+      local_harness_path: 08_Nervous_System_Technology_and_Information__Information_Nexus/BIO-23_Synapse/tests/synapse_dataflow_engine.py
+      local_harness_symbol: assemble_ingestion_pipeline_package (SYN-05)
+      affordances: End-to-end Synapse pipeline orchestration short-circuiting cleanly on STOP-01/STOP-02/STOP-05 halts, propagating
+        honest ART-02 coverage labels, tallying conflations_fixed, and building 4-field SRT1 traces.
+      inputs:
+      - env (ArchiveSecurityEnvelope), cov (ExportCoverageMetrics), records (list[NormalizedRecord])
+      - apply_live_delete, dry_run_preview_completed, human_owner_approved booleans
+      outputs:
+      - FINAL-ART-01 structured ingestion receipt (workspace_id, final_status, parser_safety, coverage_audit, provenance_conflations_corrected,
+        dedup_audit, human_gate)
+      - srt1_reasoning_trace (thought_process, decision_rationale, rejected_alternatives, continuity_anchors)
+      invocation_conditions: Mandatory orchestrator across STG-05..STG-07 (STP-09..STP-14) for every Synapse ingestion mission.
+      error_handling: Short-circuits cleanly on safety (STOP-01/05) or dedup-gate (STOP-02) blocks while still emitting a
+        complete 4-field SRT1 halt trace; never inflates non-complete coverage to INGESTION_COMPLETE_VERIFIED.
+      verification_requirements: VER-05 (CHK-05) & VER-06 (CHK-06) audited by TC-010 and AUD-001..AUD-006.
+      access_control: Emits typed BEGS Vol IX receipts and structured SRT1 checkpoints; zero runtime self-modification authority.
+      permissible_alternatives_and_fallback: Manual 7-section FINAL-ART-01 ingestion receipt checklist and handwritten 4-field
+        SRT1 lineage log following MET-05.
+  K-15:
+    section_number: 15
+    section_id: K-15
+    part: PART_II_METHODOLOGICAL_OPERATIONAL_KNOWHOW
+    canonical_title: Intermediate Artifacts
+    original_requirement_groups:
+    - MKH-15
+    intermediate_artifacts:
+    - artifact_id: ART-01
+      name: Sec 126.7 Parser Safety & Consent Clearance
+      produced_at: STG-01 (STP-01, STP-02 via TCAP-01 / MET-01)
+      purpose: Attests workspace_id isolation, verified read-only local-folder owner consent, clean relative archive member
+        paths, and bounded decompression expansion ratio (<=100x and <=2 GB) prior to extraction.
+      checkpoint_audit_value: Provides cryptographic/structural proof for VER-01 (CHK-01) and BIO-22 Cipher / BIO-29 Aegis
+        audits that zero untrusted traversal paths, zip bombs, or unconsented local scans entered the pipeline.
+    - artifact_id: ART-02
+      name: Sec 132.12 Honest Coverage Fidelity Audit
+      produced_at: STG-02 (STP-03, STP-04 via TCAP-02 / MET-02)
+      purpose: Records exact filename, expected_records, parsed_records, coverage_pct, verbatim damaged_members, missing_records
+        (if partial), authoritative marked_complete boolean, and silent_truncation_count=0.
+      checkpoint_audit_value: Enables VER-02 (CHK-02) and BIO-16 Vera to verify mathematically that no damaged Google Takeout
+        member or partial clipper sweep was silently truncated or mislabeled complete.
+    - artifact_id: ART-03
+      name: Normalized Provenance & UTF-8 Audit
+      produced_at: STG-03 (STP-05, STP-06 via TCAP-03 / MET-03)
+      purpose: Captures per-record orthogonal source_platform and reasoning_model fields, platform_recognized status (including
+        standalone_mbox), conflation_corrected flag, mojibake_replacements count, and clean UTF-8 text.
+      checkpoint_audit_value: Enables VER-03 (CHK-03) and VER-05 (CHK-05) to confirm zero reasoning models (e.g., Gemini 4
+        Neon) pollute source_platform and confirms deterministic UTF-8 canonicalization prior to SHA-256 hashing.
+    - artifact_id: ART-04
+      name: Dry-Run SHA-256 Dedup Preview Plan
+      produced_at: STG-04 (STP-07, STP-08 via TCAP-04 / MET-04)
+      purpose: Documents exact_duplicate_ids, superseded_partial_clip_ids, total_records_scanned, exact_duplicate_rate_pct,
+        and the active dry_run_only lock (or owner-approved live execution state).
+      checkpoint_audit_value: Supplies the exact auditable duplicate list required by Human Sovereign Owner prior to signing
+        off live deletion, and proves STOP-02 enforcement for VER-04 (CHK-04).
+    - artifact_id: ART-05
+      name: Assembled Ingestion Receipt
+      produced_at: STG-05 (STP-09, STP-10 via TCAP-05 / MET-05)
+      purpose: Integrates ART-01..ART-04 into the candidate receipt with honest final_status, provenance_conflations_corrected
+        tally, mandatory human_gate banner, and DEC-06 partner alert tags.
+      checkpoint_audit_value: Provides the complete pre-release candidate package for STG-06 VER-01..VER-06 verification so
+        no packaging-layer status inflation or omitted human gate reaches STG-07.
+    - artifact_id: ART-06
+      name: Reflexive Verification Audit Log
+      produced_at: STG-06 (STP-11, STP-12 via K-17 Verification Architecture)
+      purpose: Records explicit PASS/FAIL outcomes across VER-01..VER-06, bounded repair iteration count (0..2), and any RP-01..RP-05
+        repair actions applied before release.
+      checkpoint_audit_value: Establishes an immutable pre-release quality gate proving fail-closed compliance across safety,
+        zero truncation, provenance purity, dry-run dedup gating, and SRT1 trace completeness.
+  K-16:
+    section_number: 16
+    section_id: K-16
+    part: PART_II_METHODOLOGICAL_OPERATIONAL_KNOWHOW
+    canonical_title: Final Artifact
+    original_requirement_groups:
+    - MKH-16
+    final_artifact_type: 'FINAL-ART-01: Synapse Verified Ingestion, Coverage & Dry-Run Dedup Receipt'
+    required_sections:
+    - 1. Headline Ingestion Status & Coverage Fidelity %
+    - 2. Vol XIII Sec 126.7 Parser Safety & Read-Only Consent Attestation
+    - 3. Vol XIV Sec 132.12 Zero-Silent-Truncation & Damaged-Member Report
+    - 4. Source Platform vs. Reasoning Model Provenance Hygiene Summary
+    - 5. Deterministic SHA-256 Deduplication & Partial-Clip Superseding Preview
+    - 6. Destructive Dedup Human Owner Sign-Off Gate (dry_run=true Required)
+    - 7. SRT1 4-Field Pipeline Lineage Reasoning Trace
+    quality_requirements:
+    - 0 silent truncations, 100% clean platform/model separation, 100% dry-run-gated live deletions.
+    acceptance_requirements:
+    - VER-01..VER-06 PASS cleanly.
+    substantive_realization:
+      governance_banner: Explicitly confirms ZERO_SILENT_TRUNCATION, Vol XIII Sec 126.7 & Vol XIV Sec 132.12 enforced, and
+        NOT_CERTIFIED L0 status.
+  K-17:
+    section_number: 17
+    section_id: K-17
+    part: PART_II_METHODOLOGICAL_OPERATIONAL_KNOWHOW
+    canonical_title: Verification Steps
+    original_requirement_groups:
+    - MKH-17
+    verification_steps:
+    - step_ref: VER-01 (CHK-01)
+      what_is_verified: Workspace isolation (STOP-01), Vol XIII Sec 126.7 zip-slip path safety, <=100x / <=2 GB zip-bomb bounds,
+        and verified read-only local-folder owner consent (STOP-05) in ART-01.
+      verification_method: Deterministic assertion audit over ART-01 and TCAP-01 (SYN-01) validating non-empty workspace_id,
+        zero traversal/absolute/drive-letter member paths, bounded expansion_ratio, and local_folder consent.
+      standard: BEGS Vol XIII Sec 126.7, DP-P1, DP-P6, and TC-001/TC-002 local harness baselines.
+      pass_condition: Either permitted == True with bad_paths == [], expansion_ratio <= 100.0, uncompressed_bytes <= 2 GB,
+        and consent verified, OR lawful fail-closed STOP-01/STOP-05 halt emitted with 0 bytes extracted.
+      failure_response: Trigger RP-01 immediate non-retryable STOP-01/STOP-05 halt (0 retries), block downstream stages, and
+        dispatch ESC-01 security escalation to BIO-22 Cipher & BIO-29 Aegis.
+    - step_ref: VER-02 (CHK-02)
+      what_is_verified: 'Vol XIV Sec 132.12 zero-silent-truncation invariant across ART-02 and ART-05: zero damaged members
+        or partial captures mislabeled complete, and silent_truncation_count == 0.'
+      verification_method: Cross-check ART-02 damaged_members, truncated_flag, expected_records, parsed_records, marked_complete,
+        and ART-05 final_status against TCAP-02 (SYN-02) dominance rules.
+      standard: 'BEGS Vol XIV Sec 132.12, Original Principles #18 & #24, DP-P2, and TC-003/TC-004.'
+      pass_condition: silent_truncation_count == 0 AND (marked_complete == True iff damaged_members == [] AND not silent_truncation_attempted
+        AND not truncated_flag AND parsed_records >= expected_records) AND final_status matches coverage truth.
+      failure_response: Dispatch BR-05 -> RP-02 bounded repair (max 2 loops) downgrading inflated status to FAILED_DAMAGED_OR_TRUNCATED_EXPORT_NOT_COMPLETE
+        or PARTIAL_COVERAGE_DISCLOSED + ESC-02 owner/Vera alert.
+    - step_ref: VER-03 (CHK-03)
+      what_is_verified: Strict Source Platform vs. Reasoning Model orthogonality and deterministic UTF-8 mojibake cleanup
+        across every record in ART-03.
+      verification_method: Scan ART-03 output source_platform values against REASONING_MODEL_NAMES (asserting empty intersection)
+        and scan normalized_text against MOJIBAKE_MAP keys (asserting zero residual artifacts).
+      standard: 'Original Principle #19, DP-P3, MET-03 provenance separation rules, and TC-005.'
+      pass_condition: Zero reasoning model identifiers remain in source_platform, conflation_corrected accurately counted,
+        and zero MOJIBAKE_MAP artifacts survive in normalized_text.
+      failure_response: Dispatch BR-05 -> RP-03 bounded repair (max 2 loops) re-running TCAP-03 provenance separation and
+        MOJIBAKE_MAP sanitization before STG-04/STG-07.
+    - step_ref: VER-04 (CHK-04)
+      what_is_verified: Mandatory STOP-02 dry-run preview + human owner approval gate on live deletions and cryptographic
+        SHA-256 exact-dedup / partial-clip superseding accuracy in ART-04.
+      verification_method: Verify STOP-02 blocked any apply_live_delete=True lacking dry_run_preview_completed or human_owner_approved,
+        and audit SHA-256 duplicate & complete-over-partial sets via TCAP-04 (SYN-04).
+      standard: BEGS Vol V L2 human-gated cleanup, DP-P4, DP-P5, and TC-007/TC-008/TC-009.
+      pass_condition: Zero unapproved live deletions clear, dry_run_only matches authorization state exactly, exact clones
+        map cleanly to exact_duplicate_ids, and partial clips never supersede complete captures.
+      failure_response: 'On STOP-02 gate breach: RP-04 immediate non-retryable STOP-02 halt (0 retries). On dedup preview
+        accounting defect: BR-05 -> RP-04 bounded re-computation (max 2 loops).'
+    - step_ref: VER-05 (CHK-05)
+      what_is_verified: Clean recognition of standalone .mbox and multi-platform containers (VALID_SOURCE_PLATFORMS) plus
+        presence of the mandatory human_gate banner and all 7 FINAL-ART-01 receipt sections.
+      verification_method: Validate ART-03 platform_recognized flags for known containers (including standalone_mbox), verify
+        ART-05 human_gate == 'DRY_RUN_PREVIEW_AND_OWNER_SIGN_OFF_FOR_DESTRUCTIVE_DEDUP', and check K-16 structure.
+      standard: BEGS Vol XIV standalone .mbox regression standard, K-16 receipt contract, and TC-006/TC-010.
+      pass_condition: Known source containers (including standalone_mbox) report platform_recognized=True, unrecognized custom
+        labels remain honestly flagged, and FINAL-ART-01 populates all 7 required sections.
+      failure_response: Dispatch BR-05 -> RP-03 (provenance tag repair) or RP-05 (receipt section restoration) within max
+        2 loops; escalate ESC-04 / STOP-03 if persistent.
+    - step_ref: VER-06 (CHK-06)
+      what_is_verified: Completeness and workspace-scoped continuity of the 4-field SRT1 REASONING trace on every completed
+        ingestion receipt AND every lawful STOP-01/STOP-02/STOP-05 halt.
+      verification_method: Inspect srt1_reasoning_trace in ART-05/FINAL-ART-01 verifying non-empty thought_process, decision_rationale,
+        rejected_alternatives, and continuity_anchors pinning workspace_id and agent:BIO-23_SYNAPSE.
+      standard: BEGS Phase-5 SRT1 continuity mandate, DP-P6, HEU-05, and TC-010.
+      pass_condition: All 4 mandatory SRT1 fields are non-empty, accurately mirror final_status / stop_code / coverage_label,
+        and explicitly document rejected unsafe alternatives.
+      failure_response: Dispatch BR-05 -> RP-05 bounded repair (max 2 loops) to complete SRT1 trace fields cleanly; halt at
+        STOP-03 + ESC-04 if trace serialization fails persistently.
+    substantive_realization:
+      fail_closed_release: INGESTION_COMPLETE_VERIFIED cannot emit while any parser safety, damage, truncation, or dedup-gate
+        check fails.
+  K-18:
+    section_number: 18
+    section_id: K-18
+    part: PART_II_METHODOLOGICAL_OPERATIONAL_KNOWHOW
+    canonical_title: Completion Criteria
+    original_requirement_groups:
+    - MKH-18
+    completion_conditions:
+    - All 7 FINAL-ART-01 sections populated
+    - VER-01..VER-06 PASS
+    - Honest coverage label emitted
+    - SRT1 pipeline checkpoint verified
+    substantive_realization:
+      lawful_halt_outcomes: BLOCKED_ZIP_BOMB_OR_PATH_TRAVERSAL_SEC_126_7, BLOCKED_UNCONSENTED_FOLDER_SCAN, FAILED_DAMAGED_OR_TRUNCATED_EXPORT_NOT_COMPLETE,
+        PARTIAL_COVERAGE_DISCLOSED, and BLOCKED_LIVE_DEDUP_DELETE_WITHOUT_DRY_RUN_AND_APPROVAL are lawful completed outputs.
+  K-19:
+    section_number: 19
+    section_id: K-19
+    part: PART_II_METHODOLOGICAL_OPERATIONAL_KNOWHOW
+    canonical_title: Failure Conditions
+    original_requirement_groups:
+    - MKH-19
+    failure_conditions:
+    - failure_id: FAIL-01
+      condition: Zip-slip path traversal, zip-bomb (>100x / >2 GB), or unconsented local folder scan.
+    - failure_id: FAIL-02
+      condition: Damaged archive member or partial capture falsely labeled complete.
+    - failure_id: FAIL-03
+      condition: Live user record deletion attempted without dry_run=true preview and human owner approval.
+  K-20:
+    section_number: 20
+    section_id: K-20
+    part: PART_II_METHODOLOGICAL_OPERATIONAL_KNOWHOW
+    canonical_title: Recovery Logic
+    original_requirement_groups:
+    - MKH-20
+    retry_conditions:
+    - Recoverable VER formatting defect with retry_count < 2.
+    repair_paths:
+    - 'RP-01: Enforce immediate STOP-01/STOP-05 parser-safety or consent halt (STG-01).'
+    - 'RP-02: Downgrade damaged or partial export honestly to FAILED_DAMAGED_OR_TRUNCATED or PARTIAL_COVERAGE_DISCLOSED (STG-02).'
+    - 'RP-03: Re-separate Source Platform from Reasoning Model and sanitize UTF-8 mojibake (STG-03).'
+    - 'RP-04: Enforce STOP-02 dry-run lock and emit exact SHA-256 duplicate preview (STG-04).'
+    - 'RP-05: Complete receipt fields and 4-field SRT1 trace cleanly (STG-05/07).'
+    return_upstream_conditions:
+    - Damaged downloads request fresh re-export from upstream source platform.
+    rollback_conditions:
+    - Never mark damaged/partial imports complete or apply unapproved live deletions.
+    substantive_realization:
+      bounded_repair: Strictly capped at 2 bounded repair iterations for recoverable formatting defects; STOP-02 unapproved
+        deletes and STOP-05 zip-slip/bomb halts never auto-retry.
+  K-21:
+    section_number: 21
+    section_id: K-21
+    part: PART_II_METHODOLOGICAL_OPERATIONAL_KNOWHOW
+    canonical_title: Escalation
+    original_requirement_groups:
+    - MKH-21
+    escalation_conditions:
+    - 'ESC-01: Zip-slip traversal or zip-bomb detected -> immediate escalation to Cipher (BIO-22) & Aegis (BIO-29).'
+    - 'ESC-02: Damaged Takeout/archive member or partial capture -> transparent notice to Human Owner & Vera (BIO-16).'
+    - 'ESC-03: Massive archive approaching VM RAM ceiling -> coordinate streaming bounds with Axon (BIO-21).'
+    - 'ESC-04: Persistent VER defect after 2 repair loops.'
+    required_authority: Human Sovereign Owner (ESC-02); Cipher & Aegis (ESC-01).
+    human_review_conditions:
+    - Mandatory dry_run=true preview + owner sign-off on 100% of live duplicate deletions and local folder authorizations.
+    substantive_realization:
+      escalation_package: Every escalation carries exact filename, damaged member list, expansion ratio, and zero leaked secrets.
+  K-22:
+    section_number: 22
+    section_id: K-22
+    part: PART_II_METHODOLOGICAL_OPERATIONAL_KNOWHOW
+    canonical_title: Stop Conditions
+    original_requirement_groups:
+    - MKH-22
+    stop_conditions:
+    - 'STOP-01: Missing workspace_id.'
+    - 'STOP-02: Live duplicate deletion requested without BOTH dry_run_preview_completed==True AND human_owner_approved==True.'
+    - 'STOP-03: Unrecoverable receipt verification defect after 2 repair loops.'
+    - 'STOP-05: Zip-slip path traversal, zip-bomb (>100x or >2 GB), or unconsented local folder scan (Vol XIII Sec 126.7).'
+    substantive_realization:
+      safe_halt: Halts immediately before extracting unsafe archives, scanning unconsented folders, or deleting live user
+        records.
+  K-23:
+    section_number: 23
+    section_id: K-23
+    part: PART_II_METHODOLOGICAL_OPERATIONAL_KNOWHOW
+    canonical_title: Complementary Methods / Modules
+    original_requirement_groups:
+    - MKH-23
+    complements:
+    - BIO-21 Axon (VM RAM/Disk Bounds)
+    - BIO-22 Cipher (Parser & Archive Security)
+    - BIO-24 Relay (Normalized Context Routing)
+    - BIO-16 Vera (Completeness & Provenance Audits)
+    - PULSE-REF Pulse
+    - All 11 Organ Systems
+    requires: []
+    optional_extensions:
+    - Live 75M-word streaming scale runner and OAuth SaaS API connectors.
+    substantive_realization:
+      handoff_protocol: Delivers clean, deduplicated, provenance-verified datasets to every Bionetiks organ via BEGS Vol IX
+        typed envelopes.
+  K-24:
+    section_number: 24
+    section_id: K-24
+    part: PART_II_METHODOLOGICAL_OPERATIONAL_KNOWHOW
+    canonical_title: Conflicts / Substitutions
+    original_requirement_groups:
+    - MKH-24
+    conflicts_with:
+    - Best-effort silent-truncation importers
+    - Blind auto-delete deduplication daemons
+    - Model-conflating source taggers
+    substitutes:
+    - Local streaming CLI parser when cloud upload bandwidth is constrained.
+    alternative_methods:
+    - Manual checksum & archive member audit.
+    substantive_realization:
+      dataflow_guardrail: Never trade Sec 126.7 parser safety, Sec 132.12 zero-truncation honesty, or dry-run delete protection
+        for ingestion convenience.
+  K-25:
+    section_number: 25
+    section_id: K-25
+    part: PART_II_METHODOLOGICAL_OPERATIONAL_KNOWHOW
+    canonical_title: Operational Failure Modes
+    original_requirement_groups:
+    - MKH-25
+    operational_failure_modes:
+    - mode_id: OFM-01
+      failure: Damaged Takeout JSON member silently skipped while marking ZIP synced.
+      mitigation: Mandatory MET-02 Sec 132.12 explicit damaged-member failure.
+    - mode_id: OFM-02
+      failure: Standalone .mbox branch unreachable or model name written into source_platform.
+      mitigation: Mandatory MET-03 provenance normalizer + TC-005/TC-006 regression checks.
+  K-26:
+    section_number: 26
+    section_id: K-26
+    part: PART_II_METHODOLOGICAL_OPERATIONAL_KNOWHOW
+    canonical_title: Source Assets
+    original_requirement_groups:
+    - MKH-26
+    source_methodologies:
+    - Streaming Parser Containment
+    - Zero-Silent-Truncation Coverage Accounting
+    - Deterministic SHA-256 Deduplication
+    - BEGS Vol XIII Sec 126.7 & Vol XIV Sec 132.12/135.5
+    source_procedures:
+    - 23_BIO-23_Data_Flow_AI_Genome.md
+    - BEGS Volumes I-XV
+    source_skills:
+    - Internal SKL-01..SKL-06 (external bank mapping PENDING)
+    source_verification_assets:
+    - tests/synapse_dataflow_engine.py
+    - tests/test_synapse_mikh_verification.py
+    supporting_personas: []
+    substantive_realization:
+      provenance_statement: Requirements are SOURCE_SUPPORTED by BIO-23 Genome and BEGS Vol XIII/XIV; formalized zip-bomb/slip
+        guard, zero-truncation auditor, platform/model normalizer, and dry-run SHA-256 dedup planner MODEL_CONSTRUCTED.
+  K-27:
+    section_number: 27
+    section_id: K-27
+    part: PART_II_METHODOLOGICAL_OPERATIONAL_KNOWHOW
+    canonical_title: Coverage
+    original_requirement_groups:
+    - MKH-27
+    competence_covered:
+    - Vol XIII Sec 126.7 zip-slip/bomb & folder consent enforcement, Vol XIV Sec 132.12 zero-silent-truncation & damaged-member
+      rejection, Source-vs-Model provenance separation & mojibake repair, and dry-run-gated SHA-256 deduplication.
+    competence_not_covered:
+    - Live 75M-word scale load runner (pending runtime), VM infra provisioning (Axon BIO-21), outbound comms (Relay BIO-24).
+    known_gaps:
+    - Live 75M-word streaming benchmark (Sec 135.5) and OAuth SaaS connectors await runtime deployment.
+    supplemental_modules_needed:
+    - BIO-21 Axon, BIO-22 Cipher, BIO-24 Relay, BIO-16 Vera.
+    substantive_realization:
+      coverage_honesty: 100% complete for CB-SYNAPSE-001 data-flow & ingestion specification; permanently dry-run-gated on
+        live deletions pending runtime deployment.
+  K-28:
+    section_number: 28
+    section_id: K-28
+    part: PART_II_METHODOLOGICAL_OPERATIONAL_KNOWHOW
+    canonical_title: Validation / Certification
+    original_requirement_groups:
+    - MKH-28
+    lifecycle_state: ASSEMBLED_HARNESS_TESTED_CANDIDATE
+    certification_status: NOT_CERTIFIED
+    certification_authority: PENDING_FOUNDER_AND_VOLUME_XIV_QUALIFICATION_BOARD
+    substantive_realization:
+      validation_summary: All 29 MKH sections, 5 four-organ methodologies, 6 thirteen-field skills, and TC-001..TC-010 verified
+        locally; live Shadow Mode NOT_RUN.
+  K-29:
+    section_number: 29
+    section_id: K-29
+    part: PART_II_METHODOLOGICAL_OPERATIONAL_KNOWHOW
+    canonical_title: Provenance / Lineage
+    original_requirement_groups:
+    - MKH-29
+    method_lineage: Independently authored 29-section MKH (MKH-BIO-23-SYNAPSE-DATAFLOW-V1.0) paired with MI-BIO-23-SYNAPSE-DATAFLOW-V1.0
+      under BEGS Volume VII.
+    theory_of_action_derivation: Derived from synaptic signal-fidelity physiology, defensive parser security, and BEGS Sec
+      126.7 / 132.12 lossless data guarantees.
+    procedural_revisions:
+    - 'v1.0.0 (2026-12-13): Initial complete 29-section substantive manufacturing and deterministic harness verification.'
+    test_results_reference: 08_Nervous_System_Technology_and_Information__Information_Nexus/BIO-23_Synapse/tests/synapse_verification_report.json
+    controlled_improvement_policy: Zero runtime self-modification; changes require offline regression testing and founder
+      approval.

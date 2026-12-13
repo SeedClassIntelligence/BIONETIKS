@@ -1,0 +1,49 @@
+{
+  "canonical_id": "BIO-13",
+  "agent_folder": "BIO-13_Kinetic",
+  "category_folder": "07_Muscular_System_Workforce_and_Execution__BoneMuscle_Synergy_Workforce",
+  "category_label": "Muscular System \u2014 Workforce and Execution",
+  "governing_executive": "BoneMuscle Synergy \u2014 Workforce Division",
+  "begs_standard_version": "1.0-consolidated",
+  "mikh_framework_standard": "SCIA Canonical 79-Section Refined Standard (ID-01 + I-02..I-26 + K-02..K-29 + C-02..C-26)",
+  "autonomy_tier": "L0",
+  "components": {
+    "genome": {
+      "file": "genome/13_BIO-13_Productivity_AI_Genome.md",
+      "status": "ASSEMBLED"
+    },
+    "mi": {
+      "file": "mi/MI-BIO-13-KINETIC-PRODUCTIVITY-V1.0.yaml",
+      "module_id": "MI-BIO-13-KINETIC-PRODUCTIVITY-V1.0",
+      "sections": "ID-01 + I-02..I-26 (26 sections)",
+      "sha256": "5a39bd927ecfa2a14f21e9b51c2a11d16c1b05bd0140302705d96aa4e499551b",
+      "status": "MANUFACTURED_AND_VERIFIED_8_OF_8_V2_STRICT"
+    },
+    "mkh": {
+      "file": "mkh/MKH-BIO-13-KINETIC-PRODUCTIVITY-V1.0.yaml",
+      "module_id": "MKH-BIO-13-KINETIC-PRODUCTIVITY-V1.0",
+      "sections": "ID-01 + K-02..K-29 (29 sections)",
+      "sha256": "c744debdb21e5bc795530c97fd9cba8c010080957e1707bae0516e689ba861ce",
+      "status": "MANUFACTURED_AND_VERIFIED_11_OF_11_V2_STRICT"
+    },
+    "mikh": {
+      "file": "mikh/MIKH-BIO-13-KINETIC-PRODUCTIVITY-79-V1.0.yaml",
+      "module_id": "MIKH-BIO-13-KINETIC-PRODUCTIVITY-79-V1.0",
+      "sections": "79 canonical sections (ID-01, I-02..26, K-02..29, C-02..26) + manufacturing_records",
+      "sha256": "ad60a977db49498938fb8de2fc9be654bed9d7137e030a0913961beef4ff9853",
+      "certification_status": "NOT_CERTIFIED",
+      "status": "COMPILED_AND_VERIFIED_17_OF_17_V2_STRICT_PENDING_VOL14_CERTIFICATION"
+    },
+    "tests": {
+      "dir": "tests/",
+      "engine": "tests/kinetic_productivity_engine.py",
+      "suite": "tests/test_kinetic_mikh_verification.py",
+      "report": "tests/kinetic_verification_report.json",
+      "status": "VERIFIED_LOCAL_HARNESS_PASS"
+    }
+  },
+  "updated_at": "2026-12-13T15:18:57+00:00",
+  "agent_name": "Kinetic",
+  "modern_title": "Team Productivity & Execution Velocity Agent",
+  "legacy_title": "Productivity AI"
+}

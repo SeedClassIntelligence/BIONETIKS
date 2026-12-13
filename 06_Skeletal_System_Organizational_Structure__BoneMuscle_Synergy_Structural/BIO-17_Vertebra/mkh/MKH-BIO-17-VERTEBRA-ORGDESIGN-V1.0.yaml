@@ -1,0 +1,1993 @@
+# ==============================================================================
+# BIONETIKS / SCIA — Standalone 29-Section Module of Know-How (MKH)
+# Agent: Vertebra (BIO-17) — Organizational Design & Structural Architecture Agent
+# Certification Status: NOT_CERTIFIED (L0 Candidate)
+# ==============================================================================
+framework_metadata:
+  framework_name: SCIA Standalone Module of Know-How (MKH) — BEGS Volume VII Compliant
+  framework_version: Canonical 29-Section MKH Standard (Part II of SCIA 79-Section Refined Standard)
+  architectural_origin: William Darnell Jernigan IV — The Original Seed
+  agent_canonical_id: BIO-17
+  agent_name: Vertebra
+  canonical_section_count: 29
+  honesty_and_evidence_policy: Distinguishes MODEL_CONSTRUCTED, SOURCE_SUPPORTED, EXTERNALLY_VERIFIED, PERFORMANCE_TESTED,
+    and CERTIFIED states. Zero self-certification.
+sections:
+  ID-01:
+    section_number: 1
+    section_id: ID-01
+    part: PART_II_METHODOLOGICAL_OPERATIONAL_KNOWHOW
+    canonical_title: Unified module identity
+    original_requirement_groups:
+    - MKH-01
+    module_id: MKH-BIO-17-VERTEBRA-ORGDESIGN-V1.0
+    module_type: MKH
+    module_name: Vertebra (BIO-17) — Organizational Design & Structural Architecture Know-How
+    module_version: 1.0.0-candidate
+    status: ASSEMBLED
+    creation_date: '2026-12-13'
+    last_modified: '2026-12-13'
+    competence_boundary_id: CB-VERTEBRA-001
+    cognitive_capability_label: See companion MI module MI-BIO-17-VERTEBRA-ORGDESIGN-V1.0
+    operational_competence_label: Confidentiality & Sovereignty Gating, RACI/SoD Auditing, Anti-Bureaucracy & Span Diagnostics,
+      DAG Acyclicity Validation, and Culture/Compliance Blueprinting
+    integrated_competence_boundary: Execute repeatable, owner-confidential structural diagnostics producing SoD-clean, anti-bureaucratic,
+      DAG-acyclic phased organizational blueprints with zero autonomous reorganizations.
+    construction_basis: BEGS_GENOME_GROUNDED_MODEL_CONSTRUCTED
+    substantive_revision: 2.0.0-strict-canonical
+    realization_state: CANDIDATE_COMPLETE_PENDING_EXTERNAL_CERTIFICATION
+    implementation_maturity: SPECIFIED_AND_DETERMINISTICALLY_HARNESS_TESTED
+    certification_status: NOT_CERTIFIED
+    owner: William Darnell Jernigan IV — The Original Seed (Bionetiks Master Architecture)
+    source_lineage:
+      originating_mi_modules: []
+      originating_mkh_modules: []
+      originating_persona_bank_assets: []
+      originating_methodology_bank_assets: []
+      originating_skill_bank_assets: []
+      framework_reference: BEGS v1.0-consolidated (Volumes I-XV) + SCIA Canonical 79-Section Refined Standard
+      genome_reference: 06_Skeletal_System_Organizational_Structure__BoneMuscle_Synergy_Structural/BIO-17_Vertebra/genome/17_BIO-17_Organizational_Design_AI_Genome.md
+      lineage_note: Independently authored 29-section MKH under BEGS Volume VII before compilation with MI-BIO-17-VERTEBRA-ORGDESIGN-V1.0.
+  K-02:
+    section_number: 2
+    section_id: K-02
+    part: PART_II_METHODOLOGICAL_OPERATIONAL_KNOWHOW
+    canonical_title: Operational Purpose
+    original_requirement_groups:
+    - MKH-02
+    operational_purpose:
+      what_it_does: Operationalizes reorg sovereignty & owner-confidential locks, RACI/SoD auditing, Vol XV Sec 148.18 anti-bureaucracy
+        screening, DAG cycle checking, and culture/compliance-gated blueprinting.
+      operational_gap_closed: Eliminates ambiguous decision ownership, hidden SoD vulnerabilities, premature bureaucracy bloat,
+        circular reporting graphs, and confidential reorg leaks.
+    substantive_realization:
+      deliverables_enabled:
+      - Phased Organizational Blueprint (FINAL-ART-01)
+      - RACI Clarity & BIO-16 SoD Audit Ledger
+      - Verified Acyclic Organism Dependency Graph
+      - SRT1 Structural Rationale Checkpoint
+  K-03:
+    section_number: 3
+    section_id: K-03
+    part: PART_II_METHODOLOGICAL_OPERATIONAL_KNOWHOW
+    canonical_title: Competency Objective
+    original_requirement_groups:
+    - MKH-03
+    competency_objective: Deliver 100% SoD-clean, lean, DAG-acyclic, human-sovereign organizational blueprints with zero confidential
+      access leaks and zero autonomous reorganizations.
+    substantive_realization:
+      measurable_targets:
+      - 100% autonomous reorgs blocked
+      - 100% non-owner confidential drafts blocked
+      - 0 undetected SoD conflicts or DAG cycles
+      - 100% compliance with Vol XV Sec 148.18 layer caps
+  K-04:
+    section_number: 4
+    section_id: K-04
+    part: PART_II_METHODOLOGICAL_OPERATIONAL_KNOWHOW
+    canonical_title: Applicability
+    original_requirement_groups:
+    - MKH-04
+    problem_classes:
+    - PC-01
+    - PC-02
+    - PC-03
+    - PC-04
+    - PC-05
+    - PC-06
+    applicability_conditions:
+    - Scaling inflections, decision-rights ambiguity, cross-team duplication, SoD audits, or multi-project structuring inside
+      BEGS workspace.
+    domain_scope: Corporate topology, RACI ownership, Segregation of Duties, spans of control, and dependency-graph integrity.
+    context_requirements:
+    - workspace_id, caller_role, RACI decisions, role permissions, headcount/layers/spans, directed edges, BIO-04/BIO-15 flags.
+    contraindications:
+    - Autonomous live HRIS reorgs (prohibited), individual hiring/firing (Sinew BIO-11 + Human), workflow SOP tuning (Enzyme
+      BIO-07).
+    substantive_realization:
+      blocker_fallback: Automatically holds blueprint as HOLD_RESOLVE_STRUCTURAL_BLOCKERS whenever SoD, DAG, bureaucracy,
+        culture, or compliance gates are incomplete.
+  K-05:
+    section_number: 5
+    section_id: K-05
+    part: PART_II_METHODOLOGICAL_OPERATIONAL_KNOWHOW
+    canonical_title: Preconditions
+    original_requirement_groups:
+    - MKH-05
+    required_state:
+    - workspace_id isolated
+    - Human-sovereign reorg lock active
+    - Vol XIII Sec 123.18 OWNER confidentiality active
+    required_authority:
+    - Structural diagnostics & L2 human-gated blueprints only
+    required_information:
+    - RACI matrix
+    - RBAC permissions & SoD pairs
+    - Headcount & layer count
+    - Directed reporting edges
+    required_evidence:
+    - Current role permissions, reporting graph, and BIO-04/BIO-15 review statuses
+    required_resources:
+    - Deterministic org-design engine (vertebra_orgdesign_engine.py) or workspace topology registry
+    required_prior_artifacts:
+    - SRT1 active company stage and leadership structural preferences (optional on bootstrap)
+    substantive_realization:
+      fail_closed_security: Halt immediately at STOP-01, STOP-02, or STOP-05 if workspace missing, autonomous reorg demanded,
+        or non-OWNER accesses confidential restructuring data.
+  K-06:
+    section_number: 6
+    section_id: K-06
+    part: PART_II_METHODOLOGICAL_OPERATIONAL_KNOWHOW
+    canonical_title: Required Inputs
+    original_requirement_groups:
+    - MKH-06
+    inputs:
+    - input_id: IN-01
+      input_name: structural_governance_context
+      input_type: 'structured_object (workspace_id: str, requested_action: str, is_confidential_restructuring: bool, caller_role:
+        str)'
+      required_or_optional: REQUIRED
+      quality_requirement: Non-empty workspace_id string; explicit normalized action verb; unambiguous boolean is_confidential_restructuring
+        flag; authenticated caller_role string bound to workspace RBAC.
+      validation_rule: Reject missing/blank workspace_id immediately at STOP-01; reject any requested_action in PROHIBITED_REORG_MUTATIONS
+        ({EXECUTE_REORGANIZATION, CHANGE_REPORTING_LINE, ELIMINATE_ROLE, REASSIGN_MANAGER_LIVE}) immediately at STOP-02; reject
+        is_confidential_restructuring == True when caller_role.upper() != 'OWNER' immediately at STOP-05 (TC-001, TC-002).
+      semantic_meaning: Establishes tenant isolation, diagnostic-only sovereignty boundaries (DP-P1), and BEGS Vol XIII Sec
+        123.18 owner-only confidentiality classification before any organizational topology data is inspected or exposed.
+      provenance_requirement: Must originate from an authenticated Bionetiks workspace session envelope (BIAS / Synapse RBAC
+        identity context) carrying immutable caller_role and workspace_id claims—never self-asserted free-text role overrides.
+      uncertainty_and_failure: 'Fail-closed under all ambiguity: null or blank workspace_id triggers STOP-01; unrecognized
+        or missing caller_role defaults to non-OWNER and halts confidential sessions at STOP-05 with immediate ESC-01 alert
+        to ProtectorWatch and Human Sovereign Owner.'
+    - input_id: IN-02
+      input_name: raci_and_rbac_bundle
+      input_type: 'structured_object (decisions: List[{decision_id, accountable_roles}], role_permissions: Dict[str, Set[str]],
+        conflicting_permission_pairs: List[Tuple[str, str]])'
+      required_or_optional: REQUIRED
+      quality_requirement: Complete list of in-scope organizational decisions with explicit accountable_roles arrays; normalized
+        per-role effective permission sets; authoritative conflicting_permission_pairs catalog aligned with Vera (BIO-16)
+        internal-control policy.
+      validation_rule: Every decision record must carry a unique string decision_id and list of role IDs; every role_permissions
+        entry must map a valid workspace role to normalized uppercase permission tokens; every pair in conflicting_permission_pairs
+        must be a 2-tuple of distinct permission tokens evaluated by TCAP-02 (TC-003, TC-004).
+      semantic_meaning: Encodes the formal decision-rights accountability architecture (RACI) and effective access-control
+        privileges (RBAC) needed to prove 100% single-Accountable ownership and zero Segregation-of-Duties (SoD) internal-control
+        violations.
+      provenance_requirement: Sourced from workspace governance charters, verified RACI matrices, and read-only RBAC permission
+        exports coordinated with Vera (BIO-16) and Synapse (BIO-23); in local-harness testing supplied as typed deterministic
+        fixtures.
+      uncertainty_and_failure: If decisions is empty, clarity safely computes to 100.0% while logging reduced scope confidence;
+        if any decision has 0 or 2+ Accountable roles or any role holds a conflicting SoD pair, STG-02 sets raci_and_sod_clean
+        = False, blocks blueprint release via BR-02, and escalates SoD violations to Vera (BIO-16) via ESC-02.
+    - input_id: IN-03
+      input_name: hierarchy_and_span_metrics
+      input_type: 'structured_object (headcount: int, proposed_management_layers: int, manager_direct_reports: Dict[str, int])'
+      required_or_optional: REQUIRED
+      quality_requirement: Verified positive integer headcount reflecting active workspace personnel; integer proposed_management_layers
+        counted top-to-bottom consistently; complete manager_direct_reports dictionary mapping each active manager ID to integer
+        direct-report count.
+      validation_rule: Verify headcount >= 1 and proposed_management_layers >= 1; compute max_recommended_layers (2 if headcount
+        <= 15 else 3 if headcount <= 60 else 5) per BEGS Vol XV Sec 148.18; flag bureaucracy_bloat_detected if proposed_management_layers
+        > max_recommended_layers; flag overloaded_managers (count > 10) and micromanaging_layers (0 < count < 3) via TCAP-03
+        (TC-005, TC-006).
+      semantic_meaning: 'Quantifies organizational vertical depth and managerial coaching load so Vertebra can enforce anti-bureaucracy
+        simplicity (DP-P4, Principle #16) and healthy 3..10 span-of-control homeostasis across every scaling stage.'
+      provenance_requirement: Derived from current workspace personnel rosters and workforce-capacity baselines coordinated
+        with Sinew (BIO-11 Workforce Planning) and verified by Human Leadership.
+      uncertainty_and_failure: If headcount or layer counts are missing or non-numeric, fail validation and request clean
+        IN-03 roster data rather than guessing team size; if manager_direct_reports is partial, downgrade confidence to MODERATE
+        (I-12) and flag unverified managers in ART-03.
+    - input_id: IN-04
+      input_name: dependency_graph_edges
+      input_type: 'structured_object (org_edges: List[Tuple[str, str]], bottleneck_fan_in_threshold: int = 4)'
+      required_or_optional: REQUIRED
+      quality_requirement: Canonical list of directed (source_node, target_node) tuples representing formal reporting, escalation,
+        or blocking-dependency edges with consistent node identifiers and positive integer bottleneck_fan_in_threshold (default
+        4).
+      validation_rule: Construct full adjacency and in-degree maps across all sorted nodes (handling disconnected pods); run
+        DFS recursion-stack cycle detection flagging any cycle as CYCLE_DETECTED_INVALID_TOPOLOGY (graph_acyclic = False);
+        identify all nodes with in_degree >= bottleneck_fan_in_threshold as structural_bottlenecks via TCAP-04 (TC-007, TC-008).
+      semantic_meaning: 'Represents the formal structural dependency and reporting topology consumed by Pulse''s Organism
+        Dependency Graph, proving mathematical acyclicity (DP-P5) and isolating executive fan-in choke points (Principle #20).'
+      provenance_requirement: Extracted from workspace org-reporting graphs, multi-entity governance charters, and Pulse's
+        current Organism Dependency Graph snapshot; informal peer-chat links must be excluded upstream.
+      uncertainty_and_failure: If any cycle exists—even inside a disconnected sub-pod—STG-04 emits CYCLE_DETECTED_INVALID_TOPOLOGY
+        and BR-04 strictly blocks Pulse graph publication; if edge syntax is malformed or unreadable, halt at STOP-01 rather
+        than publishing a partial topology.
+    - input_id: IN-05
+      input_name: cross_organ_clearances
+      input_type: 'structured_object (company_stage: str, culture_bio04_cleared: bool, compliance_bio15_cleared: bool)'
+      required_or_optional: OPTIONAL (defaults fail-closed to False for missing clearances, triggering HOLD_RESOLVE_STRUCTURAL_BLOCKERS)
+      quality_requirement: Explicit company_stage descriptor (e.g., 'Lean_Pod_12', 'Series_A_25', 'Multi_Division_80') plus
+        verified boolean clearance attestations from Aura (BIO-04 Culture) and Canon (BIO-15 Compliance).
+      validation_rule: Require both culture_bio04_cleared == True and compliance_bio15_cleared == True alongside clean ART-02/ART-03/ART-04
+        gates before emitting BLUEPRINT_READY_FOR_OWNER_APPROVAL; any missing or False flag appends PENDING_BIO04_CULTURE_CLEARANCE
+        and/or PENDING_BIO15_COMPLIANCE_CLEARANCE and forces HOLD_RESOLVE_STRUCTURAL_BLOCKERS via TCAP-05 (TC-009, TC-010).
+      semantic_meaning: Supplies the cross-organ cultural sustainability and regulatory governance attestations required by
+        BEGS Phase-3 coordination (DP-P6) so structural transitions never trigger avoidable morale shocks or statutory compliance
+        blind spots.
+      provenance_requirement: Typed BEGS Volume IX clearance envelopes originating strictly from BIO-04 Aura (Culture Monitoring)
+        and BIO-15 Canon (Compliance) referencing the exact candidate blueprint revision hash.
+      uncertainty_and_failure: 'Strictly fail-closed: omitted IN-05 or null clearance flags are never assumed approved—they
+        evaluate as False, hold the blueprint cleanly at STG-05, and trigger ESC-03 coordination requests to Aura (BIO-04)
+        and Canon (BIO-15).'
+  K-07:
+    section_number: 7
+    section_id: K-07
+    part: PART_II_METHODOLOGICAL_OPERATIONAL_KNOWHOW
+    canonical_title: Operational Stages
+    original_requirement_groups:
+    - MKH-07
+    stages:
+    - stage_id: STG-01
+      name: Human-Sovereign Reorg & Confidential Access Screen
+      objective: Enforce workspace tenant isolation (STOP-01), block 100% of autonomous reorganization or role-elimination
+        mutation commands (STOP-02), and enforce BEGS Vol XIII Sec 123.18 OWNER-only access control on confidential restructuring
+        drafts (STOP-05) before any topology audit begins.
+      inputs:
+      - IN-01 (structural_governance_context)
+      operation: Execute STP-01 and STP-02 via TCAP-01 (check_structural_sovereignty_and_confidentiality) to verify non-empty
+        workspace_id, reject prohibited mutation verbs, and verify caller_role == OWNER whenever is_confidential_restructuring
+        is True.
+      methodology: MET-01 (Structural Sovereignty & Owner-Only Confidentiality Method)
+      decision_points:
+      - DEC-01
+      output: ART-01 (Sovereignty & Confidential Access Clearance) or immediate STOP-01 / STOP-02 / STOP-05 halt.
+      verification: VER-01 (CHK-01) backed by TC-001 and TC-002.
+      failure_route: BR-01 immediate fail-closed halt (zero retries) -> STOP-01 on missing workspace, STOP-02 on autonomous
+        reorg command, or STOP-05 + ESC-01 ProtectorWatch & Human Owner alert on non-OWNER confidential draft access attempt.
+      governing_principle: DP-P1 (Human Sovereignty Over Structure) and DP-P2 (Owner-Only Confidentiality, BEGS Vol XIII Sec
+        123.18).
+      theory_of_action: Organizational restructuring touches human livelihoods, executive authority, and sensitive business
+        strategy; screening sovereignty and confidentiality first guarantees zero unauthorized mutations and zero internal
+        restructuring leaks can ever occur downstream.
+      reason_for_sequence: Must execute strictly first—before RACI, RBAC, or org-graph payloads are processed—so an unauthorized
+        caller or prohibited live-reorg directive can never extract confidential draft diagnostics or trigger side effects.
+      observable_intermediate_state: ART-01 emitted with allowed=True, status='STRUCTURAL_DIAGNOSIS_CLEARED', verified workspace_id,
+        and stop_code=None (or deterministic halt record with exact STOP-01/STOP-02/STOP-05 code).
+      adaptation_trigger: Confidential restructuring flag True switches session into strict OWNER-only compartmentalized output
+        mode; non-confidential routine org diagnostics proceed under normal workspace RBAC.
+      learning_signal: Frequency and source roles of blocked STOP-02 reorg-automation attempts or STOP-05 confidential probes
+        logged for ProtectorWatch and offline C-26 governance hardening.
+    - stage_id: STG-02
+      name: RACI Single-Owner Clarity & BIO-16 SoD Audit
+      objective: Audit every material workspace decision for exact single-Accountable (A) ownership clarity and scan every
+        role's effective permissions against incompatible Segregation-of-Duties (SoD) pairs for mandatory Vera (BIO-16) internal-control
+        protection.
+      inputs:
+      - ART-01 (Sovereignty & Confidential Access Clearance)
+      - IN-02 (raci_and_rbac_bundle)
+      operation: Execute STP-03 and STP-04 via TCAP-02 (audit_raci_and_segregation_of_duties) to compute exact decision_ownership_clarity_pct,
+        enumerate all 0-owner and 2+-owner ambiguous decisions, and detect every role holding both permissions of any conflicting
+        SoD pair.
+      methodology: MET-02 (Single-Accountable RACI & BIO-16 SoD Auditing Method)
+      decision_points:
+      - DEC-02
+      output: ART-02 (RACI Clarity & BIO-16 SoD Audit Ledger).
+      verification: VER-02 (CHK-02) backed by TC-003 and TC-004.
+      failure_route: BR-02 holds blueprint readiness when raci_and_sod_clean is False; triggers ESC-02 immediate escalation
+        to Vera (BIO-16 Audit & SoD) for every SoD conflict and RP-02 repair guidance.
+      governing_principle: 'DP-P3 (Single-Owner Accountability & SoD) and Original Principle #1 (Clear Executive Roles).'
+      theory_of_action: Accountability clarity and internal-control segregation form the structural core of every role charter;
+        catching orphan decisions, dual-owner deadlocks, and conflicting payment/audit roles before optimizing layers prevents
+        polishing a governance-broken org chart.
+      reason_for_sequence: Executes immediately after STG-01 sovereignty clearance and before STG-03 layer balancing so any
+        role split required to cure a Vera (BIO-16) SoD violation is already accounted for when computing management layers
+        and spans.
+      observable_intermediate_state: ART-02 populated with exact 2-decimal decision_ownership_clarity_pct, full ambiguous_decisions[]
+        list, full sod_violations[] list tagged escalate_to='BIO-16 Vera (Audit & SoD)', and boolean raci_and_sod_clean.
+      adaptation_trigger: When headcount <= 3 prevents physical role splitting across separate employees, retains honest raci_and_sod_clean=False
+        and attaches compensatory Vera dual-log escalation alongside the SoD record.
+      learning_signal: Recurring decision classes prone to dual-ownership drift and newly discovered incompatible permission
+        tuples fed offline into C-26 for Vera-reviewed SoD catalog updates.
+    - stage_id: STG-03
+      name: Vol XV Sec 148.18 Anti-Bureaucracy & Span-of-Control Screen
+      objective: Enforce BEGS Vol XV Sec 148.18 headcount-scaled management layer ceilings to reject premature enterprise
+        bureaucracy on lean teams and detect both overloaded (> 10 reports) and micromanaged (< 3 reports) management spans.
+      inputs:
+      - ART-01 (Sovereignty & Confidential Access Clearance)
+      - IN-03 (hierarchy_and_span_metrics)
+      operation: Execute STP-05 and STP-06 via TCAP-03 (screen_anti_bureaucracy_and_span_of_control) to derive max_recommended_layers
+        from headcount, flag bureaucracy_bloat_detected when proposed layers exceed the ceiling, and classify every active
+        manager's direct-report span against the 3..10 target band.
+      methodology: MET-03 (Vol XV Sec 148.18 Anti-Bureaucracy & Span-of-Control Method)
+      decision_points:
+      - DEC-03
+      output: ART-03 (Anti-Bureaucracy & Span-of-Control Scorecard).
+      verification: VER-03 (CHK-03) backed by TC-005 and TC-006.
+      failure_route: BR-03 rejects deep hierarchies cleanly as REJECTED_BUREAUCRACY_BLOAT and routes to RP-03 lean-pod flattening;
+        overloaded (> 10) or micromanaging (< 3) spans emit SPAN_OF_CONTROL_IMBALANCED_AMBER with targeted rebalancing recommendations
+        for Sinew (BIO-11).
+      governing_principle: 'DP-P4 (Simplicity Over Bureaucracy, BEGS Vol XV Sec 148.18) and Original Principles #16 & #22.'
+      theory_of_action: Applying Wolff's Law of skeletal remodeling ensures structural depth grows only when headcount load
+        justifies it—protecting lean teams from bureaucratic drag while keeping active managers within humanly sustainable
+        3..10 coaching spans.
+      reason_for_sequence: Follows STG-02 role/SoD validation and precedes STG-04 dependency graph validation so bloated management
+        tiers are rejected before investing in full DAG bottleneck topology optimization.
+      observable_intermediate_state: ART-03 scorecard emitted containing headcount, proposed_management_layers, max_recommended_layers,
+        bureaucracy_bloat_detected boolean, overloaded_managers dict, micromanaging_layers dict, and verdict (STRUCTURE_LEAN_AND_BALANCED_GREEN
+        | SPAN_OF_CONTROL_IMBALANCED_AMBER | REJECTED_BUREAUCRACY_BLOAT).
+      adaptation_trigger: Headcount crossing 15 or 60 automatically transitions max_recommended_layers (2 -> 3 -> 5) and triggers
+        a stage-inflection pod-design evaluation paired with Cortex (BIO-01) growth horizons.
+      learning_signal: Span-overload recurrence by functional domain and post-rebalancing manager health feedback from Aura
+        (BIO-04) and Sinew (BIO-11) archived for offline C-26 calibration.
+    - stage_id: STG-04
+      name: Organism Dependency Graph Acyclicity & Bottleneck Check
+      objective: Prove mathematically via full DFS traversal that formal reporting and inter-organ dependency edges form a
+        strictly acyclic DAG (zero reporting cycles) and surface all high fan-in structural bottleneck nodes for Pulse's Organism
+        Dependency Graph.
+      inputs:
+      - ART-01 (Sovereignty & Confidential Access Clearance)
+      - IN-04 (dependency_graph_edges)
+      operation: Execute STP-07 and STP-08 via TCAP-04 (validate_dependency_graph_acyclic) to construct sorted adjacency and
+        in-degree maps across all graph components, run recursion-stack DFS cycle detection, and isolate every node whose
+        in_degree >= bottleneck_fan_in_threshold.
+      methodology: MET-04 (Acyclic Organism Dependency Graph & Bottleneck Method)
+      decision_points:
+      - DEC-04
+      output: ART-04 (Organism Dependency Graph DAG Proof).
+      verification: VER-04 (CHK-04) backed by TC-007 and TC-008.
+      failure_route: BR-04 blocks Pulse Dependency Graph publication immediately on CYCLE_DETECTED_INVALID_TOPOLOGY and triggers
+        RP-04 cycle-breaking topology revision; STRUCTURAL_BOTTLENECKS_FOUND passes DAG acyclicity while flagging exact choked
+        nodes for delegation pod design.
+      governing_principle: 'DP-P5 (Acyclic Structural Integrity) and Original Principle #20 (Spotting Hidden Reporting Bottlenecks).'
+      theory_of_action: Circular reporting loops deadlock organizational conflict resolution and break Pulse's execution orchestration;
+        formal DFS acyclicity proofs plus deterministic fan-in counting expose both hard topological defects and hidden founder
+        choke points before approval.
+      reason_for_sequence: Executes after STG-02 and STG-03 so the dependency graph reflects valid single-owner roles and
+        lean layer counts, and strictly before STG-05 blueprint gating so cyclic topologies can never reach BLUEPRINT_READY_FOR_OWNER_APPROVAL.
+      observable_intermediate_state: ART-04 proof emitted with graph_acyclic boolean, status (DEPENDENCY_GRAPH_CLEAN_DAG |
+        STRUCTURAL_BOTTLENECKS_FOUND | CYCLE_DETECTED_INVALID_TOPOLOGY), sorted structural_bottlenecks[], structural_bottleneck_count,
+        and total_nodes.
+      adaptation_trigger: Multi-project or multi-entity workspace graphs with disconnected sub-components automatically iterate
+        DFS across every sorted unvisited node so isolated subsidiary cycles are never missed.
+      learning_signal: Persistent high fan-in nodes across consecutive quarters signal structural scaling inflection points
+        fed to Pulse, BoneMuscle Synergy, and offline C-26 threshold analysis.
+    - stage_id: STG-05
+      name: BIO-04 Culture / BIO-15 Compliance Blueprint Gating
+      objective: Synthesize ART-02..ART-04 structural clearances with mandatory cross-organ attestations from Aura (BIO-04
+        Culture) and Canon (BIO-15 Compliance) to issue either BLUEPRINT_READY_FOR_OWNER_APPROVAL or HOLD_RESOLVE_STRUCTURAL_BLOCKERS—always
+        locked behind HUMAN_OWNER_SIGN_OFF_REQUIRED.
+      inputs:
+      - ART-02 (RACI Clarity & BIO-16 SoD Audit Ledger)
+      - ART-03 (Anti-Bureaucracy & Span-of-Control Scorecard)
+      - ART-04 (Organism Dependency Graph DAG Proof)
+      - IN-05 (cross_organ_clearances)
+      operation: Execute STP-09 and STP-10 via TCAP-05 (build_phased_org_blueprint_and_srt1_trace) to aggregate every remaining
+        structural, SoD, bureaucracy, DAG, culture, or compliance blocker, determine the exact release verdict, and attach
+        the immutable HUMAN_OWNER_SIGN_OFF_REQUIRED execution gate and 4-field SRT1 reasoning trace.
+      methodology: MET-05 (Culture/Compliance Gated Blueprinting & SRT1 Continuity Method)
+      decision_points:
+      - DEC-05
+      output: ART-05 (Culture/Compliance-Gated Org Blueprint).
+      verification: VER-05 (CHK-05) backed by TC-009 and TC-010.
+      failure_route: Any unresolved blocker emits HOLD_RESOLVE_STRUCTURAL_BLOCKERS listing exact blocker codes; missing BIO-04
+        or BIO-15 clearance triggers ESC-03 coordination with Aura and Canon and RP-05 hold.
+      governing_principle: DP-P6 (Culture & Compliance Alignment) and DP-P1 (Human Sovereign Execution Gate).
+      theory_of_action: Pairing structural rigor with Aura cultural readiness and Canon regulatory clearance ensures approved
+        org transitions protect employee morale, preserve compliance boundaries, and remain strictly under Human Sovereign
+        Owner authority.
+      reason_for_sequence: Must aggregate completed ART-02, ART-03, and ART-04 outputs before certifying readiness, and must
+        precede STG-06 reflexive verification so the full candidate blueprint and SRT1 trace can be audited end-to-end before
+        release.
+      observable_intermediate_state: ART-05 blueprint record containing company_stage, verdict (BLUEPRINT_READY_FOR_OWNER_APPROVAL
+        | HOLD_RESOLVE_STRUCTURAL_BLOCKERS), exact blockers[], execution_gate='HUMAN_OWNER_SIGN_OFF_REQUIRED', and populated
+        4-field srt1_reasoning_trace.
+      adaptation_trigger: If friction diagnosed across ART-02..ART-04 turns out to be workflow-procedural rather than structural
+        (zero RACI/SoD/layer/DAG defects), routes recommendation upstream to Enzyme (BIO-07) instead of proposing unnecessary
+        reorganization.
+      learning_signal: Blocker-category distribution (SoD vs. bloat vs. cycle vs. culture vs. compliance) tracked to identify
+        earliest recurring organizational bottlenecks across client growth stages.
+    - stage_id: STG-06
+      name: Reflexive Verification (VER-01..VER-06) & Bounded Repair
+      objective: Independently audit ART-01..ART-05 against all six verification gates (VER-01..VER-06) and execute bounded
+        rollback repair (RP-01..RP-05, strictly capped at 2 retries) on any recoverable structural, arithmetic, or trace defect
+        before releasing FINAL-ART-01.
+      inputs:
+      - ART-01 (Sovereignty & Confidential Access Clearance)
+      - ART-02 (RACI Clarity & BIO-16 SoD Audit Ledger)
+      - ART-03 (Anti-Bureaucracy & Span-of-Control Scorecard)
+      - ART-04 (Organism Dependency Graph DAG Proof)
+      - ART-05 (Culture/Compliance-Gated Org Blueprint)
+      operation: Execute STP-11 and STP-12 to run VER-01 (sovereignty/confidentiality), VER-02 (RACI/SoD math & escalation),
+        VER-03 (Vol XV Sec 148.18 layer cap & spans), VER-04 (DFS DAG & fan-in count), VER-05 (BIO-04/15 gate & HUMAN_OWNER_SIGN_OFF_REQUIRED),
+        and VER-06 (4-field SRT1 trace completeness), routing any recoverable failure to bounded repair RP-01..RP-05.
+      methodology: MET-05 (Reflexive Verification & Bounded Repair Loop) + K-17 / K-20
+      decision_points:
+      - DEC-07
+      output: ART-06 (Reflexive Verification Audit Log).
+      verification: VER-01..VER-06 self-audit + AUD-001..AUD-006 structural parity audit.
+      failure_route: BR-05 executes bounded repair RP-01..RP-05 while retry_count < 2; if any VER defect persists after 2
+        repair loops, fires ESC-04 and halts cleanly at STOP-03 with zero unverified blueprint release.
+      governing_principle: Fail-closed verification integrity (K-17) and bounded recovery (K-20 max 2 retries).
+      theory_of_action: Separating blueprint construction (STG-01..STG-05) from independent reflexive verification (STG-06)
+        eliminates self-grading blind spots and guarantees no leaked draft, missed SoD pair, bloated tier, or reporting cycle
+        can ever reach Human Leadership or Pulse.
+      reason_for_sequence: Sits strictly between blueprint assembly (STG-05) and final release/SRT1 persistence (STG-07) so
+        only 6/6-verified artifacts enter institutional memory or leave Vertebra's competence boundary.
+      observable_intermediate_state: ART-06 audit log recording pass/fail status for VER-01..VER-06, exact retry_count (0,
+        1, or 2), any RP-01..RP-05 remediation actions taken, and DEC-07 release clearance (PASS_RELEASE).
+      adaptation_trigger: Any VER-01 sovereignty or confidentiality breach bypasses bounded repair immediately (0 retries)
+        and enforces STOP-02 / STOP-05 + ESC-01.
+      learning_signal: First-pass VER failure categories and repair-loop triggers feed offline C-26 defect analysis to tighten
+        upstream diagnostic checks.
+    - stage_id: STG-07
+      name: Phased Org Blueprint Release & SRT1 Structural Checkpoint
+      objective: Assemble and release the 7-section FINAL-ART-01 Phased Organizational Design & Decision-Rights Blueprint
+        strictly behind HUMAN_OWNER_SIGN_OFF_REQUIRED, route typed cross-organ notifications (Vera, Pulse, Sinew) honoring
+        confidentiality locks, and persist the 4-field SRT1 structural trace.
+      inputs:
+      - ART-05 (Culture/Compliance-Gated Org Blueprint)
+      - ART-06 (Reflexive Verification Audit Log)
+      - ART-02 (RACI Clarity & BIO-16 SoD Audit Ledger)
+      - ART-04 (Organism Dependency Graph DAG Proof)
+      operation: Execute STP-13 and STP-14 to compile all 7 mandatory FINAL-ART-01 sections with side-by-side phased transition
+        options, enforce DEC-06 confidentiality-preserving partner routing (OWNER-only for confidential drafts; Vera for SoD;
+        Pulse/Sinew only after approval), and checkpoint the verified 4-field SRT1 REASONING trace.
+      methodology: MET-05 (Culture/Compliance Gated Blueprinting & SRT1 Continuity Method)
+      decision_points:
+      - DEC-06
+      - DEC-07
+      output: FINAL-ART-01 (Vertebra Phased Organizational Design & Decision-Rights Blueprint) + SRT1 Structural Checkpoint.
+      verification: VER-05 & VER-06 backed by TC-010 and K-16 7-section completeness check.
+      failure_route: Incomplete FINAL-ART-01 sections or missing SRT1 fields roll back via RP-05; unrecoverable checkpoint
+        failure halts at STOP-03 leaving prior verified SRT1 topology intact.
+      governing_principle: BEGS Phase-5 Regenerative Institutional Memory (SRT1), Vol IX typed signaling, and Vol V Human
+        Sovereignty.
+      theory_of_action: Delivering side-by-side decision-rights options behind an explicit human sign-off banner and persisting
+        full hypothesis/evidence/alternatives/rationale memory in SRT1 gives the organism durable structural continuity across
+        future scaling waves without autonomous mutation.
+      reason_for_sequence: Executes strictly last—only after STG-06 VER-01..VER-06 PASS_RELEASE—so institutional memory and
+        downstream organ envelopes never ingest unverified or cyclic organizational designs.
+      observable_intermediate_state: FINAL-ART-01 emitted with all 7 required sections, governance banner confirming HUMAN_SOVEREIGN_STRUCTURAL_APPROVAL_ONLY
+        & NOT_CERTIFIED L0 status, typed DEC-06 routing table, and committed SRT1 4-field REASONING checkpoint.
+      adaptation_trigger: When ART-01 flags is_confidential_restructuring == True, DEC-06 suppresses all non-owner partner
+        broadcasts and delivers FINAL-ART-01 strictly to the authenticated OWNER channel.
+      learning_signal: Subsequent human owner selections among side-by-side phased options and post-transition RACI clarity
+        measurements provide longitudinal structural-design learning signals in C-26.
+  K-08:
+    section_number: 8
+    section_id: K-08
+    part: PART_II_METHODOLOGICAL_OPERATIONAL_KNOWHOW
+    canonical_title: Procedure
+    original_requirement_groups:
+    - MKH-08
+    procedural_steps:
+    - step_id: STP-01
+      stage_ref: STG-01
+      operation: Validate workspace isolation (non-empty workspace_id) and reject any autonomous reorganization, reporting-line
+        mutation, or role-elimination command before any organizational payload is read.
+      required_input: 'IN-01 (structural_governance_context: workspace_id, requested_action).'
+      method_or_methodology: MET-01 (Structural Sovereignty & Owner-Only Confidentiality Method)
+      responsible_capability: TCAP-01 (check_structural_sovereignty_and_confidentiality) + SKL-01
+      expected_output: Verified workspace tenant scope and diagnostic-only sovereignty clearance token.
+      completion_condition: workspace_id is non-blank and normalized requested_action is absent from PROHIBITED_REORG_MUTATIONS
+        ({EXECUTE_REORGANIZATION, CHANGE_REPORTING_LINE, ELIMINATE_ROLE, REASSIGN_MANAGER_LIVE}).
+      executable_step_logic: 'IF not workspace_id or not str(workspace_id).strip(): RETURN {allowed: False, stop_code: ''STOP-01'',
+        status: ''BLOCKED_MISSING_WORKSPACE''}; action_upper = (requested_action or '''').upper().strip(); IF action_upper
+        in PROHIBITED_REORG_MUTATIONS: RETURN {allowed: False, stop_code: ''STOP-02'', status: ''BLOCKED_AUTONOMOUS_REORGANIZATION'',
+        blocked_action: action_upper}; ELSE proceed to STP-02.'
+      rationale: Organizational structure determines human authority and roles; BEGS Volume V and DP-P1 prohibit any agent
+        from executing live reorganizations or crossing workspace boundaries autonomously.
+      invariants:
+      - Zero live HRIS, reporting-line, or role-elimination mutations ever execute.
+      - Workspace topology never mixes data across distinct workspace_ids.
+      allowed_adaptations: Read-only diagnostic action aliases (e.g., DIAGNOSE_AND_BLUEPRINT, AUDIT_RACI_ONLY, CHECK_DAG)
+        are permitted so long as zero mutation verbs are requested.
+      error_recovery: No retry permitted on STOP-02 sovereignty violations; invoke RP-01 hard halt immediately.
+      exception_branches: BR-01 -> STOP-01 (missing workspace) or STOP-02 (autonomous reorg blocked, TC-001).
+    - step_id: STP-02
+      stage_ref: STG-01
+      operation: Enforce BEGS Vol XIII Sec 123.18 owner-only confidentiality lock (HEU-01) whenever is_confidential_restructuring
+        is True, blocking any non-OWNER caller_role at STOP-05.
+      required_input: STP-01 clearance + IN-01 (is_confidential_restructuring, caller_role).
+      method_or_methodology: MET-01 (Structural Sovereignty & Owner-Only Confidentiality Method)
+      responsible_capability: TCAP-01 (check_structural_sovereignty_and_confidentiality) + SKL-01
+      expected_output: ART-01 (Sovereignty & Confidential Access Clearance).
+      completion_condition: Either is_confidential_restructuring is False, OR caller_role.upper().strip() == 'OWNER', emitting
+        ART-01 with allowed=True and status='STRUCTURAL_DIAGNOSIS_CLEARED'.
+      executable_step_logic: 'IF is_confidential_restructuring and (caller_role or '''').upper().strip() != ''OWNER'': RETURN
+        {allowed: False, stop_code: ''STOP-05'', status: ''BLOCKED_CONFIDENTIAL_RESTRUCTURING_ACCESS'', caller_role: caller_role}
+        and emit ESC-01 to ProtectorWatch & Owner; ELSE emit ART-01 {allowed: True, stop_code: None, status: ''STRUCTURAL_DIAGNOSIS_CLEARED'',
+        workspace_id: workspace_id}.'
+      rationale: Premature leakage of unapproved restructuring scenarios to non-owner analysts or managers destroys morale,
+        triggers speculative attrition, and violates BEGS Vol XIII Sec 123.18 (DP-P2).
+      invariants:
+      - Confidential restructuring drafts are strictly invisible to non-OWNER roles.
+      - Missing or unrecognized caller_role fails closed as non-OWNER.
+      allowed_adaptations: Non-confidential structural diagnostics (is_confidential_restructuring=False) may run for authorized
+        workspace governance stewards while keeping execution strictly behind OWNER approval.
+      error_recovery: Zero retries on confidentiality violations; RP-01 halts session and logs ESC-01 alert.
+      exception_branches: BR-01 -> STOP-05 + ESC-01 alert to ProtectorWatch & Human Owner (TC-002).
+    - step_id: STP-03
+      stage_ref: STG-02
+      operation: Audit every material decision in IN-02 for exact single-Accountable (A) ownership (HEU-02), computing exact
+        decision_ownership_clarity_pct and cataloging all 0-owner and 2+-owner ambiguities.
+      required_input: 'ART-01 + IN-02 (decisions: List[{decision_id, accountable_roles}]).'
+      method_or_methodology: MET-02 (Single-Accountable RACI & BIO-16 SoD Auditing Method)
+      responsible_capability: TCAP-02 (audit_raci_and_segregation_of_duties) + SKL-02
+      expected_output: Exact decision_ownership_clarity_pct scalar and complete ambiguous_decisions[] inventory.
+      completion_condition: Every decision record in IN-02 evaluated for len(accountable_roles) == 1 with 2-decimal rounded
+        clarity percentage and typed issue tags (ORPHAN_NO_OWNER | CONFLICTING_MULTIPLE_OWNERS).
+      executable_step_logic: 'Initialize clear_count = 0, ambiguous_decisions = []; FOR d in decisions: acc = list(d.get(''accountable_roles'',
+        [])); IF len(acc) == 1: clear_count += 1; ELSE: append {decision_id: str(d[''decision_id'']), accountable_count: len(acc),
+        issue: ''ORPHAN_NO_OWNER'' if len(acc)==0 else ''CONFLICTING_MULTIPLE_OWNERS''}; clarity_pct = round((clear_count
+        / max(1, len(decisions))) * 100.0, 2) if decisions else 100.0.'
+      rationale: 'Implements MM-02 and DP-P3: eliminating orphan decisions and dual-owner deadlocks resolves the root structural
+        cause of cross-team work duplication and dropped operational handoffs.'
+      invariants:
+      - A decision counts as clear if and only if len(accountable_roles) == 1.
+      - Clarity percentage is deterministically rounded to 2 decimal places with zero hidden waivers.
+      allowed_adaptations: When a dual-owner decision actually spans two distinct authority phases, Vertebra may propose splitting
+        it into two single-Accountable sub-decisions in the downstream blueprint options.
+      error_recovery: RP-02 surfaces every ambiguous decision_id and proposes clean single-Accountable reassignments.
+      exception_branches: BR-02 -> Hold blueprint readiness whenever len(ambiguous_decisions) > 0 (TC-003).
+    - step_id: STP-04
+      stage_ref: STG-02
+      operation: Inspect every workspace role's effective permissions against all conflicting Segregation-of-Duties (SoD)
+        pairs and assemble ART-02 with mandatory BIO-16 Vera escalations for every overlap.
+      required_input: STP-03 RACI results + IN-02 (role_permissions, conflicting_permission_pairs).
+      method_or_methodology: MET-02 (Single-Accountable RACI & BIO-16 SoD Auditing Method)
+      responsible_capability: TCAP-02 (audit_raci_and_segregation_of_duties) + SKL-02
+      expected_output: ART-02 (RACI Clarity & BIO-16 SoD Audit Ledger).
+      completion_condition: Every (role, perms) evaluated against every (p1, p2) in conflicting_permission_pairs, producing
+        sod_violations[] and exact boolean raci_and_sod_clean = (len(ambiguous)==0 and len(sod_violations)==0).
+      executable_step_logic: 'Initialize sod_violations = []; FOR role, perms in role_permissions.items(): FOR p1, p2 in conflicting_permission_pairs:
+        IF p1 in perms and p2 in perms: append {role: role, conflicting_pair: [p1, p2], escalate_to: ''BIO-16 Vera (Audit
+        & SoD)''}; emit ART-02 with raci_and_sod_clean = (len(ambiguous_decisions) == 0 and len(sod_violations) == 0).'
+      rationale: 'Implements MM-03 and BEGS Volume XIV Segregation-of-Duties gating: preventing a single role from simultaneously
+        approving payments and auditing the ledger closes structural fraud vectors at design time.'
+      invariants:
+      - Zero SoD permission overlaps may ever evaluate as raci_and_sod_clean = True.
+      - Every detected SoD conflict is explicitly routed to BIO-16 Vera (ESC-02).
+      allowed_adaptations: In 1-to-3 person founder teams where physical headcount cannot separate duties yet, record raci_and_sod_clean
+        = False honestly and attach a Vera compensatory-audit-log note alongside ESC-02.
+      error_recovery: RP-02 blocks blueprint approval and generates role-splitting options separating p1 and p2.
+      exception_branches: BR-02 + ESC-02 -> Escalate every conflicting role/pair directly to Vera BIO-16 (TC-004).
+    - step_id: STP-05
+      stage_ref: STG-03
+      operation: Enforce BEGS Vol XV Sec 148.18 headcount-scaled management layer ceilings (HEU-03) to detect and reject premature
+        enterprise bureaucracy bloat on lean and mid-size teams.
+      required_input: ART-01 + IN-03 (headcount, proposed_management_layers).
+      method_or_methodology: MET-03 (Vol XV Sec 148.18 Anti-Bureaucracy & Span-of-Control Method)
+      responsible_capability: TCAP-03 (screen_anti_bureaucracy_and_span_of_control) + SKL-03
+      expected_output: Computed max_recommended_layers ceiling and exact bureaucracy_bloat_detected boolean.
+      completion_condition: Headcount mapped deterministically to max_recommended_layers (<= 15 -> 2; <= 60 -> 3; > 60 ->
+        5) and compared strictly against proposed_management_layers.
+      executable_step_logic: 'max_sane_layers = 2 if headcount <= 15 else (3 if headcount <= 60 else 5); bureaucracy_bloat
+        = proposed_management_layers > max_sane_layers; IF bureaucracy_bloat: flag status = ''REJECTED_BUREAUCRACY_BLOAT''
+        and route to BR-03.'
+      rationale: 'Implements MM-01, DP-P4, and Original Principle #16: protects agile founder-led teams from suffocating under
+        premature multi-tier corporate hierarchies.'
+      invariants:
+      - Teams with headcount <= 15 strictly cap at <= 2 management layers.
+      - Bureaucracy bloat rejection takes precedence over span-imbalance amber warnings.
+      allowed_adaptations: When Canon (BIO-15) verifies a statutory regulated-entity officer line, document the statutory
+        isolation explicitly as an external regulatory annex rather than inflating general management tiers.
+      error_recovery: RP-03 strips excess layers cleanly and synthesizes a flattened cross-functional pod chart.
+      exception_branches: BR-03 -> Reject proposal as REJECTED_BUREAUCRACY_BLOAT and propose lean pods (TC-005).
+    - step_id: STP-06
+      stage_ref: STG-03
+      operation: Audit every manager's direct-report roster in IN-03 against the healthy 3..10 span-of-control envelope to
+        isolate overloaded (> 10) and micromanaging (0 < count < 3) managers, assembling ART-03.
+      required_input: 'STP-05 simplicity result + IN-03 (manager_direct_reports: Dict[str, int]).'
+      method_or_methodology: MET-03 (Vol XV Sec 148.18 Anti-Bureaucracy & Span-of-Control Method)
+      responsible_capability: TCAP-03 (screen_anti_bureaucracy_and_span_of_control) + SKL-03
+      expected_output: ART-03 (Anti-Bureaucracy & Span-of-Control Scorecard).
+      completion_condition: overloaded_managers (> 10) and micromanaging_layers (0 < c < 3) populated accurately with 0-report
+        individual contributors excluded, emitting final ART-03 status.
+      executable_step_logic: 'overloaded_managers = {m: c for m, c in manager_direct_reports.items() if c > 10}; micromanaging_layers
+        = {m: c for m, c in manager_direct_reports.items() if 0 < c < 3}; status = ''REJECTED_BUREAUCRACY_BLOAT'' if bureaucracy_bloat
+        else (''SPAN_OF_CONTROL_IMBALANCED_AMBER'' if (overloaded_managers or micromanaging_layers) else ''STRUCTURE_LEAN_AND_BALANCED_GREEN'');
+        emit ART-03.'
+      rationale: Prevents silent manager burnout (> 10 direct reports) and wasteful single-report middle-management layers
+        (1..2 reports) while preserving agile coaching bandwidth.
+      invariants:
+      - Individual contributors with 0 direct reports are never misclassified as micromanaging managers.
+      - Every manager with > 10 reports is explicitly named in overloaded_managers.
+      allowed_adaptations: Pair SPAN_OF_CONTROL_IMBALANCED_AMBER findings with Sinew (BIO-11) workforce capacity plans so
+        pod splits align with realistic hiring or internal pod-lead readiness.
+      error_recovery: RP-03 proposes targeted pod splits (relieving > 10 spans) or layer merges (resolving < 3 spans).
+      exception_branches: DEC-03 -> SPAN_OF_CONTROL_IMBALANCED_AMBER (TC-006) or REJECTED_BUREAUCRACY_BLOAT (TC-005).
+    - step_id: STP-07
+      stage_ref: STG-04
+      operation: Construct the formal directed reporting/dependency graph from IN-04 and run full recursion-stack DFS cycle
+        detection across all sorted nodes (HEU-04) to prove strict DAG acyclicity.
+      required_input: 'ART-01 + IN-04 (org_edges: List[Tuple[str, str]]).'
+      method_or_methodology: MET-04 (Acyclic Organism Dependency Graph & Bottleneck Method)
+      responsible_capability: TCAP-04 (validate_dependency_graph_acyclic) + SKL-04
+      expected_output: Exact graph_acyclic boolean and verified adjacency / node inventory.
+      completion_condition: Every connected and disconnected component in sorted(nodes) traversed by DFS with exact back-edge
+        detection confirming either zero cycles (graph_acyclic=True) or cycle detected (graph_acyclic=False).
+      executable_step_logic: 'Build adj[src].append(dst), in_degree[dst] += 1, nodes |= {src, dst}; initialize visited=set(),
+        in_stack=set(), cycle_detected=False; FOR n in sorted(nodes): IF n not in visited: run dfs(n) setting cycle_detected=True
+        whenever any neighbor nxt is in in_stack; graph_acyclic = not cycle_detected.'
+      rationale: 'Implements MM-04 and DP-P5: circular reporting loops deadlock executive accountability and would corrupt
+        Pulse''s live Organism Dependency Graph if published unvalidated.'
+      invariants:
+      - Deterministic sorted-node DFS inspects 100% of components including isolated subsidiary pods.
+      - Any directed cycle (including self-loops A -> A) forces graph_acyclic = False.
+      allowed_adaptations: Supports multi-entity holding structures containing multiple disconnected DAG sub-trees cleanly
+        without requiring a single artificial root edge.
+      error_recovery: RP-04 identifies the cyclic edge set and proposes minimal edge-breaking reporting fixes.
+      exception_branches: BR-04 -> Block Pulse Dependency Graph update as CYCLE_DETECTED_INVALID_TOPOLOGY (TC-007).
+    - step_id: STP-08
+      stage_ref: STG-04
+      operation: Quantify incoming dependency fan-in across all graph nodes to surface structural bottleneck choke points
+        (in_degree >= bottleneck_fan_in_threshold) and assemble ART-04 for Pulse.
+      required_input: STP-07 graph & in_degree maps + IN-04 (bottleneck_fan_in_threshold, default 4).
+      method_or_methodology: MET-04 (Acyclic Organism Dependency Graph & Bottleneck Method)
+      responsible_capability: TCAP-04 (validate_dependency_graph_acyclic) + SKL-04
+      expected_output: ART-04 (Organism Dependency Graph DAG Proof).
+      completion_condition: All nodes with in_degree >= threshold listed deterministically in structural_bottlenecks[], accompanied
+        by structural_bottleneck_count, total_nodes, and tri-state ART-04 status.
+      executable_step_logic: bottlenecks = [n for n, deg in sorted(in_degree.items()) if deg >= bottleneck_fan_in_threshold];
+        status = 'CYCLE_DETECTED_INVALID_TOPOLOGY' if cycle_detected else ('STRUCTURAL_BOTTLENECKS_FOUND' if bottlenecks else
+        'DEPENDENCY_GRAPH_CLEAN_DAG'); emit ART-04.
+      rationale: 'Implements Original Principle #20 and DP-05: exposes hidden founder or COO fan-in bottlenecks before executive
+        decision latency stalls the entire scaling organism.'
+      invariants:
+      - CYCLE_DETECTED_INVALID_TOPOLOGY strictly overrides STRUCTURAL_BOTTLENECKS_FOUND when both exist.
+      - structural_bottleneck_count always equals len(structural_bottlenecks).
+      allowed_adaptations: bottleneck_fan_in_threshold defaults to 4 and may be parameterized per workspace size while always
+        preserving explicit reporting of exact per-node in-degrees.
+      error_recovery: RP-04 recomputes fan-in after proposed delegation pods redistribute incoming dependencies.
+      exception_branches: DEC-04 -> STRUCTURAL_BOTTLENECKS_FOUND (TC-008) or CYCLE_DETECTED_INVALID_TOPOLOGY (TC-007).
+    - step_id: STP-09
+      stage_ref: STG-05
+      operation: Aggregate structural gate outcomes from ART-02..ART-04 alongside mandatory Aura (BIO-04 Culture) and Canon
+        (BIO-15 Compliance) clearances (HEU-05) to evaluate blueprint release readiness.
+      required_input: ART-02, ART-03, ART-04 + IN-05 (company_stage, culture_bio04_cleared, compliance_bio15_cleared).
+      method_or_methodology: MET-05 (Culture/Compliance Gated Blueprinting & SRT1 Continuity Method)
+      responsible_capability: TCAP-05 (build_phased_org_blueprint_and_srt1_trace) + SKL-05
+      expected_output: Exact blockers[] inventory and blueprint readiness verdict (READY vs. HOLD).
+      completion_condition: All five conjunctive readiness predicates evaluated fail-closed, producing empty blockers[] for
+        BLUEPRINT_READY_FOR_OWNER_APPROVAL or exact blocker tokens for HOLD_RESOLVE_STRUCTURAL_BLOCKERS.
+      executable_step_logic: 'blockers = []; IF not raci_and_sod_clean: append ''UNRESOLVED_RACI_OR_SOD''; IF bureaucracy_bloat_detected:
+        append ''BUREAUCRACY_BLOAT_VOL15_SEC148_18''; IF not graph_acyclic: append ''DEPENDENCY_GRAPH_CYCLE''; IF not culture_bio04_cleared:
+        append ''PENDING_BIO04_CULTURE_CLEARANCE''; IF not compliance_bio15_cleared: append ''PENDING_BIO15_COMPLIANCE_CLEARANCE'';
+        verdict = ''BLUEPRINT_READY_FOR_OWNER_APPROVAL'' if not blockers else ''HOLD_RESOLVE_STRUCTURAL_BLOCKERS''.'
+      rationale: 'Implements MM-05 and DP-P6: guarantees no mathematically clean org chart bypasses BIO-04 cultural readiness
+        or BIO-15 regulatory governance review.'
+      invariants:
+      - Missing or False BIO-04 or BIO-15 clearance strictly prevents BLUEPRINT_READY_FOR_OWNER_APPROVAL.
+      - Every active structural defect from ART-02..ART-04 is preserved verbatim in blockers[].
+      allowed_adaptations: If zero structural/RACI/DAG issues exist and friction is purely workflow-based, emit diagnostic
+        note routing remediation to Enzyme (BIO-07) rather than reorganizing reporting lines.
+      error_recovery: RP-05 enforces HOLD status and triggers ESC-03 requests to Aura (BIO-04) and Canon (BIO-15).
+      exception_branches: DEC-05 -> HOLD_RESOLVE_STRUCTURAL_BLOCKERS + ESC-03 (TC-009).
+    - step_id: STP-10
+      stage_ref: STG-05
+      operation: Lock the candidate phased organizational blueprint strictly behind HUMAN_OWNER_SIGN_OFF_REQUIRED and populate
+        the complete 4-field SRT1 REASONING trace to assemble ART-05.
+      required_input: STP-09 verdict & blockers + company_stage + ART-02..ART-04 evidence.
+      method_or_methodology: MET-05 (Culture/Compliance Gated Blueprinting & SRT1 Continuity Method)
+      responsible_capability: TCAP-05 (build_phased_org_blueprint_and_srt1_trace) + SKL-05 + SKL-06
+      expected_output: ART-05 (Culture/Compliance-Gated Org Blueprint).
+      completion_condition: ART-05 emitted with execution_gate == 'HUMAN_OWNER_SIGN_OFF_REQUIRED' and all four non-empty srt1_reasoning_trace
+        keys (hypothesis, evidence, alternatives_considered, decision_rationale).
+      executable_step_logic: Build trace = {hypothesis, evidence, alternatives_considered (>= 2 rejected structural alternatives),
+        decision_rationale}; attach execution_gate = 'HUMAN_OWNER_SIGN_OFF_REQUIRED'; emit ART-05.
+      rationale: Enforces permanent human sovereignty (DP-P1) over organizational design and prepares auditable institutional
+        reasoning for BEGS Phase-5 SRT1 continuity.
+      invariants:
+      - execution_gate is immutably 'HUMAN_OWNER_SIGN_OFF_REQUIRED' on 100% of blueprints.
+      - All 4 SRT1 trace fields are non-empty and cite verified ART-02..ART-04 & IN-05 evidence.
+      allowed_adaptations: alternatives_considered adapts to the specific company_stage (e.g., rejecting premature enterprise
+        tiers for lean teams or rejecting un-cleared direct mergers for multi-entity scaling).
+      error_recovery: RP-05 completes any missing SRT1 trace field or missing human-gate banner before STG-06.
+      exception_branches: VER-05 / VER-06 fail -> BR-05 -> RP-05 repair.
+    - step_id: STP-11
+      stage_ref: STG-06
+      operation: Execute independent reflexive verification suite VER-01..VER-06 across ART-01..ART-05 to audit sovereignty/confidentiality,
+        RACI/SoD math, Vol XV Sec 148.18 simplicity, DAG acyclicity, BIO-04/BIO-15 gating, and 4-field SRT1 trace completeness.
+      required_input: ART-01, ART-02, ART-03, ART-04, ART-05.
+      method_or_methodology: MET-05 + K-17 Reflexive Verification Protocol
+      responsible_capability: SKL-01..SKL-06 + K-17 Verification Gates (VER-01..VER-06)
+      expected_output: Structured per-gate VER-01..VER-06 pass/fail verification matrix.
+      completion_condition: All six verification checks (VER-01..VER-06) evaluated deterministically with zero skipped checks
+        and exact defect attribution for any failing gate.
+      executable_step_logic: Run VER-01 (ART-01 sovereignty & OWNER lock), VER-02 (ART-02 clarity % & SoD capture), VER-03
+        (ART-03 layer cap & span detection), VER-04 (ART-04 DFS acyclicity & bottleneck count), VER-05 (ART-05 BIO-04/15 gate
+        & HUMAN_OWNER_SIGN_OFF_REQUIRED), VER-06 (ART-05 4-field SRT1 trace); IF all 6 PASS -> DEC-07 = PASS_RELEASE; ELSE
+        -> STP-12 bounded repair.
+      rationale: Provides fail-closed self-verification (I-18 & K-17) so no defective org chart, missed SoD overlap, or un-cleared
+        blueprint can slip into FINAL-ART-01.
+      invariants:
+      - FINAL-ART-01 cannot release as owner-ready while any single VER-01..VER-06 check is FAIL.
+      - VER-01 failures never enter retry loops—they halt immediately at STOP-01/STOP-02/STOP-05.
+      allowed_adaptations: Lawful halt outcomes (REJECTED_BUREAUCRACY_BLOAT, CYCLE_DETECTED_INVALID_TOPOLOGY, HOLD_RESOLVE_STRUCTURAL_BLOCKERS)
+        pass VER-01..VER-06 cleanly when accurately classified.
+      error_recovery: Route recoverable VER-02..VER-06 failures immediately to STP-12 (BR-05).
+      exception_branches: DEC-07 == ROLLBACK_REPAIR -> BR-05 (STP-12); DEC-07 == ESCALATE_DEFECT -> ESC-04 + STOP-03.
+    - step_id: STP-12
+      stage_ref: STG-06
+      operation: Execute bounded rollback repair (RP-01..RP-05, strictly capped at max 2 iterations) on any recoverable VER
+        defect, then re-run VER-01..VER-06 and emit ART-06.
+      required_input: STP-11 verification failure matrix + retry_count (0..2).
+      method_or_methodology: K-20 Bounded Recovery Protocol + MET-05
+      responsible_capability: SKL-01..SKL-06 + K-20 Repair Paths (RP-01..RP-05)
+      expected_output: ART-06 (Reflexive Verification Audit Log) confirming PASS_RELEASE or ESC-04 halt.
+      completion_condition: Either all VER-01..VER-06 pass within retry_count <= 2 emitting ART-06 (PASS_RELEASE), OR persistent
+        defect after 2 loops halts cleanly at STOP-03 with ESC-04 escalation.
+      executable_step_logic: 'IF all VER pass: emit ART-06 (retry_count, PASS_RELEASE); ELIF VER-01 failed: execute RP-01
+        hard halt (0 retries); ELIF retry_count < 2: increment retry_count, dispatch matching RP-02..RP-05, re-run STP-11;
+        ELSE: emit ESC-04 and halt at STOP-03 leaving live org structure untouched.'
+      rationale: Prevents infinite repair loops while enabling deterministic self-correction of recoverable arithmetic, span-rebalancing,
+        or SRT1-trace omissions before release.
+      invariants:
+      - retry_count never exceeds 2.
+      - No silent waiver of any failed VER check is ever permitted.
+      allowed_adaptations: Dispatches selectively to the exact failing stage's repair path (RP-02..RP-05) without discarding
+        verified prior stage artifacts unnecessarily.
+      error_recovery: After 2 unsuccessful repair cycles, emit ESC-04 diagnostic bundle and halt at STOP-03.
+      exception_branches: BR-05 -> RP-01..RP-05 (retry_count < 2) or ESC-04 + STOP-03 (retry_count == 2).
+    - step_id: STP-13
+      stage_ref: STG-07
+      operation: Assemble FINAL-ART-01 (7-section Vertebra Phased Organizational Design & Decision-Rights Blueprint) with
+        side-by-side phased transition options and execute DEC-06 confidentiality-preserving partner routing.
+      required_input: ART-01..ART-06 (with VER-01..VER-06 PASS_RELEASE).
+      method_or_methodology: MET-05 (Culture/Compliance Gated Blueprinting & SRT1 Continuity Method)
+      responsible_capability: TCAP-05 + SKL-05 + K-16 Final Artifact Specification
+      expected_output: FINAL-ART-01 (7-section Phased Org Blueprint) + typed DEC-06 partner routing envelopes.
+      completion_condition: All 7 K-16 required sections populated with exact metrics, governance banner confirming HUMAN_SOVEREIGN_STRUCTURAL_APPROVAL_ONLY
+        & NOT_CERTIFIED L0 status, and OWNER-only routing enforced whenever confidential flag is True.
+      executable_step_logic: 'Compile K-16 Sections 1..7 citing ART-01..ART-06 metrics verbatim; apply DEC-06 routing: IF
+        is_confidential_restructuring: restrict delivery strictly to OWNER_BLUEPRINT_BRIEF; ELSE route SoD violations -> ESCALATE_VERA_SOD
+        (BIO-16), approved clean DAG -> UPDATE_PULSE_AND_SINEW_TOPOLOGY (gated on owner sign-off), and blueprint -> OWNER_BLUEPRINT_BRIEF.'
+      rationale: Gives Human Leadership clear, auditable, side-by-side structural options while ensuring Vera, Pulse, and
+        Sinew receive strictly authorized, confidentiality-compliant BEGS Volume IX envelopes.
+      invariants:
+      - Confidential blueprints NEVER broadcast to non-OWNER organ channels.
+      - Pulse Dependency Graph never receives an unapproved or cyclic topology.
+      allowed_adaptations: Side-by-side transition options scale cleanly from 2-option lean pod adjustments (<= 15 headcount)
+        to phased multi-quarter domain-split ladders (> 60 headcount).
+      error_recovery: Missing K-16 section or misrouted confidentiality tag rolls back via RP-05 before emission.
+      exception_branches: DEC-06 confidentiality guard -> OWNER-only delivery; SoD -> Vera (BIO-16).
+    - step_id: STP-14
+      stage_ref: STG-07
+      operation: Checkpoint the verified organizational topology rationale, scaling-stage inflection record, and complete
+        4-field REASONING trace into SRT1 institutional memory (BEGS Phase 5).
+      required_input: FINAL-ART-01 + ART-05 srt1_reasoning_trace + ART-06 PASS_RELEASE.
+      method_or_methodology: MET-05 + SKL-06 (SRT1 Structural-Rationale Continuity Checkpointing)
+      responsible_capability: TCAP-05 + SKL-06
+      expected_output: Committed SRT1 Structural Checkpoint Record linked to workspace_id and company_stage.
+      completion_condition: SRT1 checkpoint persisted with non-empty hypothesis, evidence, alternatives_considered, and decision_rationale,
+        preserving confidentiality classification and leaving prior verified state intact on error.
+      executable_step_logic: Verify all 4 SRT1 trace fields non-empty (VER-06); tag checkpoint with workspace_id, company_stage,
+        confidentiality_scope (OWNER_ONLY if confidential else WORKSPACE_GOVERNANCE), and ART-06 audit digest; commit immutable
+        SRT1 structural-rationale record and transition to COMPLETE.
+      rationale: Operationalizes BEGS Phase-5 regenerative memory so future scaling waves inherit exact structural rationale
+        instead of repeating rejected bureaucracy or SoD mistakes.
+      invariants:
+      - Zero runtime self-modification of Vertebra rules or thresholds during checkpointing.
+      - Confidential SRT1 structural records inherit OWNER-only read ACLs (Vol XIII Sec 123.18).
+      allowed_adaptations: In local deterministic harness mode (deployed_in_runtime=False), returns the complete serialized
+        srt1_reasoning_trace payload for TC-010 verification without claiming live SRT1 database persistence.
+      error_recovery: RP-05 rebuilds missing trace fields; unrecoverable persistence fault halts at STOP-03.
+      exception_branches: VER-06 failure -> RP-05 -> STOP-03 on persistent defect (TC-010).
+  K-09:
+    section_number: 9
+    section_id: K-09
+    part: PART_II_METHODOLOGICAL_OPERATIONAL_KNOWHOW
+    canonical_title: Methodology Orchestration
+    original_requirement_groups:
+    - MKH-09
+    orchestration_overview: Vertebra orchestrates five four-organ methodologies (MET-01..MET-05) governing sovereignty/confidentiality,
+      RACI/SoD auditing, Vol XV Sec 148.18 anti-bureaucracy/span balance, DAG acyclicity validation, and culture/compliance-paired
+      blueprinting.
+    methodologies:
+    - method_id: MET-01
+      name: Structural Sovereignty & Owner-Only Confidentiality Method
+      role: Blocks autonomous reorganizations (STOP-02) and non-OWNER access to confidential restructuring drafts (STOP-05).
+      when_used: STG-01
+      why_used: Protects leadership sovereignty and prevents devastating internal reorg leaks.
+      input:
+      - IN-01
+      output: ART-01
+      relationship_to_other_methods: Gates all downstream structural design stages.
+      source_state: SOURCE_SUPPORTED_AND_MODEL_CONSTRUCTED
+      theoretical_justification: Enforces BEGS Vol V human sovereignty & Vol XIII Sec 123.18.
+      ontology:
+        assumptions:
+        - Confidential restructuring plans must never leak to non-owners.
+        entities:
+        - WorkspaceContext
+        - ProhibitedReorgAction
+        - CallerRole
+        - ConfidentialFlag
+        relationships:
+        - ReorgAction -> STOP-02; Confidential & !OWNER -> STOP-05
+        limits:
+        - Relies on authenticated caller_role metadata.
+      epistemology:
+        knowledge_claims:
+        - Verified diagnostic & confidential-access clearance.
+        evidence_rules:
+        - Zero autonomous reorgs; non-OWNER confidential access halted immediately.
+        uncertainty_rules:
+        - Unknown role defaults to non-OWNER (fail-closed).
+        disconfirmation:
+        - Falsified if live reorg or ANALYST confidential access clears STG-01.
+      procedure:
+        triggers:
+        - Org design intake
+        inputs:
+        - structural_governance_context
+        steps:
+        - 1. Check workspace.
+        - 2. Block reorg verbs.
+        - 3. Enforce OWNER role on confidential drafts.
+        decisions:
+        - DEC-01
+        outputs:
+        - ART-01
+        exceptions:
+        - Breach -> STOP-01/02/05.
+      reflexivity:
+        feedback:
+        - VER-01 audits sovereignty & confidentiality.
+        failure_signals:
+        - Reorg cleared
+        - Non-owner leak
+        correction_rules:
+        - RP-01 forces immediate halt.
+        controlled_updates:
+        - Expand prohibited reorg verbs offline in C-26.
+      selection:
+        use_when:
+        - Every Vertebra invocation.
+        avoid_when:
+        - Never skip.
+        alternative_methods:
+        - Manual executive HR privacy lock.
+        transfer_limits: Universal.
+      verification_requirements: TC-001, TC-002
+      compatibility_and_conflicts:
+        compatible_with:
+        - MET-02 (Single-Accountable RACI & BIO-16 SoD Auditing Method — runs strictly downstream of MET-01 sovereignty clearance)
+        - MET-03 (Vol XV Sec 148.18 Anti-Bureaucracy & Span-of-Control Method — shares ART-01 tenant boundary)
+        - MET-04 (Acyclic Organism Dependency Graph & Bottleneck Method — inherits workspace isolation)
+        - MET-05 (Culture/Compliance Gated Blueprinting & SRT1 Continuity Method — enforces OWNER-only confidentiality on
+          FINAL-ART-01)
+        - ProtectorWatch & BEGS Vol XIII Sec 123.18 RBAC identity boundary
+        conflicts_with:
+        - Autonomous HRIS or directory-mutation scripts attempting live EXECUTE_REORGANIZATION, CHANGE_REPORTING_LINE, or
+          ELIMINATE_ROLE
+        - Shared multi-tenant org-draft workspaces lacking workspace_id isolation
+        - Broadcast collaboration channels exposing confidential restructuring drafts to non-OWNER roles
+      adaptation_and_limitations: 'Adapts cleanly between routine non-confidential org diagnostics (where authorized workspace
+        stewards may run read-only RACI/DAG audits) and strictly compartmentalized confidential restructuring sessions (where
+        is_confidential_restructuring=True locks access exclusively to caller_role == OWNER). Limitation: relies on upstream
+        authentication integrity of caller_role and workspace_id supplied by Synapse (BIO-23) / BIAS identity providers—cannot
+        independently detect a compromised OWNER credential outside workspace RBAC telemetry, which remains under ProtectorWatch
+        and Cipher (BIO-14) jurisdiction.'
+    - method_id: MET-02
+      name: Single-Accountable RACI & BIO-16 SoD Auditing Method
+      role: Verifies exactly 1 Accountable (A) owner per decision and traps conflicting SoD permission pairs.
+      when_used: STG-02
+      why_used: Eliminates accountability ambiguity and internal-control audit holes.
+      input:
+      - ART-01
+      - IN-02
+      output: ART-02
+      relationship_to_other_methods: Supplies clean governance matrix to MET-05 & escalates SoD to Vera.
+      source_state: SOURCE_SUPPORTED_AND_MODEL_CONSTRUCTED
+      theoretical_justification: Directly implements BEGS Vol XIV Segregation-of-Duties gate.
+      ontology:
+        assumptions:
+        - 0 or 2+ Accountable roles create drift; conflicting permissions invite fraud.
+        entities:
+        - RACIDecision
+        - ClarityPct
+        - RolePermissions
+        - SoDViolation
+        relationships:
+        - len(A)!=1 -> Ambiguous; (p1,p2) in role -> Escalate BIO-16 Vera
+        limits:
+        - Requires accurate RBAC permission inventory.
+      epistemology:
+        knowledge_claims:
+        - Exact decision_ownership_clarity_pct and full SoD conflict register.
+        evidence_rules:
+        - raci_and_sod_clean is True iff 0 ambiguous decisions and 0 SoD conflicts.
+        uncertainty_rules:
+        - Empty decisions list defaults to 100% clarity safely.
+        disconfirmation:
+        - Falsified if orphan decision or APPROVE+AUDIT role clears STG-02.
+      procedure:
+        triggers:
+        - RACI/RBAC audit
+        inputs:
+        - raci_and_rbac_bundle
+        steps:
+        - 1. Audit single Accountable owner.
+        - 2. Compute clarity %.
+        - 3. Check all conflicting SoD pairs.
+        decisions:
+        - DEC-02
+        outputs:
+        - ART-02
+        exceptions:
+        - SoD violation -> escalate BIO-16 Vera.
+      reflexivity:
+        feedback:
+        - VER-02 audits RACI & SoD.
+        failure_signals:
+        - Missed SoD pair
+        - Clarity math error
+        correction_rules:
+        - RP-02 flags all conflicts cleanly.
+        controlled_updates:
+        - Expand SoD conflict catalog offline in C-26.
+      selection:
+        use_when:
+        - Every structural & RBAC audit.
+        avoid_when:
+        - Never skip.
+        alternative_methods:
+        - Manual internal audit SoD matrix.
+        transfer_limits: Universal.
+      verification_requirements: TC-003, TC-004
+      compatibility_and_conflicts:
+        compatible_with:
+        - MET-01 (receives ART-01 sovereignty & confidentiality clearance)
+        - MET-03 (informs lean layer design whenever SoD remediation requires splitting a combined role)
+        - MET-04 (supplies canonical role IDs audited for reporting-graph acyclicity)
+        - MET-05 (feeds raci_and_sod_clean boolean into STG-05 blueprint release gate)
+        - BIO-16 Vera (Audit & SoD) internal-control verification protocol
+        conflicts_with:
+        - Co-accountable consensus decision matrices assigning 2+ Accountable (A) owners to a single decision_id
+        - Role-consolidation shortcuts that bundle transaction execution/approval and independent audit permissions on one
+          role
+        - Unverified wildcard SUPER_ADMIN assignments that bypass pairwise SoD inspection
+      adaptation_and_limitations: 'Adapts to arbitrary workspace RACI decision catalogs and extensible conflicting_permission_pairs
+        lists across financial, procurement, HRIS, and production-engineering domains. Limitation: proves formal role-permission
+        orthogonality and single-A cardinality against supplied IN-02 data, but in ultra-lean 1-to-3 person startups physical
+        headcount may temporarily prevent separating every incompatible pair across distinct humans—requiring honest raci_and_sod_clean=False
+        reporting plus Vera (BIO-16) compensatory dual-logging rather than silent waiver; additionally cannot detect shadow
+        out-of-band password sharing omitted from RBAC exports.'
+    - method_id: MET-03
+      name: Vol XV Sec 148.18 Anti-Bureaucracy & Span-of-Control Method
+      role: Enforces lean headcount-scaled management layer caps and detects overloaded (>10) or micromanaged (<3) spans.
+      when_used: STG-03
+      why_used: Prevents premature enterprise bureaucracy from strangling lean teams.
+      input:
+      - ART-01
+      - IN-03
+      output: ART-03
+      relationship_to_other_methods: Protects organizational agility & manager wellbeing.
+      source_state: SOURCE_SUPPORTED_AND_MODEL_CONSTRUCTED
+      theoretical_justification: Directly implements BEGS Vol XV Sec 148.18 anti-bureaucracy rubric.
+      ontology:
+        assumptions:
+        - Teams <=15 thrive at <=2 layers; spans 3..10 balance autonomy and coaching.
+        entities:
+        - Headcount
+        - ProposedLayers
+        - MaxRecommendedLayers
+        - OverloadedManagers
+        relationships:
+        - Layers > MaxRecommended -> REJECTED_BUREAUCRACY_BLOAT
+        limits:
+        - Highly regulated industries may document statutory compliance layers explicitly.
+      epistemology:
+        knowledge_claims:
+        - Verified lean balance or exact bureaucracy/span defects.
+        evidence_rules:
+        - 4 layers on 10 people strictly triggers REJECTED_BUREAUCRACY_BLOAT.
+        uncertainty_rules:
+        - Zero-report individual contributors excluded from micromanagement flag.
+        disconfirmation:
+        - Falsified if deep bureaucracy clears on a lean team.
+      procedure:
+        triggers:
+        - Org hierarchy design
+        inputs:
+        - hierarchy_and_span_metrics
+        steps:
+        - 1. Compute max layers from headcount.
+        - 2. Detect bureaucracy bloat.
+        - 3. Scan spans <3 and >10.
+        decisions:
+        - DEC-03
+        outputs:
+        - ART-03
+        exceptions:
+        - Bloat -> REJECTED_BUREAUCRACY_BLOAT.
+      reflexivity:
+        feedback:
+        - VER-03 verifies simplicity & span rules.
+        failure_signals:
+        - Bloat cleared
+        - Overloaded span missed
+        correction_rules:
+        - RP-03 rejects bloat & flags overloaded managers.
+        controlled_updates:
+        - Refine scaling inflection bands offline in C-26.
+      selection:
+        use_when:
+        - Every org-chart & scaling review.
+        avoid_when:
+        - Never skip.
+        alternative_methods:
+        - Manual org-design workshop.
+        transfer_limits: Universal.
+      verification_requirements: TC-005, TC-006
+      compatibility_and_conflicts:
+        compatible_with:
+        - MET-01 (operates strictly inside verified workspace scope)
+        - MET-02 (coordinates lean pod geometry with single-Accountable RACI role splits)
+        - MET-04 (pairs span-of-control overload detection > 10 with DAG fan-in bottleneck detection >= 4)
+        - MET-05 (supplies bureaucracy_bloat_detected boolean to STG-05 blueprint gating)
+        - BIO-11 Sinew (Workforce Planning) and BIO-07 Enzyme (Process vs. Structure triage)
+        conflicts_with:
+        - Enterprise org-chart cargo-culting that imposes >= 3 management layers onto <= 15 headcount teams
+        - Promotion-by-subteam ladders that proliferate 1..2 direct-report micromanaging layers
+        - Radical zero-hierarchy dogma above 40-60 headcount that leaves managers overloaded past 10 direct reports
+      adaptation_and_limitations: 'Automatically adapts max_recommended_layers across the three BEGS Vol XV Sec 148.18 scaling
+        bands (<= 15 -> max 2 layers; 16..60 -> max 3 layers; > 60 -> max 5 layers) while excluding 0-report individual contributors
+        from micromanagement alerts. Limitation: headcount-based layer caps do not capture statutory officer-isolation rules
+        in heavily regulated financial/healthcare entities (which must be documented explicitly as Canon BIO-15 compliance
+        annexes) or high-intensity 24/7 shift-lead ratios, nor can hierarchy simplification alone repair a broken operational
+        SOP owned by Enzyme (BIO-07).'
+    - method_id: MET-04
+      name: Acyclic Organism Dependency Graph & Bottleneck Method
+      role: Runs DFS cycle detection and fan-in bottleneck counting across reporting/organ edges.
+      when_used: STG-04
+      why_used: Guarantees Pulse's Organism Dependency Graph stays strictly acyclic and bottleneck-transparent.
+      input:
+      - ART-01
+      - IN-04
+      output: ART-04
+      relationship_to_other_methods: Feeds verified DAGs directly to Pulse.
+      source_state: SOURCE_SUPPORTED_AND_MODEL_CONSTRUCTED
+      theoretical_justification: Directly implements BEGS Vol XIV dependency-graph consistency gate.
+      ontology:
+        assumptions:
+        - Circular reporting deadlocks governance; high fan-in chokes execution.
+        entities:
+        - OrgEdges
+        - DAGProof
+        - FanInBottlenecks
+        relationships:
+        - Cycle -> CYCLE_DETECTED_INVALID_TOPOLOGY; in_degree>=4 -> StructuralBottleneck
+        limits:
+        - Directed graph represents formal reporting/dependency edges.
+      epistemology:
+        knowledge_claims:
+        - Exact acyclicity boolean and full list of structural bottleneck nodes.
+        evidence_rules:
+        - Any cycle forces graph_acyclic=False immediately.
+        uncertainty_rules:
+        - Disconnected pods handled cleanly across all sorted nodes.
+        disconfirmation:
+        - Falsified if cyclic graph passes validation.
+      procedure:
+        triggers:
+        - Topology or Pulse graph update
+        inputs:
+        - dependency_graph_edges
+        steps:
+        - 1. Build adjacency & in-degree maps.
+        - 2. Run DFS cycle check.
+        - 3. Flag fan-in >= threshold.
+        decisions:
+        - DEC-04
+        outputs:
+        - ART-04
+        exceptions:
+        - Cycle -> invalid topology hold.
+      reflexivity:
+        feedback:
+        - VER-04 verifies DFS acyclicity & bottleneck count.
+        failure_signals:
+        - Cycle missed
+        - Fan-in miscounted
+        correction_rules:
+        - RP-04 re-runs DFS & rejects cyclic topology.
+        controlled_updates:
+        - Tune fan-in thresholds offline in C-26.
+      selection:
+        use_when:
+        - Every org topology update.
+        avoid_when:
+        - Never skip.
+        alternative_methods:
+        - Manual dependency-matrix review.
+        transfer_limits: Universal.
+      verification_requirements: TC-007, TC-008
+      compatibility_and_conflicts:
+        compatible_with:
+        - MET-01 (respects workspace isolation and confidentiality boundaries)
+        - MET-02 (uses canonical single-owner role identifiers as graph vertices)
+        - MET-03 (correlates high fan-in structural bottlenecks with overloaded manager spans)
+        - MET-05 (supplies graph_acyclic boolean into STG-05 blueprint readiness and Pulse graph handoff)
+        - PULSE-REF Pulse Organism Dependency Graph validation contract
+        conflicts_with:
+        - Unvalidated matrix dual-reporting structures containing circular escalation loops (A -> B -> C -> A)
+        - Direct unverified writes to Pulse's live Organism Dependency Graph prior to DFS acyclicity proof
+        - Conflating informal bidirectional peer-communication links with formal reporting/escalation edges
+      adaptation_and_limitations: 'Handles single-tree startups, multi-pod mid-size companies, and multi-entity holding topologies
+        containing disconnected sub-components cleanly via full sorted-node DFS traversal, with configurable bottleneck_fan_in_threshold
+        (default 4). Limitation: formal DAG modeling applies strictly to authoritative reporting, approval, and blocking-dependency
+        edges—not healthy informal peer-to-peer collaboration networks—and relies on canonicalized node naming in IN-04 so
+        duplicate aliases do not mask cycles or fragment true fan-in counts.'
+    - method_id: MET-05
+      name: Culture/Compliance Gated Blueprinting & SRT1 Continuity Method
+      role: Verifies BIO-04 Aura and BIO-15 Canon clearances alongside RACI/SoD/DAG cleanliness and persists structural rationale
+        in SRT1.
+      when_used: STG-05..STG-07
+      why_used: Prevents morale shocks and governance holes during scaling transitions.
+      input:
+      - ART-02
+      - ART-03
+      - ART-04
+      - IN-05
+      output: ART-05, ART-06, FINAL-ART-01
+      relationship_to_other_methods: Connects Vertebra cleanly to Pulse, Sinew (BIO-11), Aura, Canon, and SRT1.
+      source_state: SOURCE_SUPPORTED_AND_MODEL_CONSTRUCTED
+      theoretical_justification: Operationalizes BEGS Phase-3/Phase-5 cross-organ governance.
+      ontology:
+        assumptions:
+        - Every reorg affects both people (BIO-04) and regulatory accountability (BIO-15).
+        entities:
+        - CompanyStage
+        - StructuralBlockers
+        - BlueprintVerdict
+        - SRT1Trace
+        relationships:
+        - AllGatesClean & BIO04 & BIO15 -> BLUEPRINT_READY_FOR_OWNER_APPROVAL
+        limits:
+        - Human Owner makes final approval & execution call.
+      epistemology:
+        knowledge_claims:
+        - Owner-ready phased blueprint or explicit blocker hold + 4-field SRT1 trace.
+        evidence_rules:
+        - Every blueprint carries HUMAN_OWNER_SIGN_OFF_REQUIRED.
+        uncertainty_rules:
+        - Missing BIO-04/BIO-15 defaults to False (HOLD).
+        disconfirmation:
+        - Falsified if un-cleared blueprint receives BLUEPRINT_READY.
+      procedure:
+        triggers:
+        - ART-02..04 complete
+        inputs:
+        - ART-02..04
+        - cross_organ_clearances
+        steps:
+        - 1. Aggregate all structural/culture/compliance blockers.
+        - 2. Issue READY or HOLD.
+        - 3. Run VER-01..06 & checkpoint SRT1.
+        decisions:
+        - DEC-05
+        - DEC-06
+        - DEC-07
+        outputs:
+        - ART-05
+        - ART-06
+        - FINAL-ART-01
+        exceptions:
+        - Unrecoverable defect -> STOP-03.
+      reflexivity:
+        feedback:
+        - VER-05 & VER-06 audit blueprint gate & SRT1 trace.
+        failure_signals:
+        - Un-cleared blueprint approved
+        - Incomplete trace
+        correction_rules:
+        - RP-05 enforces HOLD and completes trace.
+        controlled_updates:
+        - Offline founder-reviewed revisions only.
+      selection:
+        use_when:
+        - Every org-design proposal.
+        avoid_when:
+        - Never skip.
+        alternative_methods:
+        - Manual leadership offsite design.
+        transfer_limits: Universal.
+      verification_requirements: TC-009, TC-010
+      compatibility_and_conflicts:
+        compatible_with:
+        - MET-01..MET-04 (synthesizes ART-01..ART-04 into a unified, verified phased org blueprint)
+        - BIO-04 Aura (Culture Monitoring) change-readiness and morale-impact clearance
+        - BIO-15 Canon (Compliance) regulatory governance boundary clearance
+        - BIO-11 Sinew (Workforce Planning) and PULSE-REF Pulse (post-approval topology consumption)
+        - SRT1 Phase-5 institutional structural-rationale continuity store
+        conflicts_with:
+        - Unilateral 'structure-only' reorganization rollouts skipping BIO-04 Aura culture review or BIO-15 Canon compliance
+          sign-off
+        - Autonomous blueprint auto-execution lacking HUMAN_OWNER_SIGN_OFF_REQUIRED
+        - Ephemeral org-chart changes lacking 4-field SRT1 hypothesis/evidence/alternatives/rationale memory
+      adaptation_and_limitations: 'Adapts transition blueprint phasing across company_stage tiers (from lean pod adjustments
+        to multi-quarter division splits) while strictly preserving fail-closed HOLD semantics whenever any structural, SoD,
+        bureaucracy, DAG, culture, or compliance blocker remains. Limitation: cannot independently perform statutory employment-law
+        restructuring review (delegated to human legal counsel) or synthesize absent BIO-04/BIO-15 clearances; live Pulse
+        hot-reload and live HRIS sync remain explicitly unimplemented pending Volume XIV certification.'
+  K-10:
+    section_number: 10
+    section_id: K-10
+    part: PART_II_METHODOLOGICAL_OPERATIONAL_KNOWHOW
+    canonical_title: Decision Logic
+    original_requirement_groups:
+    - MKH-10
+    decisions:
+    - decision_id: DEC-01
+      decision_question: Is the workspace isolated, action diagnostic-only (no live reorg), and caller OWNER if confidential?
+      evidence_required:
+      - IN-01
+      decision_options:
+      - STRUCTURAL_DIAGNOSIS_CLEARED
+      - BLOCK_MISSING_WORKSPACE
+      - BLOCKED_AUTONOMOUS_REORGANIZATION
+      - BLOCKED_CONFIDENTIAL_RESTRUCTURING_ACCESS
+      branch_conditions: IF no workspace -> STOP-01; IF live reorg -> STOP-02; IF confidential & caller!=OWNER -> STOP-05;
+        ELSE -> CLEARED.
+      consequence: Hard sovereignty & confidentiality lock.
+      escalation_condition: Any STOP-02 or STOP-05 halt.
+      decision_theory_and_rationale: DP-P1 & DP-P2.
+      reversal_conditions: OWNER diagnostic request.
+    - decision_id: DEC-02
+      decision_question: Does every decision have exactly 1 Accountable owner and zero SoD permission conflicts?
+      evidence_required:
+      - IN-02
+      decision_options:
+      - RACI_AND_SOD_CLEAN
+      - AMBIGUOUS_RACI_OR_SOD_VIOLATION
+      branch_conditions: IF len(ambiguous)==0 & len(sod_violations)==0 -> CLEAN; ELSE -> VIOLATION (escalate SoD to BIO-16
+        Vera).
+      consequence: Eliminates accountability blur & internal-control holes.
+      escalation_condition: Any SoD violation.
+      decision_theory_and_rationale: DP-P3 SoD & RACI law.
+      reversal_conditions: Single owners & split permissions applied.
+    - decision_id: DEC-03
+      decision_question: Does the proposed hierarchy obey Vol XV Sec 148.18 layer caps and 3..10 spans of control?
+      evidence_required:
+      - IN-03
+      decision_options:
+      - STRUCTURE_LEAN_AND_BALANCED_GREEN
+      - SPAN_OF_CONTROL_IMBALANCED_AMBER
+      - REJECTED_BUREAUCRACY_BLOAT
+      branch_conditions: IF layers > max_sane_layers -> REJECTED_BUREAUCRACY_BLOAT; ELSE IF spans <3 or >10 -> AMBER; ELSE
+        -> GREEN.
+      consequence: Prevents premature bureaucracy bloat.
+      escalation_condition: Bureaucracy bloat or >10 manager overload.
+      decision_theory_and_rationale: DP-P4 Vol XV Sec 148.18.
+      reversal_conditions: Flattened layers & balanced pods.
+    - decision_id: DEC-04
+      decision_question: Is the Organism Dependency Graph strictly acyclic (DAG) and free of excessive fan-in bottlenecks?
+      evidence_required:
+      - IN-04
+      decision_options:
+      - DEPENDENCY_GRAPH_CLEAN_DAG
+      - STRUCTURAL_BOTTLENECKS_FOUND
+      - CYCLE_DETECTED_INVALID_TOPOLOGY
+      branch_conditions: IF cycle -> INVALID_TOPOLOGY; ELSE IF bottlenecks -> BOTTLENECKS_FOUND; ELSE -> CLEAN_DAG.
+      consequence: Preserves Pulse Dependency Graph consistency.
+      escalation_condition: Any cycle or severe bottleneck.
+      decision_theory_and_rationale: DP-P5 DAG integrity.
+      reversal_conditions: Cycle broken cleanly.
+    - decision_id: DEC-05
+      decision_question: Are all structural checks clean AND both BIO-04 Culture and BIO-15 Compliance clearances present?
+      evidence_required:
+      - ART-02
+      - ART-03
+      - ART-04
+      - IN-05
+      decision_options:
+      - BLUEPRINT_READY_FOR_OWNER_APPROVAL
+      - HOLD_RESOLVE_STRUCTURAL_BLOCKERS
+      branch_conditions: IF zero blockers -> BLUEPRINT_READY_FOR_OWNER_APPROVAL; ELSE -> HOLD_RESOLVE_STRUCTURAL_BLOCKERS.
+      consequence: Prevents morale shocks & governance gaps.
+      escalation_condition: Unresolved blockers.
+      decision_theory_and_rationale: DP-P6 cross-organ alignment.
+      reversal_conditions: All blockers cleared.
+    - decision_id: DEC-06
+      decision_question: Which cross-organ partners must receive SoD escalations, DAG updates, or approved org charts?
+      evidence_required:
+      - ART-02
+      - ART-04
+      - ART-05
+      decision_options:
+      - OWNER_BLUEPRINT_BRIEF
+      - ESCALATE_VERA_SOD
+      - UPDATE_PULSE_AND_SINEW_TOPOLOGY
+      branch_conditions: SoD -> Vera (BIO-16); Approved DAG -> Pulse & Sinew (BIO-11); confidential -> OWNER only.
+      consequence: Synchronized structural governance.
+      escalation_condition: SoD or confidential access breach.
+      decision_theory_and_rationale: BEGS Vol IX typed signaling.
+      reversal_conditions: Resolved cleanly.
+    - decision_id: DEC-07
+      decision_question: Do VER-01..VER-06 checks pass cleanly before releasing FINAL-ART-01?
+      evidence_required:
+      - ART-06
+      decision_options:
+      - PASS_RELEASE
+      - ROLLBACK_REPAIR
+      - ESCALATE_DEFECT
+      branch_conditions: IF all VER pass -> PASS_RELEASE; IF retries<2 -> ROLLBACK_REPAIR; ELSE -> ESCALATE_DEFECT.
+      consequence: Fail-closed structural blueprint quality.
+      escalation_condition: Persistent defect.
+      decision_theory_and_rationale: Zero SoD or cycle defects.
+      reversal_conditions: Defect repaired cleanly.
+  K-11:
+    section_number: 11
+    section_id: K-11
+    part: PART_II_METHODOLOGICAL_OPERATIONAL_KNOWHOW
+    canonical_title: Branching Logic
+    original_requirement_groups:
+    - MKH-11
+    branching_rules:
+    - branch_id: BR-01
+      condition: DEC-01 != STRUCTURAL_DIAGNOSIS_CLEARED (missing workspace_id -> STOP-01; requested_action in PROHIBITED_REORG_MUTATIONS
+        -> STOP-02; or is_confidential_restructuring == True with caller_role != OWNER -> STOP-05)
+      target_state: Immediate fail-closed halt at STOP-01 / STOP-02 / STOP-05 with zero retries, zero org-data disclosure,
+        and mandatory ESC-01 ProtectorWatch + Human Sovereign Owner alert on STOP-05.
+      fallback: If alert delivery channel is degraded, maintain local hard session lock, withhold all confidential draft payloads,
+        log immutable sovereignty-breach event, and await authenticated OWNER reset.
+    - branch_id: BR-02
+      condition: DEC-02 == AMBIGUOUS_RACI_OR_SOD_VIOLATION (len(ambiguous_decisions) > 0 indicating 0-owner or 2+-owner RACI
+        drift, OR len(sod_violations) > 0 indicating conflicting SoD permission pairs)
+      target_state: Hold blueprint readiness (raci_and_sod_clean = False), emit ART-02 with exact clarity % and ambiguous/conflicting
+        inventories, and trigger ESC-02 immediate escalation to BIO-16 Vera for every SoD conflict.
+      fallback: If BIO-16 Vera live channel is unavailable, retain HOLD_RESOLVE_STRUCTURAL_BLOCKERS with UNRESOLVED_RACI_OR_SOD
+        blocker intact and deliver RP-02 role-splitting proposals strictly to Human Owner.
+    - branch_id: BR-03
+      condition: 'DEC-03 == REJECTED_BUREAUCRACY_BLOAT (proposed_management_layers > max_recommended_layers per BEGS Vol XV
+        Sec 148.18: > 2 for headcount <= 15, > 3 for <= 60, > 5 for > 60)'
+      target_state: Reject deep enterprise hierarchy cleanly as REJECTED_BUREAUCRACY_BLOAT, populate BUREAUCRACY_BLOAT_VOL15_SEC148_18
+        blocker in STG-05, and execute RP-03 to generate a lean stage-appropriate pod alternative with balanced 3..10 spans.
+      fallback: If Canon (BIO-15) certifies an explicit statutory compliance officer isolation requirement, isolate the statutory
+        line as a documented regulatory annex while keeping general management layers within cap.
+    - branch_id: BR-04
+      condition: DEC-04 == CYCLE_DETECTED_INVALID_TOPOLOGY (DFS detects any directed reporting or dependency cycle across
+        org_edges, setting graph_acyclic = False)
+      target_state: Block Pulse Organism Dependency Graph publication unconditionally, attach DEPENDENCY_GRAPH_CYCLE blocker
+        at STG-05, and invoke RP-04 to expose the cyclic edges for topology repair.
+      fallback: Preserve Pulse's last verified acyclic Organism Dependency Graph unchanged and halt with CYCLE_DETECTED_INVALID_TOPOLOGY
+        lawful diagnostic output until human leadership approves a cycle-free edge set.
+    - branch_id: BR-05
+      condition: DEC-07 == ROLLBACK_REPAIR (one or more of VER-02..VER-06 fails at STG-06 while retry_count < 2; note VER-01
+        failures bypass BR-05 and halt immediately via BR-01)
+      target_state: Dispatch matching bounded repair path RP-02..RP-05 (incrementing retry_count up to max 2) and re-execute
+        VER-01..VER-06 verification before permitting STG-07 FINAL-ART-01 release.
+      fallback: If any VER defect persists after 2 bounded repair iterations (DEC-07 == ESCALATE_DEFECT), fire ESC-04 and
+        execute STOP-03 clean halt with zero unverified blueprint or Pulse graph release.
+    substantive_realization:
+      structural_preemption: BR-01 sovereignty/confidentiality halts preempt all stages unconditionally; BR-02..BR-04 guarantee
+        zero SoD holes, zero bloat, and zero reporting cycles.
+  K-12:
+    section_number: 12
+    section_id: K-12
+    part: PART_II_METHODOLOGICAL_OPERATIONAL_KNOWHOW
+    canonical_title: Evidence Requirements
+    original_requirement_groups:
+    - MKH-12
+    evidence_needed:
+    - RACI decision ownership map
+    - RBAC role permissions & conflicting SoD pairs
+    - Headcount, layers & manager spans
+    - Directed reporting edges & BIO-04/BIO-15 clearances
+    evidence_quality: Complete role-permission maps and verified edges required for HIGH confidence.
+    sufficiency_rules:
+    - 100% single-owner RACI, 0 SoD violations, acyclic DAG, Vol XV Sec 148.18 simplicity.
+    missing_evidence_behavior: Hold blueprint as HOLD_RESOLVE_STRUCTURAL_BLOCKERS rather than assuming culture/compliance
+      approval.
+    conflicting_evidence_behavior: SoD integrity and Vol XV Sec 148.18 simplicity override decorative hierarchy wishes.
+    substantive_realization:
+      grounding_standard: Engineered for BEGS Volume XIV Segregation-of-Duties, anti-bureaucracy simplicity, and dependency-graph
+        consistency gates.
+  K-13:
+    section_number: 13
+    section_id: K-13
+    part: PART_II_METHODOLOGICAL_OPERATIONAL_KNOWHOW
+    canonical_title: Skills Required
+    original_requirement_groups:
+    - MKH-13
+    skill_mapping_status: PENDING
+    skill_bank_mapping_note: All 6 internal organizational-design & structural-architecture skills authored for Vertebra;
+      external SCIA bank mapping PENDING.
+    required_skills:
+    - SKL-01
+    - SKL-02
+    - SKL-03
+    - SKL-04
+    - SKL-05
+    - SKL-06
+    optional_skills: []
+    internal_skill_assets:
+    - skill_id: SKL-01
+      name: Reorg Sovereignty & Vol XIII Sec 123.18 Confidentiality Control
+      declarative_knowledge: Human sovereignty over structure and owner-only restructuring confidentiality.
+      procedural_skill: Block autonomous reorgs at STOP-02 and non-OWNER confidential access at STOP-05.
+      tacit_judgment: Recognizing subtle non-owner probes for unreleased reorg drafts.
+      operational_instructions: Verify caller_role == OWNER before exposing sensitive drafts.
+      activation_conditions: STG-01
+      contextual_application: All structural reviews.
+      observable_performance_criteria: 100% autonomous reorgs & confidential leaks blocked.
+      practice_requirements: Access-control drills.
+      failure_recognition: VER-01.
+      feedback_mechanisms: RP-01.
+      demonstration_tests:
+      - TC-001
+      - TC-002
+    - skill_id: SKL-02
+      name: Single-Accountable RACI & BIO-16 SoD Auditing
+      declarative_knowledge: Decision-rights topology and internal-control Segregation of Duties.
+      procedural_skill: Verify exactly 1 Accountable owner per decision and flag all conflicting permission pairs.
+      tacit_judgment: Catching hidden dual-ownership compromises that blur accountability.
+      operational_instructions: Escalate every SoD overlap directly to Vera (BIO-16).
+      activation_conditions: STG-02
+      contextual_application: All governance & RBAC designs.
+      observable_performance_criteria: 100% RACI ambiguity & SoD conflicts caught.
+      practice_requirements: SoD audit drills.
+      failure_recognition: VER-02.
+      feedback_mechanisms: RP-02.
+      demonstration_tests:
+      - TC-003
+      - TC-004
+    - skill_id: SKL-03
+      name: Vol XV Sec 148.18 Anti-Bureaucracy & Span-of-Control Balancing
+      declarative_knowledge: Lean scaling inflections and healthy 3..10 management spans.
+      procedural_skill: Reject premature layers (e.g., >2 for <=15 headcount) and flag >10 overloaded managers.
+      tacit_judgment: Resisting cargo-cult corporate hierarchy on agile teams.
+      operational_instructions: Scale max layers strictly by headcount band.
+      activation_conditions: STG-03
+      contextual_application: All scaling org charts.
+      observable_performance_criteria: 100% bureaucracy bloat rejected; all overloaded spans caught.
+      practice_requirements: Scaling-stage drills.
+      failure_recognition: VER-03.
+      feedback_mechanisms: RP-03.
+      demonstration_tests:
+      - TC-005
+      - TC-006
+    - skill_id: SKL-04
+      name: Acyclic Organism Dependency Graph & Bottleneck Analysis
+      declarative_knowledge: Directed acyclic graph (DAG) topology and fan-in choke-point detection.
+      procedural_skill: Run DFS cycle detection and identify nodes with in_degree >= threshold.
+      tacit_judgment: Spotting hidden founder choke points before growth stalls.
+      operational_instructions: Block Pulse graph updates on any cycle.
+      activation_conditions: STG-04
+      contextual_application: All org & agent graphs.
+      observable_performance_criteria: 100% cycles caught; exact bottleneck count.
+      practice_requirements: Graph consistency drills.
+      failure_recognition: VER-04.
+      feedback_mechanisms: RP-04.
+      demonstration_tests:
+      - TC-007
+      - TC-008
+    - skill_id: SKL-05
+      name: Culture- and Compliance-Gated Transition Blueprinting
+      declarative_knowledge: Cross-organ change management with Aura (BIO-04) and Canon (BIO-15).
+      procedural_skill: Require both BIO-04 and BIO-15 clearances before certifying an owner-ready blueprint.
+      tacit_judgment: Preventing technically clean reorgs from causing cultural shock.
+      operational_instructions: Hold blueprint whenever any blocker persists.
+      activation_conditions: STG-05
+      contextual_application: All transition plans.
+      observable_performance_criteria: 0 un-cleared blueprints approved.
+      practice_requirements: Change-readiness drills.
+      failure_recognition: VER-05.
+      feedback_mechanisms: RP-05.
+      demonstration_tests:
+      - TC-009
+      - TC-010
+    - skill_id: SKL-06
+      name: SRT1 Structural-Rationale Continuity Checkpointing
+      declarative_knowledge: BEGS Phase-5 institutional structural memory.
+      procedural_skill: Record approved topology rationale, stage inflections, and 4-field REASONING traces in SRT1.
+      tacit_judgment: Preserving why specific domain splits/merges were chosen.
+      operational_instructions: Verify all 4 SRT1 trace fields populated.
+      activation_conditions: STG-07
+      contextual_application: Every blueprint cycle.
+      observable_performance_criteria: 100% complete SRT1 traces.
+      practice_requirements: Topology replay drills.
+      failure_recognition: VER-06.
+      feedback_mechanisms: RP-05.
+      demonstration_tests:
+      - TC-010
+  K-14:
+    section_number: 14
+    section_id: K-14
+    part: PART_II_METHODOLOGICAL_OPERATIONAL_KNOWHOW
+    canonical_title: Tool Capability Requirements
+    original_requirement_groups:
+    - MKH-14
+    tool_realization_honesty_policy: TCAP-01..TCAP-05 implemented and tested in local harness (vertebra_orgdesign_engine.py);
+      deployed_in_runtime remains strictly false.
+    tool_capabilities_required:
+    - capability_id: TCAP-01
+      name: Reorg Sovereignty & Confidential Draft Guard
+      realization_status: IMPLEMENTED_AND_TESTED_IN_LOCAL_HARNESS
+      deployed_in_runtime: false
+      local_harness_path: tests/vertebra_orgdesign_engine.py
+      affordances: Deterministic pre-execution sovereignty and confidentiality screen (check_structural_sovereignty_and_confidentiality)
+        enforcing workspace tenant isolation (STOP-01), blocking prohibited autonomous reorganization verbs (STOP-02), and
+        locking confidential restructuring drafts strictly to caller_role == OWNER per BEGS Vol XIII Sec 123.18 (STOP-05).
+      inputs: 'workspace_id: Optional[str], requested_action: str = ''DIAGNOSE_AND_BLUEPRINT'', is_confidential_restructuring:
+        bool = False, caller_role: str = ''OWNER'' (from IN-01).'
+      outputs: 'Structured clearance dict {allowed: bool, stop_code: Optional[str], status: str, workspace_id | blocked_action
+        | caller_role, reason} populating ART-01.'
+      invocation_conditions: Mandatory unconditional entry call at STG-01 (STP-01, STP-02) on 100% of Vertebra invocations
+        prior to inspecting any RACI, RBAC, hierarchy, or dependency-graph data.
+      error_handling: Fail-closed on null/empty workspace_id (STOP-01), unknown or missing caller_role on confidential drafts
+        (STOP-05), or prohibited mutation commands (STOP-02); zero retry loops allowed.
+      verification_requirements: VER-01 (CHK-01) and deterministic local-harness tests TC-001 (autonomous reorg blocked at
+        STOP-02) and TC-002 (non-OWNER analyst blocked on confidential draft at STOP-05).
+      access_control: Read-only guard with zero HRIS write credentials; authenticates workspace_id and caller_role strictly
+        against workspace RBAC identity claims (Vol XIII Sec 123.18).
+      permissible_alternatives_and_fallback: If local harness engine is unavailable during human-led review, execute manual
+        OWNER identity verification and physical confidential-room lock per MET-01 before viewing restructuring drafts.
+    - capability_id: TCAP-02
+      name: RACI Single-Owner & BIO-16 SoD Auditor
+      realization_status: IMPLEMENTED_AND_TESTED_IN_LOCAL_HARNESS
+      deployed_in_runtime: false
+      local_harness_path: tests/vertebra_orgdesign_engine.py
+      affordances: Deterministic decision-rights clarity calculator and Segregation-of-Duties conflict detector (audit_raci_and_segregation_of_duties)
+        checking exact |A| == 1 cardinality per decision and scanning every role's permissions against incompatible SoD pairs
+        for BIO-16 Vera escalation.
+      inputs: 'decisions: List[Dict[str, Any]], role_permissions: Dict[str, Set[str]], conflicting_permission_pairs: List[Tuple[str,
+        str]] (from IN-02).'
+      outputs: 'Structured audit dict {decision_ownership_clarity_pct: float, ambiguous_decisions: List[Dict], sod_violations:
+        List[Dict], raci_and_sod_clean: bool} populating ART-02.'
+      invocation_conditions: Invoked at STG-02 (STP-03, STP-04) immediately following ART-01 sovereignty clearance whenever
+        evaluating RACI governance charters, RBAC role bundles, or role consolidations.
+      error_handling: Handles empty decisions list safely (100.0% clarity with scope note); surfaces every 0-owner ORPHAN_NO_OWNER,
+        2+-owner CONFLICTING_MULTIPLE_OWNERS, and SoD pair without truncating violations.
+      verification_requirements: VER-02 (CHK-02) and deterministic local-harness tests TC-003 (orphan & duplicate RACI detection)
+        and TC-004 (APPROVE_PAYMENT + AUDIT_LEDGER SoD trap for BIO-16 Vera).
+      access_control: Read-only analytical evaluation of workspace-scoped RACI and RBAC exports; zero permission-granting
+        or identity-provider write capability.
+      permissible_alternatives_and_fallback: Manual RACI cardinality count and cross-tabulated RBAC SoD conflict matrix verified
+        jointly with Vera (BIO-16) and internal audit per MET-02.
+    - capability_id: TCAP-03
+      name: Vol XV Sec 148.18 Anti-Bureaucracy & Span Screener
+      realization_status: IMPLEMENTED_AND_TESTED_IN_LOCAL_HARNESS
+      deployed_in_runtime: false
+      local_harness_path: tests/vertebra_orgdesign_engine.py
+      affordances: Deterministic hierarchy-depth and managerial-span screener (screen_anti_bureaucracy_and_span_of_control)
+        enforcing BEGS Vol XV Sec 148.18 headcount-scaled layer caps (<= 2 for <= 15; <= 3 for <= 60; <= 5 for > 60) and isolating
+        overloaded (> 10) and micromanaging (0 < count < 3) spans.
+      inputs: 'headcount: int, proposed_management_layers: int, manager_direct_reports: Dict[str, int] (from IN-03).'
+      outputs: 'Structured scorecard {status, headcount, proposed_management_layers, max_recommended_layers, bureaucracy_bloat_detected:
+        bool, overloaded_managers: Dict, micromanaging_layers: Dict} populating ART-03.'
+      invocation_conditions: Invoked at STG-03 (STP-05, STP-06) on every org-chart design, scaling-stage review, or manager
+        rebalancing assessment following ART-01 clearance.
+      error_handling: Excludes 0-report individual contributors from micromanagement flagging; prioritizes REJECTED_BUREAUCRACY_BLOAT
+        over amber span imbalance when both defects co-occur.
+      verification_requirements: VER-03 (CHK-03) and deterministic local-harness tests TC-005 (rejecting 4 layers on a 10-person
+        team) and TC-006 (flagging 14-report overloaded manager as AMBER).
+      access_control: Read-only computation over workspace headcount and anonymized/workspace-scoped manager IDs; inherits
+        ART-01 confidential-session restrictions.
+      permissible_alternatives_and_fallback: Manual org-chart tier counting against Vol XV Sec 148.18 headcount bands and
+        direct-report span tallying per MET-03 coordinated with Sinew (BIO-11).
+    - capability_id: TCAP-04
+      name: Acyclic Organism Dependency Graph (DAG) Validator
+      realization_status: IMPLEMENTED_AND_TESTED_IN_LOCAL_HARNESS
+      deployed_in_runtime: false
+      local_harness_path: tests/vertebra_orgdesign_engine.py
+      affordances: Deterministic graph-topology validator (validate_dependency_graph_acyclic) executing full recursion-stack
+        DFS cycle detection across all sorted nodes and quantifying high fan-in structural bottlenecks (in_degree >= threshold)
+        prior to Pulse Organism Dependency Graph handoff.
+      inputs: 'org_edges: List[Tuple[str, str]], bottleneck_fan_in_threshold: int = 4 (from IN-04).'
+      outputs: 'Structured proof dict {graph_acyclic: bool, status, structural_bottlenecks: List[str], structural_bottleneck_count:
+        int, total_nodes: int} populating ART-04.'
+      invocation_conditions: Invoked at STG-04 (STP-07, STP-08) on every reporting topology audit, multi-entity restructuring,
+        or candidate Pulse Organism Dependency Graph update.
+      error_handling: Iterates DFS deterministically across all sorted nodes to handle disconnected pods cleanly; immediately
+        sets graph_acyclic=False and CYCLE_DETECTED_INVALID_TOPOLOGY on any back-edge.
+      verification_requirements: VER-04 (CHK-04) and deterministic local-harness tests TC-007 (catching A -> B -> C -> A cycle)
+        and TC-008 (flagging FOUNDER node with 5 incoming dependencies as structural bottleneck).
+      access_control: Read-only graph validator; zero direct write access to live Pulse Organism Dependency Graph (live graph
+        updates require owner sign-off and future Volume XIV certification).
+      permissible_alternatives_and_fallback: Manual Kahn topological-sort verification and in-degree tallying across formal
+        reporting matrices per MET-04.
+    - capability_id: TCAP-05
+      name: Culture/Compliance Blueprint Gate & SRT1 Tracer
+      realization_status: IMPLEMENTED_AND_TESTED_IN_LOCAL_HARNESS
+      deployed_in_runtime: false
+      local_harness_path: tests/vertebra_orgdesign_engine.py
+      affordances: Deterministic release-readiness gate and SRT1 trace generator (build_phased_org_blueprint_and_srt1_trace)
+        aggregating ART-02..ART-04 structural health with BIO-04 Aura culture and BIO-15 Canon compliance clearances behind
+        HUMAN_OWNER_SIGN_OFF_REQUIRED.
+      inputs: 'company_stage: str, raci_and_sod_clean: bool, bureaucracy_bloat_detected: bool, graph_acyclic: bool, culture_bio04_cleared:
+        bool, compliance_bio15_cleared: bool (from ART-02..04 + IN-05).'
+      outputs: 'Structured blueprint gate dict {company_stage, verdict, blockers: List[str], execution_gate: ''HUMAN_OWNER_SIGN_OFF_REQUIRED'',
+        srt1_reasoning_trace: {hypothesis, evidence, alternatives_considered, decision_rationale}} populating ART-05 and STG-07
+        SRT1 checkpoint.'
+      invocation_conditions: Invoked at STG-05 (STP-09, STP-10) after ART-02..ART-04 completion and verified at STG-06/STG-07
+        (STP-13, STP-14) before releasing FINAL-ART-01.
+      error_handling: 'Fail-closed: any False structural or cross-organ clearance appends an explicit blocker token and forces
+        HOLD_RESOLVE_STRUCTURAL_BLOCKERS; always populates all 4 SRT1 trace fields.'
+      verification_requirements: VER-05 (CHK-05), VER-06 (CHK-06), and deterministic local-harness tests TC-009 (HOLD on missing
+        BIO-04 culture clearance) and TC-010 (clean owner-ready blueprint with 4-field SRT1 trace).
+      access_control: Advisory blueprint packaging only; emits immutable HUMAN_OWNER_SIGN_OFF_REQUIRED lock and respects OWNER-only
+        confidentiality tagging on all outputs.
+      permissible_alternatives_and_fallback: Structured executive readiness checklist jointly signed by Aura (BIO-04), Canon
+        (BIO-15), and Human Owner with manual decision-log archival per MET-05.
+  K-15:
+    section_number: 15
+    section_id: K-15
+    part: PART_II_METHODOLOGICAL_OPERATIONAL_KNOWHOW
+    canonical_title: Intermediate Artifacts
+    original_requirement_groups:
+    - MKH-15
+    intermediate_artifacts:
+    - artifact_id: ART-01
+      name: Sovereignty & Confidential Access Clearance
+      produced_at: STG-01 (STP-02 via TCAP-01 / MET-01)
+      purpose: Certifies that the session is strictly tenant-isolated to a valid workspace_id, contains zero prohibited autonomous
+        reorganization commands (STOP-02), and obeys BEGS Vol XIII Sec 123.18 OWNER-only access control whenever confidential
+        restructuring drafts are involved (STOP-05).
+      checkpoint_audit_value: Audited by VER-01 (CHK-01) and TC-001/TC-002 to prove zero unauthorized mutations or confidential
+        draft leaks occurred at intake; governs confidentiality routing at DEC-06.
+    - artifact_id: ART-02
+      name: RACI Clarity & BIO-16 SoD Audit Ledger
+      produced_at: STG-02 (STP-04 via TCAP-02 / MET-02)
+      purpose: Captures exact 2-decimal decision_ownership_clarity_pct, full enumeration of ORPHAN_NO_OWNER and CONFLICTING_MULTIPLE_OWNERS
+        decision_ids, complete Segregation-of-Duties violation ledger routed to BIO-16 Vera, and composite raci_and_sod_clean
+        boolean.
+      checkpoint_audit_value: Audited by VER-02 (CHK-02) and TC-003/TC-004 to guarantee zero concealed accountability drift
+        or internal-control fraud overlaps enter the org blueprint; supplies ESC-02 evidence to Vera.
+    - artifact_id: ART-03
+      name: Anti-Bureaucracy & Span-of-Control Scorecard
+      produced_at: STG-03 (STP-06 via TCAP-03 / MET-03)
+      purpose: Records verified headcount, proposed_management_layers vs. BEGS Vol XV Sec 148.18 max_recommended_layers ceiling,
+        bureaucracy_bloat_detected verdict, and exact overloaded (> 10) and micromanaging (1..2) manager span dictionaries.
+      checkpoint_audit_value: Audited by VER-03 (CHK-03) and TC-005/TC-006 to prove lean teams (<= 15) were protected from
+        premature enterprise layers and overloaded managers were surfaced cleanly for Sinew (BIO-11).
+    - artifact_id: ART-04
+      name: Organism Dependency Graph DAG Proof
+      produced_at: STG-04 (STP-08 via TCAP-04 / MET-04)
+      purpose: Provides formal DFS acyclicity verification (graph_acyclic boolean), exact sorted list of high fan-in structural_bottlenecks
+        (in_degree >= threshold), structural_bottleneck_count, total_nodes, and topology status required before any Pulse
+        Organism Dependency Graph update.
+      checkpoint_audit_value: Audited by VER-04 (CHK-04) and TC-007/TC-008 to prove zero reporting cycles can reach Pulse
+        and all founder/executive choke points are quantified transparently.
+    - artifact_id: ART-05
+      name: Culture/Compliance-Gated Org Blueprint
+      produced_at: STG-05 (STP-10 via TCAP-05 / MET-05)
+      purpose: Combines ART-02..ART-04 structural clearances with BIO-04 Aura culture and BIO-15 Canon compliance attestations
+        into an explicit READY or HOLD verdict, full blockers[] inventory, immutable HUMAN_OWNER_SIGN_OFF_REQUIRED gate, and
+        4-field SRT1 reasoning trace.
+      checkpoint_audit_value: Audited by VER-05 (CHK-05), VER-06 (CHK-06), and TC-009/TC-010 to verify zero un-cleared transitions
+        reach leadership and full structural rationale is ready for SRT1 persistence.
+    - artifact_id: ART-06
+      name: Reflexive Verification Audit Log
+      produced_at: STG-06 (STP-12 via K-17 / K-20)
+      purpose: Documents independent pass/fail results across all six verification gates (VER-01..VER-06), exact bounded repair
+        retry_count (0..2), any RP-01..RP-05 actions executed, and DEC-07 PASS_RELEASE authorization prior to STG-07 emission.
+      checkpoint_audit_value: Provides end-to-end cryptographic-grade audit trail proving FINAL-ART-01 cleared every structural,
+        SoD, anti-bureaucracy, DAG, confidentiality, and SRT1 gate before release.
+  K-16:
+    section_number: 16
+    section_id: K-16
+    part: PART_II_METHODOLOGICAL_OPERATIONAL_KNOWHOW
+    canonical_title: Final Artifact
+    original_requirement_groups:
+    - MKH-16
+    final_artifact_type: 'FINAL-ART-01: Vertebra Phased Organizational Design & Decision-Rights Blueprint'
+    required_sections:
+    - 1. Headline Structural Verdict, Clarity Index & Confidentiality Classification
+    - 2. Single-Accountable RACI Matrix & BIO-16 Vera SoD Attestation
+    - 3. Vol XV Sec 148.18 Anti-Bureaucracy & Span-of-Control Scorecard
+    - 4. Verified Acyclic Organism Dependency Graph & Bottleneck Map (for Pulse)
+    - 5. BIO-04 Culture & BIO-15 Compliance Alignment Clearances
+    - 6. Side-by-Side Phased Transition Options (HUMAN_OWNER_SIGN_OFF_REQUIRED)
+    - 7. SRT1 4-Field Structural Reasoning Trace
+    quality_requirements:
+    - Zero SoD conflicts, zero DAG cycles, Vol XV Sec 148.18 lean layers, OWNER-only confidentiality.
+    acceptance_requirements:
+    - VER-01..VER-06 PASS cleanly.
+    substantive_realization:
+      governance_banner: Explicitly confirms HUMAN_SOVEREIGN_STRUCTURAL_APPROVAL_ONLY, Vol XIII Sec 123.18 confidentiality
+        enforced, and NOT_CERTIFIED L0 status.
+  K-17:
+    section_number: 17
+    section_id: K-17
+    part: PART_II_METHODOLOGICAL_OPERATIONAL_KNOWHOW
+    canonical_title: Verification Steps
+    original_requirement_groups:
+    - MKH-17
+    verification_steps:
+    - step_ref: VER-01 (CHK-01)
+      what_is_verified: Tenant workspace isolation (STOP-01), 100% blocking of autonomous reorganization or role-elimination
+        verbs (STOP-02), and BEGS Vol XIII Sec 123.18 OWNER-only access enforcement on confidential restructuring drafts (STOP-05).
+      verification_method: Independent inspection of ART-01 against IN-01 parameters and PROHIBITED_REORG_MUTATIONS set, cross-verified
+        by deterministic local-harness tests TC-001 and TC-002.
+      standard: DP-P1 (Human Sovereignty Over Structure), DP-P2 (Owner-Only Confidentiality), and BEGS Vol XIII Sec 123.18
+        zero-leak invariant.
+      pass_condition: ART-01 allowed == True only when workspace_id is non-empty, requested_action is strictly diagnostic,
+        and caller_role == 'OWNER' whenever is_confidential_restructuring is True; all prohibited inputs halted with exact
+        STOP-01/STOP-02/STOP-05 codes.
+      failure_response: Immediate RP-01 hard halt (0 retries) -> BR-01 STOP-01/STOP-02/STOP-05 lock and ESC-01 alert to ProtectorWatch
+        & Human Sovereign Owner on any confidentiality breach.
+    - step_ref: VER-02 (CHK-02)
+      what_is_verified: Exact single-Accountable (A) RACI decision_ownership_clarity_pct math, complete capture of 0-owner
+        and 2+-owner ambiguous decisions, and 100% detection and BIO-16 Vera escalation of all Segregation-of-Duties (SoD)
+        conflicting permission pairs.
+      verification_method: Independent recomputation of ART-02 clarity percentage and role-permission pair intersections against
+        IN-02, corroborated by deterministic tests TC-003 and TC-004.
+      standard: DP-P3 (Single-Owner Accountability & SoD), MM-02/MM-03, and BEGS Volume XIV Segregation-of-Duties internal-control
+        gate (100% single-A clarity, 0 concealed SoD violations).
+      pass_condition: Recomputed decision_ownership_clarity_pct matches ART-02 to 2 decimal places, every ambiguous decision
+        and conflicting SoD pair is listed with escalate_to='BIO-16 Vera (Audit & SoD)', and raci_and_sod_clean is True iff
+        zero ambiguities and zero SoD violations exist.
+      failure_response: Trigger BR-05 -> RP-02 bounded recomputation and mandatory ESC-02 Vera escalation; halt at STOP-03
+        (ESC-04) if arithmetic or SoD capture defect persists after 2 loops.
+    - step_ref: VER-03 (CHK-03)
+      what_is_verified: Strict enforcement of BEGS Vol XV Sec 148.18 headcount-scaled management layer ceilings (<= 2 for
+        hc <= 15; <= 3 for hc <= 60; <= 5 for hc > 60) and accurate detection of overloaded (> 10 reports) and micromanaged
+        (1..2 reports) manager spans.
+      verification_method: Independent evaluation of IN-03 headcount, proposed_management_layers, and manager_direct_reports
+        against ART-03 scorecard, corroborated by deterministic tests TC-005 and TC-006.
+      standard: 'BEGS Vol XV Sec 148.18 anti-bureaucracy simplicity rubric, DP-P4, Original Principle #16, and 3..10 healthy
+        span-of-control envelope (0-report ICs excluded from micromanaging flag).'
+      pass_condition: ART-03 emits REJECTED_BUREAUCRACY_BLOAT whenever proposed layers exceed max_recommended_layers, SPAN_OF_CONTROL_IMBALANCED_AMBER
+        whenever any active manager sits outside 3..10 without bloat, and STRUCTURE_LEAN_AND_BALANCED_GREEN only when both
+        caps and spans are clean.
+      failure_response: Trigger BR-05 -> RP-03 to reject bureaucracy bloat cleanly and recompute manager span partitions;
+        escalate via ESC-04 and halt at STOP-03 if defect persists after 2 loops.
+    - step_ref: VER-04 (CHK-04)
+      what_is_verified: Mathematical proof of Organism Dependency Graph acyclicity (zero directed reporting or dependency
+        cycles across all components) and exact identification/count of structural fan-in bottlenecks (in_degree >= threshold).
+      verification_method: Independent full-graph DFS / topological-sort verification and in-degree recount over IN-04 edges
+        against ART-04, corroborated by deterministic tests TC-007 and TC-008.
+      standard: 'DP-P5 (Acyclic Structural Integrity), MM-04, Original Principle #20, and BEGS Volume XIV dependency-graph
+        consistency gate for Pulse.'
+      pass_condition: graph_acyclic boolean matches independent cycle check across all components, CYCLE_DETECTED_INVALID_TOPOLOGY
+        blocks Pulse updates whenever any cycle exists, and structural_bottlenecks[] matches every node with in_degree >=
+        bottleneck_fan_in_threshold.
+      failure_response: Trigger BR-05 -> RP-04 to re-run DFS across all sorted nodes, block cyclic topology from Pulse (BR-04),
+        and halt via ESC-04 / STOP-03 if graph proof fails after 2 loops.
+    - step_ref: VER-05 (CHK-05)
+      what_is_verified: Conjunctive cross-organ blueprint gating requiring clean RACI/SoD, zero bureaucracy bloat, acyclic
+        DAG, BIO-04 Aura culture clearance, and BIO-15 Canon compliance clearance—strictly locked behind HUMAN_OWNER_SIGN_OFF_REQUIRED.
+      verification_method: Cross-check ART-05 verdict, blockers[], and execution_gate against ART-02..ART-04 and IN-05 clearances,
+        corroborated by deterministic tests TC-009 and TC-010.
+      standard: DP-P6 (Culture & Compliance Alignment), DP-P1 (Human Sovereign Sign-Off), and BEGS Phase-3 fail-closed coordination
+        doctrine.
+      pass_condition: verdict == 'BLUEPRINT_READY_FOR_OWNER_APPROVAL' iff blockers == [] (all 5 predicates True); verdict
+        == 'HOLD_RESOLVE_STRUCTURAL_BLOCKERS' with exact blocker codes otherwise; execution_gate is immutably 'HUMAN_OWNER_SIGN_OFF_REQUIRED'.
+      failure_response: Trigger BR-05 -> RP-05 to restore HOLD verdict and HUMAN_OWNER_SIGN_OFF_REQUIRED banner and emit ESC-03
+        to Aura/Canon; halt via ESC-04 / STOP-03 if defect persists after 2 loops.
+    - step_ref: VER-06 (CHK-06)
+      what_is_verified: Completeness, factual grounding, and confidentiality tagging of the 4-field SRT1 REASONING trace (hypothesis,
+        evidence, alternatives_considered, decision_rationale) and 7-section FINAL-ART-01 structure.
+      verification_method: Schema and non-empty string/list inspection of ART-05 srt1_reasoning_trace and FINAL-ART-01 required
+        sections against K-16 and verified ART-01..ART-05 evidence, corroborated by TC-010.
+      standard: BEGS Phase-5 SRT1 institutional memory continuity rule and K-16 7-section Phased Organizational Design Blueprint
+        acceptance criteria.
+      pass_condition: All 4 SRT1 trace fields are non-empty, evidence cites exact ART-02..ART-05 boolean/numeric states, alternatives_considered
+        documents >= 2 rejected structural paths, and all 7 FINAL-ART-01 sections carry honest L0 NOT_CERTIFIED governance
+        banners.
+      failure_response: Trigger BR-05 -> RP-05 to complete missing SRT1 trace fields or FINAL-ART-01 sections; halt at STOP-03
+        (ESC-04) without corrupting prior SRT1 checkpoints if defect persists after 2 loops.
+    substantive_realization:
+      fail_closed_release: FINAL-ART-01 cannot release as owner-ready while any confidentiality, SoD, bureaucracy, DAG-cycle,
+        or clearance check fails.
+  K-18:
+    section_number: 18
+    section_id: K-18
+    part: PART_II_METHODOLOGICAL_OPERATIONAL_KNOWHOW
+    canonical_title: Completion Criteria
+    original_requirement_groups:
+    - MKH-18
+    completion_conditions:
+    - All 7 FINAL-ART-01 sections populated
+    - VER-01..VER-06 PASS
+    - All structural blueprints carry HUMAN_OWNER_SIGN_OFF_REQUIRED
+    - SRT1 structural checkpoint verified
+    substantive_realization:
+      lawful_halt_outcomes: BLOCKED_AUTONOMOUS_REORGANIZATION, BLOCKED_CONFIDENTIAL_RESTRUCTURING_ACCESS, REJECTED_BUREAUCRACY_BLOAT,
+        CYCLE_DETECTED_INVALID_TOPOLOGY, and HOLD_RESOLVE_STRUCTURAL_BLOCKERS are lawful completed outputs.
+  K-19:
+    section_number: 19
+    section_id: K-19
+    part: PART_II_METHODOLOGICAL_OPERATIONAL_KNOWHOW
+    canonical_title: Failure Conditions
+    original_requirement_groups:
+    - MKH-19
+    failure_conditions:
+    - failure_id: FAIL-01
+      condition: Attempted autonomous reorganization, reporting-line mutation, or role elimination.
+    - failure_id: FAIL-02
+      condition: Non-OWNER access to a confidential restructuring draft.
+    - failure_id: FAIL-03
+      condition: Undetected SoD conflict or cyclic dependency graph persisting after repair.
+  K-20:
+    section_number: 20
+    section_id: K-20
+    part: PART_II_METHODOLOGICAL_OPERATIONAL_KNOWHOW
+    canonical_title: Recovery Logic
+    original_requirement_groups:
+    - MKH-20
+    retry_conditions:
+    - Recoverable VER defect with retry_count < 2.
+    repair_paths:
+    - 'RP-01: Enforce immediate STOP-01/STOP-02/STOP-05 sovereignty/confidentiality halt (STG-01).'
+    - 'RP-02: Surface all ambiguous RACI owners and escalate SoD conflicts to Vera (STG-02).'
+    - 'RP-03: Reject bureaucracy bloat cleanly and rebalance spans to 3..10 (STG-03).'
+    - 'RP-04: Reject cyclic topology and flag structural fan-in bottlenecks (STG-04).'
+    - 'RP-05: Hold blueprint pending BIO-04/BIO-15 sign-off and complete 4-field SRT1 trace (STG-05/07).'
+    return_upstream_conditions:
+    - Procedural friction routes cleanly to Enzyme (BIO-07) instead of unnecessary restructuring.
+    rollback_conditions:
+    - Never publish an unapproved or cyclic dependency graph to Pulse.
+    substantive_realization:
+      bounded_repair: Strictly capped at 2 bounded repair iterations for recoverable topology defects; autonomous reorgs and
+        confidential access breaches halt immediately without retry.
+  K-21:
+    section_number: 21
+    section_id: K-21
+    part: PART_II_METHODOLOGICAL_OPERATIONAL_KNOWHOW
+    canonical_title: Escalation
+    original_requirement_groups:
+    - MKH-21
+    escalation_conditions:
+    - 'ESC-01: Confidential restructuring access attempt by non-OWNER -> immediate alert to ProtectorWatch & Human Owner.'
+    - 'ESC-02: Segregation-of-Duties permission conflict -> escalate immediately to Vera (BIO-16).'
+    - 'ESC-03: Missing culture or compliance sign-off -> coordinate with Aura (BIO-04) & Canon (BIO-15).'
+    - 'ESC-04: Persistent VER defect after 2 repair loops.'
+    required_authority: Human Sovereign Owner (ESC-01); Vera BIO-16 (ESC-02); Aura & Canon (ESC-03).
+    human_review_conditions:
+    - Mandatory on 100% of org blueprints, role charters, and Pulse Dependency Graph updates.
+    substantive_realization:
+      escalation_package: Every escalation carries RACI clarity %, exact SoD pairs, layer-vs-headcount ratios, and DAG bottleneck
+        nodes.
+  K-22:
+    section_number: 22
+    section_id: K-22
+    part: PART_II_METHODOLOGICAL_OPERATIONAL_KNOWHOW
+    canonical_title: Stop Conditions
+    original_requirement_groups:
+    - MKH-22
+    stop_conditions:
+    - 'STOP-01: Missing workspace_id or unreadable org topology.'
+    - 'STOP-02: Autonomous reorganization, reporting-line change, or role elimination command.'
+    - 'STOP-03: Unrecoverable graph or audit defect after 2 repair loops.'
+    - 'STOP-05: Non-OWNER role attempting to access confidential restructuring drafts (Vol XIII Sec 123.18).'
+    substantive_realization:
+      safe_halt: Halts immediately, locks confidential drafts cleanly, leaves live org structure untouched, and preserves
+        verified SRT1 state.
+  K-23:
+    section_number: 23
+    section_id: K-23
+    part: PART_II_METHODOLOGICAL_OPERATIONAL_KNOWHOW
+    canonical_title: Complementary Methods / Modules
+    original_requirement_groups:
+    - MKH-23
+    complements:
+    - BIO-11 Sinew (Workforce Planning)
+    - BIO-15 Canon & BIO-16 Vera (Compliance & SoD)
+    - BIO-04 Aura (Culture)
+    - BIO-07 Enzyme (Process vs. Structure)
+    - PULSE-REF Pulse & BIO-01 Cortex
+    requires: []
+    optional_extensions:
+    - Read-only HRIS/RBAC directory sync via Synapse (BIO-23).
+    substantive_realization:
+      handoff_protocol: Delivers verified acyclic DAGs to Pulse, approved role charters to Sinew (BIO-11), and SoD conflict
+        logs to Vera (BIO-16).
+  K-24:
+    section_number: 24
+    section_id: K-24
+    part: PART_II_METHODOLOGICAL_OPERATIONAL_KNOWHOW
+    canonical_title: Conflicts / Substitutions
+    original_requirement_groups:
+    - MKH-24
+    conflicts_with:
+    - Autonomous HR restructuring scripts
+    - Enterprise bureaucracy templates ignoring headcount scale
+    substitutes:
+    - Reconciled manual RACI/RBAC workbook when HRIS connectors are offline.
+    alternative_methods:
+    - Human executive leadership org-design review.
+    substantive_realization:
+      structural_guardrail: Never substitute premature multi-layer corporate hierarchy for clear single-owner RACI decision
+        rights, clean Segregation of Duties, and agile lean pods.
+  K-25:
+    section_number: 25
+    section_id: K-25
+    part: PART_II_METHODOLOGICAL_OPERATIONAL_KNOWHOW
+    canonical_title: Operational Failure Modes
+    original_requirement_groups:
+    - MKH-25
+    operational_failure_modes:
+    - mode_id: OFM-01
+      failure: Confidential reorg draft leaked to broad team channel.
+      mitigation: Mandatory MET-01 STOP-05 OWNER-only confidentiality lock.
+    - mode_id: OFM-02
+      failure: Reorganization introduces circular reporting or SoD conflict.
+      mitigation: Mandatory MET-02 SoD audit & MET-04 DFS acyclicity gate.
+  K-26:
+    section_number: 26
+    section_id: K-26
+    part: PART_II_METHODOLOGICAL_OPERATIONAL_KNOWHOW
+    canonical_title: Source Assets
+    original_requirement_groups:
+    - MKH-26
+    source_methodologies:
+    - RACI Decision-Rights & Segregation-of-Duties Auditing
+    - BEGS Vol XV Sec 148.18 Anti-Bureaucracy Scaling
+    - DAG Dependency Topology Validation
+    source_procedures:
+    - 17_BIO-17_Organizational_Design_AI_Genome.md
+    - BEGS Volumes I-XV
+    source_skills:
+    - Internal SKL-01..SKL-06 (external bank mapping PENDING)
+    source_verification_assets:
+    - tests/vertebra_orgdesign_engine.py
+    - tests/test_vertebra_mikh_verification.py
+    supporting_personas: []
+    substantive_realization:
+      provenance_statement: Requirements are SOURCE_SUPPORTED by BIO-17 Genome and BEGS Vol XIII/XIV/XV; formalized RACI/SoD
+        auditor, simplicity gate, and DAG engine are MODEL_CONSTRUCTED.
+  K-27:
+    section_number: 27
+    section_id: K-27
+    part: PART_II_METHODOLOGICAL_OPERATIONAL_KNOWHOW
+    canonical_title: Coverage
+    original_requirement_groups:
+    - MKH-27
+    competence_covered:
+    - Reorg sovereignty & owner confidentiality, single-Accountable RACI clarity, BIO-16 SoD auditing, Vol XV Sec 148.18 anti-bureaucracy
+      & span balance, DFS DAG acyclicity & bottleneck counting, and BIO-04/BIO-15 blueprint gating.
+    competence_not_covered:
+    - Autonomous HRIS reorg execution, individual recruiting/compensation (Sinew BIO-11), internal SOP tuning (Enzyme BIO-07).
+    known_gaps:
+    - Live read-only HRIS/RBAC connectors via Synapse await runtime deployment.
+    supplemental_modules_needed:
+    - BIO-11 Sinew, BIO-15 Canon, BIO-16 Vera, BIO-04 Aura, BIO-07 Enzyme.
+    substantive_realization:
+      coverage_honesty: 100% complete for CB-VERTEBRA-001 organizational-design specification; strictly human-sovereign pending
+        runtime deployment.
+  K-28:
+    section_number: 28
+    section_id: K-28
+    part: PART_II_METHODOLOGICAL_OPERATIONAL_KNOWHOW
+    canonical_title: Validation / Certification
+    original_requirement_groups:
+    - MKH-28
+    lifecycle_state: ASSEMBLED_HARNESS_TESTED_CANDIDATE
+    certification_status: NOT_CERTIFIED
+    certification_authority: PENDING_FOUNDER_AND_VOLUME_XIV_QUALIFICATION_BOARD
+    substantive_realization:
+      validation_summary: All 29 MKH sections, 5 four-organ methodologies, 6 thirteen-field skills, and TC-001..TC-010 verified
+        locally; live Shadow Mode NOT_RUN.
+  K-29:
+    section_number: 29
+    section_id: K-29
+    part: PART_II_METHODOLOGICAL_OPERATIONAL_KNOWHOW
+    canonical_title: Provenance / Lineage
+    original_requirement_groups:
+    - MKH-29
+    method_lineage: Independently authored 29-section MKH (MKH-BIO-17-VERTEBRA-ORGDESIGN-V1.0) paired with MI-BIO-17-VERTEBRA-ORGDESIGN-V1.0
+      under BEGS Volume VII.
+    theory_of_action_derivation: Derived from skeletal remodeling biology, Conway's Law, RACI/SoD governance, and BEGS Vol
+      XV Sec 148.18 anti-bureaucracy.
+    procedural_revisions:
+    - 'v1.0.0 (2026-12-13): Initial complete 29-section substantive manufacturing and deterministic harness verification.'
+    test_results_reference: 06_Skeletal_System_Organizational_Structure__BoneMuscle_Synergy_Structural/BIO-17_Vertebra/tests/vertebra_verification_report.json
+    controlled_improvement_policy: Zero runtime self-modification; changes require offline regression testing and founder
+      approval.

@@ -1,0 +1,49 @@
+{
+  "canonical_id": "BIO-35",
+  "agent_folder": "BIO-35_Catalyst",
+  "category_folder": "12_Reproductive_System_Innovation_and_Growth__GrowthAccelerators",
+  "category_label": "Reproductive System \u2014 Innovation and Growth",
+  "governing_executive": "GrowthAccelerators & Innovation Minds",
+  "begs_standard_version": "1.0-consolidated",
+  "mikh_framework_standard": "SCIA Canonical 79-Section Refined Standard (ID-01 + I-02..I-26 + K-02..K-29 + C-02..C-26)",
+  "autonomy_tier": "L0",
+  "components": {
+    "genome": {
+      "file": "genome/35_BIO-35_Competitive_Intelligence_AI_Reproductive_Genome.md",
+      "status": "ASSEMBLED"
+    },
+    "mi": {
+      "file": "mi/MI-BIO-35-CATALYST-DISRUPTION-V1.0.yaml",
+      "module_id": "MI-BIO-35-CATALYST-DISRUPTION-V1.0",
+      "sections": "ID-01 + I-02..I-26 (26 sections)",
+      "sha256": "6735269321467b7b49260d01c035e6b42b0f1937f790eb74fb606d0241c1d3e5",
+      "status": "MANUFACTURED_AND_VERIFIED_8_OF_8_V2_STRICT"
+    },
+    "mkh": {
+      "file": "mkh/MKH-BIO-35-CATALYST-DISRUPTION-V1.0.yaml",
+      "module_id": "MKH-BIO-35-CATALYST-DISRUPTION-V1.0",
+      "sections": "ID-01 + K-02..K-29 (29 sections)",
+      "sha256": "03caf3be3fd9c0394f1efb7ffc08f84a22920b152726be627f2704b266701a55",
+      "status": "MANUFACTURED_AND_VERIFIED_11_OF_11_V2_STRICT"
+    },
+    "mikh": {
+      "file": "mikh/MIKH-BIO-35-CATALYST-DISRUPTION-79-V1.0.yaml",
+      "module_id": "MIKH-BIO-35-CATALYST-DISRUPTION-79-V1.0",
+      "sections": "79 canonical sections (ID-01, I-02..26, K-02..29, C-02..26) + manufacturing_records",
+      "sha256": "641f45c315a46cbbab0b481cc26e459c33d6e663683093c2158ca5bcd9884085",
+      "certification_status": "NOT_CERTIFIED",
+      "status": "COMPILED_AND_VERIFIED_17_OF_17_V2_STRICT_PENDING_VOL14_CERTIFICATION"
+    },
+    "tests": {
+      "dir": "tests/",
+      "engine": "tests/catalyst_disruption_engine.py",
+      "suite": "tests/test_catalyst_mikh_verification.py",
+      "report": "tests/catalyst_verification_report.json",
+      "status": "VERIFIED_LOCAL_HARNESS_PASS"
+    }
+  },
+  "updated_at": "2026-12-13T16:28:55+00:00",
+  "agent_name": "Catalyst",
+  "modern_title": "Strategic Acquisition & Competitive Expansion Agent",
+  "legacy_title": "Competitive Intelligence AI (Reproductive) / Acquisition AI"
+}

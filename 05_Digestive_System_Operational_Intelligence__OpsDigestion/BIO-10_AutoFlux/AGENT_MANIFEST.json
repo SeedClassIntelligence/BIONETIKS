@@ -1,0 +1,49 @@
+{
+  "canonical_id": "BIO-10",
+  "agent_folder": "BIO-10_AutoFlux",
+  "category_folder": "05_Digestive_System_Operational_Intelligence__OpsDigestion",
+  "category_label": "Digestive System \u2014 Operational Intelligence",
+  "governing_executive": "OpsDigestion",
+  "begs_standard_version": "1.0-consolidated",
+  "mikh_framework_standard": "SCIA Canonical 79-Section Refined Standard (ID-01 + I-02..I-26 + K-02..K-29 + C-02..C-26)",
+  "autonomy_tier": "L0",
+  "components": {
+    "genome": {
+      "file": "genome/10_BIO-10_Task_Automation_AI_Lungs_Genome.md",
+      "status": "ASSEMBLED"
+    },
+    "mi": {
+      "file": "mi/MI-BIO-10-AUTOFLUX-PIPELINE-V1.0.yaml",
+      "module_id": "MI-BIO-10-AUTOFLUX-PIPELINE-V1.0",
+      "sections": "ID-01 + I-02..I-26 (26 sections)",
+      "sha256": "23f7639624fbf69f95e6cc473c962ca920aa6bba71c6a4a2a562175cc7225d52",
+      "status": "MANUFACTURED_AND_VERIFIED_8_OF_8_V2_STRICT"
+    },
+    "mkh": {
+      "file": "mkh/MKH-BIO-10-AUTOFLUX-PIPELINE-V1.0.yaml",
+      "module_id": "MKH-BIO-10-AUTOFLUX-PIPELINE-V1.0",
+      "sections": "ID-01 + K-02..K-29 (29 sections)",
+      "sha256": "5e7e34bb913ba62748c9aaf923517d145c8e243c006b5d067c13628506eca7ad",
+      "status": "MANUFACTURED_AND_VERIFIED_11_OF_11_V2_STRICT"
+    },
+    "mikh": {
+      "file": "mikh/MIKH-BIO-10-AUTOFLUX-PIPELINE-79-V1.0.yaml",
+      "module_id": "MIKH-BIO-10-AUTOFLUX-PIPELINE-79-V1.0",
+      "sections": "79 canonical sections (ID-01, I-02..26, K-02..29, C-02..26) + manufacturing_records",
+      "sha256": "a5bd78109505034a5204a83657b48d2783c3b54aea91e0af020cebf9a6e3496b",
+      "certification_status": "NOT_CERTIFIED",
+      "status": "COMPILED_AND_VERIFIED_17_OF_17_V2_STRICT_PENDING_VOL14_CERTIFICATION"
+    },
+    "tests": {
+      "dir": "tests/",
+      "engine": "tests/autoflux_pipeline_engine.py",
+      "suite": "tests/test_autoflux_mikh_verification.py",
+      "report": "tests/autoflux_verification_report.json",
+      "status": "VERIFIED_LOCAL_HARNESS_PASS"
+    }
+  },
+  "updated_at": "2026-12-13T15:02:50+00:00",
+  "agent_name": "AutoFlux",
+  "modern_title": "Operational Workflow & Pipeline Automation Agent",
+  "legacy_title": "Task Automation AI (Lungs / Ops)"
+}

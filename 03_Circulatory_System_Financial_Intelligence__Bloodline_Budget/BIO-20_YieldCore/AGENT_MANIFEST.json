@@ -1,0 +1,49 @@
+{
+  "canonical_id": "BIO-20",
+  "agent_folder": "BIO-20_YieldCore",
+  "category_folder": "03_Circulatory_System_Financial_Intelligence__Bloodline_Budget",
+  "category_label": "Circulatory System \u2014 Financial Intelligence",
+  "governing_executive": "Bloodline Budget",
+  "begs_standard_version": "1.0-consolidated",
+  "mikh_framework_standard": "SCIA Canonical 79-Section Refined Standard (ID-01 + I-02..I-26 + K-02..K-29 + C-02..C-26)",
+  "autonomy_tier": "L0",
+  "components": {
+    "genome": {
+      "file": "genome/20_BIO-20_Financial_Monitoring_AI_Genome.md",
+      "status": "ASSEMBLED"
+    },
+    "mi": {
+      "file": "mi/MI-BIO-20-YIELDCORE-TELEMETRY-V1.0.yaml",
+      "module_id": "MI-BIO-20-YIELDCORE-TELEMETRY-V1.0",
+      "sections": "ID-01 + I-02..I-26 (26 sections)",
+      "sha256": "6188c16e619a99af678d1bdc41b212d2fe4beb920570eb995b0b976414712150",
+      "status": "MANUFACTURED_AND_VERIFIED_8_OF_8_V2_STRICT"
+    },
+    "mkh": {
+      "file": "mkh/MKH-BIO-20-YIELDCORE-TELEMETRY-V1.0.yaml",
+      "module_id": "MKH-BIO-20-YIELDCORE-TELEMETRY-V1.0",
+      "sections": "ID-01 + K-02..K-29 (29 sections)",
+      "sha256": "8658607aae96ac2e357973e92c337dc72b71e4d996a329f39ba47a3120deb749",
+      "status": "MANUFACTURED_AND_VERIFIED_11_OF_11_V2_STRICT"
+    },
+    "mikh": {
+      "file": "mikh/MIKH-BIO-20-YIELDCORE-TELEMETRY-79-V1.0.yaml",
+      "module_id": "MIKH-BIO-20-YIELDCORE-TELEMETRY-79-V1.0",
+      "sections": "79 canonical sections (ID-01, I-02..26, K-02..29, C-02..26) + manufacturing_records",
+      "sha256": "9b7053c9f64212fa86e62de72d1de0c0c808f66bd16f4b57ee120c6413c81dbf",
+      "certification_status": "NOT_CERTIFIED",
+      "status": "COMPILED_AND_VERIFIED_17_OF_17_V2_STRICT_PENDING_VOL14_CERTIFICATION"
+    },
+    "tests": {
+      "dir": "tests/",
+      "engine": "tests/yieldcore_telemetry_engine.py",
+      "suite": "tests/test_yieldcore_mikh_verification.py",
+      "report": "tests/yieldcore_verification_report.json",
+      "status": "VERIFIED_LOCAL_HARNESS_PASS"
+    }
+  },
+  "updated_at": "2026-12-13T14:51:23+00:00",
+  "agent_name": "YieldCore",
+  "modern_title": "Financial Monitoring & Investment Analysis Agent",
+  "legacy_title": "Financial Monitoring AI / Investment Analysis AI"
+}

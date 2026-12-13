@@ -1,0 +1,49 @@
+{
+  "canonical_id": "BIO-27",
+  "agent_folder": "BIO-27_Forge",
+  "category_folder": "12_Reproductive_System_Innovation_and_Growth__GrowthAccelerators",
+  "category_label": "Reproductive System \u2014 Innovation and Growth",
+  "governing_executive": "GrowthAccelerators & Innovation Minds",
+  "begs_standard_version": "1.0-consolidated",
+  "mikh_framework_standard": "SCIA Canonical 79-Section Refined Standard (ID-01 + I-02..I-26 + K-02..K-29 + C-02..C-26)",
+  "autonomy_tier": "L0",
+  "components": {
+    "genome": {
+      "file": "genome/27_BIO-27_Product_Development_AI_Genome.md",
+      "status": "ASSEMBLED"
+    },
+    "mi": {
+      "file": "mi/MI-BIO-27-FORGE-PRODUCT-V1.0.yaml",
+      "module_id": "MI-BIO-27-FORGE-PRODUCT-V1.0",
+      "sections": "ID-01 + I-02..I-26 (26 sections)",
+      "sha256": "a78af72fc6bc719688bf116deadfeb48eb83e341192a76a2eb76d3ea3c3d245a",
+      "status": "MANUFACTURED_AND_VERIFIED_8_OF_8_V2_STRICT"
+    },
+    "mkh": {
+      "file": "mkh/MKH-BIO-27-FORGE-PRODUCT-V1.0.yaml",
+      "module_id": "MKH-BIO-27-FORGE-PRODUCT-V1.0",
+      "sections": "ID-01 + K-02..K-29 (29 sections)",
+      "sha256": "eaa51bd7a180eb5a1f516763efc76efd929730d9c600c69a26c8a380ed485095",
+      "status": "MANUFACTURED_AND_VERIFIED_11_OF_11_V2_STRICT"
+    },
+    "mikh": {
+      "file": "mikh/MIKH-BIO-27-FORGE-PRODUCT-79-V1.0.yaml",
+      "module_id": "MIKH-BIO-27-FORGE-PRODUCT-79-V1.0",
+      "sections": "79 canonical sections (ID-01, I-02..26, K-02..29, C-02..26) + manufacturing_records",
+      "sha256": "89b66f99398417b4037e849acb6dafd85df4c87853a550ab1a45f042caed076e",
+      "certification_status": "NOT_CERTIFIED",
+      "status": "COMPILED_AND_VERIFIED_17_OF_17_V2_STRICT_PENDING_VOL14_CERTIFICATION"
+    },
+    "tests": {
+      "dir": "tests/",
+      "engine": "tests/forge_product_engine.py",
+      "suite": "tests/test_forge_mikh_verification.py",
+      "report": "tests/forge_verification_report.json",
+      "status": "VERIFIED_LOCAL_HARNESS_PASS"
+    }
+  },
+  "updated_at": "2026-12-13T16:31:18+00:00",
+  "agent_name": "Forge",
+  "modern_title": "Product Development & Build Realization Agent",
+  "legacy_title": "Product Development AI"
+}

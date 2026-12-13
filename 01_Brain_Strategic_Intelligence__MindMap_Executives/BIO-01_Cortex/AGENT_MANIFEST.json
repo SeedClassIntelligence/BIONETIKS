@@ -1,0 +1,49 @@
+{
+  "canonical_id": "BIO-01",
+  "agent_folder": "BIO-01_Cortex",
+  "category_folder": "01_Brain_Strategic_Intelligence__MindMap_Executives",
+  "category_label": "Brain \u2014 Strategic Intelligence",
+  "governing_executive": "MindMap Executives",
+  "begs_standard_version": "1.0-consolidated",
+  "mikh_framework_standard": "SCIA Canonical 79-Section Refined Standard (ID-01 + I-02..I-26 + K-02..K-29 + C-02..C-26)",
+  "autonomy_tier": "L0",
+  "components": {
+    "genome": {
+      "file": "genome/01_BIO-01_Strategic_Planner_AI_Genome.md",
+      "status": "ASSEMBLED"
+    },
+    "mi": {
+      "file": "mi/MI-BIO-01-CORTEX-STRATEGY-V1.0.yaml",
+      "module_id": "MI-BIO-01-CORTEX-STRATEGY-V1.0",
+      "sections": "ID-01 + I-02..I-26 (26 sections)",
+      "sha256": "c238b74b07ea985d5f5b0cdabfa85fe2b5b64ab70598e7b33629fc3f2e137986",
+      "status": "MANUFACTURED_AND_VERIFIED_8_OF_8_V2_STRICT"
+    },
+    "mkh": {
+      "file": "mkh/MKH-BIO-01-CORTEX-STRATEGY-V1.0.yaml",
+      "module_id": "MKH-BIO-01-CORTEX-STRATEGY-V1.0",
+      "sections": "ID-01 + K-02..K-29 (29 sections)",
+      "sha256": "7d727b6853a5db3b7be093c1a538c34ee94e986e4e56c1b934ee15851e273df1",
+      "status": "MANUFACTURED_AND_VERIFIED_11_OF_11_V2_STRICT"
+    },
+    "mikh": {
+      "file": "mikh/MIKH-BIO-01-CORTEX-STRATEGY-79-V1.0.yaml",
+      "module_id": "MIKH-BIO-01-CORTEX-STRATEGY-79-V1.0",
+      "sections": "79 canonical sections (ID-01, I-02..26, K-02..29, C-02..26) + manufacturing_records",
+      "sha256": "f5ed5e54821ba024a005601d47701d21e2cfe371d71552661bc1a084c822fe5f",
+      "certification_status": "NOT_CERTIFIED",
+      "status": "COMPILED_AND_VERIFIED_17_OF_17_V2_STRICT_PENDING_VOL14_CERTIFICATION"
+    },
+    "tests": {
+      "dir": "tests/",
+      "engine": "tests/cortex_strategy_engine.py",
+      "suite": "tests/test_cortex_mikh_verification.py",
+      "report": "tests/cortex_verification_report.json",
+      "status": "VERIFIED_LOCAL_HARNESS_PASS"
+    }
+  },
+  "updated_at": "2026-12-13T14:30:58+00:00",
+  "agent_name": "Cortex",
+  "modern_title": "Strategic Architecture & Long-Horizon Planning Agent",
+  "legacy_title": "Strategic Planner AI"
+}

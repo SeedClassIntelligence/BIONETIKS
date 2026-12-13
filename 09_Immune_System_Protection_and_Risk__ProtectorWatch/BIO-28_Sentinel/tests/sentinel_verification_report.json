@@ -1,0 +1,364 @@
+{
+  "overall_status": "PASS",
+  "results": [
+    {
+      "mode": "MI",
+      "module_id": "MI-BIO-28-SENTINEL-MONITOR-V1.0",
+      "file": "C:\\Users\\SEEDN\\Documents\\Bionetiks-Master-Architecture\\09_Immune_System_Protection_and_Risk__ProtectorWatch\\BIO-28_Sentinel\\mi\\MI-BIO-28-SENTINEL-MONITOR-V1.0.yaml",
+      "overall_status": "PASS",
+      "passed_count": 8,
+      "total_checks": 8,
+      "checks": [
+        {
+          "check_id": "CHK-YAML-01",
+          "title": "MI YAML parses cleanly via UniqueKeyLoader (zero syntax errors, zero duplicate keys)",
+          "status": "PASS",
+          "details": {
+            "file": "MI-BIO-28-SENTINEL-MONITOR-V1.0.yaml",
+            "size_bytes": 105796,
+            "line_count": 1417
+          }
+        },
+        {
+          "check_id": "CHK-STRUCT-01",
+          "title": "Exactly 26 uniquely numbered sections matching canonical crosswalk (26 requirement groups)",
+          "status": "PASS",
+          "details": {
+            "section_count": 26,
+            "preserved_groups": 26,
+            "errors": []
+          }
+        },
+        {
+          "check_id": "CHK-STRUCT-02",
+          "title": "All required original and substantive amendment fields populated across all 26 sections",
+          "status": "PASS",
+          "details": {
+            "missing_fields": [],
+            "sections_checked": 26
+          }
+        },
+        {
+          "check_id": "CHK-QUAL-01",
+          "title": "Zero placeholder tokens and zero unjustified empty lists/strings",
+          "status": "PASS",
+          "details": {
+            "placeholder_hits": [],
+            "unjustified_empties": []
+          }
+        },
+        {
+          "check_id": "CHK-DEPTH-01",
+          "title": "Substantive anti-filler depth gate (V2.0 strict uncompressed canonical realization)",
+          "status": "PASS",
+          "details": {
+            "errors": [],
+            "total_chars": 105706,
+            "total_bytes": 105796
+          }
+        },
+        {
+          "check_id": "CHK-SCHEMA-MI-01",
+          "title": "V2.0 Strict nested-schema parity for Part I (I-06 11f, I-07 13f, I-09 11f, I-16 10f)",
+          "status": "PASS",
+          "details": {
+            "error_count": 0,
+            "sample_errors": []
+          }
+        },
+        {
+          "check_id": "CHK-LINEAGE-01",
+          "title": "Explicit MI/MKH provenance & BEGS Volume VII separate-asset lineage integrity",
+          "status": "PASS",
+          "details": {
+            "errors": []
+          }
+        },
+        {
+          "check_id": "CHK-HONESTY-01",
+          "title": "Retains NOT_CERTIFIED status, zero fabricated runtime history, and honest provenance",
+          "status": "PASS",
+          "details": {
+            "errors": []
+          }
+        }
+      ]
+    },
+    {
+      "mode": "MKH",
+      "module_id": "MKH-BIO-28-SENTINEL-MONITOR-V1.0",
+      "file": "C:\\Users\\SEEDN\\Documents\\Bionetiks-Master-Architecture\\09_Immune_System_Protection_and_Risk__ProtectorWatch\\BIO-28_Sentinel\\mkh\\MKH-BIO-28-SENTINEL-MONITOR-V1.0.yaml",
+      "overall_status": "PASS",
+      "passed_count": 11,
+      "total_checks": 11,
+      "checks": [
+        {
+          "check_id": "CHK-YAML-01",
+          "title": "MKH YAML parses cleanly via UniqueKeyLoader (zero syntax errors, zero duplicate keys)",
+          "status": "PASS",
+          "details": {
+            "file": "MKH-BIO-28-SENTINEL-MONITOR-V1.0.yaml",
+            "size_bytes": 144445,
+            "line_count": 2113
+          }
+        },
+        {
+          "check_id": "CHK-STRUCT-01",
+          "title": "Exactly 29 uniquely numbered sections matching canonical crosswalk (29 requirement groups)",
+          "status": "PASS",
+          "details": {
+            "section_count": 29,
+            "preserved_groups": 29,
+            "errors": []
+          }
+        },
+        {
+          "check_id": "CHK-STRUCT-02",
+          "title": "All required original and substantive amendment fields populated across all 29 sections",
+          "status": "PASS",
+          "details": {
+            "missing_fields": [],
+            "sections_checked": 29
+          }
+        },
+        {
+          "check_id": "CHK-QUAL-01",
+          "title": "Zero placeholder tokens and zero unjustified empty lists/strings",
+          "status": "PASS",
+          "details": {
+            "placeholder_hits": [],
+            "unjustified_empties": []
+          }
+        },
+        {
+          "check_id": "CHK-DEPTH-01",
+          "title": "Substantive anti-filler depth gate (V2.0 strict uncompressed canonical realization)",
+          "status": "PASS",
+          "details": {
+            "errors": [],
+            "total_chars": 144397,
+            "total_bytes": 144445
+          }
+        },
+        {
+          "check_id": "CHK-SCHEMA-MKH-01",
+          "title": "V2.0 Strict nested-schema parity for Part II (K-06 8f, K-07 16f, K-08 14f, K-10 9f, K-11 4f, K-14 12f, K-15 5f, K-17 6f)",
+          "status": "PASS",
+          "details": {
+            "error_count": 0,
+            "sample_errors": []
+          }
+        },
+        {
+          "check_id": "CHK-LINEAGE-01",
+          "title": "Explicit MI/MKH provenance & BEGS Volume VII separate-asset lineage integrity",
+          "status": "PASS",
+          "details": {
+            "errors": []
+          }
+        },
+        {
+          "check_id": "CHK-METH-01",
+          "title": "All internal methodologies realize all 4 foundational organs + selection/justification/verification",
+          "status": "PASS",
+          "details": {
+            "method_count": 5,
+            "errors": []
+          }
+        },
+        {
+          "check_id": "CHK-SKILL-01",
+          "title": "All internal skills substantively constructed (all 13 fields) with PENDING external bank mapping",
+          "status": "PASS",
+          "details": {
+            "skill_count": 6,
+            "errors": []
+          }
+        },
+        {
+          "check_id": "CHK-TOOL-01",
+          "title": "Tool capabilities distinguish specified vs local-harness-tested with zero false runtime claims",
+          "status": "PASS",
+          "details": {
+            "tool_count": 5,
+            "errors": []
+          }
+        },
+        {
+          "check_id": "CHK-HONESTY-01",
+          "title": "Retains NOT_CERTIFIED status, zero fabricated runtime history, and honest provenance",
+          "status": "PASS",
+          "details": {
+            "errors": []
+          }
+        }
+      ]
+    },
+    {
+      "mode": "MIKH",
+      "module_id": "MIKH-BIO-28-SENTINEL-MONITOR-79-V1.0",
+      "file": "C:\\Users\\SEEDN\\Documents\\Bionetiks-Master-Architecture\\09_Immune_System_Protection_and_Risk__ProtectorWatch\\BIO-28_Sentinel\\mikh\\MIKH-BIO-28-SENTINEL-MONITOR-79-V1.0.yaml",
+      "overall_status": "PASS",
+      "passed_count": 17,
+      "total_checks": 17,
+      "checks": [
+        {
+          "check_id": "CHK-YAML-01",
+          "title": "MIKH YAML parses cleanly via UniqueKeyLoader (zero syntax errors, zero duplicate keys)",
+          "status": "PASS",
+          "details": {
+            "file": "MIKH-BIO-28-SENTINEL-MONITOR-79-V1.0.yaml",
+            "size_bytes": 319422,
+            "line_count": 4895
+          }
+        },
+        {
+          "check_id": "CHK-STRUCT-01",
+          "title": "Exactly 79 uniquely numbered sections matching canonical crosswalk (81 requirement groups)",
+          "status": "PASS",
+          "details": {
+            "section_count": 79,
+            "preserved_groups": 81,
+            "errors": []
+          }
+        },
+        {
+          "check_id": "CHK-STRUCT-02",
+          "title": "All required original and substantive amendment fields populated across all 79 sections",
+          "status": "PASS",
+          "details": {
+            "missing_fields": [],
+            "sections_checked": 79
+          }
+        },
+        {
+          "check_id": "CHK-QUAL-01",
+          "title": "Zero placeholder tokens and zero unjustified empty lists/strings",
+          "status": "PASS",
+          "details": {
+            "placeholder_hits": [],
+            "unjustified_empties": []
+          }
+        },
+        {
+          "check_id": "CHK-DEPTH-01",
+          "title": "Substantive anti-filler depth gate (V2.0 strict uncompressed canonical realization)",
+          "status": "PASS",
+          "details": {
+            "errors": [],
+            "total_chars": 319294,
+            "total_bytes": 319422
+          }
+        },
+        {
+          "check_id": "CHK-SCHEMA-MI-01",
+          "title": "V2.0 Strict nested-schema parity for Part I (I-06 11f, I-07 13f, I-09 11f, I-16 10f)",
+          "status": "PASS",
+          "details": {
+            "error_count": 0,
+            "sample_errors": []
+          }
+        },
+        {
+          "check_id": "CHK-SCHEMA-MKH-01",
+          "title": "V2.0 Strict nested-schema parity for Part II (K-06 8f, K-07 16f, K-08 14f, K-10 9f, K-11 4f, K-14 12f, K-15 5f, K-17 6f)",
+          "status": "PASS",
+          "details": {
+            "error_count": 0,
+            "sample_errors": []
+          }
+        },
+        {
+          "check_id": "CHK-SCHEMA-MIKH-01",
+          "title": "V2.0 Strict nested-schema parity for Part III (C-13 7f, C-14 21f, C-16 3f, C-22 7f)",
+          "status": "PASS",
+          "details": {
+            "error_count": 0,
+            "sample_errors": []
+          }
+        },
+        {
+          "check_id": "CHK-LINEAGE-01",
+          "title": "Explicit MI/MKH provenance & BEGS Volume VII separate-asset lineage integrity",
+          "status": "PASS",
+          "details": {
+            "errors": []
+          }
+        },
+        {
+          "check_id": "CHK-METH-01",
+          "title": "All internal methodologies realize all 4 foundational organs + selection/justification/verification",
+          "status": "PASS",
+          "details": {
+            "method_count": 5,
+            "errors": []
+          }
+        },
+        {
+          "check_id": "CHK-SKILL-01",
+          "title": "All internal skills substantively constructed (all 13 fields) with PENDING external bank mapping",
+          "status": "PASS",
+          "details": {
+            "skill_count": 6,
+            "errors": []
+          }
+        },
+        {
+          "check_id": "CHK-TOOL-01",
+          "title": "Tool capabilities distinguish specified vs local-harness-tested with zero false runtime claims",
+          "status": "PASS",
+          "details": {
+            "tool_count": 5,
+            "errors": []
+          }
+        },
+        {
+          "check_id": "CHK-COUPLE-01",
+          "title": "Coupling contracts cover all 6 mandatory bidirectional coupling types",
+          "status": "PASS",
+          "details": {
+            "coupling_count": 8,
+            "missing_directions": []
+          }
+        },
+        {
+          "check_id": "CHK-GOV-01",
+          "title": "All 24 Annex C persona components audited and all 9 gap classes classified",
+          "status": "PASS",
+          "details": {
+            "persona_components_audited": 24,
+            "gap_classes_count": 9
+          }
+        },
+        {
+          "check_id": "CHK-XREF-01",
+          "title": "All internal cross-references resolve cleanly (zero dangling IDs)",
+          "status": "PASS",
+          "details": {
+            "defined_id_count": 121,
+            "referenced_id_count": 121,
+            "dangling_ids": []
+          }
+        },
+        {
+          "check_id": "CHK-HONESTY-01",
+          "title": "Retains NOT_CERTIFIED status, zero fabricated runtime history, and honest provenance",
+          "status": "PASS",
+          "details": {
+            "errors": []
+          }
+        },
+        {
+          "check_id": "CHK-CORR-01",
+          "title": "Implementation-to-MIKH correspondence verified and unimplemented mechanisms explicitly documented",
+          "status": "PASS",
+          "details": {
+            "implemented_rules": 5,
+            "unimplemented_specified_mechanisms": 3,
+            "errors": []
+          }
+        }
+      ]
+    }
+  ]
+}

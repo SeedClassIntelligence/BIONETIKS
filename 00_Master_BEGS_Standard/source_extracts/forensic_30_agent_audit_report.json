@@ -1,0 +1,792 @@
+{
+  "scia_ref": {
+    "bytes": 387027,
+    "lines": 4250,
+    "sections": 79
+  },
+  "top_missing_vs_ref": {},
+  "mfg_missing_vs_ref": {},
+  "section_keys_missing_vs_ref": {},
+  "section_keys_missing_vs_pulse": {
+    "C-24.mi_sha256": 21,
+    "C-24.mkh_sha256": 21
+  },
+  "nested_subkeys_missing_vs_ref": {
+    "K-14.tool_capabilities_required[].runtime_status": 30
+  },
+  "flagged_sections": [
+    [
+      "I-06",
+      21006,
+      11671,
+      8060,
+      14574,
+      180.8,
+      38.4,
+      0.0
+    ],
+    [
+      "I-07",
+      9813,
+      25794,
+      22120,
+      17716,
+      80.1,
+      225.4,
+      0.0
+    ],
+    [
+      "I-08",
+      3871,
+      2684,
+      1282,
+      1216,
+      94.8,
+      33.1,
+      0.0
+    ],
+    [
+      "I-10",
+      6690,
+      2623,
+      1413,
+      1274,
+      90.1,
+      21.1,
+      0.0
+    ],
+    [
+      "I-11",
+      3368,
+      1969,
+      1195,
+      1119,
+      93.6,
+      35.5,
+      0.0
+    ],
+    [
+      "I-12",
+      7621,
+      2573,
+      1274,
+      1270,
+      99.7,
+      16.7,
+      0.0
+    ],
+    [
+      "I-13",
+      3009,
+      2419,
+      1243,
+      1173,
+      94.3,
+      41.3,
+      0.0
+    ],
+    [
+      "I-14",
+      4580,
+      2474,
+      973,
+      879,
+      90.3,
+      21.3,
+      0.0
+    ],
+    [
+      "I-15",
+      3239,
+      2192,
+      1240,
+      1267,
+      102.2,
+      38.3,
+      0.0
+    ],
+    [
+      "I-17",
+      3014,
+      2821,
+      1353,
+      1209,
+      89.3,
+      44.9,
+      0.0
+    ],
+    [
+      "I-18",
+      3117,
+      3052,
+      1563,
+      1420,
+      90.9,
+      50.2,
+      0.0
+    ],
+    [
+      "I-19",
+      1866,
+      1747,
+      868,
+      1072,
+      123.5,
+      46.5,
+      0.0
+    ],
+    [
+      "I-20",
+      1595,
+      1451,
+      725,
+      672,
+      92.6,
+      45.5,
+      0.0
+    ],
+    [
+      "I-21",
+      2243,
+      2174,
+      572,
+      602,
+      105.3,
+      25.5,
+      0.0
+    ],
+    [
+      "I-23",
+      2867,
+      1546,
+      878,
+      843,
+      96.1,
+      30.6,
+      0.0
+    ],
+    [
+      "I-24",
+      2646,
+      1752,
+      849,
+      887,
+      104.4,
+      32.1,
+      0.0
+    ],
+    [
+      "I-26",
+      2428,
+      859,
+      668,
+      672,
+      100.6,
+      27.5,
+      61.7
+    ],
+    [
+      "K-03",
+      2122,
+      1165,
+      574,
+      599,
+      104.3,
+      27.0,
+      22.3
+    ],
+    [
+      "K-04",
+      2777,
+      1565,
+      988,
+      893,
+      90.4,
+      35.6,
+      16.7
+    ],
+    [
+      "K-05",
+      1883,
+      1262,
+      1030,
+      988,
+      95.9,
+      54.7,
+      11.9
+    ],
+    [
+      "K-12",
+      1907,
+      1505,
+      1001,
+      919,
+      91.8,
+      52.5,
+      13.2
+    ],
+    [
+      "K-13",
+      12453,
+      9065,
+      5656,
+      10773,
+      190.5,
+      45.4,
+      2.1
+    ],
+    [
+      "K-18",
+      1782,
+      801,
+      563,
+      583,
+      103.7,
+      31.6,
+      40.8
+    ],
+    [
+      "K-19",
+      1173,
+      822,
+      509,
+      458,
+      90.1,
+      43.4,
+      25.0
+    ],
+    [
+      "K-20",
+      2136,
+      1405,
+      1116,
+      894,
+      80.2,
+      52.2,
+      10.1
+    ],
+    [
+      "K-21",
+      1437,
+      1324,
+      961,
+      742,
+      77.2,
+      66.9,
+      27.1
+    ],
+    [
+      "K-23",
+      1249,
+      789,
+      691,
+      566,
+      81.9,
+      55.3,
+      24.0
+    ],
+    [
+      "K-24",
+      1569,
+      721,
+      640,
+      575,
+      89.7,
+      40.8,
+      23.6
+    ],
+    [
+      "K-25",
+      1275,
+      1150,
+      538,
+      565,
+      104.9,
+      42.2,
+      19.0
+    ],
+    [
+      "K-27",
+      2150,
+      1130,
+      960,
+      842,
+      87.8,
+      44.6,
+      16.7
+    ],
+    [
+      "K-28",
+      897,
+      639,
+      519,
+      589,
+      113.4,
+      57.9,
+      100.0
+    ],
+    [
+      "K-29",
+      1732,
+      1404,
+      927,
+      947,
+      102.2,
+      53.5,
+      48.6
+    ],
+    [
+      "C-02",
+      3643,
+      1073,
+      737,
+      737,
+      100.0,
+      20.2,
+      33.3
+    ],
+    [
+      "C-03",
+      4565,
+      951,
+      666,
+      638,
+      95.9,
+      14.6,
+      15.7
+    ],
+    [
+      "C-04",
+      2188,
+      1014,
+      689,
+      705,
+      102.3,
+      31.5,
+      25.4
+    ],
+    [
+      "C-05",
+      1918,
+      859,
+      534,
+      549,
+      102.9,
+      27.8,
+      34.1
+    ],
+    [
+      "C-06",
+      4397,
+      3584,
+      1555,
+      1307,
+      84.0,
+      35.4,
+      18.6
+    ],
+    [
+      "C-07",
+      2063,
+      1914,
+      1015,
+      1005,
+      99.1,
+      49.2,
+      42.9
+    ],
+    [
+      "C-09",
+      1561,
+      1342,
+      754,
+      736,
+      97.6,
+      48.3,
+      39.7
+    ],
+    [
+      "C-10",
+      1571,
+      1337,
+      745,
+      976,
+      131.0,
+      47.4,
+      22.8
+    ],
+    [
+      "C-11",
+      1300,
+      878,
+      557,
+      573,
+      102.8,
+      42.9,
+      21.2
+    ],
+    [
+      "C-12",
+      1964,
+      1138,
+      968,
+      809,
+      83.6,
+      49.3,
+      14.8
+    ],
+    [
+      "C-15",
+      1839,
+      1100,
+      627,
+      604,
+      96.3,
+      34.1,
+      49.2
+    ],
+    [
+      "C-17",
+      2371,
+      780,
+      688,
+      638,
+      92.7,
+      29.0,
+      48.3
+    ],
+    [
+      "C-18",
+      2720,
+      828,
+      535,
+      474,
+      88.5,
+      19.7,
+      19.1
+    ],
+    [
+      "C-19",
+      14398,
+      4328,
+      3246,
+      3320,
+      102.3,
+      22.5,
+      39.2
+    ],
+    [
+      "C-20",
+      2166,
+      663,
+      508,
+      506,
+      99.7,
+      23.4,
+      31.2
+    ],
+    [
+      "C-21",
+      1499,
+      583,
+      608,
+      701,
+      115.3,
+      40.6,
+      24.2
+    ],
+    [
+      "C-23",
+      1399,
+      712,
+      490,
+      479,
+      97.9,
+      35.0,
+      23.6
+    ],
+    [
+      "C-24",
+      2079,
+      1314,
+      1002,
+      1088,
+      108.6,
+      48.2,
+      28.7
+    ]
+  ],
+  "standalone_issues_count": 840,
+  "agent_summaries": [
+    {
+      "category": "01_Brain_Strategic_Intelligence__MindMap_Executives",
+      "agent": "BIO-01_Cortex",
+      "group": "01_08",
+      "bytes": 303090,
+      "lines": 4948,
+      "missing_vs_ref_count": 0,
+      "missing_vs_pulse_count": 0
+    },
+    {
+      "category": "01_Brain_Strategic_Intelligence__MindMap_Executives",
+      "agent": "BIO-03_Vantage",
+      "group": "01_08",
+      "bytes": 295716,
+      "lines": 4840,
+      "missing_vs_ref_count": 0,
+      "missing_vs_pulse_count": 2
+    },
+    {
+      "category": "01_Brain_Strategic_Intelligence__MindMap_Executives",
+      "agent": "BIO-25_Prism",
+      "group": "01_08",
+      "bytes": 272552,
+      "lines": 4607,
+      "missing_vs_ref_count": 0,
+      "missing_vs_pulse_count": 2
+    },
+    {
+      "category": "02_Heart_Organizational_Coordination__Pulse",
+      "agent": "PULSE-REF_Pulse",
+      "group": "pulse",
+      "bytes": 427362,
+      "lines": 6286,
+      "missing_vs_ref_count": 0,
+      "missing_vs_pulse_count": 0
+    },
+    {
+      "category": "03_Circulatory_System_Financial_Intelligence__Bloodline_Budget",
+      "agent": "BIO-09_Marrow",
+      "group": "01_08",
+      "bytes": 296910,
+      "lines": 4794,
+      "missing_vs_ref_count": 0,
+      "missing_vs_pulse_count": 2
+    },
+    {
+      "category": "03_Circulatory_System_Financial_Intelligence__Bloodline_Budget",
+      "agent": "BIO-18_VeinFlow",
+      "group": "01_08",
+      "bytes": 295160,
+      "lines": 4774,
+      "missing_vs_ref_count": 0,
+      "missing_vs_pulse_count": 0
+    },
+    {
+      "category": "03_Circulatory_System_Financial_Intelligence__Bloodline_Budget",
+      "agent": "BIO-19_Trimline",
+      "group": "01_08",
+      "bytes": 293566,
+      "lines": 4581,
+      "missing_vs_ref_count": 0,
+      "missing_vs_pulse_count": 0
+    },
+    {
+      "category": "03_Circulatory_System_Financial_Intelligence__Bloodline_Budget",
+      "agent": "BIO-20_YieldCore",
+      "group": "01_08",
+      "bytes": 287808,
+      "lines": 4603,
+      "missing_vs_ref_count": 0,
+      "missing_vs_pulse_count": 2
+    },
+    {
+      "category": "04_Respiratory_System_Revenue_and_Market_Exchange__Revenue_Respiration",
+      "agent": "BIO-33_Aeris",
+      "group": "01_08",
+      "bytes": 296880,
+      "lines": 4626,
+      "missing_vs_ref_count": 0,
+      "missing_vs_pulse_count": 0
+    },
+    {
+      "category": "05_Digestive_System_Operational_Intelligence__OpsDigestion",
+      "agent": "BIO-07_Enzyme",
+      "group": "01_08",
+      "bytes": 291333,
+      "lines": 4631,
+      "missing_vs_ref_count": 0,
+      "missing_vs_pulse_count": 2
+    },
+    {
+      "category": "05_Digestive_System_Operational_Intelligence__OpsDigestion",
+      "agent": "BIO-08_Conduit",
+      "group": "01_08",
+      "bytes": 279814,
+      "lines": 4615,
+      "missing_vs_ref_count": 0,
+      "missing_vs_pulse_count": 2
+    },
+    {
+      "category": "05_Digestive_System_Operational_Intelligence__OpsDigestion",
+      "agent": "BIO-10_AutoFlux",
+      "group": "01_08",
+      "bytes": 304983,
+      "lines": 4693,
+      "missing_vs_ref_count": 0,
+      "missing_vs_pulse_count": 2
+    },
+    {
+      "category": "06_Skeletal_System_Organizational_Structure__BoneMuscle_Synergy_Structural",
+      "agent": "BIO-17_Vertebra",
+      "group": "01_08",
+      "bytes": 296405,
+      "lines": 4599,
+      "missing_vs_ref_count": 0,
+      "missing_vs_pulse_count": 2
+    },
+    {
+      "category": "07_Muscular_System_Workforce_and_Execution__BoneMuscle_Synergy_Workforce",
+      "agent": "BIO-11_Sinew",
+      "group": "01_08",
+      "bytes": 301578,
+      "lines": 4697,
+      "missing_vs_ref_count": 0,
+      "missing_vs_pulse_count": 0
+    },
+    {
+      "category": "07_Muscular_System_Workforce_and_Execution__BoneMuscle_Synergy_Workforce",
+      "agent": "BIO-12_Reflex",
+      "group": "01_08",
+      "bytes": 305035,
+      "lines": 4746,
+      "missing_vs_ref_count": 0,
+      "missing_vs_pulse_count": 2
+    },
+    {
+      "category": "07_Muscular_System_Workforce_and_Execution__BoneMuscle_Synergy_Workforce",
+      "agent": "BIO-13_Kinetic",
+      "group": "01_08",
+      "bytes": 305648,
+      "lines": 4767,
+      "missing_vs_ref_count": 0,
+      "missing_vs_pulse_count": 2
+    },
+    {
+      "category": "07_Muscular_System_Workforce_and_Execution__BoneMuscle_Synergy_Workforce",
+      "agent": "BIO-14_Tendon",
+      "group": "01_08",
+      "bytes": 309261,
+      "lines": 4790,
+      "missing_vs_ref_count": 0,
+      "missing_vs_pulse_count": 2
+    },
+    {
+      "category": "08_Nervous_System_Technology_and_Information__Information_Nexus",
+      "agent": "BIO-21_Axon",
+      "group": "01_08",
+      "bytes": 303754,
+      "lines": 4786,
+      "missing_vs_ref_count": 0,
+      "missing_vs_pulse_count": 2
+    },
+    {
+      "category": "08_Nervous_System_Technology_and_Information__Information_Nexus",
+      "agent": "BIO-23_Synapse",
+      "group": "01_08",
+      "bytes": 320173,
+      "lines": 4812,
+      "missing_vs_ref_count": 0,
+      "missing_vs_pulse_count": 2
+    },
+    {
+      "category": "08_Nervous_System_Technology_and_Information__Information_Nexus",
+      "agent": "BIO-24_Relay",
+      "group": "01_08",
+      "bytes": 294119,
+      "lines": 4711,
+      "missing_vs_ref_count": 0,
+      "missing_vs_pulse_count": 2
+    },
+    {
+      "category": "09_Immune_System_Protection_and_Risk__ProtectorWatch",
+      "agent": "BIO-02_Vigil",
+      "group": "09_10",
+      "bytes": 308569,
+      "lines": 4759,
+      "missing_vs_ref_count": 0,
+      "missing_vs_pulse_count": 2
+    },
+    {
+      "category": "09_Immune_System_Protection_and_Risk__ProtectorWatch",
+      "agent": "BIO-15_Canon",
+      "group": "09_10",
+      "bytes": 324582,
+      "lines": 4938,
+      "missing_vs_ref_count": 0,
+      "missing_vs_pulse_count": 0
+    },
+    {
+      "category": "09_Immune_System_Protection_and_Risk__ProtectorWatch",
+      "agent": "BIO-16_Vera",
+      "group": "09_10",
+      "bytes": 313596,
+      "lines": 4795,
+      "missing_vs_ref_count": 0,
+      "missing_vs_pulse_count": 2
+    },
+    {
+      "category": "09_Immune_System_Protection_and_Risk__ProtectorWatch",
+      "agent": "BIO-22_Cipher",
+      "group": "09_10",
+      "bytes": 310513,
+      "lines": 4815,
+      "missing_vs_ref_count": 0,
+      "missing_vs_pulse_count": 2
+    },
+    {
+      "category": "09_Immune_System_Protection_and_Risk__ProtectorWatch",
+      "agent": "BIO-28_Sentinel",
+      "group": "09_10",
+      "bytes": 324317,
+      "lines": 4895,
+      "missing_vs_ref_count": 0,
+      "missing_vs_pulse_count": 2
+    },
+    {
+      "category": "09_Immune_System_Protection_and_Risk__ProtectorWatch",
+      "agent": "BIO-29_Aegis",
+      "group": "09_10",
+      "bytes": 319807,
+      "lines": 4907,
+      "missing_vs_ref_count": 0,
+      "missing_vs_pulse_count": 2
+    },
+    {
+      "category": "09_Immune_System_Protection_and_Risk__ProtectorWatch",
+      "agent": "BIO-30_Triage",
+      "group": "09_10",
+      "bytes": 326487,
+      "lines": 4936,
+      "missing_vs_ref_count": 0,
+      "missing_vs_pulse_count": 2
+    },
+    {
+      "category": "10_Endocrine_System_Organizational_Culture__VibeRegulators",
+      "agent": "BIO-04_Aura",
+      "group": "09_10",
+      "bytes": 310217,
+      "lines": 4691,
+      "missing_vs_ref_count": 0,
+      "missing_vs_pulse_count": 2
+    },
+    {
+      "category": "10_Endocrine_System_Organizational_Culture__VibeRegulators",
+      "agent": "BIO-05_Spark",
+      "group": "09_10",
+      "bytes": 330110,
+      "lines": 4910,
+      "missing_vs_ref_count": 0,
+      "missing_vs_pulse_count": 0
+    },
+    {
+      "category": "10_Endocrine_System_Organizational_Culture__VibeRegulators",
+      "agent": "BIO-06_Vitalis",
+      "group": "09_10",
+      "bytes": 336859,
+      "lines": 4917,
+      "missing_vs_ref_count": 0,
+      "missing_vs_pulse_count": 0
+    }
+  ]
+}

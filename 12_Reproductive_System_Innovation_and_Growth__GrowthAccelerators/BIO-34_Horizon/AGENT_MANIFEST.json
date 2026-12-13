@@ -1,0 +1,49 @@
+{
+  "canonical_id": "BIO-34",
+  "agent_folder": "BIO-34_Horizon",
+  "category_folder": "12_Reproductive_System_Innovation_and_Growth__GrowthAccelerators",
+  "category_label": "Reproductive System \u2014 Innovation and Growth",
+  "governing_executive": "GrowthAccelerators & Innovation Minds",
+  "begs_standard_version": "1.0-consolidated",
+  "mikh_framework_standard": "SCIA Canonical 79-Section Refined Standard (ID-01 + I-02..I-26 + K-02..K-29 + C-02..C-26)",
+  "autonomy_tier": "L0",
+  "components": {
+    "genome": {
+      "file": "genome/34_BIO-34_Market_Expansion_AI_Genome.md",
+      "status": "ASSEMBLED"
+    },
+    "mi": {
+      "file": "mi/MI-BIO-34-HORIZON-EXPANSION-V1.0.yaml",
+      "module_id": "MI-BIO-34-HORIZON-EXPANSION-V1.0",
+      "sections": "ID-01 + I-02..I-26 (26 sections)",
+      "sha256": "d33a0a0b5e85b5a0555377ccaa5980d513c65e6d76c7aefb0ee0e113dda8fa06",
+      "status": "MANUFACTURED_AND_VERIFIED_8_OF_8_V2_STRICT"
+    },
+    "mkh": {
+      "file": "mkh/MKH-BIO-34-HORIZON-EXPANSION-V1.0.yaml",
+      "module_id": "MKH-BIO-34-HORIZON-EXPANSION-V1.0",
+      "sections": "ID-01 + K-02..K-29 (29 sections)",
+      "sha256": "0899467357e5b89a8c7d7c7fe8e59edd867ebce310ef294b706a23263db612db",
+      "status": "MANUFACTURED_AND_VERIFIED_11_OF_11_V2_STRICT"
+    },
+    "mikh": {
+      "file": "mikh/MIKH-BIO-34-HORIZON-EXPANSION-79-V1.0.yaml",
+      "module_id": "MIKH-BIO-34-HORIZON-EXPANSION-79-V1.0",
+      "sections": "79 canonical sections (ID-01, I-02..26, K-02..29, C-02..26) + manufacturing_records",
+      "sha256": "236b6dd789cdb495755533105728eea4c513c8eaa857d0080bd3a868f2732a69",
+      "certification_status": "NOT_CERTIFIED",
+      "status": "COMPILED_AND_VERIFIED_17_OF_17_V2_STRICT_PENDING_VOL14_CERTIFICATION"
+    },
+    "tests": {
+      "dir": "tests/",
+      "engine": "tests/horizon_expansion_engine.py",
+      "suite": "tests/test_horizon_mikh_verification.py",
+      "report": "tests/horizon_verification_report.json",
+      "status": "VERIFIED_LOCAL_HARNESS_PASS"
+    }
+  },
+  "updated_at": "2026-12-13T16:28:47+00:00",
+  "agent_name": "Horizon",
+  "modern_title": "Market Expansion & Territory Entry Agent",
+  "legacy_title": "Market Expansion AI"
+}

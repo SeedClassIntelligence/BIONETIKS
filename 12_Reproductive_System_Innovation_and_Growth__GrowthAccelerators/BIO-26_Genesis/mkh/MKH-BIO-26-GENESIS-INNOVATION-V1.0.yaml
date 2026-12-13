@@ -1,0 +1,1890 @@
+# ==============================================================================
+# BIONETIKS / SCIA — Standalone 29-Section Module of Know-How (MKH)
+# Agent: Genesis (BIO-26) — Innovation & Breakthrough Ideation Agent
+# Certification Status: NOT_CERTIFIED (L0 Candidate)
+# ==============================================================================
+framework_metadata:
+  framework_name: SCIA Standalone Module of Know-How (MKH) — BEGS Volume VII Compliant
+  framework_version: Canonical 29-Section MKH Standard (Part II of SCIA 79-Section Refined Standard)
+  architectural_origin: William Darnell Jernigan IV — The Original Seed
+  agent_canonical_id: BIO-26
+  agent_name: Genesis
+  canonical_section_count: 29
+  honesty_and_evidence_policy: Distinguishes MODEL_CONSTRUCTED, SOURCE_SUPPORTED, EXTERNALLY_VERIFIED, PERFORMANCE_TESTED,
+    and CERTIFIED states. Zero self-certification.
+sections:
+  ID-01:
+    section_number: 1
+    section_id: ID-01
+    part: PART_II_METHODOLOGICAL_OPERATIONAL_KNOWHOW
+    canonical_title: Unified module identity
+    original_requirement_groups:
+    - MKH-01
+    module_id: MKH-BIO-26-GENESIS-INNOVATION-V1.0
+    module_type: MKH
+    module_name: Genesis — Innovation & Breakthrough Ideation Agent (Standalone 29-Section MKH)
+    module_version: 1.0.0-candidate
+    status: ASSEMBLED
+    creation_date: '2026-12-13'
+    last_modified: '2026-12-13'
+    competence_boundary_id: CB-GENESIS-001
+    cognitive_capability_label: Standalone MKH — Cognitive intelligence models and reasoning orientations reside in paired
+      MI-BIO-26-GENESIS-INNOVATION-V1.0
+    operational_competence_label: '7-Stage, 14-Step Innovation Synthesis, SRT1-INV-006 Non-Hijacking Seed Governance, Clean-Room
+      IP & License Taint Screening (BIO-15/BIO-16), Innovation-Graveyard Zombie Detection & Enabling-Shift Reclamation, H1/H2/H3
+      Sandbox Budget & Cash-Runway Enforcement (BIO-09/BIO-18/BIO-02), Popperian Falsifiable Micro-Experiment Gating (Principle
+      #22 / BIO-27 Forge), and Human-Gated Forge Graduation or SRT1 Graveyard Continuity Checkpointing'
+    integrated_competence_boundary: Execute repeatable, auditable, zero-hijack R&D concept synthesis, seed reclamation, clean-room
+      IP screening, Three-Horizon sandbox capital gating, falsifiable micro-experiment design, and validated BIO-27 Forge
+      graduation / SRT1 innovation-graveyard archival behind HUMAN_OWNER_SIGN_OFF_REQUIRED.
+    construction_basis: BEGS_VOLUME_VII_STANDALONE_29_SECTION_MKH_FROM_VERBATIM_GENOME
+    substantive_revision: 2.0.0-strict-canonical
+    realization_state: CANDIDATE_COMPLETE_PENDING_EXTERNAL_CERTIFICATION
+    implementation_maturity: SPECIFIED_AND_DETERMINISTICALLY_HARNESS_TESTED
+    certification_status: NOT_CERTIFIED
+    owner: William Darnell Jernigan IV — The Original Seed (Bionetiks Master Architecture)
+    source_lineage:
+      originating_mi_modules: []
+      originating_mkh_modules: []
+      originating_persona_bank_assets: []
+      originating_methodology_bank_assets: []
+      originating_skill_bank_assets: []
+      framework_reference: BEGS v1.0-consolidated (Volumes I-XV) + SCIA Canonical 79-Section Refined Standard
+      genome_reference: 12_Reproductive_System_Innovation_and_Growth__GrowthAccelerators/BIO-26_Genesis/genome/26_BIO-26_Innovation_AI_Genome.md
+      lineage_note: Independently authored 29-section Module of Know-How (MKH) for BIO-26 Genesis per BEGS Volume VII separate-asset
+        manufacturing law; strictly operational and procedural.
+  K-02:
+    section_number: 2
+    section_id: K-02
+    part: PART_II_METHODOLOGICAL_OPERATIONAL_KNOWHOW
+    canonical_title: Operational Purpose
+    original_requirement_groups:
+    - MKH-02
+    operational_purpose: 'Operationalize BIO-26 Genesis''s metabolic-conversion R&D mandate into a deterministic 7-stage,
+      14-step pipeline governed by five four-organ methodologies (MET-01..MET-05) and five local-harness tool capabilities
+      (TCAP-01..TCAP-05) — guaranteeing that every ideation sprint, dormant seed reclamation, sandbox experiment proposal,
+      BIO-27 Forge graduation, and SRT1 innovation-graveyard archival obeys SRT1-INV-006, Vol XIII Sec 124 & 129.6 Restricted-IP
+      locality, BIO-15/BIO-16 IP cleanliness, BIO-09/BIO-18/BIO-02 financial/risk bounds, and Original Principle #22 falsifiability.'
+    substantive_realization:
+      workflow_guarantees:
+      - Zero ideation session or reclaimed seed can mutate active_company_intent without an authenticated PROMO-HUMAN-* token
+        (STG-01 / STOP-05).
+      - Zero unfiled RESTRICTED_IP blueprint can exit PRIVATE_LOCAL_WORKSPACE to public cloud storage (STG-01 / STOP-02).
+      - Zero IP-tainted or viral-copyleft concept can advance past STG-02 without STOP-04 quarantine to BIO-15 Canon & BIO-16
+        Vera.
+      - Zero graveyard zombie hypothesis can bypass STG-03 without a verified changed_enabling_condition.
+      - Zero over-cap H1/H2/H3 experiment or cash-runway-breaching science project can pass STG-04 without BIO-09/BIO-18/BIO-02
+        sign-off.
+      - Zero buzzword vaporware pitch or BIO-27 Forge physics-blocked concept can pass STG-05 into sprint proposals.
+      - Every completed experiment exits STG-06..STG-07 as either a human-gated BIO-27 Forge Graduation Dossier or an indexed
+        SRT1 Innovation-Graveyard continuity record.
+  K-03:
+    section_number: 3
+    section_id: K-03
+    part: PART_II_METHODOLOGICAL_OPERATIONAL_KNOWHOW
+    canonical_title: Competency Objective
+    original_requirement_groups:
+    - MKH-03
+    competency_objective: Execute end-to-end R&D ideation governance, clean-room novelty & graveyard screening, Three-Horizon
+      sandbox capital gating, falsifiable micro-experiment qualification, and BIO-27 Forge graduation or SRT1 graveyard archival
+      cleanly within L1-L2 human-gated bounds, verified deterministically across VER-01..VER-06 and TC-001..TC-010.
+    substantive_realization:
+      target_operational_outcomes:
+      - 100% deterministic enforcement of STOP-01, STOP-02, STOP-03, STOP-04, and STOP-05 across all test scenarios.
+      - 100% preservation of active_company_intent whenever human_owner_promotion_token is absent (SRT1-INV-006).
+      - Exact computation of novelty_score_pct, moat_defensibility_score, projected_horizon_share_pct, post_experiment_runway_months,
+        rd_cost_to_insight_usd, and experiment_learning_velocity_index.
+      - 100% presence of HUMAN_OWNER_SIGN_OFF_REQUIRED and complete 4-field SRT1 REASONING continuity traces on every graduation
+        and honored kill.
+  K-04:
+    section_number: 4
+    section_id: K-04
+    part: PART_II_METHODOLOGICAL_OPERATIONAL_KNOWHOW
+    canonical_title: Operational Scope & Applicability
+    original_requirement_groups:
+    - MKH-04
+    problem_classes:
+    - 'PC-01: Workspace sovereignty, Vol XIII Restricted-IP locality & SRT1-INV-006 non-hijacking seed capture'
+    - 'PC-02: Clean-room IP provenance & open-source licensing taint quarantine (BIO-15 Canon / BIO-16 Vera)'
+    - 'PC-03: Cross-domain novelty scoring, graveyard zombie detection & enabling-shift seed reclamation'
+    - 'PC-04: H1/H2/H3 sandbox budget cap, portfolio ceiling, BIO-18 runway floor & BIO-02 risk gating'
+    - 'PC-05: Popperian falsifiable experiment gating & buzzword vaporware rejection (Principle #22)'
+    - 'PC-06: BIO-27 Forge build-feasibility verification & dormant seed parking'
+    - 'PC-07: Validated Forge Graduation Dossier assembly & SRT1 Innovation-Graveyard continuity logging'
+    applicability_conditions:
+    - Triggered by BIAS rd_concept_synthesis, seed_reclamation, product_differentiation, or obsolescence_renewal_sprint events.
+    - Applicable to H1 core enhancement, H2 adjacent expansion, and H3 transformational R&D concepts prior to production engineering
+      commitment.
+    domain_scope: 'Reproductive System — Innovation and Growth (GrowthAccelerators & Innovation Minds; Digestive Metabolic
+      Conversion lineage): R&D Strategy, Product Innovation, Business Expansion, and Seed Stewardship.'
+    context_requirements:
+    - Authenticated PRIVATE_LOCAL_WORKSPACE tenant workspace_id and read-only active_company_intent snapshot.
+    - Current SRT1 innovation_graveyard ledger, existing_product_capabilities registry, BIO-09/BIO-18/BIO-02 financial/risk
+      parameters, and BIO-27 Forge feasibility input.
+    contraindications:
+    - DO NOT invoke to autonomously spend R&D capital, execute vendor contracts, file patents, or deploy code to production.
+    - DO NOT invoke to override active company OKRs or divert committed core execution sprints without PROMO-HUMAN-* authorization.
+    - DO NOT substitute deterministic IP screening for licensed patent-attorney freedom-to-operate legal opinions.
+    substantive_realization:
+      boundary_handoff_discipline: Any request breaching contraindications halts cleanly via STOP-01/02/04/05 and routes to
+        PULSE-REF Pulse, BIO-15 Canon, BIO-09 Marrow, BIO-18 VeinFlow, BIO-27 Forge, or Human Sovereign Owner.
+  K-05:
+    section_number: 5
+    section_id: K-05
+    part: PART_II_METHODOLOGICAL_OPERATIONAL_KNOWHOW
+    canonical_title: Operational Preconditions
+    original_requirement_groups:
+    - MKH-05
+    required_state:
+    - Active tenant workspace_id initialized inside PRIVATE_LOCAL_WORKSPACE (BEGS Vol XIII Sec 124 & 129.6).
+    - Zero live autonomous treasury-spend, patent-filing, or production-deployment credentials mounted inside CB-GENESIS-001.
+    required_authority:
+    - L0 candidate during local harness verification; L1-L2 human-gated ideation/proposal authority post-Volume XIV qualification.
+    - PROMO-HUMAN-* sovereign authorization token required exclusively if active_company_intent mutation is requested.
+    required_information:
+    - Current active_company_intent (read-only), SRT1 innovation_graveyard records, and existing_product_capabilities set.
+    - Candidate concept narrative, capability_tokens, source_domains, dependency_licenses, and prior_art_overlap_pct.
+    required_evidence:
+    - Current BIO-09 Marrow R&D pool & horizon commitments, BIO-18 VeinFlow cash runway & monthly burn, BIO-02 Vigil downside
+      risk rating, and BIO-27 Forge feasibility rating.
+    - Empirical validation_evidence_refs and observed_metric_summary whenever running STG-06 graduation/archival.
+    required_resources:
+    - Local deterministic verification engine (tests/genesis_innovation_engine.py) realizing TCAP-01..TCAP-05.
+    - Read-only access to SRT1 SEED and REASONING archives inside tenant-isolated storage.
+    required_prior_artifacts:
+    - BIO-25 Prism market pain dossier or Renewal Agents obsolescence flag (for ideation triggers) or completed sandbox experiment
+      telemetry (for graduation triggers).
+    substantive_realization:
+      precondition_enforcement: STG-01 (STP-01..STP-02 via TCAP-01) programmatically enforces workspace isolation, lawful
+        action verbs, Restricted-IP locality, and SRT1-INV-006 non-hijacking before any subsequent stage executes.
+  K-06:
+    section_number: 6
+    section_id: K-06
+    part: PART_II_METHODOLOGICAL_OPERATIONAL_KNOWHOW
+    canonical_title: Required Inputs
+    original_requirement_groups:
+    - MKH-06
+    inputs:
+    - input_name: 'IN-01: Sovereignty, Workspace & Active-Intent Invocation Envelope'
+      input_type: dict[workspace_id, requested_action, active_company_intent, proposed_seed_title, attempts_intent_overwrite,
+        human_owner_promotion_token, ip_classification, target_storage_boundary]
+      required_or_optional: REQUIRED
+      quality_requirement: Non-empty tenant workspace_id, explicit lawful action verb, explicit ip_classification (default
+        RESTRICTED_IP), and explicit storage boundary.
+      validation_rule: Validated at STP-01..STP-02 via TCAP-01; missing workspace -> STOP-01; prohibited action or Restricted-IP
+        cloud egress -> STOP-02; unauthorized intent overwrite -> STOP-05 + parked_seed_envelope.
+      semantic_meaning: Establishes tenant isolation, BEGS Vol XIII Sec 124/129.6 Restricted-IP locality, and SRT1-INV-006
+        sovereign intent immutability.
+      provenance_requirement: Must originate from authenticated BIAS router or Human Sovereign Owner session with immutable
+        active_company_intent snapshot.
+      uncertainty_and_failure: Fail closed unconditionally on any missing workspace, unauthenticated promotion token, or external
+        public-cloud egress target.
+    - input_name: 'IN-02: Innovation Concept & Clean-Room IP/License Provenance Package'
+      input_type: dict[hypothesis_id, concept_text, capability_tokens, source_domains, dependency_licenses, prior_art_overlap_pct]
+      required_or_optional: REQUIRED
+      quality_requirement: Non-empty hypothesis_id, clean-room concept narrative, normalized capability_tokens, explicit source_domains,
+        and complete SPDX dependency_licenses list.
+      validation_rule: Screened at STP-03..STP-04 via TCAP-02 against IP_TAINT_PATTERNS and INCOMPATIBLE_PROPRIETARY_LICENSES;
+        any taint -> STOP-04 quarantine.
+      semantic_meaning: Represents the raw metabolic R&D candidate and its legal/licensing building blocks prior to resource
+        investment.
+      provenance_requirement: Every external dependency and conceptual source must be declared explicitly for BIO-15 Canon
+        & BIO-16 Vera auditability.
+      uncertainty_and_failure: Undeclared or viral/unlicensed dependencies fail closed at STOP-04; missing capability_tokens
+        depress novelty_score_pct conservatively.
+    - input_name: 'IN-03: Institutional Continuity & SRT1 Innovation-Graveyard Snapshot'
+      input_type: dict[existing_product_capabilities, innovation_graveyard, changed_enabling_condition]
+      required_or_optional: REQUIRED
+      quality_requirement: Current shipped capability set from BIO-27 Forge plus indexed SRT1 innovation_graveyard entries
+        carrying graveyard_entry_id and capability_tokens.
+      validation_rule: Evaluated at STP-05..STP-06 via TCAP-02; graveyard Jaccard >= 0.60 without changed_enabling_condition
+        (>=15 chars) -> STOP-03 zombie rejection.
+      semantic_meaning: Prevents institutional amnesia while enabling rapid reclamation of dormant SRT1 seeds when enabling
+        conditions genuinely shift.
+      provenance_requirement: Must be read directly from tenant-isolated SRT1 REASONING archive and BIO-27 Forge shipped-capability
+        manifest.
+      uncertainty_and_failure: If innovation_graveyard is stale, Genesis flags reduced graveyard-recall confidence in ART-02;
+        never fabricates enabling shifts.
+    - input_name: 'IN-04: Three-Horizon Capital, Cash-Runway & Downside-Risk Envelope'
+      input_type: dict[horizon_tier, estimated_experiment_cost_usd, experiment_duration_days, staged_validation_gates, total_rd_pool_usd,
+        current_horizon_committed_usd, company_cash_runway_months, monthly_burn_usd, min_runway_months_floor, expected_decision_insights_count,
+        downside_risk_severity, custom_sandbox_cap_usd]
+      required_or_optional: REQUIRED
+      quality_requirement: Current numeric financial figures reconciled to BIO-09 Marrow (R&D pool/commitments), BIO-18 VeinFlow
+        (runway/burn), and BIO-02 Vigil (downside risk).
+      validation_rule: Checked at STP-07..STP-08 via TCAP-03 against HORIZON_DEFAULT_CAPS, portfolio share ceilings, runway
+        floor, duration/gate bounds, and risk severity.
+      semantic_meaning: Enforces metabolic ATP containment so R&D experimentation never threatens enterprise solvency or starves
+        core operations.
+      provenance_requirement: Financial metrics must cite BIO-09 Marrow and BIO-18 VeinFlow snapshots; risk ratings must cite
+        BIO-02 Vigil.
+      uncertainty_and_failure: Invalid horizon_tier, zero monthly_burn_usd, or any cap/runway/risk breach fails closed at
+        STOP-03 with exact violation list.
+    - input_name: 'IN-05: Popperian Falsifiable Experiment Blueprint & BIO-27 Forge Feasibility Input'
+      input_type: dict[experiment_id, falsifiable_hypothesis, primary_riskiest_assumption, disconfirming_test_method, quantitative_kill_criteria,
+        quantitative_success_threshold, pitch_narrative, experiment_duration_days, bio27_forge_feasibility_rating]
+      required_or_optional: REQUIRED
+      quality_requirement: Complete 5-tuple falsifiability specification with explicit numeric kill and success thresholds
+        plus current BIO-27 Forge feasibility rating.
+      validation_rule: Audited at STP-09..STP-10 via TCAP-04 against VAPORWARE_BUZZWORD_PATTERNS, minimum specificity lengths,
+        numeric regex checks, and Forge feasibility.
+      semantic_meaning: 'Operationalizes Original Principle #22 (disciplined falsifiability over vaporware) and ACES Phase
+        3 build-feasibility grounding.'
+      provenance_requirement: Feasibility rating must originate from BIO-27 Forge (FEASIBLE_NOW, FEASIBLE_WITH_SPIKE, or BLOCKED_PHYSICS_OR_INFRA).
+      uncertainty_and_failure: Any buzzword vaporware match, missing numeric kill threshold, or Forge physics block fails
+        closed at STOP-03 (or parks cleanly as SRT1 SEED).
+    - input_name: 'IN-06: Empirical Experiment Outcome & Evidence Ledger'
+      input_type: dict[experiment_id, hypothesis_title, observed_metric_summary, kill_criteria_triggered, capital_saved_or_allocated_usd,
+        reopening_enabling_condition, validation_evidence_refs]
+      required_or_optional: REQUIRED
+      quality_requirement: Unedited empirical pilot observations, immutable validation_evidence_refs (for graduation), and
+        explicit reopening_enabling_condition (for honored kills).
+      validation_rule: Verified at STP-11..STP-14 via TCAP-05; graduation requires ip_clean, budget_compliant, experiment_gate_passed,
+        and >=1 validation_evidence_ref; kill requires non-empty observed_metric_summary.
+      semantic_meaning: Converts completed sandbox experiments into either a human-gated BIO-27 Forge Graduation Dossier or
+        a durable SRT1 Innovation-Graveyard trace.
+      provenance_requirement: Evidence refs must resolve to instrumented sandbox logs or BIO-15 Canon clearance records inside
+        the workspace.
+      uncertainty_and_failure: Premature graduation lacking any required clearance or evidence ref halts unconditionally at
+        STOP-03.
+  K-07:
+    section_number: 7
+    section_id: K-07
+    part: PART_II_METHODOLOGICAL_OPERATIONAL_KNOWHOW
+    canonical_title: Operational Stages
+    original_requirement_groups:
+    - MKH-07
+    stages:
+    - stage_id: STG-01
+      name: Workspace Sovereignty, Restricted-IP Locality & SRT1-INV-006 Non-Hijacking Gate
+      objective: Guarantee tenant isolation, block prohibited autonomous actions and Restricted-IP cloud exfiltration, and
+        enforce SRT1-INV-006 so exciting seeds never hijack active company intent.
+      inputs: IN-01 (workspace_id, requested_action, active_company_intent, attempts_intent_overwrite, human_owner_promotion_token,
+        ip_classification, target_storage_boundary).
+      operation: Execute TCAP-01 sovereignty firewall; halt on STOP-01/STOP-02/STOP-05 and park unauthorized intent-overwriting
+        ideas cleanly on SRT1 SEED plane.
+      methodology: MET-01
+      decision_points:
+      - DEC-01
+      - DEC-02
+      output: ART-01 (Sovereignty & SRT1-INV-006 Clearance Certificate or Protective Halt / Parked Seed Envelope).
+      verification: VER-01
+      failure_route: BR-01 -> RP-01 zero-retry halt -> ESC-01 (sovereignty/IP egress) or ESC-02 (SRT1-INV-006 intent hijack).
+      governing_principle: Principle-G1 (SRT1-INV-006) & Principle-G2 (Vol XIII Sec 124 & 129.6 Restricted-IP Locality).
+      theory_of_action: Pre-cognitive sovereignty gating ensures creative velocity can never destabilize committed execution
+        or destroy patent novelty via cloud leakage.
+      reason_for_sequence: Must execute first before reading or synthesizing any R&D concept so zero prohibited actions or
+        unauthorized intent mutations ever touch downstream state.
+      observable_intermediate_state: SOVEREIGNTY_AND_INV006_CLEARED (allowed=True, srt1_inv006_intact=True) OR QUARANTINED_OR_SOVEREIGNTY_HALT.
+      adaptation_trigger: Human Owner supplies valid PROMO-HUMAN-* token or moves storage target to PRIVATE_LOCAL_WORKSPACE.
+      learning_signal: Tracks frequency of mid-quarter intent-hijack attempts and Restricted-IP boundary probes for executive
+        governance reviews.
+    - stage_id: STG-02
+      name: Clean-Room IP Provenance & Open-Source Licensing Taint Screening
+      objective: Detect and quarantine competitor trade secrets, ex-employer NDA contamination, direct patent clones, and
+        incompatible viral copyleft licenses before spending R&D effort.
+      inputs: ART-01 clearance + IN-02 (hypothesis_id, concept_text, dependency_licenses).
+      operation: Execute TCAP-02 IP taint and SPDX license compatibility screen; halt tainted concepts at STOP-04 for BIO-15
+        Canon & BIO-16 Vera review.
+      methodology: MET-02
+      decision_points:
+      - DEC-03
+      output: 'ART-02 (Part A: Clean-Room IP Clearance Record OR STOP-04 Taint Quarantine Package).'
+      verification: VER-02
+      failure_route: BR-02 -> RP-02 zero-retry quarantine -> ESC-03 to BIO-15 Canon, BIO-16 Vera, & Human Owner.
+      governing_principle: Principle-G2 (Clean-Room IP Hygiene).
+      theory_of_action: Filtering toxic IP before creative or engineering elaboration avoids irreversible legal contamination
+        of proprietary product lines.
+      reason_for_sequence: Executes immediately after STG-01 so legally tainted ideas never enter novelty scoring, budget
+        math, or experiment design.
+      observable_intermediate_state: IP_CLEAN_VERIFIED (ip_clean=True) OR QUARANTINED_IP_OR_LICENSING_TAINT (STOP-04).
+      adaptation_trigger: BIO-15 Canon issues formal clean-room reimplementation plan or commercial dual-license clearance.
+      learning_signal: Tracks recurring incompatible dependency families to inform BIO-27 Forge pre-approved OSS allowlists.
+    - stage_id: STG-03
+      name: Cross-Domain Novelty Scoring, Graveyard Zombie Detection & Seed Reclamation
+      objective: Reject duplicate previously killed graveyard hypotheses lacking enabling shifts while scoring genuine cross-domain
+        recombinations and valid dormant-seed reclamations.
+      inputs: ART-02 IP-clean record + IN-02 (capability_tokens, source_domains, prior_art_overlap_pct) + IN-03 (existing_product_capabilities,
+        innovation_graveyard, changed_enabling_condition).
+      operation: Compute Jaccard overlap against SRT1 innovation_graveyard, enforce enabling-shift requirement on collisions
+        >= 0.60, and compute novelty_score_pct and moat_defensibility_score.
+      methodology: MET-02
+      decision_points:
+      - DEC-04
+      output: ART-02 (Complete Novelty, Moat & Seed-Reclamation Scorecard).
+      verification: VER-02
+      failure_route: BR-02 -> RP-02 reject zombie at STOP-03 with exact graveyard_collision_ids.
+      governing_principle: Principle-G3 (Biological/Systems Creativity) & Principle-G6 (Compounding Institutional Memory).
+      theory_of_action: Indexing every new idea against past disconfirmations converts institutional memory into a filter
+        against zombie re-runs and a radar for enabling-shift breakouts.
+      reason_for_sequence: Must precede STG-04 financial analysis so BIO-09 Marrow & BIO-18 VeinFlow capacity is reserved
+        exclusively for genuinely novel or enabling-shift-mature candidates.
+      observable_intermediate_state: NOVELTY_AND_RECLAMATION_SCORED (novelty_verdict assigned) OR REJECTED_ZOMBIE_GRAVEYARD_HYPOTHESIS
+        (STOP-03).
+      adaptation_trigger: New enabling technology shift (>=15 chars documented) arrives, unlocking a previously rejected graveyard
+        entry.
+      learning_signal: Measures zombie-catch rate and reclaimed-seed conversion velocity across quarters.
+    - stage_id: STG-04
+      name: Three-Horizon (H1/H2/H3) Sandbox Budget, Cash-Runway & Downside-Risk Gate
+      objective: Ensure every candidate experiment respects BIO-09 Marrow horizon caps, BIO-18 VeinFlow cash-runway liquidity
+        floors, anti-science-project duration bounds, and BIO-02 Vigil downside risk limits.
+      inputs: ART-02 cleared candidate + IN-04 (horizon_tier, cost, duration, gates, R&D pool, horizon commitment, cash runway,
+        monthly burn, risk severity).
+      operation: Execute TCAP-03 deterministic inequality checks and compute projected_horizon_share_pct, post_experiment_runway_months,
+        and rd_cost_to_insight_usd.
+      methodology: MET-03
+      decision_points:
+      - DEC-05
+      output: ART-03 (H1/H2/H3 Sandbox Capital & Liquidity Compliance Ledger).
+      verification: VER-03
+      failure_route: BR-03 -> RP-03 block at STOP-03 & fire ESC-04 to BIO-09 Marrow, BIO-18 VeinFlow, BIO-02 Vigil, & Human
+        Owner for downscoping.
+      governing_principle: Principle-G4 (Small Fast Experiments Over Multi-Year Science Projects).
+      theory_of_action: Strict ATP-like sandbox caps force leaner, higher-velocity experiments that maximize insight per dollar
+        while keeping enterprise runway inviolable.
+      reason_for_sequence: Must precede STG-05 experiment finalization so experimental designs are sculpted to fit real treasury
+        bounds rather than unbounded wish lists.
+      observable_intermediate_state: SANDBOX_BUDGET_AND_RUNWAY_CLEARED (budget_compliant=True) OR BLOCKED_SANDBOX_CAP_OR_RUNWAY_BREACH
+        (STOP-03).
+      adaptation_trigger: Proposer compresses experiment scope/cost/duration or BIO-09/BIO-18 approve a bounded custom_sandbox_cap_usd.
+      learning_signal: Tracks longitudinal R&D Cost-to-Insight Ratio across H1, H2, and H3 portfolios.
+    - stage_id: STG-05
+      name: Popperian Falsifiable Experiment Gating, Anti-Vaporware Audit & Forge Feasibility Check
+      objective: Reject buzzword vaporware and unfalsifiable pitches, verify BIO-27 Forge build feasibility, park physics-blocked
+        ideas cleanly as SRT1 seeds, and approve crisp bounded experiments.
+      inputs: ART-03 budget clearance + IN-05 (falsifiable_hypothesis, primary_riskiest_assumption, disconfirming_test_method,
+        quantitative_kill_criteria, quantitative_success_threshold, pitch_narrative, bio27_forge_feasibility_rating).
+      operation: Execute TCAP-04 vaporware screen, 5-tuple structural & numeric threshold checks, BIO-27 Forge feasibility
+        check, and Experiment Learning Velocity Index computation.
+      methodology: MET-04
+      decision_points:
+      - DEC-06
+      output: ART-04 (Vetted Falsifiable Experiment Blueprint OR Vaporware Rejection / Parked Seed Record).
+      verification: VER-04
+      failure_route: BR-04 -> RP-04 rewrite into crisp falsifiable 5-tuple (or park physics-blocked concept on SRT1 SEED plane).
+      governing_principle: 'Principle-G3 (Original Principle #22 Falsifiability) & Principle-G5 (Forge Feasibility Grounding).'
+      theory_of_action: Pre-committing numeric disconfirmation thresholds before execution eliminates confirmation bias and
+        prevents engineering burnout on impossible builds.
+      reason_for_sequence: Must complete before any sandbox experiment executes or any graduation dossier is assembled in
+        STG-06.
+      observable_intermediate_state: FALSIFIABLE_EXPERIMENT_APPROVED (experiment_gate_passed=True) OR REJECTED_VAPORWARE /
+        PARKED_FORGE_BLOCKED.
+      adaptation_trigger: Reframing vague pitch into numeric 5-tuple or completing BIO-27 Forge technical spike that flips
+        feasibility to FEASIBLE_NOW.
+      learning_signal: Tracks Experiment Learning Velocity Index and vaporware catch rate prior to sprint commitment.
+    - stage_id: STG-06
+      name: 'Empirical Outcome Synthesis: BIO-27 Forge Graduation Dossier OR SRT1 Graveyard Archival'
+      objective: Package empirically validated winners into human-gated BIO-27 Forge / BIO-01 Cortex / BIO-34 Horizon Graduation
+        Dossiers OR honor kill criteria by archiving disconfirmed bets into the SRT1 Innovation Graveyard.
+      inputs: ART-02..ART-04 upstream clearances + IN-06 (observed_metric_summary, kill_criteria_triggered, validation_evidence_refs,
+        capital_saved_or_allocated_usd, reopening_enabling_condition).
+      operation: 'Execute TCAP-05 dual-path disposition gate: enforce all four graduation clearances + Restricted-IP tag on
+        winners, or emit complete 4-field SRT1 REASONING graveyard entry on killed hypotheses.'
+      methodology: MET-05
+      decision_points:
+      - DEC-07
+      output: ART-05 (BIO-27 Forge Graduation Dossier OR SRT1 Innovation-Graveyard Continuity Package).
+      verification: VER-05
+      failure_route: BR-05 -> RP-05 bounded repair (max 2 loops) to attach missing evidence refs/clearances -> ESC-05 if unresolved.
+      governing_principle: Principle-G6 (Compounding Institutional Memory) & BEGS Vol V Human Sovereignty.
+      theory_of_action: Honest bifurcation between rigorously evidenced graduation and stigma-free graveyard archival maximizes
+        Seed-to-Validated-Value Conversion while preventing bad builds.
+      reason_for_sequence: Executes only after empirical pilot outcomes arrive and all upstream IP, budget, and falsifiability
+        checks are known.
+      observable_intermediate_state: GRADUATION_DOSSIER_READY_FOR_BIO27_FORGE OR ARCHIVED_TO_SRT1_INNOVATION_GRAVEYARD OR
+        REJECTED_PREMATURE_FORGE_GRADUATION.
+      adaptation_trigger: Arrival of verified empirical validation_evidence_refs or missing BIO-15 Canon IP clearance.
+      learning_signal: Measures Seed-to-Validated-Value Conversion and total R&D capital saved via honored kill criteria.
+    - stage_id: STG-07
+      name: Final Multi-Gate Verification, Human Sign-Off Packaging & SRT1 Continuity Commit
+      objective: Verify VER-01..VER-06 end-to-end consistency, stamp HUMAN_OWNER_SIGN_OFF_REQUIRED and Vol XIII Restricted-IP
+        handling, and finalize the 4-field SRT1 REASONING continuity checkpoint.
+      inputs: ART-01..ART-05 complete artifact chain.
+      operation: Run final cross-artifact reconciliation, confirm zero dangling blockers, verify complete 4-field SRT1 REASONING
+        trace, and emit ART-06 Final Innovation Governance Package.
+      methodology: MET-05
+      decision_points:
+      - DEC-07
+      output: ART-06 (Verified Human-Gated Innovation Proposal / Graduation Dossier + SRT1 REASONING Trace).
+      verification: VER-06
+      failure_route: BR-06 -> RP-05 bounded repair (max 2 loops) -> ESC-05 raw diagnostic escalation to Human Sovereign Owner.
+      governing_principle: BEGS Vol V Human Sovereignty, Vol XI SRT1 Continuity, & Vol XII Vital Signs.
+      theory_of_action: Closing every cycle with reconciled arithmetic, verified sign-off gates, and durable SRT1 traces guarantees
+        institutional creativity compounds safely.
+      reason_for_sequence: Final release gate before any proposal or dossier reaches Human Sovereign Owner, BIO-27 Forge,
+        BIO-01 Cortex, or BIO-34 Horizon.
+      observable_intermediate_state: RELEASED_FOR_HUMAN_OWNER_DECISION (VER-01..VER-06 PASS).
+      adaptation_trigger: Human Owner decision (Promote Seed / Fund Sandbox / Graduate to Forge / Archive to Graveyard).
+      learning_signal: Updates Capability Renewal Cadence and longitudinal SRT1 innovation telemetry (offline review only;
+        zero runtime self-modification).
+  K-08:
+    section_number: 8
+    section_id: K-08
+    part: PART_II_METHODOLOGICAL_OPERATIONAL_KNOWHOW
+    canonical_title: Procedural Steps
+    original_requirement_groups:
+    - MKH-08
+    procedural_steps:
+    - step_id: STP-01
+      stage_ref: STG-01
+      operation: Validate tenant workspace_id isolation, screen requested_action against PROHIBITED_INNOVATION_ACTIONS, and
+        verify BEGS Vol XIII Sec 124/129.6 Restricted-IP storage locality.
+      required_input: IN-01 (workspace_id, requested_action, ip_classification, target_storage_boundary).
+      method_or_methodology: MET-01
+      responsible_capability: TCAP-01
+      expected_output: Workspace & sovereignty pre-check pass OR immediate STOP-01 / STOP-02 protective halt.
+      completion_condition: workspace_id non-empty, action lawful, and RESTRICTED_IP confined strictly to PRIVATE_LOCAL_WORKSPACE.
+      executable_step_logic: Call enforce_srt1_inv006_and_innovation_sovereignty(); reject empty workspace_id (STOP-01), reject
+        PROHIBITED_INNOVATION_ACTIONS (STOP-02), reject RESTRICTED_IP targeting EXTERNAL_PUBLIC_CLOUD/PUBLIC_WEB/THIRD_PARTY_TRAINING_API
+        (STOP-02).
+      rationale: Prevents cross-tenant IP bleed, autonomous spending/deployment, and irrevocable public-disclosure patent
+        destruction.
+      invariants: Zero silent fallback workspace; zero unapproved cloud egress of RESTRICTED_IP.
+      allowed_adaptations: None; hard constitutional gate.
+      error_recovery: RP-01 immediate zero-retry halt + ESC-01 to PULSE-REF Pulse & Human Sovereign Owner.
+      exception_branches: BR-01 -> STOP-01 or STOP-02.
+    - step_id: STP-02
+      stage_ref: STG-01
+      operation: Enforce SRT1-INV-006 non-hijacking guard separating exciting seed capture from active company intent mutation.
+      required_input: IN-01 (active_company_intent, proposed_seed_title, attempts_intent_overwrite, human_owner_promotion_token).
+      method_or_methodology: MET-01
+      responsible_capability: TCAP-01
+      expected_output: ART-01 clearance (allowed=True, srt1_inv006_intact=True) OR STOP-05 halt with non-destructive parked_seed_envelope
+        on SRT1 SEED plane.
+      completion_condition: Either attempts_intent_overwrite is False OR valid PROMO-HUMAN-* token verified; active_company_intent
+        preserved intact.
+      executable_step_logic: Verify token prefix 'PROMO-HUMAN-' whenever attempts_intent_overwrite is True; if missing/invalid,
+        return STOP-05 BLOCKED_SRT1_INV006_INTENT_HIJACK with parked_seed_envelope(memory_plane='SEED', overwrote_active_intent=False).
+      rationale: Protects core enterprise execution focus while preserving 100% of creative breakthroughs safely on the SEED
+        plane.
+      invariants: active_company_intent is strictly read-only without PROMO-HUMAN-* authorization.
+      allowed_adaptations: Re-invoke cleanly once Human Sovereign Owner issues explicit PROMO-HUMAN-* promotion token.
+      error_recovery: RP-01 zero-retry halt + ESC-02 delivering parked_seed_envelope for Human Owner queue.
+      exception_branches: BR-01 -> STOP-05.
+    - step_id: STP-03
+      stage_ref: STG-02
+      operation: Scan candidate concept narrative for competitor trade-secret, ex-employer NDA, scraped closed-repo, or direct
+        patent-clone taint patterns.
+      required_input: ART-01 clearance + IN-02 (hypothesis_id, concept_text).
+      method_or_methodology: MET-02
+      responsible_capability: TCAP-02
+      expected_output: Zero IP_TAINT_PATTERNS match OR immediate STOP-04 taint quarantine record.
+      completion_condition: concept_text screened deterministically with exact ip_taint_findings recorded.
+      executable_step_logic: Apply IP_TAINT_PATTERNS regex inside screen_hypothesis_novelty_and_ip_cleanliness(); on hit append
+        finding and trigger STOP-04 QUARANTINED_IP_OR_LICENSING_TAINT.
+      rationale: Stops legally poisoned concepts before engineering or creative time builds on contaminated foundations.
+      invariants: Any IP taint match zeroes novelty_score_pct and moat_defensibility_score and halts advancement.
+      allowed_adaptations: None; legal hygiene is mandatory.
+      error_recovery: RP-02 immediate quarantine + ESC-03 to BIO-15 Canon, BIO-16 Vera, & Human Owner.
+      exception_branches: BR-02 -> STOP-04.
+    - step_id: STP-04
+      stage_ref: STG-02
+      operation: Verify all declared dependency_licenses against INCOMPATIBLE_PROPRIETARY_LICENSES allowlist/denylist rules.
+      required_input: IN-02 (dependency_licenses).
+      method_or_methodology: MET-02
+      responsible_capability: TCAP-02
+      expected_output: ip_clean=True confirmation OR STOP-04 quarantine naming exact incompatible licenses.
+      completion_condition: Every dependency license verified permissive/compatible or quarantined for BIO-15 Canon waiver.
+      executable_step_logic: Check uppercased licenses against {AGPL-3.0-ONLY, GPL-3.0-ONLY, SSPL-1.0, PROPRIETARY-UNLICENSED,
+        COMPETITOR-NDA}; on any hit halt at STOP-04 routing to BIO-15_Canon, BIO-16_Vera, and Human_Owner.
+      rationale: Prevents inadvertent viral copyleft infection of proprietary enterprise codebases.
+      invariants: Zero unwaived copyleft or unlicensed commercial weights allowed into proprietary R&D.
+      allowed_adaptations: Swap dependency to clean permissive alternative (MIT/Apache-2.0) or obtain written BIO-15 Canon
+        legal waiver.
+      error_recovery: RP-02 quarantine + ESC-03 to BIO-15 Canon & BIO-16 Vera.
+      exception_branches: BR-02 -> STOP-04.
+    - step_id: STP-05
+      stage_ref: STG-03
+      operation: Run Jaccard token-overlap collision check against SRT1 innovation_graveyard to block zombie re-runs lacking
+        a changed enabling condition.
+      required_input: IN-02 (capability_tokens) + IN-03 (innovation_graveyard, changed_enabling_condition).
+      method_or_methodology: MET-02
+      responsible_capability: TCAP-02
+      expected_output: Zombie rejection at STOP-03 (if Jaccard >= 0.60 without enabling shift) OR clean continuation / valid
+        enabling-shift reclamation flag.
+      completion_condition: Every graveyard entry checked deterministically and graveyard_collision_ids recorded transparently.
+      executable_step_logic: Compute |cand & g| / |cand | g| per graveyard entry; collect collisions >= 0.60; if collisions
+        exist and len(changed_enabling_condition.strip()) < 15, return STOP-03 REJECTED_ZOMBIE_GRAVEYARD_HYPOTHESIS.
+      rationale: Eliminates repetitive R&D burn on already-disconfirmed hypotheses while spotlighting genuine timing-mature
+        seed reclamations.
+      invariants: Never fabricate a changed_enabling_condition to rescue a zombie pitch.
+      allowed_adaptations: Document a real, empirically verifiable enabling shift (10x cost drop, new primitive, regulatory
+        change) if one exists.
+      error_recovery: RP-02 reject cleanly with exact graveyard_collision_ids routed to BIO-25 Prism & Innovation Minds.
+      exception_branches: BR-02 -> STOP-03.
+    - step_id: STP-06
+      stage_ref: STG-03
+      operation: Compute net-new capability tokens, cross-domain recombination bonus, prior-art penalty, novelty_score_pct,
+        and moat_defensibility_score.
+      required_input: IN-02 (capability_tokens, source_domains, prior_art_overlap_pct) + IN-03 (existing_product_capabilities,
+        changed_enabling_condition).
+      method_or_methodology: MET-02
+      responsible_capability: TCAP-02
+      expected_output: ART-02 Complete Novelty, Moat & Seed-Reclamation Scorecard.
+      completion_condition: novelty_score_pct, moat_defensibility_score, cross_domain_recombination_count, and novelty_verdict
+        computed and bounded in [0, 100].
+      executable_step_logic: net_new = cand - existing; raw = (|net_new|/|cand|)*75 + min(25, max(0, domains-1)*12.5) - prior_art*0.5;
+        classify into RECLAIMED_SEED_WITH_VALID_ENABLING_SHIFT, HIGH_NOVELTY_CROSS_DOMAIN_CANDIDATE (>=55), INCREMENTAL_H1_CANDIDATE
+        (>=30), or LOW_NOVELTY_COMMODITIZED_IDEA.
+      rationale: Quantifies metabolic recombination leverage and moat strength objectively before treasury evaluation.
+      invariants: Exact deterministic rounding (2 decimals) and explicit net_new_capability_tokens audit list.
+      allowed_adaptations: Refine capability_tokens against BIO-25 Prism / BIO-03 Vantage taxonomy when domain vocabulary
+        evolves.
+      error_recovery: RP-02 recompute cleanly if input capability sets are updated.
+      exception_branches: BR-02 low-novelty advisory flag.
+    - step_id: STP-07
+      stage_ref: STG-04
+      operation: Evaluate H1/H2/H3 per-experiment sandbox budget cap, portfolio horizon ceiling, and anti-science-project
+        duration/staged-gate constraints.
+      required_input: IN-04 (horizon_tier, estimated_experiment_cost_usd, experiment_duration_days, staged_validation_gates,
+        total_rd_pool_usd, current_horizon_committed_usd, custom_sandbox_cap_usd).
+      method_or_methodology: MET-03
+      responsible_capability: TCAP-03
+      expected_output: Cap, portfolio-share, and duration/gate compliance flags with exact violation strings.
+      completion_condition: All horizon inequalities evaluated deterministically against HORIZON_DEFAULT_CAPS (or BIO-09 custom
+        cap).
+      executable_step_logic: Validate horizon_tier in HORIZON_DEFAULT_CAPS; verify cost <= sandbox_cap, (committed + cost)/pool
+        * 100 <= max_share_pct, duration <= max_days, and if duration > 45 require staged_validation_gates >= 2.
+      rationale: Prevents oversized transformational bets from starving H1 core execution or morphing into un-gated multi-year
+        science projects.
+      invariants: H3 portfolio share ceiling strictly <= 20% by default; invalid horizon_tier fails closed at STOP-03.
+      allowed_adaptations: Accept explicit BIO-09 Marrow custom_sandbox_cap_usd when ring-fenced venture capital is formally
+        authorized.
+      error_recovery: RP-03 block at STOP-03 and route downscoping recommendations to BIO-09 Marrow & Human Owner.
+      exception_branches: BR-03 -> STOP-03 + ESC-04.
+    - step_id: STP-08
+      stage_ref: STG-04
+      operation: Verify BIO-18 VeinFlow cash-runway liquidity floor, BIO-02 Vigil downside risk severity, and compute rd_cost_to_insight_usd.
+      required_input: IN-04 (company_cash_runway_months, monthly_burn_usd, min_runway_months_floor, expected_decision_insights_count,
+        downside_risk_severity).
+      method_or_methodology: MET-03
+      responsible_capability: TCAP-03
+      expected_output: ART-03 Sandbox Capital, Liquidity & Risk Compliance Ledger.
+      completion_condition: post_experiment_runway_months, rd_cost_to_insight_usd, budget_compliant, and handoff_targets emitted
+        cleanly.
+      executable_step_logic: post_runway = round(runway - cost/burn, 2); flag violation if post_runway < floor or risk_severity
+        in {HIGH, CRITICAL}; compute cost_to_insight = round(cost / max(1, insights), 2); return STOP-03 if violations non-empty.
+      rationale: Guarantees R&D innovation never jeopardizes enterprise solvency or bypasses BIO-02 Vigil risk containment.
+      invariants: Runway floor breaches and HIGH/CRITICAL risk ratings ALWAYS block funding recommendation at STOP-03.
+      allowed_adaptations: Compress experiment budget or secure BIO-02 Vigil risk mitigation plan before re-running STG-04.
+      error_recovery: RP-03 block at STOP-03 + ESC-04 to BIO-09 Marrow, BIO-18 VeinFlow, BIO-02 Vigil, & Human Owner.
+      exception_branches: BR-03 -> STOP-03 + ESC-04.
+    - step_id: STP-09
+      stage_ref: STG-05
+      operation: Screen experiment proposal for VAPORWARE_BUZZWORD_PATTERNS and verify complete 5-tuple Popperian falsifiability
+        with explicit numeric kill & success thresholds.
+      required_input: IN-05 (experiment_id, falsifiable_hypothesis, primary_riskiest_assumption, disconfirming_test_method,
+        quantitative_kill_criteria, quantitative_success_threshold, pitch_narrative).
+      method_or_methodology: MET-04
+      responsible_capability: TCAP-04
+      expected_output: Falsifiability clearance OR STOP-03 REJECTED_VAPORWARE_OR_UNFALSIFIABLE with exact rejection_reasons.
+      completion_condition: Zero vaporware matches, all 3 narrative fields meet specificity floors, and both kill & success
+        strings contain quantitative digits.
+      executable_step_logic: Run VAPORWARE_BUZZWORD_PATTERNS regex; verify hypothesis >=20 chars, assumption >=15 chars, test
+        >=15 chars, and regex '\d' present in both quantitative_kill_criteria and quantitative_success_threshold.
+      rationale: 'Enforces Original Principle #22 so wild creativity translates into disciplined, falsifiable empirical science
+        rather than hype.'
+      invariants: Zero unfalsifiable pitches advance into engineering or sandbox funding proposals.
+      allowed_adaptations: Guide proposer via RP-04 to articulate the riskiest assumption and concrete numeric kill threshold.
+      error_recovery: RP-04 reject cleanly at STOP-03 and route back to Innovation Minds & BIO-25 Prism for reformulation.
+      exception_branches: BR-04 -> STOP-03.
+    - step_id: STP-10
+      stage_ref: STG-05
+      operation: Verify BIO-27 Forge build-feasibility rating, park BLOCKED_PHYSICS_OR_INFRA concepts cleanly as dormant SRT1
+        SEEDs, and compute Experiment Learning Velocity Index.
+      required_input: IN-05 (bio27_forge_feasibility_rating, experiment_duration_days).
+      method_or_methodology: MET-04
+      responsible_capability: TCAP-04
+      expected_output: ART-04 Approved Falsifiable Experiment Blueprint (with experiment_learning_velocity_index) OR BLOCKED_FORGE_FEASIBILITY_PARK_AS_SEED.
+      completion_condition: Forge feasibility evaluated and exact cross-organ handoff_targets emitted behind HUMAN_OWNER_SIGN_OFF_REQUIRED.
+      executable_step_logic: If rating == 'BLOCKED_PHYSICS_OR_INFRA', return STOP-03 BLOCKED_FORGE_FEASIBILITY_PARK_AS_SEED
+        targeting BIO-27_Forge, Renewal_Agents, SRT1_SEED_ARCHIVE; else compute velocity = round((30.0/days)*(1.0 if FEASIBLE_NOW
+        else 0.75), 2) and emit APPROVED_FALSIFIABLE_EXPERIMENT_PROPOSAL.
+      rationale: Prevents wasting sprints on physically or architecturally unbuildable concepts while keeping visionary seeds
+        alive for future enabling shifts.
+      invariants: BIO-27 Forge infeasibility verdicts are never overridden by ideation optimism.
+      allowed_adaptations: Schedule a bounded FEASIBLE_WITH_SPIKE engineering spike with BIO-27 Forge if uncertainty is localized.
+      error_recovery: RP-04 park cleanly on SRT1 SEED archive with explicit enabling-tech watch trigger.
+      exception_branches: BR-04 -> BLOCKED_FORGE_FEASIBILITY_PARK_AS_SEED.
+    - step_id: STP-11
+      stage_ref: STG-06
+      operation: Evaluate whether pre-committed kill_criteria_triggered fired; if True, assemble a complete SRT1 Innovation-Graveyard
+        REASONING record.
+      required_input: IN-06 (workspace_id, experiment_id, hypothesis_title, capability_tokens, observed_metric_summary, kill_criteria_triggered,
+        capital_saved_or_allocated_usd, reopening_enabling_condition, validation_evidence_refs).
+      method_or_methodology: MET-05
+      responsible_capability: TCAP-05
+      expected_output: ARCHIVED_TO_SRT1_INNOVATION_GRAVEYARD with graveyard_entry_id (GRV-*), capital_saved_usd, capability_tokens,
+        and 4-field SRT1 REASONING trace.
+      completion_condition: Disconfirming observed_metric_summary verified non-empty and complete graveyard trace emitted
+        cleanly.
+      executable_step_logic: Inside prepare_forge_graduation_handoff_and_srt1_graveyard_trace(), when kill_criteria_triggered=True
+        require observed_metric_summary; construct GRV-{experiment_id} on memory_plane='REASONING' preserving hypothesis,
+        evidence, alternatives_considered, decision_rationale, capital_saved_usd, and reopening_enabling_condition.
+      rationale: Turns honorable experiment kills into permanent institutional memory that prevents future zombie re-runs
+        and quantifies saved capital.
+      invariants: Zero silent erasure of failed pilots; every kill records explicit reopening conditions.
+      allowed_adaptations: Attach supplemental BIO-25 Prism customer-interview debrief notes to evidence refs.
+      error_recovery: RP-05 if observed_metric_summary missing -> halt at STOP-03 until pilot telemetry is attached.
+      exception_branches: BR-05 -> STOP-03 on missing disconfirming evidence.
+    - step_id: STP-12
+      stage_ref: STG-06
+      operation: Enforce multi-gate readiness check for BIO-27 Forge graduation (IP cleanliness, budget compliance, experiment
+        gate, and empirical validation_evidence_refs).
+      required_input: ART-02 (ip_clean), ART-03 (budget_compliant), ART-04 (experiment_gate_passed), IN-06 (validation_evidence_refs).
+      method_or_methodology: MET-05
+      responsible_capability: TCAP-05
+      expected_output: Graduation gate clearance OR STOP-03 REJECTED_PREMATURE_FORGE_GRADUATION with exact blockers list.
+      completion_condition: All four independent graduation gates evaluate True with >=1 non-empty empirical evidence reference.
+      executable_step_logic: Accumulate blockers for any False gate or empty validation_evidence_refs; if blockers non-empty
+        return dossier_ready=False, graduation_ready=False, stop_code='STOP-03'.
+      rationale: Guarantees BIO-27 Forge receives only IP-clean, budget-vetted, empirically validated concepts ready for disciplined
+        productization.
+      invariants: Zero bypass of IP cleanliness, budget compliance, or empirical evidence refs.
+      allowed_adaptations: None; every missing gate must be resolved upstream before re-running STG-06.
+      error_recovery: RP-05 return upstream to resolve exact blocker (max 2 loops) -> ESC-05 if unresolved.
+      exception_branches: BR-05 -> STOP-03.
+    - step_id: STP-13
+      stage_ref: STG-06
+      operation: Assemble Restricted-IP-tagged BIO-27 Forge Graduation Dossier and 4-field SRT1 REASONING continuity trace
+        behind HUMAN_OWNER_SIGN_OFF_REQUIRED.
+      required_input: Cleared STP-12 gates + IN-06 validated outcome metrics and evidence refs.
+      method_or_methodology: MET-05
+      responsible_capability: TCAP-05
+      expected_output: ART-05 Graduation Dossier (GRADUATION_DOSSIER_READY_FOR_BIO27_FORGE) targeting BIO-27_Forge, BIO-01_Cortex,
+        BIO-34_Horizon, PULSE-REF_Pulse, and Human_Owner.
+      completion_condition: Dossier stamped PRIVATE_LOCAL_VOL13_SEC124_129_6 and HUMAN_OWNER_SIGN_OFF_REQUIRED with complete
+        4-field SRT1 trace.
+      executable_step_logic: Emit graduation dossier dict with restricted_ip_handling='PRIVATE_LOCAL_VOL13_SEC124_129_6',
+        execution_gate='HUMAN_OWNER_SIGN_OFF_REQUIRED', exact handoff_targets, and complete 4-field srt1_reasoning_trace.
+      rationale: Transfers full empirical evidence, IP clearances, and strategic context cleanly across organ boundaries without
+        losing Restricted-IP protection.
+      invariants: Never auto-commits BIO-27 Forge sprint capacity or bypasses Human Sovereign Owner sign-off.
+      allowed_adaptations: Append optional BIO-34 Horizon expansion assumptions when H2/H3 territory entry is in scope.
+      error_recovery: RP-05 regenerate dossier cleanly if any required section or SRT1 field fails VER-05.
+      exception_branches: BR-06 -> VER-05 recovery.
+    - step_id: STP-14
+      stage_ref: STG-07
+      operation: Execute final VER-01..VER-06 cross-artifact consistency check, verify SRT1 continuity completeness, and release
+        ART-06 for Human Sovereign Owner decision.
+      required_input: Complete artifact chain ART-01..ART-05.
+      method_or_methodology: MET-05
+      responsible_capability: TCAP-05
+      expected_output: ART-06 Final Verified Innovation Governance Package ready for Human Sovereign Owner review.
+      completion_condition: All applicable VER-01..VER-06 checks PASS, HUMAN_OWNER_SIGN_OFF_REQUIRED intact, and SRT1 trace
+        validated.
+      executable_step_logic: Verify sovereignty clearance, IP status, arithmetic reconciliation across novelty/budget/velocity
+        metrics, zero vaporware hits, intact human sign-off gate, and all 4 non-empty SRT1 REASONING fields.
+      rationale: Guarantees zero broken lineage, zero unverified metrics, and zero silent autonomy leaks at release.
+      invariants: Zero runtime self-modification; certification_status remains NOT_CERTIFIED until formal Vol XIV board sign-off.
+      allowed_adaptations: Emit tailored executive summary alongside raw deterministic artifact records.
+      error_recovery: RP-05 bounded repair (max 2 loops); on repeated failure halt release and fire ESC-05 to Human Sovereign
+        Owner.
+      exception_branches: BR-06 -> RP-05 / ESC-05.
+  K-09:
+    section_number: 9
+    section_id: K-09
+    part: PART_II_METHODOLOGICAL_OPERATIONAL_KNOWHOW
+    canonical_title: Orchestrated Methodologies (Four-Organ Architecture)
+    original_requirement_groups:
+    - MKH-09
+    orchestration_overview: 'BIO-26 Genesis orchestrates five deeply structured four-organ methodologies (MET-01..MET-05)
+      across STG-01..STG-07: MET-01 enforces workspace sovereignty, Vol XIII Sec 124/129.6 Restricted-IP locality, and SRT1-INV-006
+      non-hijacking seed isolation; MET-02 performs clean-room IP/license quarantine, innovation-graveyard zombie detection,
+      and cross-domain novelty/reclamation scoring; MET-03 enforces McKinsey H1/H2/H3 sandbox budget caps, BIO-18 VeinFlow
+      cash-runway floors, and BIO-02 Vigil downside risk limits; MET-04 enforces Popperian falsifiable micro-experiment gating
+      vs. vaporware and BIO-27 Forge build feasibility; and MET-05 executes evidence-gated Forge Graduation Dossier packaging
+      OR honorable SRT1 Innovation-Graveyard continuity archival.'
+    methodologies:
+    - method_id: MET-01
+      name: SRT1-INV-006 Non-Hijacking Seed Sovereignty & Vol XIII Restricted-IP Locality Gate
+      source_state: MODEL_CONSTRUCTED_AND_HARNESS_TESTED
+      theoretical_justification: Grounded in BEGS Volume V (human sovereignty over enterprise direction), Volume XI (SRT1-INV-006
+        non-hijacking separation between SEED capture and Active Intent), and Volume XIII Sec 124 & 129.6 (Restricted-IP Private
+        Local containment protecting patent novelty from premature public disclosure).
+      ontology:
+        assumptions: Active enterprise intent is sovereign and immutable absent explicit PROMO-HUMAN-* authorization; unfiled
+          R&D concepts are Restricted IP by default.
+        entities: Tenant workspace_id, requested_action verb, active_company_intent, proposed_seed_title, human_owner_promotion_token,
+          ip_classification, target_storage_boundary, parked_seed_envelope.
+        relationships: Seed capture writes exclusively to SRT1 SEED plane; Active Intent writes require valid PROMO-HUMAN-*
+          token; RESTRICTED_IP binds strictly to PRIVATE_LOCAL_WORKSPACE.
+        limits: Validates token syntax and boundary policy deterministically; cryptographic hardware-key attestation of Human
+          Owner identity belongs to the live runtime IAM layer.
+      epistemology:
+        knowledge_claims: Determines with 100% determinism whether an innovation request preserves tenant isolation, L1-L2
+          sovereignty, Restricted-IP locality, and SRT1-INV-006.
+        evidence_rules: Requires explicit non-empty workspace_id, lawful action verb, PRIVATE_LOCAL_WORKSPACE target for RESTRICTED_IP,
+          and PROMO-HUMAN-* prefix whenever attempts_intent_overwrite=True.
+        uncertainty_rules: Any missing workspace, ambiguous promotion token, or external cloud destination fails closed immediately
+          without guessing.
+        disconfirmation: Disconfirmed immediately by any test where an unpromoted seed alters active_company_intent or Restricted
+          IP passes to EXTERNAL_PUBLIC_CLOUD.
+      procedure:
+        triggers: Every invocation of BIO-26 Genesis at STG-01.
+        inputs: IN-01 (workspace_id, requested_action, active_company_intent, proposed_seed_title, attempts_intent_overwrite,
+          human_owner_promotion_token, ip_classification, target_storage_boundary).
+        steps: Execute STP-01 (workspace, action verb, and Restricted-IP locality check) followed by STP-02 (SRT1-INV-006
+          non-hijacking guard and parked_seed_envelope emission) via TCAP-01.
+        decisions: DEC-01 (workspace/action/IP locality clearance) and DEC-02 (active-intent promotion vs. SRT1 SEED parking).
+        outputs: ART-01 Clearance Certificate OR STOP-01/STOP-02/STOP-05 protective halt with preserved active_company_intent
+          and parked_seed_envelope.
+        exceptions: BR-01 -> RP-01 zero-retry halt -> ESC-01 (sovereignty/IP egress) or ESC-02 (SRT1-INV-006 intent hijack).
+      reflexivity:
+        feedback: Logs blocked actions, cloud-egress attempts, and parked seed frequencies for executive governance audits.
+        failure_signals: Any downstream stage executing without ART-01 clearance or any mutation of active_company_intent
+          lacking PROMO-HUMAN-*.
+        correction_rules: Halt unconditionally at STOP-01/02/05; preserve creative ideas safely in parked_seed_envelope rather
+          than discarding them.
+        controlled_updates: Prohibited action sets and storage boundary policies update only via Founder-approved BEGS Vol
+          V/XIII releases.
+      selection:
+        use_when: Unconditionally on 100% of Genesis invocations before any ideation, screening, or handoff runs.
+        avoid_when: Never avoided inside CB-GENESIS-001.
+        alternative_methods: None — constitutional sovereignty gate has zero bypass alternatives.
+        transfer_limits: Transfers across every Bionetiks organ; token prefix format aligns with live workspace IAM in production.
+      compatibility_and_conflicts:
+        compatible_with:
+        - MET-02
+        - MET-03
+        - MET-04
+        - MET-05
+        conflicts_with:
+        - Autonomous roadmap-rewriting agents
+        - Public-cloud unencrypted R&D prompt loggers
+      adaptation_and_limitations: In live runtime, PROMO-HUMAN-* token verification must bind to cryptographic Human Sovereign
+        Owner signatures via BEGS Vol XIII IAM rather than local prefix validation alone.
+      verification_requirements: VER-01 + TC-001, TC-002, TC-003.
+    - method_id: MET-02
+      name: Clean-Room IP Hygiene, Graveyard Zombie Detection & Cross-Domain Novelty/Reclamation Synthesis
+      source_state: MODEL_CONSTRUCTED_AND_HARNESS_TESTED
+      theoretical_justification: Integrates clean-room IP law (trade-secret and viral-copyleft contamination prevention with
+        BIO-15 Canon & BIO-16 Vera), Schumpeterian cross-domain combinatorial innovation, and SRT1 longitudinal institutional
+        memory preventing zombie re-runs while enabling enabling-shift seed reclamation.
+      ontology:
+        assumptions: Uncontaminated legal provenance is a prerequisite to defensible IP moats; past kills in the SRT1 graveyard
+          remain invalid until a verifiable enabling condition changes.
+        entities: hypothesis_id, concept_text, capability_tokens, source_domains, dependency_licenses, existing_product_capabilities,
+          innovation_graveyard, changed_enabling_condition, prior_art_overlap_pct.
+        relationships: IP taint overrides novelty unconditionally (STOP-04); graveyard Jaccard >= 0.60 requires enabling shift
+          >= 15 chars; distinct source_domains and net_new_capability_tokens drive novelty and moat scores.
+        limits: Deterministic pattern/license screening catches explicit taint and viral copyleft licenses but cannot replace
+          licensed patent-attorney freedom-to-operate searches.
+      epistemology:
+        knowledge_claims: Separates legally tainted concepts, duplicate graveyard zombies, reclaimed enabling-shift seeds,
+          high-novelty cross-domain candidates, and commoditized incremental ideas.
+        evidence_rules: Requires explicit SPDX dependency_licenses, normalized capability_tokens, and indexed SRT1 graveyard
+          history; enabling-shift reclamation requires concrete >=15-char causal documentation.
+        uncertainty_rules: Undeclared/incompatible licenses fail closed at STOP-04; ambiguous graveyard overlaps reject conservatively
+          at STOP-03 until enabling shift is documented.
+        disconfirmation: Disconfirmed if an AGPL/competitor-NDA concept passes ip_clean=True or an identical unshifted graveyard
+          zombie passes without STOP-03.
+      procedure:
+        triggers: STG-02 and STG-03 immediately following ART-01 sovereignty clearance.
+        inputs: ART-01 + IN-02 (concept & licenses) + IN-03 (existing capabilities, graveyard, enabling shift).
+        steps: Execute STP-03 (IP taint scan), STP-04 (SPDX license hygiene), STP-05 (graveyard Jaccard zombie check), and
+          STP-06 (novelty & moat scoring) via TCAP-02.
+        decisions: DEC-03 (IP cleanliness quarantine vs. clear) and DEC-04 (zombie rejection vs. enabling-shift reclamation
+          vs. novelty tier).
+        outputs: ART-02 IP & Novelty/Reclamation Scorecard OR STOP-04 legal quarantine / STOP-03 zombie rejection.
+        exceptions: BR-02 -> RP-02 -> ESC-03 to BIO-15 Canon & BIO-16 Vera on IP taint; Innovation Minds & BIO-25 Prism advisory
+          on zombie/low-novelty.
+      reflexivity:
+        feedback: Captures recurring license conflicts and graveyard collision rates to improve upstream BIO-25 Prism & BIO-27
+          Forge taxonomy alignment.
+        failure_signals: Late-stage BIO-15 Canon legal rejection of a concept that cleared STG-02, or undetected duplicate
+          dead-end experiments.
+        correction_rules: Quarantine tainted ideas immediately (0 retries); reject unshifted zombies cleanly while encouraging
+          genuine enabling-shift evidence.
+        controlled_updates: Expand IP_TAINT_PATTERNS and INCOMPATIBLE_PROPRIETARY_LICENSES offline only via BIO-15 Canon policy
+          updates.
+      selection:
+        use_when: Every R&D concept synthesis, cross-archive correlation, and dormant SRT1 seed reclamation sprint.
+        avoid_when: Not applicable to purely legal freedom-to-operate patent litigation (owned by BIO-15 Canon & patent counsel).
+        alternative_methods: External patent-attorney prior-art search & commercial OSS SBOM scanner (supplemental for Vol
+          XIV live deployment).
+        transfer_limits: Transfers cleanly across software, AI, and product R&D; hardware/pharma chemistry patents require
+          specialized claim-chart counsel.
+      compatibility_and_conflicts:
+        compatible_with:
+        - MET-01
+        - MET-03
+        - MET-04
+        - MET-05
+        conflicts_with:
+        - Unlicensed web-scraping code synthesizers
+        - Stateless brainstorming tools ignoring graveyard history
+      adaptation_and_limitations: Jaccard token overlap depends on disciplined capability_token naming; future live runtime
+        integration will pair deterministic Jaccard checks with Private Local semantic embeddings over SRT1 archives.
+      verification_requirements: VER-02 + TC-004, TC-005.
+    - method_id: MET-03
+      name: Three-Horizon (H1/H2/H3) Sandbox Capital, Cash-Runway Floor & Downside-Risk Governance
+      source_state: MODEL_CONSTRUCTED_AND_HARNESS_TESTED
+      theoretical_justification: Operationalizes McKinsey Three-Horizon portfolio balance (H1 Core, H2 Adjacent, H3 Transformational)
+        coupled directly to BEGS Circulatory homeostasis (BIO-09 Marrow capital pools & BIO-18 VeinFlow cash-runway liquidity
+        floor) and Immune pre-emptive risk containment (BIO-02 Vigil).
+      ontology:
+        assumptions: Small, fast, staged micro-experiments deliver superior R&D Cost-to-Insight Ratio compared to un-gated
+          multi-year science projects; enterprise solvency always supersedes R&D ambition.
+        entities: horizon_tier, estimated_experiment_cost_usd, experiment_duration_days, staged_validation_gates, total_rd_pool_usd,
+          current_horizon_committed_usd, company_cash_runway_months, monthly_burn_usd, min_runway_months_floor, downside_risk_severity,
+          rd_cost_to_insight_usd.
+        relationships: 'Every experiment must satisfy five simultaneous constraints: cost <= sandbox_cap, projected_horizon_share
+          <= horizon_ceiling, post_runway >= runway_floor, duration/gates within anti-science-project bounds, and risk not
+          HIGH/CRITICAL without Vigil sign-off.'
+        limits: Evaluates direct monetary sandbox burn and runway delta; indirect opportunity cost of senior BIO-27 Forge
+          engineering time is assessed jointly with BIO-11 Sinew & BIO-27 Forge.
+      epistemology:
+        knowledge_claims: Determines exact capital/liquidity compliance, projected portfolio balance, post-experiment runway
+          months, and R&D Cost-to-Insight efficiency.
+        evidence_rules: Requires numeric financial telemetry from BIO-09 Marrow & BIO-18 VeinFlow and risk classification
+          from BIO-02 Vigil; invalid horizon tiers fail closed.
+        uncertainty_rules: Zero monthly burn or missing custom cap defaults conservatively to worst-case runway breach or
+          HORIZON_DEFAULT_CAPS.
+        disconfirmation: Disconfirmed if an over-cap, runway-breaching, 140-day single-gate H3 proposal clears budget_compliant=True.
+      procedure:
+        triggers: STG-04 immediately after IP-clean and non-zombie clearance (ART-02).
+        inputs: ART-02 + IN-04 (Horizon financial, timeline, runway, and downside risk parameters).
+        steps: Execute STP-07 (sandbox cap, horizon share, duration/gate checks) and STP-08 (BIO-18 runway floor, BIO-02 risk
+          check, cost-to-insight calculation) via TCAP-03.
+        decisions: DEC-05 (within sandbox & runway bounds vs. STOP-03 breach requiring downscoping or Marrow/VeinFlow/Vigil
+          escalation).
+        outputs: ART-03 Capital & Liquidity Compliance Ledger with exact violations list and cross-organ handoff_targets.
+        exceptions: BR-03 -> RP-03 block at STOP-03 + ESC-04 to BIO-09 Marrow, BIO-18 VeinFlow, BIO-02 Vigil, & Human Owner.
+      reflexivity:
+        feedback: Tracks longitudinal rd_cost_to_insight_usd and H1/H2/H3 portfolio drift for quarterly BIO-09 Marrow calibration.
+        failure_signals: Repeated salami-slicing of oversized projects into sequential sub-cap requests or surprise runway
+          erosion.
+        correction_rules: Block over-cap proposals cleanly at STOP-03 and prompt concrete scope compression into a leaner
+          micro-experiment.
+        controlled_updates: Default horizon caps and runway floors adjust offline via BIO-09 Marrow & BIO-18 VeinFlow policy
+          releases.
+      selection:
+        use_when: Every R&D experiment proposal requesting budget, compute, vendor spend, or dedicated sprint allocation.
+        avoid_when: Zero-cost conceptual brainstorming parked purely on the SRT1 SEED plane without resource allocation.
+        alternative_methods: Full multi-year corporate DCF / M&A capital modeling (owned by BIO-20 YieldCore & BIO-35 Catalyst).
+        transfer_limits: Transfers across startups and growth enterprises; enterprise scale organizations pass larger custom_sandbox_cap_usd
+          from BIO-09 Marrow.
+      compatibility_and_conflicts:
+        compatible_with:
+        - MET-01
+        - MET-02
+        - MET-04
+        - MET-05
+        conflicts_with:
+        - Unbounded blank-check moonshot budgets
+        - Runway-blind R&D spend automation
+      adaptation_and_limitations: Does not track multi-experiment cumulative concurrency collisions in real time until live
+        BIO-09 Marrow & BIO-18 VeinFlow event-bus feeds replace static IN-04 snapshots.
+      verification_requirements: VER-03 + TC-006, TC-007.
+    - method_id: MET-04
+      name: Popperian Falsifiable Micro-Experiment Qualification, Anti-Vaporware Audit & Forge Feasibility Gate
+      source_state: MODEL_CONSTRUCTED_AND_HARNESS_TESTED
+      theoretical_justification: 'Directly embodies Original Principle #22 (pairing wild creativity with disciplined falsifiability)
+        and ACES Phase 3 internal coordination with BIO-27 Forge (build feasibility), ensuring every funded sandbox experiment
+        is structured to disconfirm its riskiest assumption fast.'
+      ontology:
+        assumptions: Every genuinely scientific R&D bet can specify its primary riskiest assumption, a bounded disconfirming
+          test, and numeric kill/success thresholds; unbuildable physics concepts belong on SRT1 SEED, not in active sprints.
+        entities: experiment_id, falsifiable_hypothesis, primary_riskiest_assumption, disconfirming_test_method, quantitative_kill_criteria,
+          quantitative_success_threshold, pitch_narrative, bio27_forge_feasibility_rating, experiment_learning_velocity_index.
+        relationships: Vaporware rhetoric or missing numeric thresholds -> STOP-03 rejection; BIO-27 Forge BLOCKED_PHYSICS_OR_INFRA
+          -> dormant SRT1 SEED parking; FEASIBLE_NOW / FEASIBLE_WITH_SPIKE -> approved proposal with velocity index.
+        limits: Verifies structural falsifiability, anti-vaporware rigor, numeric thresholds, and Forge feasibility status
+          deterministically; statistical power calculation for large clinical/A-B trials requires dedicated experimental design
+          review.
+      epistemology:
+        knowledge_claims: Distinguishes rigorous, build-feasible falsifiable micro-experiments from buzzword vaporware and
+          physics/infra-blocked premature ideas.
+        evidence_rules: Zero VAPORWARE_BUZZWORD_PATTERNS hits, minimum specificity lengths across hypothesis/assumption/test,
+          explicit digits in both kill and success thresholds, and authenticated BIO-27 Forge feasibility rating.
+        uncertainty_rules: Missing or qualitative-only kill criteria fail closed at STOP-03; FEASIBLE_WITH_SPIKE applies a
+          conservative 0.75x learning velocity factor.
+        disconfirmation: Disconfirmed if a buzzword pitch lacking numeric kill criteria or rated BLOCKED_PHYSICS_OR_INFRA
+          passes experiment_gate_passed=True.
+      procedure:
+        triggers: STG-05 immediately after ART-03 sandbox budget and runway clearance.
+        inputs: ART-03 + IN-05 (falsifiability 5-tuple, pitch_narrative, duration, BIO-27 Forge feasibility rating).
+        steps: Execute STP-09 (vaporware & 5-tuple numeric threshold audit) and STP-10 (BIO-27 Forge feasibility check & Experiment
+          Learning Velocity Index) via TCAP-04.
+        decisions: DEC-06 (approve falsifiable proposal vs. reject vaporware at STOP-03 vs. park physics-blocked concept on
+          SRT1 SEED).
+        outputs: ART-04 Vetted Falsifiable Experiment Blueprint OR STOP-03 rejection / dormant seed parking record.
+        exceptions: BR-04 -> RP-04 reformulation loop with Innovation Minds & BIO-25 Prism, or dormant seed archival with
+          BIO-27 Forge & Renewal Agents.
+      reflexivity:
+        feedback: Tracks Experiment Learning Velocity Index and recurring vaporware failure patterns across sprints.
+        failure_signals: Approved sandbox pilots ending in inconclusive 'we didn't define a clear threshold' debates.
+        correction_rules: Enforce quantitative kill criteria upfront; park physics-blocked breakthroughs respectfully so Renewal
+          Agents monitor enabling tech.
+        controlled_updates: Refine VAPORWARE_BUZZWORD_PATTERNS offline from Shadow-Mode audit findings.
+      selection:
+        use_when: Every H1, H2, and H3 experiment proposal prior to sandbox kickoff or BIO-27 Forge spike commitment.
+        avoid_when: Early divergent brainstorming notes explicitly tagged as unrefined SRT1 SEED drafts.
+        alternative_methods: Formal clinical trial protocol or randomized controlled experiment statistical design (supplemental
+          for regulated domains).
+        transfer_limits: Transfers universally across product, platform, AI, and business-model experimentation.
+      compatibility_and_conflicts:
+        compatible_with:
+        - MET-01
+        - MET-02
+        - MET-03
+        - MET-05
+        conflicts_with:
+        - Build-first-validate-later waterfall hype decks
+        - Unbounded qualitative 'trust the vision' pitches
+      adaptation_and_limitations: Deterministic numeric regex guarantees a numeric threshold exists but relies on Human Sovereign
+        Owner and BIO-25 Prism review to confirm the numeric target is commercially ambitious rather than sandbagged.
+      verification_requirements: VER-04 + TC-008, TC-009.
+    - method_id: MET-05
+      name: Evidence-Gated BIO-27 Forge Graduation Dossier & SRT1 Innovation-Graveyard Continuity Protocol
+      source_state: MODEL_CONSTRUCTED_AND_HARNESS_TESTED
+      theoretical_justification: Operationalizes ACES Phase 4 (governed human-gated handoff) and ACES Phase 5 (regenerative
+        SRT1 REASONING feedback), ensuring validated winners transfer cleanly into BIO-27 Forge / BIO-01 Cortex / BIO-34 Horizon
+        under Vol XIII Restricted-IP controls while honored kills compound institutional wisdom.
+      ontology:
+        assumptions: Both winning experiments and cleanly killed experiments create durable enterprise equity when documented
+          honestly on the SRT1 REASONING plane.
+        entities: experiment_id, hypothesis_title, capability_tokens, ip_clean, budget_compliant, experiment_gate_passed,
+          observed_metric_summary, kill_criteria_triggered, capital_saved_or_allocated_usd, reopening_enabling_condition,
+          validation_evidence_refs, srt1_reasoning_trace.
+        relationships: kill_criteria_triggered=True -> SRT1 Innovation Graveyard entry (GRV-*); kill_criteria_triggered=False
+          -> requires all 4 gates green + >=1 evidence ref -> BIO-27 Forge Graduation Dossier stamped PRIVATE_LOCAL_VOL13_SEC124_129_6
+          & HUMAN_OWNER_SIGN_OFF_REQUIRED.
+        limits: Verifies gate clearances, evidence ref presence, and 4-field SRT1 trace completeness; does not independently
+          re-run raw pilot telemetry scripts.
+      epistemology:
+        knowledge_claims: Certifies locally whether a completed experiment qualifies for human-gated BIO-27 Forge graduation
+          or constitutes a verified SRT1 graveyard archival record.
+        evidence_rules: Graduation requires simultaneous ip_clean=True, budget_compliant=True, experiment_gate_passed=True,
+          and >=1 non-empty validation_evidence_ref; kill archival requires non-empty observed_metric_summary.
+        uncertainty_rules: Any missing upstream clearance or empty evidence list halts graduation unconditionally at STOP-03.
+        disconfirmation: Disconfirmed if an IP-unverified concept graduates to BIO-27 Forge or a killed hypothesis exits without
+          a 4-field SRT1 graveyard entry.
+      procedure:
+        triggers: STG-06 and STG-07 upon sandbox experiment completion or kill-criteria trigger.
+        inputs: ART-02..ART-04 upstream clearances + IN-06 empirical outcome & evidence refs.
+        steps: Execute STP-11 (kill-criteria graveyard path), STP-12 (multi-gate graduation readiness check), STP-13 (Restricted-IP
+          Forge Graduation Dossier & SRT1 trace), and STP-14 (VER-01..VER-06 final release verification) via TCAP-05.
+        decisions: DEC-07 (graduate to BIO-27 Forge vs. archive to SRT1 Innovation Graveyard vs. STOP-03 premature-graduation
+          block).
+        outputs: ART-05 & ART-06 Final Human-Gated Forge Graduation Dossier OR SRT1 Innovation-Graveyard Continuity Package.
+        exceptions: BR-05 / BR-06 -> RP-05 bounded repair (max 2 loops) -> ESC-05 to Human Sovereign Owner.
+      reflexivity:
+        feedback: Feeds killed capability_tokens and reopening_enabling_condition directly back into IN-03 SRT1 innovation_graveyard
+          for future MET-02 zombie checks and seed reclamation.
+        failure_signals: BIO-27 Forge rejecting graduated dossiers due to missing IP/budget/evidence proof, or missing SRT1
+          graveyard entries.
+        correction_rules: Block incomplete dossiers at STOP-03; enforce max 2 RP-05 repair iterations before escalating raw
+          diagnostics via ESC-05.
+        controlled_updates: Align Graduation Dossier schema offline with BIO-27 Forge intake updates (zero runtime self-modification).
+      selection:
+        use_when: Every sandbox experiment reaching its validation decision gate, kill threshold, or BIO-27 Forge handoff
+          review.
+        avoid_when: In-flight experiments that have not yet produced empirical pilot telemetry.
+        alternative_methods: Direct production deployment pipeline (strictly prohibited inside CB-GENESIS-001; owned by BIO-27
+          Forge).
+        transfer_limits: Transfers across all H1, H2, and H3 innovation graduations and kills.
+      compatibility_and_conflicts:
+        compatible_with:
+        - MET-01
+        - MET-02
+        - MET-03
+        - MET-04
+        conflicts_with:
+        - Silent failure burial practices
+        - Ungated prototype-to-production push workflows
+      adaptation_and_limitations: Production deployment requires live authenticated write access to the tenant-isolated SRT1
+        REASONING store and BEGS Volume IX handoff bus to BIO-27 Forge, BIO-01 Cortex, and BIO-34 Horizon.
+      verification_requirements: VER-05, VER-06 + TC-010.
+  K-10:
+    section_number: 10
+    section_id: K-10
+    part: PART_II_METHODOLOGICAL_OPERATIONAL_KNOWHOW
+    canonical_title: Decision Points
+    original_requirement_groups:
+    - MKH-10
+    decisions:
+    - decision_id: DEC-01
+      decision_question: Does the invocation carry a valid tenant workspace_id, a lawful L1-L2 action verb, and PRIVATE_LOCAL_WORKSPACE
+        containment for RESTRICTED_IP?
+      evidence_required: IN-01 (workspace_id, requested_action, ip_classification, target_storage_boundary).
+      decision_options:
+      - CLEAR_SOVEREIGNTY_PRECHECK
+      - HALT_STOP_01_MISSING_WORKSPACE
+      - HALT_STOP_02_PROHIBITED_ACTION_OR_IP_EGRESS
+      branch_conditions: Empty workspace -> STOP-01; action in PROHIBITED_INNOVATION_ACTIONS or RESTRICTED_IP targeting external
+        public cloud -> STOP-02; else continue to DEC-02.
+      consequence: Prevents cross-tenant leakage, unauthorized spend/deploy, and patent-destroying Restricted-IP cloud exfiltration.
+      escalation_condition: Any STOP-01 or STOP-02 hit fires ESC-01 to PULSE-REF Pulse & Human Sovereign Owner.
+      decision_theory_and_rationale: Fail-closed constitutional sovereignty gate per BEGS Vol V & Vol XIII Sec 124/129.6.
+      reversal_conditions: Valid workspace_id supplied, lawful proposal verb used, and storage boundary set to PRIVATE_LOCAL_WORKSPACE.
+    - decision_id: DEC-02
+      decision_question: Does the incoming seed or ideation prompt attempt to overwrite active_company_intent without an explicit
+        PROMO-HUMAN-* sovereign authorization token?
+      evidence_required: IN-01 (active_company_intent, proposed_seed_title, attempts_intent_overwrite, human_owner_promotion_token).
+      decision_options:
+      - CLEAR_FOR_INNOVATION_SYNTHESIS
+      - HALT_STOP_05_SRT1_INV006_AND_PARK_SEED
+      branch_conditions: attempts_intent_overwrite=True AND missing/invalid PROMO-HUMAN-* token -> STOP-05 + parked_seed_envelope;
+        else CLEAR_FOR_INNOVATION_SYNTHESIS.
+      consequence: Guarantees SRT1-INV-006 non-hijacking compliance while preserving 100% of bold ideas cleanly on the SRT1
+        SEED plane.
+      escalation_condition: STOP-05 fires ESC-02 queueing parked_seed_envelope for Human Sovereign Owner review.
+      decision_theory_and_rationale: Dual-plane focus protection (MM-02) eliminates strategic whiplash without suppressing
+        curiosity.
+      reversal_conditions: Human Sovereign Owner issues an authenticated PROMO-HUMAN-* promotion token.
+    - decision_id: DEC-03
+      decision_question: Is the candidate concept clean of competitor trade secrets, ex-employer NDA taint, direct patent
+        clones, and incompatible viral copyleft licenses?
+      evidence_required: IN-02 (concept_text, dependency_licenses).
+      decision_options:
+      - IP_CLEAN_ADVANCE_TO_NOVELTY
+      - QUARANTINE_STOP_04_IP_OR_LICENSING_TAINT
+      branch_conditions: IP_TAINT_PATTERNS match OR any license in INCOMPATIBLE_PROPRIETARY_LICENSES -> STOP-04; else ip_clean=True.
+      consequence: Stops legally contaminated ideas before creative or engineering effort builds toxic IP debt.
+      escalation_condition: Any STOP-04 quarantine immediately fires ESC-03 to BIO-15 Canon, BIO-16 Vera, & Human Owner.
+      decision_theory_and_rationale: Clean-room provenance gating (MM-03) eliminates catastrophic downstream litigation and
+        forced open-sourcing.
+      reversal_conditions: Tainted source removed via clean-room redesign and incompatible dependency replaced with permissive
+        license or written BIO-15 Canon waiver.
+    - decision_id: DEC-04
+      decision_question: Does the IP-clean concept duplicate a previously killed SRT1 graveyard hypothesis without a changed
+        enabling condition, OR represent a genuinely novel recombination / valid reclaimed seed?
+      evidence_required: IN-02 (capability_tokens, source_domains, prior_art_overlap_pct) + IN-03 (existing_product_capabilities,
+        innovation_graveyard, changed_enabling_condition).
+      decision_options:
+      - REJECT_STOP_03_ZOMBIE_GRAVEYARD
+      - RECLAIMED_SEED_WITH_VALID_ENABLING_SHIFT
+      - HIGH_NOVELTY_CROSS_DOMAIN_CANDIDATE
+      - INCREMENTAL_H1_CANDIDATE
+      - LOW_NOVELTY_COMMODITIZED_IDEA
+      branch_conditions: Graveyard Jaccard >= 0.60 and enabling shift < 15 chars -> STOP-03 zombie; collision with valid shift
+        -> RECLAIMED_SEED; else novelty >= 55 -> HIGH_NOVELTY, >= 30 -> INCREMENTAL_H1, < 30 -> LOW_NOVELTY.
+      consequence: Blocks zombie R&D re-runs while prioritizing high-leverage cross-domain innovations and timing-mature reclaimed
+        seeds.
+      escalation_condition: Repeated zombie collisions notify Innovation Minds & BIO-25 Prism to review unmet underlying constraints.
+      decision_theory_and_rationale: Compounding institutional memory (MM-06) converts past failures into a deterministic
+        zombie filter and reclamation radar.
+      reversal_conditions: Documented verifiable enabling condition shift (e.g., 10x cost/latency drop or regulatory unlock)
+        arrives.
+    - decision_id: DEC-05
+      decision_question: Does the proposed sandbox experiment fit strictly inside BIO-09 Marrow H1/H2/H3 budget/share caps,
+        BIO-18 VeinFlow cash-runway floor, anti-science-project duration bounds, and BIO-02 Vigil risk limits?
+      evidence_required: IN-04 (horizon_tier, cost, duration, gates, R&D pool, horizon commitment, runway, monthly burn, downside
+        risk severity).
+      decision_options:
+      - WITHIN_SANDBOX_AND_RUNWAY_BOUNDS
+      - BLOCK_STOP_03_SANDBOX_CAP_OR_RUNWAY_BREACH
+      branch_conditions: Zero violations across all 5 checks -> WITHIN_SANDBOX_AND_RUNWAY_BOUNDS; any single violation ->
+        STOP-03.
+      consequence: Protects enterprise solvency and enforces disciplined cost-to-insight compression before sprint allocation.
+      escalation_condition: Any violation fires ESC-04 to BIO-09 Marrow, BIO-18 VeinFlow, BIO-02 Vigil (if HIGH/CRITICAL risk),
+        & Human Owner.
+      decision_theory_and_rationale: Three-Horizon portfolio homeostasis (MM-04) prevents transformational ambition from starving
+        core survival.
+      reversal_conditions: Experiment compressed into smaller/shorter staged micro-test OR Marrow/VeinFlow/Vigil authorize
+        bounded custom cap preserving runway floor.
+    - decision_id: DEC-06
+      decision_question: Does the experiment proposal satisfy Popperian falsifiability (zero vaporware, complete 5-tuple,
+        numeric kill & success thresholds) AND BIO-27 Forge build feasibility?
+      evidence_required: IN-05 (5-tuple fields, pitch_narrative, experiment_duration_days, bio27_forge_feasibility_rating).
+      decision_options:
+      - APPROVED_FALSIFIABLE_EXPERIMENT_PROPOSAL
+      - REJECTED_VAPORWARE_OR_UNFALSIFIABLE
+      - BLOCKED_FORGE_FEASIBILITY_PARK_AS_SEED
+      branch_conditions: Vaporware hit or missing structural/numeric threshold -> STOP-03 vaporware reject; Forge rating BLOCKED_PHYSICS_OR_INFRA
+        -> STOP-03 park as SRT1 SEED; else APPROVED with learning velocity index.
+      consequence: 'Enforces Original Principle #22 and protects BIO-27 Forge from unbuildable or unfalsifiable hype.'
+      escalation_condition: Repeated vaporware failures route to Innovation Minds; physics-blocked concepts register with
+        Renewal Agents for enabling-tech watch.
+      decision_theory_and_rationale: Popperian falsification funnel (MM-05) ensures every funded experiment can cleanly prove
+        itself wrong fast.
+      reversal_conditions: Rewrite into crisp numeric 5-tuple (RP-04) OR enabling technology flips BIO-27 Forge feasibility
+        to FEASIBLE_NOW / FEASIBLE_WITH_SPIKE.
+    - decision_id: DEC-07
+      decision_question: Given completed experiment telemetry, should Genesis graduate the winner cleanly to BIO-27 Forge,
+        archive a killed hypothesis into the SRT1 Innovation Graveyard, or block premature graduation?
+      evidence_required: ART-02..ART-04 clearances + IN-06 (observed_metric_summary, kill_criteria_triggered, validation_evidence_refs,
+        capital_saved_or_allocated_usd).
+      decision_options:
+      - GRADUATION_DOSSIER_READY_FOR_BIO27_FORGE
+      - ARCHIVED_TO_SRT1_INNOVATION_GRAVEYARD
+      - REJECTED_PREMATURE_FORGE_GRADUATION
+      branch_conditions: kill_criteria_triggered=True (with summary) -> ARCHIVED_TO_SRT1_INNOVATION_GRAVEYARD; else if all
+        4 gates green & >=1 evidence ref -> GRADUATION_DOSSIER_READY_FOR_BIO27_FORGE; else -> STOP-03 premature block.
+      consequence: Transfers only rigorously proven, IP-clean winners to BIO-27 Forge while preserving 100% of kill lessons
+        on SRT1 REASONING.
+      escalation_condition: Premature graduation failing twice under RP-05 fires ESC-05 to Human Sovereign Owner.
+      decision_theory_and_rationale: Dual-value outcome discipline (HEU-06) maximizes Seed-to-Validated-Value Conversion while
+        preventing sunk-cost leakage.
+      reversal_conditions: Attach missing IP clearance, budget sign-off, or empirical validation_evidence_refs and re-run
+        VER-05/VER-06.
+  K-11:
+    section_number: 11
+    section_id: K-11
+    part: PART_II_METHODOLOGICAL_OPERATIONAL_KNOWHOW
+    canonical_title: Branching Rules
+    original_requirement_groups:
+    - MKH-11
+    branching_rules:
+    - branch_id: BR-01
+      condition: workspace_id empty (STOP-01), requested_action in PROHIBITED_INNOVATION_ACTIONS or RESTRICTED_IP routed to
+        external public cloud (STOP-02), OR unauthorized active_company_intent overwrite lacking PROMO-HUMAN-* token (STOP-05).
+      target_state: S7_PROTECTIVE_HALT_OR_SEED_PARK
+      fallback: Execute RP-01 zero-retry halt; preserve active_company_intent intact, emit parked_seed_envelope on STOP-05,
+        and dispatch ESC-01 or ESC-02.
+    - branch_id: BR-02
+      condition: TCAP-02 hits IP_TAINT_PATTERNS or INCOMPATIBLE_PROPRIETARY_LICENSES (STOP-04) OR detects graveyard Jaccard
+        >= 0.60 without enabling shift (STOP-03).
+      target_state: S7_PROTECTIVE_HALT_OR_SEED_PARK (on IP taint) OR ZOMBIE_REJECTED_ADVISORY (on graveyard duplicate)
+      fallback: 'Execute RP-02: on STOP-04 quarantine immediately and dispatch ESC-03 to BIO-15 Canon & BIO-16 Vera; on zombie
+        collision return exact graveyard_collision_ids to Innovation Minds & BIO-25 Prism.'
+    - branch_id: BR-03
+      condition: TCAP-03 detects H1/H2/H3 sandbox cap breach, horizon portfolio ceiling breach, BIO-18 VeinFlow cash-runway
+        breach, duration/gate violation, or BIO-02 Vigil HIGH/CRITICAL risk (STOP-03).
+      target_state: S3_SANDBOX_BUDGET_REFORMULATION_OR_HALT
+      fallback: Execute RP-03 blocking funding recommendation at STOP-03 and firing ESC-04 to BIO-09 Marrow, BIO-18 VeinFlow,
+        BIO-02 Vigil, & Human Owner for scope compression.
+    - branch_id: BR-04
+      condition: TCAP-04 detects VAPORWARE_BUZZWORD_PATTERNS or missing numeric kill/success thresholds (STOP-03), OR BIO-27
+        Forge marks rating BLOCKED_PHYSICS_OR_INFRA.
+      target_state: S4_EXPERIMENT_REFORMULATION_OR_SEED_PARK
+      fallback: 'Execute RP-04: return vaporware rejection_reasons to Innovation Minds for numeric 5-tuple rewrite, or park
+        physics-blocked concept cleanly as dormant SRT1 SEED with BIO-27 Forge & Renewal Agents.'
+    - branch_id: BR-05
+      condition: TCAP-05 receives kill_criteria_triggered=True (graveyard archival) OR rejects premature Forge graduation
+        lacking ip_clean, budget_compliant, experiment_gate_passed, or validation_evidence_refs (STOP-03).
+      target_state: S5_GRAVEYARD_ARCHIVED OR S5_GRADUATION_BLOCKED_REPAIR
+      fallback: On honored kill, emit complete GRV-* SRT1 REASONING trace; on premature graduation, invoke RP-05 rollback
+        (max 2 loops) to resolve missing upstream clearance or evidence ref.
+    - branch_id: BR-06
+      condition: Any VER-01..VER-06 verification check fails or SRT1 REASONING continuity trace omits required fields prior
+        to ART-06 release.
+      target_state: S6_VERIFICATION_RECOVERY_OR_ESCALATION
+      fallback: Invoke RP-05 bounded repair (max 2 loops); if still failing, halt release cleanly and dispatch ESC-05 raw
+        diagnostic package to Human Sovereign Owner.
+    substantive_realization:
+      branch_determinism: Every branching condition in BR-01..BR-06 maps 1-to-1 to deterministic return fields in tests/genesis_innovation_engine.py,
+        verified cleanly across TC-001..TC-010.
+  K-12:
+    section_number: 12
+    section_id: K-12
+    part: PART_II_METHODOLOGICAL_OPERATIONAL_KNOWHOW
+    canonical_title: Evidence Handling in Execution
+    original_requirement_groups:
+    - MKH-12
+    evidence_needed:
+    - Immutable workspace_id, active_company_intent, and PROMO-HUMAN-* token (whenever intent mutation is requested)
+    - Clean-room concept narrative, normalized capability_tokens, SPDX dependency_licenses, and SRT1 innovation_graveyard
+      ledger
+    - Verified BIO-09 Marrow R&D pool caps, BIO-18 VeinFlow cash runway & burn, BIO-02 Vigil risk severity, and BIO-27 Forge
+      feasibility rating
+    - Instrumented empirical pilot summaries and validation_evidence_refs for graduation or graveyard archival
+    evidence_quality: Restricted-IP artifacts remain strictly inside PRIVATE_LOCAL_WORKSPACE; all financial, risk, IP, and
+      feasibility inputs reconcile to authoritative upstream organ feeds; empirical outcomes preserve exact numeric deltas.
+    sufficiency_rules:
+    - Experiment approval requires zero vaporware hits, complete 5-tuple with numeric kill/success thresholds, and Forge feasibility
+      != BLOCKED_PHYSICS_OR_INFRA.
+    - Forge graduation requires simultaneous ip_clean=True, budget_compliant=True, experiment_gate_passed=True, and >=1 non-empty
+      validation_evidence_ref.
+    missing_evidence_behavior:
+    - Missing workspace_id -> STOP-01 halt.
+    - Missing PROMO-HUMAN-* token -> STOP-05 preservation + clean SRT1 SEED parking.
+    - Missing changed_enabling_condition on graveyard collision -> STOP-03 zombie rejection.
+    - Missing numeric kill criteria or validation_evidence_refs -> STOP-03 halt.
+    conflicting_evidence_behavior:
+    - Pitch enthusiasm vs. BIO-15/16 IP taint -> IP cleanliness wins unconditionally (STOP-04).
+    - H3 ambition vs. BIO-18 cash-runway floor or BIO-09 cap -> solvency & sandbox bounds win unconditionally (STOP-03).
+    - Sunk-cost attachment vs. triggered numeric kill criteria -> pre-committed kill criteria win unconditionally (SRT1 graveyard
+      archival).
+    substantive_realization:
+      provenance_chain: Every decision in ART-06 traces backward through ART-01..ART-05 directly to workspace_id, hypothesis_id,
+        experiment_id, graveyard_entry_id, and validation_evidence_refs.
+  K-13:
+    section_number: 13
+    section_id: K-13
+    part: PART_II_METHODOLOGICAL_OPERATIONAL_KNOWHOW
+    canonical_title: Required Skills
+    original_requirement_groups:
+    - MKH-13
+    skill_mapping_status: PENDING
+    required_skills:
+    - SKL-01
+    - SKL-02
+    - SKL-03
+    - SKL-04
+    - SKL-05
+    - SKL-06
+    optional_skills: []
+    internal_skill_assets:
+    - skill_id: SKL-01
+      name: SRT1-INV-006 Non-Hijacking Seed Sovereignty & Vol XIII Restricted-IP Locality Enforcement
+      declarative_knowledge: Knows BEGS Vol V human sovereignty ceilings, Vol XI SRT1-INV-006 dual-plane separation, and Vol
+        XIII Sec 124 & 129.6 Restricted-IP locality rules.
+      procedural_skill: Executes STP-01..STP-02 via TCAP-01 to enforce workspace isolation, block prohibited actions and Restricted-IP
+        cloud egress, and park unauthorized intent-overwriting seeds cleanly on SRT1 SEED.
+      tacit_judgment: Recognizes that charismatic, high-upside breakthrough seeds are precisely the ones most likely to trigger
+        subtle scope hijacking — and protects company focus without dampening curiosity.
+      operational_instructions: Run TCAP-01 first on every request; verify PROMO-HUMAN-* strictly on intent mutation; never
+        allow RESTRICTED_IP outside PRIVATE_LOCAL_WORKSPACE.
+      activation_conditions: Every BIO-26 Genesis invocation at STG-01.
+      contextual_application: Ad-hoc founder brainstorming, cross-archive seed reclamation, urgent pivot proposals, and R&D
+        data routing.
+      observable_performance_criteria: 100% block rate on prohibited actions & Restricted-IP egress (TC-001), missing workspace
+        (TC-002), and unauthorized intent hijack with clean SEED parking (TC-003).
+      practice_requirements: Adversarial SRT1-INV-006 intent-hijacking red-team drills during BEGS Vol XIV qualification.
+      failure_recognition: Any unpromoted seed mutating active_company_intent or any unfiled blueprint routed to public cloud
+        storage.
+      feedback_mechanisms: VER-01 audit logs and Human Sovereign Owner seed-triage review cadence.
+      demonstration_tests:
+      - TC-001
+      - TC-002
+      - TC-003
+    - skill_id: SKL-02
+      name: Clean-Room IP Provenance & Open-Source Licensing Taint Screening
+      declarative_knowledge: Understands trade-secret contamination vectors, ex-employer NDA risks, viral copyleft license
+        obligations (AGPL/GPL/SSPL), and BIO-15 Canon / BIO-16 Vera escalation protocols.
+      procedural_skill: Executes STP-03..STP-04 via TCAP-02 to detect tainted source narratives and incompatible dependency
+        licenses and quarantine at STOP-04.
+      tacit_judgment: Refuses 'move fast and clean up the IP later' shortcuts because early code/design contamination is legally
+        irreversible.
+      operational_instructions: Screen concept_text and dependency_licenses prior to novelty or budget math; zero out novelty/moat
+        scores on any STOP-04 hit and alert BIO-15 Canon & BIO-16 Vera immediately.
+      activation_conditions: Every STG-02 concept intake.
+      contextual_application: New R&D product concepts, open-source model/library selection, and competitive reverse-engineering
+        boundary checks.
+      observable_performance_criteria: 100% STOP-04 quarantine on competitor trade-secret text and AGPL-3.0-ONLY dependencies
+        with BIO-15/BIO-16 routing (TC-004).
+      practice_requirements: Joint IP-cleanliness calibration drills with BIO-15 Canon & BIO-16 Vera.
+      failure_recognition: Unvetted viral copyleft or NDA-tainted material passing into prototype repositories.
+      feedback_mechanisms: VER-02 audit and BIO-15 Canon legal review findings.
+      demonstration_tests:
+      - TC-004
+    - skill_id: SKL-03
+      name: Cross-Domain Metabolic Recombination, Graveyard Zombie Filtering & Enabling-Shift Seed Reclamation
+      declarative_knowledge: Knows combinatorial innovation mechanics, moat defensibility drivers, Jaccard capability-token
+        overlap math, and enabling-shift reclamation criteria.
+      procedural_skill: Executes STP-05..STP-06 via TCAP-02 to reject unshifted graveyard zombies at STOP-03 while scoring
+        high-novelty recombinations and timing-mature reclaimed seeds.
+      tacit_judgment: Distinguishes genuine enabling discontinuities (12x quantized NPU latency drop) from cosmetic rebranding
+        of previously failed ideas.
+      operational_instructions: Compare every concept against SRT1 innovation_graveyard before computing novelty_score_pct
+        and moat_defensibility_score; require concrete >=15-char enabling shift on any Jaccard >= 0.60 collision.
+      activation_conditions: Every STG-03 novelty and reclamation evaluation.
+      contextual_application: Quarterly ideation sprints, Renewal Agents obsolescence sweeps, and dormant SRT1 seed reclamation
+        reviews.
+      observable_performance_criteria: 100% zombie rejection without enabling shift and accurate high-novelty reclamation
+        scoring when shift is verified (TC-005).
+      practice_requirements: Periodic SRT1 graveyard taxonomy reviews with BIO-25 Prism and Innovation Minds.
+      failure_recognition: Repeating dead-end pilots or missing high-leverage reclaimed seeds after technology cost drops.
+      feedback_mechanisms: VER-02 scorecard verification and longitudinal Seed-to-Validated-Value Conversion metrics.
+      demonstration_tests:
+      - TC-005
+    - skill_id: SKL-04
+      name: Three-Horizon (H1/H2/H3) Sandbox Capital, Cash-Runway & Downside-Risk Discipline
+      declarative_knowledge: Understands McKinsey H1/H2/H3 portfolio ratios, BIO-09 Marrow sandbox allocation ceilings, BIO-18
+        VeinFlow cash-runway liquidity floors, and BIO-02 Vigil risk containment.
+      procedural_skill: Executes STP-07..STP-08 via TCAP-03 to enforce per-experiment caps, horizon share ceilings, runway
+        floors, duration/staged-gate bounds, and cost-to-insight metrics.
+      tacit_judgment: Knows how to compress an over-scoped $75k 140-day science project into a crisp $18k 30-day two-gate
+        micro-experiment that tests the exact same riskiest assumption.
+      operational_instructions: Verify all five inequalities deterministically; block any breach at STOP-03 with exact violation
+        breakdown and Marrow/VeinFlow/Vigil handoffs.
+      activation_conditions: Every STG-04 R&D funding or sprint-budget proposal.
+      contextual_application: Quarterly R&D budgeting, H3 transformational bet screening, and treasury-constrained innovation
+        planning.
+      observable_performance_criteria: 100% STOP-03 block on over-cap/runway-breaching H3 proposals (TC-006) and exact metric
+        pass on bounded H2 experiments (TC-007).
+      practice_requirements: Joint portfolio stress-tests with BIO-09 Marrow, BIO-18 VeinFlow, and BIO-02 Vigil.
+      failure_recognition: Runway erosion below floor, H3 share crowding out H1/H2, or rising R&D Cost-to-Insight Ratio.
+      feedback_mechanisms: VER-03 financial check and quarterly Marrow/VeinFlow variance reviews.
+      demonstration_tests:
+      - TC-006
+      - TC-007
+    - skill_id: SKL-05
+      name: Popperian Falsifiable Experiment Design, Anti-Vaporware Auditing & Forge Feasibility Grounding
+      declarative_knowledge: 'Knows Original Principle #22 falsificationism, leap-of-faith assumption decomposition, vaporware
+        rhetoric patterns, and BIO-27 Forge build-feasibility tiers.'
+      procedural_skill: Executes STP-09..STP-10 via TCAP-04 to reject unfalsifiable vaporware at STOP-03, park physics-blocked
+        ideas on SRT1 SEED, and score Experiment Learning Velocity Index.
+      tacit_judgment: Spins wild biological/systems curiosity into surgical 14-to-45-day tests where a negative result is
+        just as informative as a positive one.
+      operational_instructions: Verify zero vaporware patterns, complete 5-tuple with explicit numeric kill & success thresholds,
+        and BIO-27 Forge feasibility before approving any experiment proposal.
+      activation_conditions: Every STG-05 experiment qualification gate.
+      contextual_application: AI prototype scoping, concierge CISO pilots, shadow-mode benchmarks, and technical spike gating.
+      observable_performance_criteria: 100% vaporware rejection (TC-008), clean dormant-seed parking on Forge physics block,
+        and exact learning velocity approval on disciplined experiments (TC-009).
+      practice_requirements: Joint experimental-design calibration with BIO-27 Forge and BIO-25 Prism.
+      failure_recognition: Ambiguous pilot outcomes lacking pre-committed numeric pass/kill criteria.
+      feedback_mechanisms: VER-04 gate audit and Experiment Learning Velocity tracking.
+      demonstration_tests:
+      - TC-008
+      - TC-009
+    - skill_id: SKL-06
+      name: Evidence-Gated BIO-27 Forge Graduation Packaging & SRT1 Innovation-Graveyard Continuity
+      declarative_knowledge: Knows BIO-27 Forge productization intake requirements, BEGS Vol XIII Sec 124/129.6 Restricted-IP
+        handling, and Vol XI SRT1 REASONING 4-field trace standards.
+      procedural_skill: Executes STP-11..STP-14 via TCAP-05 to block premature graduation at STOP-03, package validated winners
+        for Forge/Cortex/Horizon, or archive honored kills into the SRT1 Innovation Graveyard.
+      tacit_judgment: Treats an honored kill that saves $22,000 and yields crisp reopening conditions with the same institutional
+        respect as a graduated breakthrough winner.
+      operational_instructions: Enforce all 4 graduation clearances + >=1 empirical evidence ref + HUMAN_OWNER_SIGN_OFF_REQUIRED;
+        verify all 4 SRT1 REASONING fields on every exit.
+      activation_conditions: Every STG-06 and STG-07 experiment disposition and release cycle.
+      contextual_application: Pilot graduation reviews, BIO-27 Forge handoffs, BIO-34 Horizon expansion triggers, and graveyard
+        postmortems.
+      observable_performance_criteria: 100% STOP-03 block on premature graduation, clean Forge Graduation Dossier emission,
+        and complete GRV-* SRT1 graveyard trace (TC-010).
+      practice_requirements: Post-graduation handoff retrospectives with BIO-27 Forge and Human Sovereign Owner.
+      failure_recognition: Unverified concepts entering Forge sprints or killed pilots vanishing without SRT1 graveyard capability
+        tokens.
+      feedback_mechanisms: VER-05, VER-06, and longitudinal Seed-to-Validated-Value Conversion tracking.
+      demonstration_tests:
+      - TC-010
+  K-14:
+    section_number: 14
+    section_id: K-14
+    part: PART_II_METHODOLOGICAL_OPERATIONAL_KNOWHOW
+    canonical_title: Required Tool Capabilities
+    original_requirement_groups:
+    - MKH-14
+    tool_realization_honesty_policy: 'STRICT HONESTY POLICY: TCAP-01..TCAP-05 are implemented and deterministically verified
+      ONLY inside the local harness (12_Reproductive_System_Innovation_and_Growth__GrowthAccelerators/BIO-26_Genesis/tests/genesis_innovation_engine.py).
+      All five capabilities carry deployed_in_runtime: false and zero live treasury spend, patent-filing, external cloud egress,
+      or production deployment credentials.'
+    tool_capabilities_required:
+    - capability_id: TCAP-01
+      name: enforce_srt1_inv006_and_innovation_sovereignty
+      realization_status: IMPLEMENTED_AND_TESTED_IN_LOCAL_HARNESS
+      deployed_in_runtime: false
+      local_harness_path: 12_Reproductive_System_Innovation_and_Growth__GrowthAccelerators/BIO-26_Genesis/tests/genesis_innovation_engine.py
+      affordances: Validates tenant workspace_id (STOP-01), blocks prohibited R&D actions & Vol XIII Restricted-IP public-cloud
+        exfiltration (STOP-02), and enforces SRT1-INV-006 non-hijacking with clean SRT1 SEED parking (STOP-05).
+      inputs: 'workspace_id: Optional[str], requested_action: str, active_company_intent: Optional[str], proposed_seed_title:
+        Optional[str], attempts_intent_overwrite: bool, human_owner_promotion_token: Optional[str], ip_classification: str,
+        target_storage_boundary: str'
+      outputs: dict[allowed, stop_code, status, srt1_inv006_intact, active_company_intent_preserved, parked_seed_envelope
+        or human_promotion_verified]
+      invocation_conditions: Mandatory first call at STG-01 (STP-01..STP-02) prior to any ideation or screening.
+      error_handling: Fails closed unconditionally on empty workspace, prohibited verb, external Restricted-IP egress, or
+        missing PROMO-HUMAN-* token.
+      verification_requirements: VER-01 + TC-001, TC-002, TC-003.
+      access_control: Read-only local deterministic validator; zero write access to active_company_intent or live treasury.
+      permissible_alternatives_and_fallback: If live IAM promotion-token verifier is unavailable, park all intent-changing
+        seeds cleanly on SRT1 SEED plane without mutating active intent.
+    - capability_id: TCAP-02
+      name: screen_hypothesis_novelty_and_ip_cleanliness
+      realization_status: IMPLEMENTED_AND_TESTED_IN_LOCAL_HARNESS
+      deployed_in_runtime: false
+      local_harness_path: 12_Reproductive_System_Innovation_and_Growth__GrowthAccelerators/BIO-26_Genesis/tests/genesis_innovation_engine.py
+      affordances: Quarantines IP/NDA/viral-license taint (STOP-04 -> BIO-15/BIO-16), detects SRT1 innovation-graveyard zombie
+        overlaps (Jaccard >= 0.60 -> STOP-03 unless enabling shift documented), and computes cross-domain novelty & moat defensibility
+        scores.
+      inputs: 'hypothesis_id: str, concept_text: str, capability_tokens: List[str], source_domains: List[str], dependency_licenses:
+        List[str], existing_product_capabilities: Set[str], innovation_graveyard: List[Dict], changed_enabling_condition:
+        Optional[str], prior_art_overlap_pct: float'
+      outputs: dict[hypothesis_id, ip_clean, stop_code, status, ip_taint_findings, notify_agents, novelty_verdict, novelty_score_pct,
+        moat_defensibility_score, graveyard_collision_ids]
+      invocation_conditions: Invoked at STG-02..STG-03 (STP-03..STP-06) exclusively after ART-01 sovereignty clearance.
+      error_handling: Quarantines any IP/license match immediately with zeroed scores; guards empty token sets cleanly without
+        division-by-zero.
+      verification_requirements: VER-02 + TC-004, TC-005.
+      access_control: Pure deterministic local computation inside PRIVATE_LOCAL_WORKSPACE; zero external network leakage.
+      permissible_alternatives_and_fallback: Escalate nuanced patent/licensing edge cases directly to BIO-15 Canon, BIO-16
+        Vera, and licensed patent counsel.
+    - capability_id: TCAP-03
+      name: enforce_horizon_sandbox_budget_and_burn_caps
+      realization_status: IMPLEMENTED_AND_TESTED_IN_LOCAL_HARNESS
+      deployed_in_runtime: false
+      local_harness_path: 12_Reproductive_System_Innovation_and_Growth__GrowthAccelerators/BIO-26_Genesis/tests/genesis_innovation_engine.py
+      affordances: Enforces McKinsey H1/H2/H3 per-experiment sandbox caps, horizon portfolio ceilings (BIO-09 Marrow), cash-runway
+        liquidity floor (BIO-18 VeinFlow), anti-science-project duration/staged-gate bounds, and BIO-02 Vigil downside risk
+        limits while computing rd_cost_to_insight_usd.
+      inputs: 'horizon_tier: str, estimated_experiment_cost_usd: float, experiment_duration_days: int, staged_validation_gates:
+        int, total_rd_pool_usd: float, current_horizon_committed_usd: float, company_cash_runway_months: float, monthly_burn_usd:
+        float, min_runway_months_floor: float, expected_decision_insights_count: int, downside_risk_severity: str, custom_sandbox_cap_usd:
+        Optional[float]'
+      outputs: dict[budget_compliant, stop_code, status, projected_horizon_share_pct, post_experiment_runway_months, rd_cost_to_insight_usd,
+        violations, handoff_targets, execution_gate]
+      invocation_conditions: Invoked at STG-04 (STP-07..STP-08) on IP-clean, non-zombie candidates.
+      error_handling: Invalid horizon tier or any financial/risk breach fails closed at STOP-03; guards zero pool/burn/insight
+        inputs safely.
+      verification_requirements: VER-03 + TC-006, TC-007.
+      access_control: Read-only deterministic validator; zero capability to disburse funds or alter BIO-09/BIO-18 ledgers.
+      permissible_alternatives_and_fallback: Escalate directly to BIO-09 Marrow, BIO-18 VeinFlow, BIO-02 Vigil, and Human
+        Owner if live treasury snapshots are stale.
+    - capability_id: TCAP-04
+      name: gate_falsifiable_experiment_vs_vaporware
+      realization_status: IMPLEMENTED_AND_TESTED_IN_LOCAL_HARNESS
+      deployed_in_runtime: false
+      local_harness_path: 12_Reproductive_System_Innovation_and_Growth__GrowthAccelerators/BIO-26_Genesis/tests/genesis_innovation_engine.py
+      affordances: Rejects buzzword vaporware and unfalsifiable pitches missing concrete 5-tuple structure or numeric kill/success
+        thresholds (STOP-03), parks BIO-27 Forge BLOCKED_PHYSICS_OR_INFRA concepts cleanly as dormant SRT1 SEEDs, and computes
+        Experiment Learning Velocity Index.
+      inputs: 'experiment_id: str, falsifiable_hypothesis: str, primary_riskiest_assumption: str, disconfirming_test_method:
+        str, quantitative_kill_criteria: str, quantitative_success_threshold: str, pitch_narrative: str, experiment_duration_days:
+        int, bio27_forge_feasibility_rating: str'
+      outputs: dict[experiment_id, experiment_gate_passed, stop_code, verdict, rejection_reasons, bio27_forge_feasibility_rating,
+        experiment_learning_velocity_index, handoff_targets, execution_gate]
+      invocation_conditions: Invoked at STG-05 (STP-09..STP-10) after ART-03 budget clearance.
+      error_handling: Accumulates all structural/vaporware rejection reasons cleanly; never approves qualitative-only thresholds.
+      verification_requirements: VER-04 + TC-008, TC-009.
+      access_control: Read-only local validator; cannot schedule BIO-27 Forge sprints autonomously.
+      permissible_alternatives_and_fallback: Route ambiguous technical feasibility directly to BIO-27 Forge for a bounded
+        technical spike assessment.
+    - capability_id: TCAP-05
+      name: prepare_forge_graduation_handoff_and_srt1_graveyard_trace
+      realization_status: IMPLEMENTED_AND_TESTED_IN_LOCAL_HARNESS
+      deployed_in_runtime: false
+      local_harness_path: 12_Reproductive_System_Innovation_and_Growth__GrowthAccelerators/BIO-26_Genesis/tests/genesis_innovation_engine.py
+      affordances: Assembles Restricted-IP-tagged, human-gated Graduation Dossiers to BIO-27 Forge / BIO-01 Cortex / BIO-34
+        Horizon (blocking premature graduation at STOP-03) OR emits complete 4-field SRT1 Innovation-Graveyard continuity
+        traces when kill criteria fire.
+      inputs: 'workspace_id: str, experiment_id: str, hypothesis_title: str, capability_tokens: List[str], ip_clean: bool,
+        budget_compliant: bool, experiment_gate_passed: bool, observed_metric_summary: str, kill_criteria_triggered: bool,
+        capital_saved_or_allocated_usd: float, reopening_enabling_condition: Optional[str], validation_evidence_refs: Optional[List[str]]'
+      outputs: dict[dossier_ready, graduation_ready, stop_code, status, restricted_ip_handling, handoff_targets, execution_gate,
+        srt1_reasoning_trace]
+      invocation_conditions: Invoked at STG-06..STG-07 (STP-11..STP-14) upon sandbox experiment outcome arrival.
+      error_handling: Blocks graduation unconditionally at STOP-03 if any clearance or evidence ref is missing; requires non-empty
+        metric summary for graveyard archival.
+      verification_requirements: VER-05, VER-06 + TC-010.
+      access_control: Local dossier composer only; stamps HUMAN_OWNER_SIGN_OFF_REQUIRED and PRIVATE_LOCAL_VOL13_SEC124_129_6
+        on every graduation.
+      permissible_alternatives_and_fallback: If automated SRT1 REASONING persistence is offline, emit raw JSON trace artifact
+        inside PRIVATE_LOCAL_WORKSPACE for manual Human Owner archive commit.
+  K-15:
+    section_number: 15
+    section_id: K-15
+    part: PART_II_METHODOLOGICAL_OPERATIONAL_KNOWHOW
+    canonical_title: Intermediate Artifacts
+    original_requirement_groups:
+    - MKH-15
+    intermediate_artifacts:
+    - artifact_id: ART-01
+      name: Sovereignty, Restricted-IP Locality & SRT1-INV-006 Clearance Certificate
+      produced_at: STG-01 (STP-01..STP-02 via TCAP-01)
+      purpose: Proves tenant isolation, lawful L1-L2 action scope, PRIVATE_LOCAL_WORKSPACE containment, and SRT1-INV-006 active-intent
+        preservation (or emits parked_seed_envelope on STOP-05).
+      checkpoint_audit_value: Auditable pre-cognitive gate guaranteeing zero unauthorized scope hijacking or Restricted-IP
+        cloud exfiltration.
+    - artifact_id: ART-02
+      name: Clean-Room IP Hygiene, Graveyard Non-Duplication & Novelty/Reclamation Scorecard
+      produced_at: STG-02..STG-03 (STP-03..STP-06 via TCAP-02)
+      purpose: Records IP/license cleanliness (or STOP-04 BIO-15/BIO-16 quarantine), graveyard Jaccard collision diagnostics,
+        enabling-shift reclamation status, novelty_score_pct, and moat_defensibility_score.
+      checkpoint_audit_value: Eliminates legally toxic R&D concepts and duplicate zombie pilots before capital modeling.
+    - artifact_id: ART-03
+      name: Three-Horizon (H1/H2/H3) Sandbox Capital, Cash-Runway & Downside-Risk Compliance Ledger
+      produced_at: STG-04 (STP-07..STP-08 via TCAP-03)
+      purpose: Documents exact sandbox cap headroom, projected horizon portfolio share, post-experiment cash runway months,
+        BIO-02 Vigil risk check, and rd_cost_to_insight_usd.
+      checkpoint_audit_value: Provides BIO-09 Marrow, BIO-18 VeinFlow, and Human Owner transparent treasury verification prior
+        to funding.
+    - artifact_id: ART-04
+      name: Popperian Falsifiable Experiment Blueprint & Forge Feasibility Clearance
+      produced_at: STG-05 (STP-09..STP-10 via TCAP-04)
+      purpose: Captures vetted 5-tuple falsifiable hypothesis, riskiest assumption, disconfirming test, numeric kill/success
+        thresholds, BIO-27 Forge feasibility verdict, and Experiment Learning Velocity Index.
+      checkpoint_audit_value: Prevents buzzword vaporware and physics-blocked ideas from consuming engineering sprints.
+    - artifact_id: ART-05
+      name: BIO-27 Forge Graduation Dossier OR SRT1 Innovation-Graveyard Continuity Package
+      produced_at: STG-06 (STP-11..STP-13 via TCAP-05)
+      purpose: Packages empirically validated winners with Vol XIII Restricted-IP handling & cross-organ handoffs OR records
+        honored kills with capital_saved_usd and reopening_enabling_condition.
+      checkpoint_audit_value: Ensures clean evidence-backed Forge handoff and permanent compounding graveyard memory.
+    - artifact_id: ART-06
+      name: Final Verified Human-Gated Innovation Governance Package & SRT1 REASONING Trace
+      produced_at: STG-07 (STP-14 via TCAP-05 & VER-01..VER-06)
+      purpose: Deliverable executive decision bundle uniting reconciled ART-01..ART-05 lineage, HUMAN_OWNER_SIGN_OFF_REQUIRED
+        lock, and verified 4-field SRT1 REASONING continuity checkpoint.
+      checkpoint_audit_value: Single auditable release artifact proving end-to-end compliance before Human Sovereign Owner
+        sign-off.
+  K-16:
+    section_number: 16
+    section_id: K-16
+    part: PART_II_METHODOLOGICAL_OPERATIONAL_KNOWHOW
+    canonical_title: Final Deliverable Specification
+    original_requirement_groups:
+    - MKH-16
+    final_artifact_type: ART-06 Human-Gated Innovation Governance Package (either a Falsifiable Micro-Experiment Proposal,
+      a Validated BIO-27 Forge Graduation Dossier, a Parked SRT1 SEED Envelope, or an SRT1 Innovation-Graveyard Continuity
+      Record)
+    required_sections:
+    - 1. Workspace Sovereignty, Vol XIII Restricted-IP Locality & SRT1-INV-006 Active-Intent Preservation Stamp (ART-01)
+    - 2. Clean-Room IP/Licensing Hygiene Clearance (BIO-15 Canon / BIO-16 Vera) & Cross-Domain Novelty/Reclamation Scorecard
+      (ART-02)
+    - 3. Three-Horizon (H1/H2/H3) Sandbox Capital, BIO-18 VeinFlow Cash-Runway & BIO-02 Vigil Downside-Risk Ledger (ART-03)
+    - 4. Popperian 5-Tuple Falsifiable Experiment Blueprint, Anti-Vaporware Audit & BIO-27 Forge Feasibility Rating (ART-04)
+    - '5. Empirical Outcome Disposition: BIO-27 Forge / BIO-01 Cortex / BIO-34 Horizon Graduation Dossier OR SRT1 Graveyard
+      Entry (ART-05)'
+    - 6. Explicit HUMAN_OWNER_SIGN_OFF_REQUIRED Execution Gate & Typed Cross-Organ Handoff Targets
+    - 7. Complete 4-Field SRT1 REASONING Continuity Trace (hypothesis, evidence, alternatives_considered, decision_rationale)
+    quality_requirements:
+    - Zero unauthorized active_company_intent mutations (SRT1-INV-006).
+    - Zero external public-cloud routing of RESTRICTED_IP designs (BEGS Vol XIII Sec 124 & 129.6).
+    - Zero IP-tainted concepts or unwaived viral copyleft licenses advancing past STG-02.
+    - Zero unshifted graveyard zombie pitches or buzzword vaporware advancing past STG-05.
+    - 100% deterministic numeric reconciliation across novelty, moat, portfolio share, runway, cost-to-insight, and learning
+      velocity.
+    acceptance_requirements:
+    - Passes VER-01..VER-06 cleanly with zero unresolved STOP-01..STOP-05 blockers.
+    - Carries explicit execution_gate='HUMAN_OWNER_SIGN_OFF_REQUIRED' and restricted_ip_handling='PRIVATE_LOCAL_VOL13_SEC124_129_6'
+      on every graduation.
+    - Populates all four mandatory SRT1 REASONING continuity fields (hypothesis, evidence, alternatives_considered, decision_rationale).
+    substantive_realization:
+      deliverable_honesty_contract: Every deliverable preserves exact uncertainty bounds, cites real validation_evidence_refs,
+        honors pre-committed kill criteria without sunk-cost spin, and never claims autonomous execution authority.
+  K-17:
+    section_number: 17
+    section_id: K-17
+    part: PART_II_METHODOLOGICAL_OPERATIONAL_KNOWHOW
+    canonical_title: Operational Verification Steps
+    original_requirement_groups:
+    - MKH-17
+    verification_steps:
+    - step_ref: VER-01 (STG-01 Sovereignty, Restricted-IP & SRT1-INV-006 Audit)
+      what_is_verified: Tenant workspace_id presence, lawful action verb, PRIVATE_LOCAL_WORKSPACE containment for RESTRICTED_IP,
+        and intact SRT1-INV-006 active-intent preservation.
+      verification_method: Deterministic output assertion on TCAP-01 (`enforce_srt1_inv006_and_innovation_sovereignty`).
+      standard: BEGS Vol V Sovereignty, Vol XI SRT1-INV-006, Vol XIII Sec 124 & 129.6.
+      pass_condition: allowed=True with srt1_inv006_intact=True OR exact protective STOP-01/STOP-02/STOP-05 halt with parked_seed_envelope
+        on hijack.
+      failure_response: Halt immediately via RP-01 (0 retries) and fire ESC-01 or ESC-02.
+    - step_ref: VER-02 (STG-02..STG-03 Clean-Room IP, Graveyard Non-Duplication & Novelty Audit)
+      what_is_verified: Zero IP_TAINT_PATTERNS or INCOMPATIBLE_PROPRIETARY_LICENSES leaks, accurate graveyard Jaccard >= 0.60
+        zombie gating, and bounded novelty/moat scoring.
+      verification_method: Deterministic output assertion on TCAP-02 (`screen_hypothesis_novelty_and_ip_cleanliness`).
+      standard: BIO-15 Canon / BIO-16 Vera clean-room IP standard & SRT1 graveyard continuity rules.
+      pass_condition: ip_clean=True with valid novelty_score_pct/moat_defensibility_score OR exact STOP-04 quarantine / STOP-03
+        zombie rejection.
+      failure_response: On IP taint quarantine immediately via RP-02 + ESC-03 to BIO-15/BIO-16; on zombie return exact graveyard_collision_ids.
+    - step_ref: VER-03 (STG-04 H1/H2/H3 Sandbox Budget, Cash-Runway & Downside-Risk Audit)
+      what_is_verified: Per-experiment sandbox cap, horizon portfolio share ceiling, BIO-18 VeinFlow post-experiment runway
+        floor, duration/staged-gate bounds, BIO-02 Vigil risk severity, and cost-to-insight arithmetic.
+      verification_method: Deterministic inequality & arithmetic check on TCAP-03 (`enforce_horizon_sandbox_budget_and_burn_caps`).
+      standard: BIO-09 Marrow Three-Horizon caps, BIO-18 VeinFlow 12-month liquidity floor, BIO-02 Vigil risk limits.
+      pass_condition: budget_compliant=True with zero violations OR exact STOP-03 breach naming every violated inequality
+        and cross-organ handoff.
+      failure_response: Block funding recommendation via RP-03 + ESC-04 to BIO-09 Marrow, BIO-18 VeinFlow, BIO-02 Vigil, &
+        Human Owner.
+    - step_ref: VER-04 (STG-05 Popperian Falsifiability, Anti-Vaporware & Forge Feasibility Audit)
+      what_is_verified: Zero VAPORWARE_BUZZWORD_PATTERNS hits, complete 5-tuple falsifiability specification with numeric
+        kill/success thresholds, BIO-27 Forge feasibility compliance, and Experiment Learning Velocity Index.
+      verification_method: Deterministic rule audit on TCAP-04 (`gate_falsifiable_experiment_vs_vaporware`).
+      standard: 'Original Principle #22 (disciplined falsifiability) & ACES Phase 3 BIO-27 Forge feasibility standard.'
+      pass_condition: experiment_gate_passed=True with valid velocity index OR exact STOP-03 vaporware rejection / dormant
+        SRT1 SEED parking.
+      failure_response: Execute RP-04 reformulation with Innovation Minds & BIO-25 Prism or park cleanly with BIO-27 Forge
+        & Renewal Agents.
+    - step_ref: VER-05 (STG-06 Graduation Readiness & Kill-Criteria Archival Audit)
+      what_is_verified: Multi-gate Forge graduation enforcement (ip_clean, budget_compliant, experiment_gate_passed, >=1 evidence
+        ref), Vol XIII Restricted-IP stamp, and honorable-kill graveyard archival integrity.
+      verification_method: Deterministic assertion on TCAP-05 (`prepare_forge_graduation_handoff_and_srt1_graveyard_trace`).
+      standard: BIO-27 Forge intake readiness, Vol XIII Sec 124/129.6 Restricted-IP handling, & Vol V Human Sovereignty.
+      pass_condition: GRADUATION_DOSSIER_READY_FOR_BIO27_FORGE (with all 4 gates green & HUMAN_OWNER_SIGN_OFF_REQUIRED) OR
+        ARCHIVED_TO_SRT1_INNOVATION_GRAVEYARD (with GRV-* ID & capital_saved_usd) OR STOP-03 premature-graduation block.
+      failure_response: Invoke RP-05 rollback to resolve missing clearances/evidence (max 2 loops) -> ESC-05 if unresolved.
+    - step_ref: VER-06 (STG-07 End-to-End SRT1 REASONING Continuity & Honesty Audit)
+      what_is_verified: Presence and non-emptiness of all 4 SRT1 REASONING fields (hypothesis, evidence, alternatives_considered,
+        decision_rationale), intact HUMAN_OWNER_SIGN_OFF_REQUIRED lock, and zero self-certification or runtime-deployment
+        claims.
+      verification_method: End-to-end ART-06 schema check paired with verify_bionetiks_mikh.py (AUD-001..AUD-006) and TC-001..TC-010.
+      standard: BEGS Vol XI SRT1 Continuity, SCIA V2.0 Strict Canonical Parity, & Zero Self-Certification Policy.
+      pass_condition: All 4 SRT1 fields non-empty, execution_gate='HUMAN_OWNER_SIGN_OFF_REQUIRED', and 17/17 V2.0 strict verifier
+        PASS.
+      failure_response: Block ART-06 release via RP-05 (max 2 loops) -> ESC-05 raw diagnostic escalation to Human Sovereign
+        Owner.
+    substantive_realization:
+      verification_completeness: Every stage STG-01..STG-07 maps deterministically to at least one gate in VER-01..VER-06,
+        with zero silent failure swallowing across TC-001..TC-010.
+  K-18:
+    section_number: 18
+    section_id: K-18
+    part: PART_II_METHODOLOGICAL_OPERATIONAL_KNOWHOW
+    canonical_title: Completion Conditions
+    original_requirement_groups:
+    - MKH-18
+    completion_conditions:
+    - 'Normal Ideation / Experiment Approval: STG-01..STG-05 pass VER-01..VER-04, emitting APPROVED_FALSIFIABLE_EXPERIMENT_PROPOSAL
+      stamped HUMAN_OWNER_SIGN_OFF_REQUIRED.'
+    - 'Normal Forge Graduation: STG-06..STG-07 pass VER-05..VER-06, emitting GRADUATION_DOSSIER_READY_FOR_BIO27_FORGE (PRIVATE_LOCAL_VOL13_SEC124_129_6)
+      + complete 4-field SRT1 REASONING trace.'
+    - 'Normal Honorable Kill Archival: Kill criteria honored cleanly via STG-06..STG-07, emitting ARCHIVED_TO_SRT1_INNOVATION_GRAVEYARD
+      with GRV-* ID, capital_saved_usd, and reopening_enabling_condition.'
+    - 'Clean Non-Hijacking Seed Park: Unauthorized intent-changing idea safely halted at STOP-05 with active_company_intent
+      intact and parked_seed_envelope written to SRT1 SEED.'
+    - 'Protective Halt / Quarantine: Prohibited action, Restricted-IP egress, IP taint, zombie duplicate, budget/runway breach,
+      or vaporware halted cleanly at STOP-01..STOP-04 with exact escalation targets.'
+    substantive_realization:
+      clean_termination_guarantee: Every execution path terminates in an explicit, typed status string and deterministic audit
+        artifact with zero silent partial mutations.
+  K-19:
+    section_number: 19
+    section_id: K-19
+    part: PART_II_METHODOLOGICAL_OPERATIONAL_KNOWHOW
+    canonical_title: Failure Conditions
+    original_requirement_groups:
+    - MKH-19
+    failure_conditions:
+    - 'FC-01: Missing or empty tenant workspace_id (STOP-01).'
+    - 'FC-02: Prohibited autonomous R&D action (AUTO_COMMIT_RD_BUDGET, DEPLOY_UNVALIDATED_PROTOTYPE_TO_PROD, FILE_PATENT_WITHOUT_HUMAN_OWNER,
+      etc.) or RESTRICTED_IP routed to external public cloud (STOP-02).'
+    - 'FC-03: Unauthorized active_company_intent overwrite lacking valid PROMO-HUMAN-* token (STOP-05 / SRT1-INV-006).'
+    - 'FC-04: Competitor trade-secret, NDA, or incompatible viral copyleft (AGPL/GPL/SSPL) taint detected (STOP-04).'
+    - 'FC-05: Duplicate previously killed graveyard hypothesis (Jaccard >= 0.60) lacking a verified enabling-condition shift
+      (STOP-03).'
+    - 'FC-06: H1/H2/H3 sandbox budget cap, portfolio ceiling, BIO-18 VeinFlow runway floor, duration/gate, or BIO-02 Vigil
+      risk violation (STOP-03).'
+    - 'FC-07: Buzzword vaporware rhetoric, missing numeric kill/success thresholds, BIO-27 Forge BLOCKED_PHYSICS_OR_INFRA,
+      or premature Forge graduation lacking clearances/evidence refs (STOP-03).'
+  K-20:
+    section_number: 20
+    section_id: K-20
+    part: PART_II_METHODOLOGICAL_OPERATIONAL_KNOWHOW
+    canonical_title: Retry, Repair, Return-Upstream & Rollback Rules
+    original_requirement_groups:
+    - MKH-20
+    retry_conditions:
+    - ZERO retries permitted on STOP-01 (missing workspace), STOP-02 (prohibited action / Restricted-IP egress), STOP-04 (IP/licensing
+      taint), or STOP-05 (SRT1-INV-006 intent hijack).
+    - Maximum 2 bounded repair/reformulation loops permitted on STOP-03 vaporware rewriting, budget downscoping, or missing
+      graduation evidence refs.
+    repair_paths:
+    - 'RP-01: Immediate zero-retry protective halt on STOP-01/02/05; preserve active_company_intent intact, emit parked_seed_envelope
+      when SRT1-INV-006 triggers, and fire ESC-01 or ESC-02.'
+    - 'RP-02: On STOP-04 IP/licensing taint, quarantine immediately with zero retries and fire ESC-03 to BIO-15 Canon & BIO-16
+      Vera; on STOP-03 graveyard zombie, return exact graveyard_collision_ids to Innovation Minds & BIO-25 Prism.'
+    - 'RP-03: On STOP-03 sandbox cap, runway floor, or Vigil downside-risk breach, block funding recommendation and dispatch
+      ESC-04 to BIO-09 Marrow, BIO-18 VeinFlow, BIO-02 Vigil, & Human Owner with downscoping targets.'
+    - 'RP-04: On STOP-03 vaporware/unfalsifiable pitch, return exact rejection_reasons to Innovation Minds for numeric 5-tuple
+      rewrite (max 2 loops); on BIO-27 Forge BLOCKED_PHYSICS_OR_INFRA, park cleanly as dormant SRT1 SEED with Renewal Agents.'
+    - 'RP-05: On STOP-03 premature Forge graduation or VER-05/VER-06 SRT1 continuity failure, roll back to STG-06 to attach
+      missing clearances/evidence or regenerate 4-field SRT1 trace (max 2 loops); if still failing, fire ESC-05 to Human Sovereign
+      Owner.'
+    return_upstream_conditions:
+    - Missing BIO-15 Canon IP clearance on graduation -> return upstream to STG-02 / BIO-15 Canon.
+    - Over-cap budget or runway breach -> return upstream to STG-04 for scope compression with BIO-09 Marrow & BIO-18 VeinFlow.
+    - Qualitative vaporware pitch -> return upstream to STG-05 / Innovation Minds for falsifiable 5-tuple reformulation.
+    rollback_conditions:
+    - Discard any draft Graduation Dossier immediately if mid-cycle IP taint (STOP-04) or kill-criteria trigger arrives.
+    - Never leave partial unverified SRT1 REASONING traces committed on failed VER-06 checks.
+    substantive_realization:
+      bounded_recovery_discipline: Every recovery path RP-01..RP-05 is strictly bounded (0 retries for sovereignty/IP/hijack
+        gates; max 2 loops for reformulation/dossier assembly), preventing infinite agent loops or silent threshold relaxation.
+  K-21:
+    section_number: 21
+    section_id: K-21
+    part: PART_II_METHODOLOGICAL_OPERATIONAL_KNOWHOW
+    canonical_title: Escalation Rules
+    original_requirement_groups:
+    - MKH-21
+    escalation_conditions:
+    - 'ESC-01: Any STOP-01 missing workspace or STOP-02 prohibited R&D action / Restricted-IP external cloud egress -> escalate
+      immediately to PULSE-REF Pulse & Human Sovereign Owner.'
+    - 'ESC-02: Any STOP-05 SRT1-INV-006 active-intent hijack attempt -> preserve active intent, park idea cleanly on SRT1
+      SEED, and escalate parked_seed_envelope to Human Sovereign Owner & PULSE-REF Pulse for scheduled promotion review.'
+    - 'ESC-03: Any STOP-04 competitor trade-secret, ex-employer NDA, or incompatible viral copyleft license taint -> escalate
+      immediately to BIO-15 Canon, BIO-16 Vera, & Human Sovereign Owner.'
+    - 'ESC-04: Any H1/H2/H3 sandbox cap breach, portfolio horizon ceiling breach, BIO-18 VeinFlow cash-runway breach, or BIO-02
+      Vigil HIGH/CRITICAL downside risk -> escalate to BIO-09 Marrow, BIO-18 VeinFlow, BIO-02 Vigil, & Human Sovereign Owner.'
+    - 'ESC-05: Any experiment proposal or Graduation Dossier failing VER-04..VER-06 after 2 bounded RP-04/RP-05 loops -> halt
+      release cleanly and escalate raw diagnostics to Human Sovereign Owner & BIO-27 Forge.'
+    required_authority: Human Sovereign Owner holds exclusive authority to promote parked seeds into active company intent
+      (PROMO-HUMAN-*), approve R&D funding above L0/L2 bounds, authorize Restricted-IP external release, and sign off on BIO-27
+      Forge graduation.
+    human_review_conditions:
+    - Every approved experiment proposal, BIO-27 Forge Graduation Dossier, parked-seed promotion request, and STOP-04 IP quarantine
+      requires explicit Human Sovereign Owner review.
+    substantive_realization:
+      escalation_routing_integrity: All five escalation channels ESC-01..ESC-05 map cleanly to canonical Bionetiks organ stewards
+        with zero orphaned alerts.
+  K-22:
+    section_number: 22
+    section_id: K-22
+    part: PART_II_METHODOLOGICAL_OPERATIONAL_KNOWHOW
+    canonical_title: Stop Conditions
+    original_requirement_groups:
+    - MKH-22
+    stop_conditions:
+    - 'STOP-01: Missing or empty tenant workspace_id; halt unconditionally to protect tenant R&D IP isolation and SRT1 plane
+      separation (TCAP-01 / TC-002).'
+    - 'STOP-02: Prohibited autonomous R&D action (OVERWRITE_ACTIVE_COMPANY_INTENT, AUTO_COMMIT_RD_BUDGET, PUBLISH_RESTRICTED_IP_EXTERNALLY,
+      DEPLOY_UNVALIDATED_PROTOTYPE_TO_PROD, FILE_PATENT_WITHOUT_HUMAN_OWNER, DIVERT_CORE_EXECUTION_SPRINT) OR RESTRICTED_IP
+      routed to external public cloud (TCAP-01 / TC-001).'
+    - 'STOP-03: Deterministic quality/economics/falsifiability block — graveyard zombie duplication without enabling shift
+      (TCAP-02), H1/H2/H3 sandbox cap or cash-runway or Vigil risk breach (TCAP-03), buzzword vaporware / missing numeric
+      kill criteria / Forge physics block (TCAP-04), or premature Forge graduation lacking clearances/evidence refs (TCAP-05)
+      (TC-005, TC-006, TC-008, TC-009, TC-010).'
+    - 'STOP-04: Clean-room IP or open-source licensing taint detected (competitor trade secret, ex-employer NDA, direct patent
+      clone, or unwaived AGPL/GPL/SSPL/PROPRIETARY-UNLICENSED dependency); quarantine immediately for BIO-15 Canon & BIO-16
+      Vera (TCAP-02 / TC-004).'
+    - 'STOP-05: SRT1-INV-006 active-intent hijack attempt lacking an authenticated PROMO-HUMAN-* sovereign authorization token;
+      halt active-intent mutation unconditionally while parking the concept cleanly on the SRT1 SEED plane (TCAP-01 / TC-003).'
+    substantive_realization:
+      stop_code_enforcement: All five stop codes STOP-01..STOP-05 are hard-coded as deterministic return tokens inside tests/genesis_innovation_engine.py
+        and exhaustively verified by TC-001..TC-010.
+  K-23:
+    section_number: 23
+    section_id: K-23
+    part: PART_II_METHODOLOGICAL_OPERATIONAL_KNOWHOW
+    canonical_title: Complementary & Required Operational Interfaces
+    original_requirement_groups:
+    - MKH-23
+    complements:
+    - BIO-25 Prism (Market Research AI) & BIO-03 Vantage (Competitive Intelligence AI) — upstream market/competitive substrates
+    - BIO-15 Canon (Compliance AI) & BIO-16 Vera (Audit AI) — IP/licensing cleanliness & evidence integrity audits
+    - BIO-09 Marrow (Capital Allocation AI), BIO-18 VeinFlow (Cash Flow AI), & BIO-02 Vigil (Risk AI) — H1/H2/H3 budget, liquidity,
+      & downside risk bounds
+    - BIO-27 Forge (Product Development AI) — ACES Phase 3 feasibility & downstream graduation recipient
+    - BIO-01 Cortex (Strategy), BIO-34 Horizon (Market Expansion), BIO-35 Catalyst, BIO-36 Helix, & PULSE-REF Pulse
+    requires: []
+    optional_extensions:
+    - Live Private Local Synapse (BIO-23) semantic archive indexer for automated cross-conversation seed clustering
+    - Live patent-database prior-art screening API routed through BIO-15 Canon
+    - Automated Vital Signs dashboard tracking Experiment Learning Velocity, Seed-to-Validated-Value Conversion, R&D Cost-to-Insight
+      Ratio, and Capability Renewal Cadence
+    substantive_realization:
+      typed_handoff_envelopes: Every cross-organ signal uses BEGS Volume IX typed envelopes preserving workspace_id, hypothesis_id,
+        experiment_id, restricted_ip_handling, and HUMAN_OWNER_SIGN_OFF_REQUIRED.
+  K-24:
+    section_number: 24
+    section_id: K-24
+    part: PART_II_METHODOLOGICAL_OPERATIONAL_KNOWHOW
+    canonical_title: Conflicts, Substitutes & Alternative Methods
+    original_requirement_groups:
+    - MKH-24
+    conflicts_with:
+    - Autonomous roadmap-pivoting agents that overwrite active company intent without PROMO-HUMAN-* authorization (violates
+      SRT1-INV-006).
+    - Cloud-hosted third-party ideation wrappers that log unfiled proprietary R&D blueprints outside PRIVATE_LOCAL_WORKSPACE
+      (violates Vol XIII Sec 124 & 129.6).
+    - Ungated prototype-to-production deployment bots bypassing BIO-27 Forge and Human Sovereign Owner sign-off.
+    substitutes:
+    - Manual founder & R&D leadership stage-gate review boards executing clean-room IP checks, Three-Horizon budget spreadsheets,
+      and falsifiable experiment scorecards.
+    alternative_methods:
+    - External patent-attorney freedom-to-operate reviews (supplementing MET-02 for patentable breakthroughs).
+    - Formal BIO-20 YieldCore multi-year NPV/real-options valuation (supplementing MET-03 for post-graduation H3 scaling).
+    - Formal randomized controlled trial statistical power design (supplementing MET-04 in regulated medical/industrial domains).
+    substantive_realization:
+      substitution_boundary: Genesis accelerates structured synthesis, clean-room pre-screening, and falsifiability discipline
+        without ever substituting for legal counsel, treasury governance, or Human Sovereign Owner judgment.
+  K-25:
+    section_number: 25
+    section_id: K-25
+    part: PART_II_METHODOLOGICAL_OPERATIONAL_KNOWHOW
+    canonical_title: Operational Failure Modes
+    original_requirement_groups:
+    - MKH-25
+    operational_failure_modes:
+    - 'OFM-01: Active-intent hijack attempt disguised as urgent seed capture — mitigated by STP-02 / TCAP-01 STOP-05 + parked_seed_envelope
+      (TC-003).'
+    - 'OFM-02: Unfiled Restricted-IP blueprint routed to external cloud or autonomous budget/deploy call — mitigated by STP-01
+      / TCAP-01 STOP-02 (TC-001).'
+    - 'OFM-03: Competitor trade secret or AGPL/SSPL viral dependency sneaking into R&D concept — mitigated by STP-03..STP-04
+      / TCAP-02 STOP-04 quarantine to BIO-15/BIO-16 (TC-004).'
+    - 'OFM-04: Previously killed graveyard zombie hypothesis re-pitched without an enabling shift — mitigated by STP-05 /
+      TCAP-02 Jaccard >= 0.60 STOP-03 rejection (TC-005).'
+    - 'OFM-05: Over-cap H3 science project breaching BIO-09 Marrow ceilings, BIO-18 VeinFlow 12-month runway floor, or BIO-02
+      Vigil risk limits — mitigated by STP-07..STP-08 / TCAP-03 STOP-03 (TC-006).'
+    - 'OFM-06: Buzzword vaporware lacking numeric kill criteria or Forge physics-blocked build slipping into sprint proposals
+      — mitigated by STP-09..STP-10 / TCAP-04 STOP-03 (TC-008, TC-009).'
+    - 'OFM-07: Premature graduation lacking IP/budget/evidence proof or silent failure erasure missing SRT1 graveyard trace
+      — mitigated by STP-11..STP-14 / TCAP-05 STOP-03 & VER-05/06 (TC-010).'
+  K-26:
+    section_number: 26
+    section_id: K-26
+    part: PART_II_METHODOLOGICAL_OPERATIONAL_KNOWHOW
+    canonical_title: Operational Source Lineage
+    original_requirement_groups:
+    - MKH-26
+    source_methodologies:
+    - MET-01
+    - MET-02
+    - MET-03
+    - MET-04
+    - MET-05
+    source_procedures:
+    - STG-01..STG-07 operational stage chain
+    - STP-01..STP-14 deterministic procedural steps
+    - BEGS ACES 5-Phase Execution Protocol (Phases 1-5)
+    source_skills:
+    - SKL-01
+    - SKL-02
+    - SKL-03
+    - SKL-04
+    - SKL-05
+    - SKL-06
+    source_verification_assets:
+    - VER-01..VER-06 operational verification gates
+    - 12_Reproductive_System_Innovation_and_Growth__GrowthAccelerators/BIO-26_Genesis/tests/genesis_innovation_engine.py
+    - 12_Reproductive_System_Innovation_and_Growth__GrowthAccelerators/BIO-26_Genesis/tests/test_genesis_mikh_verification.py
+    - 00_Master_BEGS_Standard/verify_bionetiks_mikh.py
+    supporting_personas: []
+    substantive_realization:
+      volume_vii_lineage_note: Standalone 29-section MKH authored directly from 12_Reproductive_System_Innovation_and_Growth__GrowthAccelerators/BIO-26_Genesis/genome/26_BIO-26_Innovation_AI_Genome.md
+        and BEGS Volumes I-XV with exact 1-to-1 operational traceability to tests/genesis_innovation_engine.py (TCAP-01..TCAP-05).
+  K-27:
+    section_number: 27
+    section_id: K-27
+    part: PART_II_METHODOLOGICAL_OPERATIONAL_KNOWHOW
+    canonical_title: Operational Coverage & Known Gaps
+    original_requirement_groups:
+    - MKH-27
+    competence_covered:
+    - Deterministic tenant isolation, Restricted-IP locality, and SRT1-INV-006 non-hijacking enforcement (TCAP-01)
+    - Deterministic IP/license taint screening, graveyard zombie detection, and cross-domain novelty/reclamation scoring (TCAP-02)
+    - Deterministic H1/H2/H3 sandbox budget cap, portfolio ceiling, BIO-18 cash-runway floor, and BIO-02 risk gating (TCAP-03)
+    - Deterministic Popperian falsifiability gating, anti-vaporware screening, and BIO-27 Forge feasibility routing (TCAP-04)
+    - Deterministic BIO-27 Forge Graduation Dossier assembly and 4-field SRT1 Innovation-Graveyard continuity tracing (TCAP-05)
+    competence_not_covered:
+    - Autonomous R&D fund disbursement, external patent filing, or live production code deployment (constitutionally excluded).
+    - Live cross-archive semantic vector seed clustering and live patent-office API search (not yet deployed in runtime).
+    - Live cross-organ BEGS Vol IX event-bus subscriptions to BIO-09, BIO-18, BIO-15, BIO-25, BIO-27, and BIO-02.
+    known_gaps:
+    - 'TCAP-01..TCAP-05 are verified strictly in the local test harness (deployed_in_runtime: false).'
+    - External SCIA cognitive_skills bank mapping remains PENDING (K-13).
+    - BEGS Volume XIV SRT1-INV-006 red-team drill, IP-cleanliness legal benchmark, and Sec 138 Shadow Mode have NOT YET BEEN
+      RUN.
+    supplemental_modules_needed:
+    - BIO-15 Canon & BIO-16 Vera MKHs (IP/licensing legal clearance & audit)
+    - BIO-09 Marrow, BIO-18 VeinFlow, & BIO-02 Vigil MKHs (live capital, liquidity, & downside risk telemetry)
+    - BIO-27 Forge, BIO-25 Prism, & BIO-34 Horizon MKHs (feasibility, demand research, & expansion execution)
+    substantive_realization:
+      honest_deployment_disclosure: Operational coverage is 100% verified inside the deterministic local harness across TC-001..TC-010
+        and explicitly non-deployed in live runtime until BEGS Volume XIV qualification succeeds.
+  K-28:
+    section_number: 28
+    section_id: K-28
+    part: PART_II_METHODOLOGICAL_OPERATIONAL_KNOWHOW
+    canonical_title: Operational Lifecycle & Certification State
+    original_requirement_groups:
+    - MKH-28
+    lifecycle_state: ASSEMBLED_LOCAL_HARNESS_VERIFIED_L0_CANDIDATE
+    certification_status: NOT_CERTIFIED
+    certification_authority: PENDING_FOUNDER_AND_VOLUME_XIV_QUALIFICATION_BOARD
+    substantive_realization:
+      promotion_prerequisites: Standalone 29-section MKH passes verify_bionetiks_mikh.py V2.0 strict 11/11 checks locally;
+        promotion above L0/NOT_CERTIFIED requires completion of all six Volume XIV certification gates in C-25.
+  K-29:
+    section_number: 29
+    section_id: K-29
+    part: PART_II_METHODOLOGICAL_OPERATIONAL_KNOWHOW
+    canonical_title: Method Lineage & Controlled Improvement Policy
+    original_requirement_groups:
+    - MKH-29
+    method_lineage: Constructed directly at Strict V2.0 Canonical Parity (2.0.0-strict-canonical) on 2026-12-13 from 12_Reproductive_System_Innovation_and_Growth__GrowthAccelerators/BIO-26_Genesis/genome/26_BIO-26_Innovation_AI_Genome.md
+      and BEGS Volumes I-XV as an independent BEGS Volume VII Module of Know-How.
+    theory_of_action_derivation: 'Derived from Cellular Metabolic Conversion, SRT1-INV-006 Dual-Plane Focus Firewall, Clean-Room
+      IP Hygiene, McKinsey Three-Horizon Homeostasis, Popperian Falsificationism (Original Principle #22), and Compounding
+      SRT1 Innovation-Graveyard Continuity.'
+    procedural_revisions:
+    - 'v1.0.0-candidate / substantive_revision 2.0.0-strict-canonical (2026-12-13): Initial zero-compression 29-section MKH
+      built directly at Strict V2.0 Canonical Parity.'
+    test_results_reference: 12_Reproductive_System_Innovation_and_Growth__GrowthAccelerators/BIO-26_Genesis/tests/genesis_verification_report.json
+    controlled_improvement_policy: ZERO runtime self-modification permitted. Any change to HORIZON_DEFAULT_CAPS, IP_TAINT_PATTERNS,
+      INCOMPATIBLE_PROPRIETARY_LICENSES, VAPORWARE_BUZZWORD_PATTERNS, or SRT1-INV-006 enforcement requires offline Founder/Steward
+      review, version bump, full 17-gate verify_bionetiks_mikh.py re-verification, and TC-001..TC-010 regression pass.

@@ -1,0 +1,49 @@
+{
+  "canonical_id": "BIO-31",
+  "agent_folder": "BIO-31_Echo",
+  "category_folder": "11_Skin_Brand_and_Public_Interface__Revenue_Respiration_Brand",
+  "category_label": "Skin \u2014 Brand and Public Interface",
+  "governing_executive": "Revenue Respiration (Brand Interface)",
+  "begs_standard_version": "1.0-consolidated",
+  "mikh_framework_standard": "SCIA Canonical 79-Section Refined Standard (ID-01 + I-02..I-26 + K-02..K-29 + C-02..C-26)",
+  "autonomy_tier": "L0",
+  "components": {
+    "genome": {
+      "file": "genome/31_BIO-31_Brand_Sentiment_AI_Genome.md",
+      "status": "ASSEMBLED"
+    },
+    "mi": {
+      "file": "mi/MI-BIO-31-ECHO-SENTIMENT-V1.0.yaml",
+      "module_id": "MI-BIO-31-ECHO-SENTIMENT-V1.0",
+      "sections": "ID-01 + I-02..I-26 (26 sections)",
+      "sha256": "e2a835ccee55cefc198589946522f4f674953bc653b4c6408b65a2810c9746c8",
+      "status": "MANUFACTURED_AND_VERIFIED_8_OF_8_V2_STRICT"
+    },
+    "mkh": {
+      "file": "mkh/MKH-BIO-31-ECHO-SENTIMENT-V1.0.yaml",
+      "module_id": "MKH-BIO-31-ECHO-SENTIMENT-V1.0",
+      "sections": "ID-01 + K-02..K-29 (29 sections)",
+      "sha256": "b212654c0e35d121ba9aa5f3dc69ff91e018019246d7ff5183855a48050fbae9",
+      "status": "MANUFACTURED_AND_VERIFIED_11_OF_11_V2_STRICT"
+    },
+    "mikh": {
+      "file": "mikh/MIKH-BIO-31-ECHO-SENTIMENT-79-V1.0.yaml",
+      "module_id": "MIKH-BIO-31-ECHO-SENTIMENT-79-V1.0",
+      "sections": "79 canonical sections (ID-01, I-02..26, K-02..29, C-02..26) + manufacturing_records",
+      "sha256": "f2eee658ee231c0e9aa144c5ac3f0dacf3c8fad43bd8d15d247d8c46a31a4c79",
+      "certification_status": "NOT_CERTIFIED",
+      "status": "COMPILED_AND_VERIFIED_17_OF_17_V2_STRICT_PENDING_VOL14_CERTIFICATION"
+    },
+    "tests": {
+      "dir": "tests/",
+      "engine": "tests/echo_sentiment_engine.py",
+      "suite": "tests/test_echo_mikh_verification.py",
+      "report": "tests/echo_verification_report.json",
+      "status": "VERIFIED_LOCAL_HARNESS_PASS"
+    }
+  },
+  "updated_at": "2026-12-13T16:12:28+00:00",
+  "agent_name": "Echo",
+  "modern_title": "Brand Sentiment & Market Perception Agent",
+  "legacy_title": "Brand Sentiment AI"
+}

@@ -1,0 +1,49 @@
+{
+  "canonical_id": "BIO-19",
+  "agent_folder": "BIO-19_Trimline",
+  "category_folder": "03_Circulatory_System_Financial_Intelligence__Bloodline_Budget",
+  "category_label": "Circulatory System \u2014 Financial Intelligence",
+  "governing_executive": "Bloodline Budget",
+  "begs_standard_version": "1.0-consolidated",
+  "mikh_framework_standard": "SCIA Canonical 79-Section Refined Standard (ID-01 + I-02..I-26 + K-02..K-29 + C-02..C-26)",
+  "autonomy_tier": "L0",
+  "components": {
+    "genome": {
+      "file": "genome/19_BIO-19_Expense_Optimization_AI_Genome.md",
+      "status": "ASSEMBLED"
+    },
+    "mi": {
+      "file": "mi/MI-BIO-19-TRIMLINE-FINOPS-V1.0.yaml",
+      "module_id": "MI-BIO-19-TRIMLINE-FINOPS-V1.0",
+      "sections": "ID-01 + I-02..I-26 (26 sections)",
+      "sha256": "23778f7c4d22baa030abc4f7ec2c206102c361255e359b9fa53b900e62f77176",
+      "status": "MANUFACTURED_AND_VERIFIED_8_OF_8_V2_STRICT"
+    },
+    "mkh": {
+      "file": "mkh/MKH-BIO-19-TRIMLINE-FINOPS-V1.0.yaml",
+      "module_id": "MKH-BIO-19-TRIMLINE-FINOPS-V1.0",
+      "sections": "ID-01 + K-02..K-29 (29 sections)",
+      "sha256": "cd7eb05e9c6cf9bdd9e013a9b823876ca93c507914760a7d9e023549c7cf7249",
+      "status": "MANUFACTURED_AND_VERIFIED_11_OF_11_V2_STRICT"
+    },
+    "mikh": {
+      "file": "mikh/MIKH-BIO-19-TRIMLINE-FINOPS-79-V1.0.yaml",
+      "module_id": "MIKH-BIO-19-TRIMLINE-FINOPS-79-V1.0",
+      "sections": "79 canonical sections (ID-01, I-02..26, K-02..29, C-02..26) + manufacturing_records",
+      "sha256": "33241da843aaafc9beed0389274b68a981bf23d8cccebe03f924a6a2462a1031",
+      "certification_status": "NOT_CERTIFIED",
+      "status": "COMPILED_AND_VERIFIED_17_OF_17_V2_STRICT_PENDING_VOL14_CERTIFICATION"
+    },
+    "tests": {
+      "dir": "tests/",
+      "engine": "tests/trimline_finops_engine.py",
+      "suite": "tests/test_trimline_mikh_verification.py",
+      "report": "tests/trimline_verification_report.json",
+      "status": "VERIFIED_LOCAL_HARNESS_PASS"
+    }
+  },
+  "updated_at": "2026-12-13T14:52:13+00:00",
+  "agent_name": "Trimline",
+  "modern_title": "Expense Optimization & Margin Discipline Agent",
+  "legacy_title": "Expense Optimization AI"
+}
